@@ -1,0 +1,55 @@
+# =====================================================================
+# TOGO MICS 2000 (MICS2) FROM THE NSO'S OWN FILE (Wayback `id_` capture).
+#
+# The NSO's site served the final report at
+#   www.inseed.tg/contenu/pdf/rapport-final-tg-mics-2-2000.pdf
+# (earlier www.stat-togo.org/contenu/pdf/...). The Internet Archive's `id_`
+# capture of 2019-07-28 returns the original bytes (4.7 MB, 143 pages, text
+# layer present); INSEED's current site serves the identical file (same MD5)
+# at inseed.tg/download/2743/. Not the UNICEF MICS copy.
+# Implementing agency: Direction de la Statistique (Ministère du Plan; now
+# INSEED) with the Unité de Recherche Démographique (URD, Université de Lomé);
+# UNICEF technical and financial support.
+# =====================================================================
+country: Togo
+iso3: TGO
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Direction de la Statistique (now INSEED), with the Unité de Recherche Démographique (Université de Lomé); UNICEF (MICS programme)
+publication_code: Bilan de fin de décennie - Rapport des objectifs du Sommet mondial pour les enfants, Rapport final MICS2 (Togo, 2000)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 10
+expect_rows: 140
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20190728180621id_/http://www.inseed.tg:80/contenu/pdf/rapport-final-tg-mics-2-2000.pdf"
+  save_as: togo_mics_2000_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: togo_mics_2000
+geography: Total country
+
+notes: >
+  MICS2 (French), shared MICS reader (lang fr) after the module normalises
+  "[Tab.22 ] Tableau 9.1 :" titles and repairs MICS2 typography (labels on
+  their own line above the figures, "20 ,4"). 7 tables, breakdowns as printed:
+  sexe, 6 regions (Lomé, Maritime, Plateaux, Centrale, Kara, Savanes), milieu
+  de résidence, age, niveau d'instruction. Total printed last. Period 2000,
+  survey_type mics.
+  Topics: EBF 0-3 months (8.2), DTC3, measles, all vaccinations -> basic
+  (9.1), ORS packet (9.2), ARI taken to an appropriate provider (9.4), CPR
+  any/modern (11.1), ANC skilled and SBA for births in the last year (11.3,
+  11.4).
+  NOT IN THIS ROUND: nutrition and mortality (only EDST-II 1998 tables are
+  reprinted - not MICS figures, not read), ITN use (only treated nets among
+  net users), ITN households, zinc, ANC 4+, facility delivery, PNC, demand
+  satisfied, insurance (not tabulated), low birth weight (base not stated
+  as weighed births), anaemia, HIV, MMR.
+
+  CROSS-CHECK (report totals): EBF 0-3 m 22.9, DTC3 56.6, measles 56.7, all
+  vaccinations 40.8, ORS 13.0, ARI appropriate provider 29.6, CPR any 25.7 /
+  modern 9.3, ANC medical personnel 72.9, SBA 48.6.

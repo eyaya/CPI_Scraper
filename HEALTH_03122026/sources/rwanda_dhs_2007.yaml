@@ -1,0 +1,55 @@
+# =====================================================================
+# RWANDA INTERIM DHS 2007-08 FROM NISR'S OWN WEBSITE.
+#
+# The survey was implemented by the Ministry of Health (MOH) and the National
+# Institute of Statistics of Rwanda (NISR), both named as authors, with
+# technical assistance from Macro International (MEASURE DHS). NISR hosts the
+# full final report on its survey page (Data sources > Surveys > DHS >
+# "Rwanda RIDHS 2007-08"), file
+#   /sites/default/files/documents/2025-01/
+#   Rwanda Interim Demographic and Health Survey Report (2007-08).pdf
+# (1.96 MB). It is the NSO's own copy, not the DHS Program's FR215.
+# =====================================================================
+country: Rwanda
+iso3: RWA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ministry of Health (MOH) and National Institute of Statistics of Rwanda (NISR), with Macro International (MEASURE DHS)
+publication_code: Rwanda Interim Demographic and Health Survey 2007-08 (final report, 2009)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 16
+expect_rows: 350
+
+discover:
+  method: static_url
+  url: "https://statistics.gov.rw/sites/default/files/documents/2025-01/Rwanda%20Interim%20Demographic%20and%20Health%20Survey%20Report%20%282007-08%29.pdf"
+  save_as: rwanda_dhs_2007_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: rwanda_dhs_2007
+geography: Total country
+
+notes: >
+  2007-08 RIDHS (interim DHS), 13 table specs + the ANC 4+ row (7.2,
+  transposed, by residence), all background characteristics as printed
+  (residence, 5 provinces -> region, education, wealth quintile, age, ...).
+  Fieldwork December 2007 - April 2008 -> period 2007, reference_period
+  2007/08, survey label "Rwanda DHS 2007". Counts printed with a space as
+  thousands separator are rejoined (see the parser docstring).
+  Topics: households with at least one member covered by health insurance
+  (2.6; population Households), CPR any/modern married (5.5), ANC skilled
+  (7.1) and 4+ (7.2), facility delivery (7.6), SBA (7.7), DPT3 / measles /
+  all basic (7.9), ARI care sought (7.11), ORS and zinc (7.14), anaemia
+  children (8.8) and women (8.9), NMR (9.1 by 5-yr window; 9.2 / 9.3 10-yr
+  by background, no Total).
+  NOT IN THIS ROUND: ITN (only any / ever-treated / LLIN printed),
+  anthropometry, HIV, MMR (not in the interim survey), EBF (no
+  breastfeeding-status table), PNC, birth weight, demand satisfied, ANC 8+.
+
+  CROSS-CHECK (report totals): households with insurance 68.1, CPR 36.4,
+  mCPR 27.4, ANC skilled 95.8, ANC 4+ 23.9, facility 45.2, SBA 52.1, DPT3
+  89.8, measles 90.4, all basic 80.4, ARI care 28.0, ORS 21.3, zinc 0.2,
+  anaemia children 47.5 / women 27.1.

@@ -1,0 +1,45 @@
+# =====================================================================
+# MALI DHS 2006 (EDSM-IV) FROM INSTAT'S OWN WEBSITE.
+#
+# INSTAT's live site: /laravel-filemanager/files/shares/pub/eds4-06_pub.pdf
+# (3.0 MB, 410 pp, text layer present), the NSO's own copy (the DHS Program's
+# FR199). Implementing agencies: CPS/MS and DNSI (now INSTAT); Macro
+# International technical assistance; HIV testing by the INRSP.
+# =====================================================================
+country: Mali
+iso3: MLI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Cellule de Planification et de Statistique (CPS/MS) and Direction Nationale de la Statistique et de l'Informatique (DNSI, now INSTAT), with Macro International (MEASURE DHS)
+publication_code: Enquête Démographique et de Santé du Mali 2006 (EDSM-IV, final report, 2007)
+frequency: ad_hoc
+verify_ssl: true
+expect_topics: 24
+expect_rows: 700
+
+discover:
+  method: static_url
+  url: "https://www.instat-mali.org/laravel-filemanager/files/shares/pub/eds4-06_pub.pdf"
+  save_as: mali_dhs_2006_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: mali_dhs_2006
+geography: Total country
+
+notes: >
+  EDSM-IV (DHS-5, French). Fieldwork April - December 2006 -> period
+  2006. 9 region rows. Tables: 5.5 CPR, 8.1 ANC skilled, 8.2 ANC 4+, 8.5
+  facility, 8.6 SBA, 8.7 PNC mother (non-institutional), 9.1 LBW, 9.3
+  vaccinations, 9.4 ARI, 9.9 ORS, 10.1 / 10.2 ITN, 11.2 EBF, 11.8 / 11.9
+  anaemia, 11.11 nutrition (WHO 2006), 12.1-12.3 NMR, 13.4 MMR, 15.3 / 15.4
+  HIV (HIV-1 positive).
+  NOT IN THIS ROUND: demand satisfied modern, zinc, newborn PNC, overweight,
+  insurance, ANC 8+, national-schedule vaccination.
+
+  CROSS-CHECK (report totals): CPR 8.2, mCPR 6.9, ANC skilled 70.4, ANC 4+
+  35.4, facility 45.1, SBA 49.0, LBW 14.4, PNC mother 21.5, DTP3 67.6, MCV1
+  68.4, basic 48.2, ARI 38.1, ORS 14.0, ITN hh 50.0, children ITN 27.1, EBF
+  37.8, anaemia children 81.2 / women 67.6, stunting 37.7, wasting 15.2,
+  underweight 26.7, HIV 1.4 / 0.9 / 1.2, MMR 464.

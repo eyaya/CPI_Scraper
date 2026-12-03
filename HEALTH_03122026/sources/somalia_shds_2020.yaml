@@ -1,0 +1,62 @@
+# =====================================================================
+# SOMALIA SHDS 2020 -- FROM THE NSO'S OWN FILE.
+#
+# The Somali Health and Demographic Survey (SHDS), produced by the
+# Directorate of National Statistics (now the Somalia National Bureau of
+# Statistics, SNBS), Ministry of Planning, Investment and Economic
+# Development, with the Ministry of Health and Human Services and the
+# Federal Member States' statistical offices; UNFPA technical support.
+# Fieldwork 2018-2019; report published 2020. The SNBS serves the full main
+# report (462 pages, 21.6 MB, text layer present) at the URL below. The host
+# is slow (a 15-minute download was cut at 12.8 MB once); core.fetch resumes
+# a partial download.
+# Earlier SNBS uploads of the same report: wp-content/uploads/2020/04/
+# SHDS-Report-30-04-2020.pdf and 2021/09/SHDS-Report-2020_Updated.pdf (the
+# latter a ~1 MB summary). State-level SHDS reports (Benadir, Galmudug,
+# Hirshabelle, Jubaland, Puntland, Somaliland, South West, 2023/07) and the
+# Hirshabelle HSHDS 2021 are sub-national and not read.
+# =====================================================================
+country: Somalia
+iso3: SOM
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Directorate of National Statistics (now Somalia National Bureau of Statistics, SNBS), Ministry of Planning, Investment and Economic Development
+publication_code: The Somali Health and Demographic Survey 2020 (main report)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 18
+expect_rows: 280
+
+discover:
+  method: static_url
+  url: "https://nbs.gov.so/wp-content/uploads/2023/05/SHDS-Report-2020.pdf"
+  save_as: somalia_shds_2020_final_report.pdf
+  download_timeout: 1200
+
+parser: somalia_shds_2020
+geography: Total country
+
+notes: >
+  SHDS (fieldwork 2018-2019 -> period 2018, reference_period 2018/19),
+  English, NOT an ICF layout; blank cells are left blank, so tables are read
+  by column geometry in the module. Woman-level populations are EVER-MARRIED
+  women (the women's questionnaire). Residence is Urban / Rural / Nomadic; no
+  region breakdown is printed in these tables. Tables: CPR any / modern by age
+  (4.18, sideways), demand satisfied modern (4.20), skilled ANC (5.1), ANC 4+
+  by residence (5.2), SBA (5.5), facility (5.6), PNC mother / newborn within
+  2 days (5.7, 5.8), LBW (6.1), DPT3 / measles / all basic (6.2), ARI care
+  (6.3), stunting (7.1), EBF (7.3, 0-5 row), disability prevalence (12.4),
+  MMR 692 (CI 399-832) for the 24 months before the survey (13.4).
+  DROPPED AS PRINTED: Table 5.6's ANC-visits block (labels shifted one row
+  against their numbers in the PDF); Table 7.1's weight-for-height and
+  weight-for-age blocks (internally inconsistent: Total "below -3 SD" 11.9 >
+  "below -2 SD" 8.5), so no wasting / overweight / underweight.
+  NOT IN THIS ROUND: NMR (no early childhood mortality table), ORS / zinc
+  (Table 6.5 prints advice sought only), insurance (types only), ITN,
+  anaemia, HIV, national-schedule vaccination, ANC 8+.
+  CROSS-CHECK (report totals): CPR any 5.7 / modern 0.7, demand satisfied
+  modern 2.1 (= SDG 3.7.1), skilled ANC 31.1, ANC 4+ 8.2, SBA 31.9 (= SDG
+  3.1.2), facility 20.8, PNC mother 10.7 / newborn 9.6, LBW 8.7, DPT3 12.0,
+  measles 22.7, all basic 10.7, ARI 22.2, stunting 26.9 (= SDG 2.2.1), EBF
+  33.3, disability 4.7, MMR 692 (= SDG 3.1.1).

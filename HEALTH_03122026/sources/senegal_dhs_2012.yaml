@@ -1,0 +1,50 @@
+# =====================================================================
+# SENEGAL DHS 2012 (EDS-CONTINUE 2012-2013, YEAR 1) FROM ANSD'S OWN WEBSITE.
+#
+# ANSD hosts the year-1 report (Rapport final 1ère année, Juillet 2013, 215
+# pages) at
+#   ansd.sn/sites/default/files/2022-11/EDS-continue_2012-2013_0.pdf
+# (earlier at ansd.sn/ressources/rapports/EDS-continue_2012-2013.pdf; Wayback
+# 20140920011206). NSO-hosted, not the ICF mirror.
+# Implementing agencies: ANSD, with the Ministère de la Santé et de l'Action
+# Sociale; ICF International (MEASURE DHS).
+# =====================================================================
+country: Senegal
+iso3: SEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Agence Nationale de la Statistique et de la Démographie (ANSD), Ministère de la Santé et de l'Action Sociale, with ICF International (MEASURE DHS)
+publication_code: Enquête Démographique et de Santé Continue (EDS-Continue) 2012-2013, Rapport final 1ère année (2013)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 19
+expect_rows: 370
+
+discover:
+  method: static_url
+  url: "https://www.ansd.sn/sites/default/files/2022-11/EDS-continue_2012-2013_0.pdf"
+  save_as: senegal_dhs_2012_report.pdf
+  download_timeout: 900
+
+parser: senegal_dhs_2012
+geography: Total country
+
+notes: >
+  Key-indicators style first-year report (DHS-6 questionnaire). Fieldwork
+  September 2012 - June 2013 -> period 2012, reference_period 2012/13; label
+  "Senegal DHS 2012" (no collision with other rounds). GEOGRAPHY: 4 "grandes
+  régions" (Nord, Ouest, Centre, Sud) -> zone, geography Total country, as in
+  the 2019 round. Topics: NMR by 5-year period (4.3), CPR any/modern (5.1),
+  ANC skilled / SBA / facility delivery (6.1), DTP3 / MCV1 / all basic (6.2),
+  ARI care sought and ORS (6.3), EBF (7.1, "< 6" = national), stunting /
+  wasting / overweight / underweight (7.3), anaemia children (7.4), ITN
+  households (8.1), children under ITN (8.4).
+  NOT IN THIS ROUND'S REPORT: demand satisfied, PNC, low birth weight, zinc,
+  ORS+zinc, anaemia women, HIV, MMR, insurance, ANC 4+ / 8+, national-schedule
+  vaccination, NMR by background.
+
+  CROSS-CHECK (report totals): mCPR 16.1, ANC skilled 94.5, SBA 50.5, facility
+  71.3, DTP3 88.5, MCV1 77.8, all basic 70.2, ARI care 53.0, ORS 17.2, EBF
+  37.5, stunting 18.7, wasting 8.8, underweight 15.7, anaemia 71.2, ITN
+  households 72.8, children under ITN 45.8.

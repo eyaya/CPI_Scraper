@@ -1,0 +1,57 @@
+# =====================================================================
+# THE GAMBIA MICS 2005-06 (MICS3) FROM GBOS'S OWN DATA PORTAL.
+#
+# The full MICS3 report (263 pages, text layer) is served by GBoS at
+#   gbosdata.org/downloads-file/225-the-gambia-multiple-indicator-cluster-survey-3
+# (live; also captured by the Internet Archive as
+#   gbosdata.org/downloads-file/the-gambia-multiple-indicator-cluster-survey-3-mic, 2019-09-22).
+# The NSO's own publication, not the UNICEF MICS copy.
+# Implementing agency: the Gambia Bureau of Statistics (GBoS), in collaboration
+# with the Departments of State for Basic and Secondary Education and for
+# Health and Social Welfare, the Women's Bureau, the National Nutrition Agency,
+# the Departments of Community Development, Water Resources and Social Welfare;
+# financial and technical support from UNICEF and the World Bank (HARRP).
+# =====================================================================
+country: Gambia
+iso3: GMB
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Gambia Bureau of Statistics (GBoS), with DoSBSE, DoSHSW, NaNA and other national bodies; UNICEF and World Bank
+publication_code: The Gambia Multiple Indicator Cluster Survey 2005/2006 Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 15
+expect_rows: 430
+
+discover:
+  method: static_url
+  url: "https://www.gbosdata.org/downloads-file/225-the-gambia-multiple-indicator-cluster-survey-3"
+  save_as: gambia_mics_2005_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: gambia_mics_2005
+geography: Total country
+
+notes: >
+  MICS3, read with the shared MICS reader (parsers/mics_report.py) after a
+  light page normalisation in the module. 9 tables, all background
+  characteristics as printed: the 8 Local Government Areas (-> region),
+  residence, age, mother's education, wealth index quintile, ethnic group of
+  household head. Fieldwork December 2005 - March 2006 -> period 2005,
+  reference_period 2005/06, survey_type mics.
+  Topics: underweight / stunting / wasting / overweight (NU.1), exclusive
+  breastfeeding (NU.3), DTP3, MCV1, full immunisation (CH.2), ORS (CH.4),
+  care sought for suspected pneumonia (CH.6), ITN households (CH.10),
+  children under ITN (CH.11), ANC skilled (RH.3), skilled attendance and
+  facility delivery (RH.5).
+  NOT IN THIS ROUND: contraception (no RH.1/RH.2 tables in the report),
+  neonatal mortality (CM.1 indirect only), ANC 4+, zinc, post-natal checks,
+  health insurance (not tabulated), low birth weight (adjusted estimate),
+  anaemia, HIV, maternal mortality (not measured).
+
+  CROSS-CHECK (report totals): underweight 20.3, stunting 22.4, wasting 6.4,
+  overweight 2.3, EBF 40.8, DPT3 86.8, measles 92.4, all 74.5, ORS 38.7,
+  suspected pneumonia taken to provider 68.9, ITN households 49.5, children
+  under ITN 49.0, ANC skilled 97.8, SBA 56.8, facility 54.5.

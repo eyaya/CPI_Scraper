@@ -1,0 +1,56 @@
+# =====================================================================
+# CAMEROON DHS 2011 (EDS-MICS 2011) FROM THE INS'S OWN WEBSITE.
+#
+# The Institut National de la Statistique hosts the full French final report
+# (576 pages) on its WordPress site:
+#   /wp-content/uploads/2025/06/EDSMICS2011.pdf
+# (found through the open media REST endpoint,
+#  /wp-json/wp/v2/media?search=EDS). The NSO's own copy, not the DHS
+# Program's FR260.
+# =====================================================================
+country: Cameroon
+iso3: CMR
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), Ministère de la Santé Publique, with ICF International (MEASURE DHS) and UNICEF (MICS)
+publication_code: Enquête Démographique et de Santé et à Indicateurs Multiples (EDS-MICS) 2011 (rapport final, 2012)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 26
+expect_rows: 900
+
+discover:
+  method: static_url
+  url: "https://ins-cameroun.cm/wp-content/uploads/2025/06/EDSMICS2011.pdf"
+  save_as: cameroon_dhs_2011_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: cameroon_dhs_2011
+geography: Total country
+
+notes: >
+  DHS-6 combined with MICS, French report; population strings in English,
+  breakdown labels and values as printed. Fieldwork 24 January - 15 August
+  2011 -> period 2011, reference_period 2011. Région = 12 values (10 regions
+  with Yaoundé and Douala shown apart from Centre / Littoral). Milieu de
+  résidence = Yaoundé/Douala, Autres villes, Ensemble urbain, Rural
+  (overlapping). Topics: CPR any/modern (7.4), demand satisfied modern (7.8),
+  ANC skilled (8.1), ANC 4+ by residence (8.2, transposed), facility delivery
+  (8.5), SBA (8.6), PNC mother in 2 days (8.7), low birth weight (9.1), DTCoq3
+  / measles / all basic (9.4), ARI care sought (9.6), ORS / zinc (9.9),
+  anthropometry (10.1), EBF 0-5 months (10.3), anaemia children/women (10.6,
+  10.10), ITN households (11.1), children under ITN (11.4), NMR (12.1 by 5-yr
+  period; 12.2 / 12.3 10-yr by background, no national row; the report flags
+  the Est region's child mortality as underestimated -> flag), HIV prevalence
+  women/men/total (15.3 by age, 15.4, 15.5), MMR 782 (13.3, no CI printed).
+  NOT IN THIS ROUND: health insurance (no "any insurance" column), PNC of the
+  newborn (not tabulated), ORS+zinc (no combined column), all age-appropriate
+  vaccinations, ANC 8+.
+
+  CROSS-CHECK (report totals): mCPR 14.4, CPR 23.4, demand satisfied modern
+  30.7, ANC skilled 84.7, ANC 4+ 62.2, facility 61.2, SBA 63.6, PNC mother
+  37.0, LBW 7.6, DTCoq3 68.4, measles 70.6, all basic 53.2, stunting 32.5,
+  wasting 5.6, underweight 14.6, EBF 20.4, anaemia children 60.3 / women 39.5,
+  ITN households 36.4, HIV women 5.6 / men 2.9 / total 4.3, MMR 782.

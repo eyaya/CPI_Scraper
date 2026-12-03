@@ -1,0 +1,64 @@
+# =====================================================================
+# LESOTHO DHS 2009 -- DHS PROGRAM (ICF) FALLBACK COPY.
+#
+# No copy of the 2009 LDHS report hosted by the Bureau of Statistics
+# (bos.gov.ls) could be found: the live site's publication pages list no
+# DHS report, direct probes of its "New Folder/Copy of Demography/" file
+# folder return 404, and the Wayback Machine's PDF captures of the domain
+# (www.bos.gov.ls, incl. the NADA catalogue downloads) hold only the 2004
+# LDHS. So the DHS Program copy (FR241) is used.
+# Implementing agencies (report section 1.4): "implemented by the Ministry
+# of Health and Social Welfare (MOHSW) with the support of the Bureau of
+# Statistics (BOS)"; BOS staff listed the households in all 400 clusters.
+# ICF Macro provided technical assistance.
+#
+# This is the most recent Lesotho round in scope: the 2014 and 2023-24
+# LDHS were implemented by the Ministry of Health alone (BOS only supplied
+# the sample frame / listing training) and are not built.
+# =====================================================================
+country: Lesotho
+iso3: LSO
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ministry of Health and Social Welfare (MOHSW), with the support of the Bureau of Statistics (BOS), and ICF Macro -- copy from The DHS Program (fallback)
+publication_code: Lesotho Demographic and Health Survey 2009 (final report, 2010)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 21
+expect_rows: 700
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/FR241/FR241.pdf"
+  save_as: lesotho_dhs_2009_final_report.pdf
+  download_timeout: 900
+
+parser: lesotho_dhs_2009
+geography: Total country
+
+notes: >
+  2009 LDHS (DHS-5/6). Fieldwork October 2009 - January 2010 -> period
+  2009, reference_period 2009/10. The ten districts -> region; the four
+  ecological zones -> zone.
+  Topics: CPR any/modern (5.4, rotated and transposed; read row-wise),
+  NMR by 5-year period (8.1) and 10-year NMR by background characteristics
+  (8.2, 8.3; no total row), ANC skilled (9.1), ANC 4+ (9.2, by residence),
+  facility delivery (9.5), SBA (9.6), low birth weight (10.1), DTP3 /
+  measles / all basic (10.3), ORS (10.8), stunting / wasting / overweight /
+  underweight (11.1, WHO 2006 standards), EBF (11.3, by age; 0-5 row =
+  national), anaemia children / women (11.7, 11.11.1), HIV prevalence
+  women / men / total 15-49 (13.3 by age, 13.4 by socioeconomic
+  characteristics), MMR 1,155 (CI 874-1,435), 10 years before the survey
+  (16.3).
+  NOT IN THIS ROUND: PNC within 2 days (timing distribution only, no
+  within-2-days column), ARI care sought (prevalence only by background),
+  demand satisfied by modern methods (any method only), health insurance
+  (by type only, no "any" column), ITN measures (no malaria module), zinc,
+  newborn PNC, ANC 8+, national-schedule vaccination.
+
+  CROSS-CHECK (report totals): CPR 47.0, mCPR 45.6, NMR 47 (0-4 years), ANC
+  skilled 91.8, ANC 4+ 70.4, facility 58.7, SBA 61.5, LBW 9.3, DTP3 83.5,
+  measles 80.3, all basic 61.7, ORS 51.3, stunting 39.2, wasting 3.8,
+  underweight 13.2, EBF 53.5, anaemia children 47.1 / women 26.3, HIV women
+  26.7 / men 18.0 / total 23.0, MMR 1,155.

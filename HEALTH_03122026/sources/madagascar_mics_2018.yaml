@@ -1,0 +1,60 @@
+# =====================================================================
+# MADAGASCAR MICS 2018 (MICS6) FROM INSTAT'S OWN SITE.
+#
+# INSTAT serves the final report ("Enquête par grappes à indicateurs
+# multiples - MICS Madagascar, 2018, Rapport final", INSTAT and UNICEF, August
+# 2019, 547 PDF sheets = two printed pages each, text layer present) at
+#   www.instat.mg/documents/upload/main/INSTAT_MICS-2018VF1_08-2019.pdf
+# (live; also captured by the Wayback Machine 2021-11-15). The NSO's own
+# publication, not the UNICEF MICS copy.
+# Implementing agency: Institut National de la Statistique (INSTAT), in
+# collaboration with UNICEF (Global MICS Programme); funding UNICEF, World
+# Bank, USAID, Government of Japan and Government of Madagascar.
+# =====================================================================
+country: Madagascar
+iso3: MDG
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INSTAT), with UNICEF (Global MICS Programme)
+publication_code: Enquête par grappes à indicateurs multiples - MICS Madagascar 2018, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 29
+expect_rows: 1300
+
+discover:
+  method: static_url
+  url: "https://www.instat.mg/documents/upload/main/INSTAT_MICS-2018VF1_08-2019.pdf"
+  save_as: madagascar_mics_2018_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: madagascar_mics_2018
+geography: Total country
+
+notes: >
+  MICS6 in French, read with the shared MICS reader (parsers/mics_report.py,
+  lang="fr", spreads=True) after page preparation in the round module
+  (titles carried onto untitled table halves, "(Suite)" dropped, rotated-table
+  labels rejoined). 23 tables + the MMR line, all background characteristics
+  as printed: milieu de résidence, 22 régions (-> region), âge, niveau
+  d'instruction, difficultés fonctionnelles, wealth index, sex, ... Fieldwork
+  Aug-Nov 2018 -> period 2018, survey_type mics.
+  Topics: CPR any/modern (TM.3.1), demand satisfied modern (TM.3.3), ANC
+  skilled / 4+ / 8+ (TM.4.1, TM.4.2), facility delivery (TM.6.1), SBA
+  (TM.6.2), LBW among weighed births (TM.7.1), PNC newborn / mother (TM.8.2,
+  TM.8.7), NMR (CS.2: regions and Total 10-year, other rows 5-year; CS.3
+  5-year), DTP3, MCV1, full basic, all antigens 12-23 months and basic / all
+  antigens 24-35 months (TC.1.2), ORS / zinc / ORS+zinc (TC.3.3), ARI care
+  sought (TC.5.1), ITN households (TC.6.1), children under ITN (TC.6.7), EBF
+  (TC.7.3), stunting / wasting / overweight / underweight (TC.8.1), health
+  insurance (EQ.2.x), MMR (TM.9.3, 7 years, sisterhood).
+  NOT IN THIS ROUND: anaemia, HIV prevalence (not measured).
+
+  CROSS-CHECK (report totals): CPR any 44.4 / modern 40.5, demand satisfied
+  modern 64.5, ANC skilled 85.1, ANC 4+ 50.6, ANC 8+ 1.7, facility 38.7, SBA
+  46.1, LBW 12.6, PNC newborn 77.8 / mother 72.1, NMR 21 (5 years), DTP3 58.9,
+  MCV1 54.9, full basic 41.1, ORS 18.7, zinc 10.6, ORS+zinc 6.4, ARI 40.4, ITN
+  households 77.5, children under ITN 62.3, EBF 50.6, stunting 41.6, wasting
+  6.4, underweight 26.4, MMR 426.

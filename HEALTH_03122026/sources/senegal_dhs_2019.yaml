@@ -1,0 +1,52 @@
+# =====================================================================
+# SENEGAL DHS 2019 (EDS-CONTINUE 2019) FROM ANSD'S OWN WEBSITE.
+#
+# ANSD hosts the round's report - "Enquête Démographique et de Santé Continue
+# (EDS-Continue) 2019, Rapport sur les Indicateurs Clés" (Novembre 2020; the
+# DHS Program files it as the round's final report, FR368) at
+#   ansd.sn/sites/default/files/2022-11/FR368_2.pdf
+# (earlier at ansd.sn/ressources/rapports/FR368.pdf; Wayback 20210916010015).
+# NSO-hosted, not the ICF mirror.
+# =====================================================================
+country: Senegal
+iso3: SEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Agence Nationale de la Statistique et de la Démographie (ANSD), Ministère de la Santé et de l'Action Sociale, with ICF (The DHS Program)
+publication_code: Enquête Démographique et de Santé Continue (EDS-Continue) 2019, Rapport sur les Indicateurs Clés (2020)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 24
+expect_rows: 450
+
+discover:
+  method: static_url
+  url: "https://www.ansd.sn/sites/default/files/2022-11/FR368_2.pdf"
+  save_as: senegal_dhs_2019_kir.pdf
+  download_timeout: 600
+
+parser: senegal_dhs_2019
+geography: Total country
+
+notes: >
+  Key-indicators style report (DHS-7 questionnaire), 19 numbered tables.
+  Fieldwork 2019 -> period 2019, reference_period 2019. GEOGRAPHY: the
+  continuous EDS 2019 sample is representative of 4 zones only (printed under
+  "Région" as Nord / Ouest / Centre / Sud); they are groups of the 14
+  administrative regions, so they get breakdown "zone" and geography "Total
+  country" - no 14-region figures exist for this round.
+  Topics: CPR any/modern (Tableau 7), demand satisfied modern (8), NMR by
+  5-year period (9), ANC skilled / ANC 4+ / SBA / facility delivery (5-year
+  births) and PNC mother within 2 days (10), DTP3 / MCV1 / all basic / all
+  age-appropriate (11), ARI care sought, ORS / zinc / ORS+zinc (12), stunting
+  etc. (13), EBF by age (14; 0-5 = national), ITN households (15), children
+  under ITN (16). Tables 7, 11 and 13 are rotated text on portrait pages
+  (re-read by the module).
+  NOT IN THIS ROUND'S REPORT: health insurance, PNC newborn, low birth weight,
+  anaemia, HIV prevalence, MMR, ANC 8+, NMR by background characteristics.
+
+  CROSS-CHECK (report totals): mCPR 25.5, demand satisfied modern 52.6, ANC 4+
+  55.5, SBA 74.5, facility 80.3, DTP3 92.1, all basic 77.4, stunting 17.9,
+  wasting 8.1, EBF 40.8, ITN households 81.0, children under ITN 65.4, NMR 21
+  (0-4 years).

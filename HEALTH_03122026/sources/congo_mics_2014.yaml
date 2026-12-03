@@ -1,0 +1,59 @@
+# =====================================================================
+# CONGO MICS5 2014-15 FROM THE WAYBACK MACHINE'S COPY OF INS'S OWN FILE.
+#
+# The Institut National de la Statistique (INS, formerly CNSEE) serves the
+# final report ("Enquête par grappes à indicateurs multiples MICS5 Congo
+# 2014-2015, Rapport final", INS and UNICEF 2015, 542 pages, text layer
+# present) through its download manager at
+#   ins-congo.cg/download/congo-2014-15-mics/  (?wpdmdl=4137)
+# The live link now answers 404; the Internet Archive holds `id_` captures
+# (2024-07-11, -24; 2025-07-14, -18) of INS's original bytes (14,837,029
+# bytes, the same file as UNICEF's copy): the NSO's own publication.
+# Implementing agency: Institut National de la Statistique (INS), in
+# collaboration with UNICEF (Global MICS Programme).
+# =====================================================================
+country: Congo
+iso3: COG
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), with UNICEF (Global MICS Programme)
+publication_code: Enquête par grappes à indicateurs multiples MICS5 Congo 2014-2015, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 24
+expect_rows: 650
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20240711232314id_/https://ins-congo.cg/download/congo-2014-15-mics/?wpdmdl=4137&refresh=668f04a1ce7c31720648865"
+  save_as: congo_mics_2014_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: congo_mics_2014
+geography: Total country
+
+notes: >
+  MICS5 in French, read with the shared MICS reader (parsers/mics_report.py,
+  lang="fr") after page preparation in the round module (titles normalised,
+  "(suite)" parts read as their own specs, pages with two titles split).
+  All background characteristics as printed: 12 départements (-> region),
+  milieu de résidence, âge, instruction, wealth index, sex, ... Fieldwork 22
+  Nov 2014 - Feb 2015 -> period 2014, reference_period 2014/15, survey_type mics.
+  Topics: NMR 5-year (CM.2, CM.3), stunting / wasting / overweight /
+  underweight (NU.2), EBF (NU.4), DTP3, MCV1, all vaccinations of the national
+  schedule (CH.2), ORS / zinc / ORS+zinc (CH.7), ARI care sought (CH.10), ITN
+  households (CH.14), children under ITN (CH.18), CPR any/modern (RH.5), ANC
+  skilled (RH.7), ANC 4+ (RH.8), SBA (RH.10), facility delivery (RH.11), PNC
+  newborn / mother (RH.13, RH.15), MMR (RH.20, 7 years, sisterhood).
+  NOT IN THIS ROUND: demand satisfied by modern methods (RH.6 gives any
+  method only), low birth weight (NU.1 is an adjusted estimate for all
+  births), ANC 8+, health insurance (not tabulated), anaemia, HIV prevalence.
+
+  CROSS-CHECK (report totals): NMR 21.0, underweight 12.3, stunting 21.2,
+  wasting 8.2, overweight 5.9, EBF 32.9, DTP3 67.3, MCV1 66.7, all
+  vaccinations 22.3, ORS 26.9, zinc 16.0, ORS+zinc 7.8, ARI 28.2, ITN
+  households 65.2, children under ITN 60.5, CPR any 30.1 / modern 18.5, ANC
+  skilled 93.2, ANC 4+ 79.0, SBA 94.4, facility 91.5, PNC newborn 86.0 /
+  mother 79.9, MMR 436.

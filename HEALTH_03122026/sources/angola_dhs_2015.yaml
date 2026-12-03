@@ -1,0 +1,57 @@
+# =====================================================================
+# ANGOLA DHS 2015 (IIMS 2015-2016) FROM INE ANGOLA'S OWN WEBSITE.
+#
+# INE hosts the final report (June 2017, 559 pages, 19,412,964 bytes) on its
+# publication page "Inquérito de Indicadores Múltiplos e de Saúde (IIMS),
+# Junho 2017" (ine.gov.ao/publicacoes/detalhes/MjQyOTU%3D), file
+#   ine.gov.ao/Arquivos/arquivosCarregados//Carregados/Publicacao_638384560594813602.pdf
+# NSO-hosted, not the DHS Program copy (FR327).
+# The site is slow (a download takes about 2 minutes); the Wayback Machine was
+# offline when this descriptor was written, so no `id_` fallback is recorded.
+# =====================================================================
+country: Angola
+iso3: AGO
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE), Ministério da Saúde (MINSA), with ICF (The DHS Program)
+publication_code: Inquérito de Indicadores Múltiplos e de Saúde (IIMS) 2015-2016 (relatório final, 2017)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 27
+expect_rows: 1100
+
+discover:
+  method: static_url
+  url: "https://www.ine.gov.ao/Arquivos/arquivosCarregados//Carregados/Publicacao_638384560594813602.pdf"
+  save_as: angola_dhs_2015_final_report.pdf
+  download_timeout: 900
+
+parser: angola_dhs_2015
+geography: Total country
+
+notes: >
+  DHS-7 questionnaire, Portuguese report; population strings in English,
+  breakdown labels and values as printed. Fieldwork Oct 2015 - Mar 2016 ->
+  period 2015, reference_period 2015/16. Província = 18 provinces -> region.
+  Topics: health insurance women / men (3.9.1, 3.9.2), CPR any/modern (7.3.2),
+  demand satisfied modern (7.10.1), NMR (8.1 by 5-year period; 8.2 / 8.3
+  10-year by background), ANC skilled and 4+ visits (9.1), facility delivery
+  (9.5), SBA (9.6), PNC within 2 days mother / newborn (9.8, 9.10), low birth
+  weight (10.1), DTP3 (pentavalent 3) / MCV1 / all basic / all age-appropriate
+  (10.3.1), ARI care sought (10.5), ORS (10.8), EBF by age (11.2; 0-5 months =
+  national), anaemia in children (11.9), anthropometry (11.10), ITN households
+  (12.1), children under ITN (12.7), HIV prevalence women / men / total (14.3
+  age, 14.4, 14.5). ANC / delivery / birth weight cover (most recent) live
+  births in the 5 years preceding the survey (DHS-7).
+  NOT IN THIS ROUND: maternal mortality ratio (Chapter 16 estimates only the
+  pregnancy-related mortality ratio, 239 per 100,000, CI 164-313 -- a different
+  definition, not emitted), zinc / ORS+zinc (zinc not asked), anaemia in women
+  (only children tested), ANC 8+.
+
+  CROSS-CHECK (report totals): insurance women 4.4 / men 9.2, mCPR 12.5,
+  demand satisfied modern 24.3, ANC skilled 81.6, ANC 4+ 61.4, facility 45.6,
+  SBA 49.6, PNC mother 23.3 / newborn 20.9, LBW 10.6, DTP3 39.6, MCV1 56.1,
+  basic 30.6, ARI care 49.0, ORS 42.6, EBF 37.5, anaemia children 64.8,
+  stunting 37.6, wasting 4.9, underweight 19.0, ITN households 30.9, children
+  under ITN 21.7, HIV 2.6 / 1.2 / 2.0, NMR 24 (0-4 years).

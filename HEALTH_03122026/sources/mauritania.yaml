@@ -1,0 +1,59 @@
+# =====================================================================
+# MAURITANIA DHS 2019-21 (EDSM 2019-2021) FROM ANSADE'S OWN FILE (WAYBACK).
+#
+# The survey was run by the Office National de la Statistique (ONS), merged
+# into ANSADE (Agence Nationale de la Statistique et de l'Analyse
+# Démographique et Économique) in 2021. ANSADE published the full report
+# (French only) on its WordPress site:
+#   https://ansade.mr/wp-content/uploads/2022/05/EDSM.pdf
+# held by the Internet Archive as an `id_` capture (2025-07-19; 22.3 MB,
+# 657 pp), byte-identical to the DHS Program's FR373. (The same report was
+# also captured as .../2022/05/EDSM-2019.pdf, a smaller re-saved copy.)
+# ansade.mr has since been rebuilt as a JavaScript app with no file links.
+# NSO-hosted copy, not the ICF mirror.
+# =====================================================================
+country: Mauritania
+iso3: MRT
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Office National de la Statistique (ONS, now ANSADE) and Ministère de la Santé, with ICF (The DHS Program)
+publication_code: Enquête Démographique et de Santé de la Mauritanie (EDSM) 2019-2021 (final report, 2021)
+frequency: ad_hoc
+expect_topics: 28
+expect_rows: 1050
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20250719124308id_/https://ansade.mr/wp-content/uploads/2022/05/EDSM.pdf"
+  save_as: mauritania_dhs_2019_21_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: mauritania_dhs_2019
+geography: Total country
+
+notes: >
+  EDSM 2019-2021 (DHS-7, French), 22 tables + ANC 4+ and MMR lines, all
+  background characteristics as printed (residence as Urbain / Nouakchott /
+  Autres villes / Rural, 14 wilaya units -> region, education, wealth
+  quintile, ...). Fieldwork 27 Nov 2019 - mid-Mar 2020 (interior) and Mar -
+  Apr 2021 (Nouakchott, after the COVID-19 stop) -> period 2019,
+  reference_period 2019/21.
+  Topics: CPR any/modern (7.3), demand satisfied modern (7.11), NMR (8.1 by
+  5-yr window; 8.2 5-yr; 8.3 10-yr), ANC skilled (9.1), ANC 4+ (9.2, by
+  residence only), facility delivery (9.6), SBA (9.7), PNC within 2 days
+  mother/newborn (9.11, 9.13), low birth weight (10.1), DTP3 / MCV1 / all
+  basic / all age-appropriate (10.3), ARI care sought (10.5), ORS / zinc /
+  ORS+zinc (10.10), stunting / wasting / overweight / underweight (11.1),
+  EBF (11.3, by age; 0-5 row = total), anaemia children/women (11.8, 11.13),
+  ITN household (12.1), children under ITN (12.8), MMR (15.4, 7-year period,
+  424 [311, 538]), health insurance women/men (3.9.1, 3.9.2).
+  NOT IN THIS ROUND: HIV prevalence (no HIV testing; hepatitis B/C were
+  tested instead), ANC 8+ (DHS-8 only).
+
+  CROSS-CHECK (report totals): CPR 14.3, mCPR 12.8, demand satisfied modern
+  28.2, ANC skilled 85.0, ANC 4+ 38.5, facility 70.0, SBA 70.4, DTP3 72.4,
+  MCV1 75.0, stunting 25.8, wasting 6.4, underweight 16.8, EBF 40.9, anaemia
+  women 56.0 / children 76.7, ITN households 32.2, children under ITN 11.9,
+  NMR 22, MMR 424, insurance women 8.7 / men 7.9.

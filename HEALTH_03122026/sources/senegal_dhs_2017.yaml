@@ -1,0 +1,55 @@
+# =====================================================================
+# SENEGAL DHS 2017 (EDS-CONTINUE 2017) FROM ANSD'S OWN WEBSITE.
+#
+# ANSD hosts the full French final report (Septembre 2018, 432 pages) at
+#   ansd.sn/sites/default/files/2023-05/FR345.pdf
+# linked from ansd.sn/enquete (the file is named after the DHS Program's FR345
+# but served by ANSD). ANSD also hosts a 644-page "Rapport Final EDS 2017"
+# (2022-11/Rapport%20Final%20EDS%202017_0.pdf). NSO-hosted, not the ICF mirror.
+# Implementing agencies: ANSD, in collaboration with the Ministère de la Santé
+# et de l'Action Sociale (MSAS); ICF (The DHS Program).
+# =====================================================================
+country: Senegal
+iso3: SEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Agence Nationale de la Statistique et de la Démographie (ANSD), Ministère de la Santé et de l'Action Sociale, with ICF (The DHS Program)
+publication_code: Enquête Démographique et de Santé Continue (EDS-Continue) 2017 (rapport, 2018)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 30
+expect_rows: 950
+
+discover:
+  method: static_url
+  url: "https://www.ansd.sn/sites/default/files/2023-05/FR345.pdf"
+  save_as: senegal_dhs_2017_final_report.pdf
+  download_timeout: 900
+
+parser: senegal_dhs_2017
+geography: Total country
+
+notes: >
+  DHS-7 questionnaire, with HIV and haemoglobin testing and a maternal
+  mortality module. Fieldwork April - December 2017 -> period 2017,
+  reference_period 2017. Région = the 14 administrative regions -> region.
+  Topics: CPR (7.4.1), demand satisfied modern (7.11.1), NMR (8.1 by period;
+  8.2 5-year by sex/residence; 8.3 10-year incl. region), ANC skilled (9.1),
+  ANC 4+ (9.2, transposed), facility (9.5), SBA (9.6), PNC mother / newborn
+  (9.9, 9.11), LBW (10.1), DTP3 / MCV1 / all basic / all age-appropriate
+  (10.3), ARI care (10.5), ORS / zinc / ORS+zinc (10.10), stunting etc.
+  (11.1), EBF (11.3), anaemia children / women (11.8, 11.12.1), ITN households
+  (12.1), children under ITN (12.7), HIV prevalence women/men/total (14.3 by
+  age with the totals; 14.4 by ethnicity, religion, employment, residence,
+  region, education, wealth), MMR 236 (IC 168-305) for 0-6 years before the
+  survey (15.4).
+  NOT IN THIS ROUND'S REPORT: health insurance "any" (2.17: scheme types and
+  "Aucune" only; not derived), ANC 8+. HIV Table 14.5 not read (women-only
+  figures printed in the "Ensemble" columns of several rows).
+
+  CROSS-CHECK (report totals): mCPR 26.3, demand satisfied modern 53.0, ANC
+  skilled 97.1, ANC 4+ 57.0, SBA 68.4, facility 78.2, PNC 77.2 / 78.2, LBW
+  12.3, DTP3 92.0, MCV1 88.1, basic 74.7, age-appropriate 36.1, ARI 59.6, ORS
+  27.9, zinc 26.9, ORS+zinc 18.0, stunting 16.5, wasting 9.0, EBF 42.1,
+  anaemia 70.9 / 54.1, ITN 84.2 / 60.7, HIV 0.5 / 0.4 / 0.5, MMR 236.

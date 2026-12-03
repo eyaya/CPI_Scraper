@@ -1,0 +1,57 @@
+# =====================================================================
+# CHAD MICS 2019 (MICS6) FROM INSEED'S OWN FILE (Wayback `id_` capture).
+#
+# INSEED served the final report from its document library at
+#   www.inseed.td/index.php/blog-with-right-sidebar/document/send/7-documents-et-publications-demographique/401-rapport-mics-tchad-2019
+# The Internet Archive's `id_` capture of 2021-08-14 returns INSEED's
+# original bytes (25.4 MB, 828 pages, text layer present). Not the UNICEF
+# MICS copy.
+# Implementing agency: Institut National de la Statistique, des Etudes
+# Economiques et Démographiques (INSEED); Global MICS Programme, UNICEF
+# technical and financial support.
+# =====================================================================
+country: Chad
+iso3: TCD
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique, des Etudes Economiques et Démographiques (INSEED); UNICEF (Global MICS Programme)
+publication_code: MICS6-Tchad 2019, Enquête par grappes à indicateurs multiples, Rapport des résultats de l'enquête (INSEED/UNICEF, 2021)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 20
+expect_rows: 1100
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20210814190833id_/https://www.inseed.td/index.php/blog-with-right-sidebar/document/send/7-documents-et-publications-demographique/401-rapport-mics-tchad-2019"
+  save_as: chad_mics_2019_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 1500
+
+parser: chad_mics_2019
+geography: Total country
+
+notes: >
+  MICS6 (French), shared MICS reader (lang fr) after the module normalises
+  French titles, moves titles printed at a page bottom onto the table's
+  page, and marks untitled continuation pages. 18 table specs, all
+  background characteristics as printed: 22 province domains (region;
+  Borkou et Tibesti combined), milieu de résidence, instruction, age, ethnie,
+  religion, indice de bien-être économique, difficultés fonctionnelles, ...
+  Fieldwork May - Dec 2019 -> period 2019, survey_type mics.
+  Topics: CPR any/modern (TM.3.1), demand satisfied modern (TM.3.3),
+  facility delivery (TM.6.1), SBA (TM.6.2), PNC newborn / mother (TM.8.2,
+  TM.8.7), NMR 5-year (CS.2, CS.3), ORS / zinc / ORS+zinc (TC.3.3), ARI care
+  sought (TC.5.1), ITN households (TC.6.1), children under ITN (TC.6.7), EBF
+  (TC.7.3), stunting / wasting / overweight / underweight (TC.8.1), health
+  insurance women / men / 5-17 / under 5 (EQ.2.x).
+  NOT IN THIS ROUND: ANC (a CAPI error prevented Tables TM.4.1-4.3, as the
+  report states), vaccination (TC.1.x not published; annex AV.2A is for
+  children with a card seen only), low birth weight, anaemia, HIV, MMR.
+
+  CROSS-CHECK (report totals): CPR any 8.1 / modern 6.7, demand satisfied
+  modern 17.4, facility 27.2, SBA 47.2, PNC newborn 27.0 / mother 25.9, NMR
+  33, ORS 17.4, zinc 20.5, ORS+zinc 10.4, ARI 17.6, ITN households 65.8,
+  children under ITN 54.3, EBF 16.2, stunting 37.8, wasting 13.9,
+  underweight 29.2, insurance women 0.3.

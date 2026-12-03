@@ -1,0 +1,56 @@
+# =====================================================================
+# GABON DHS 2012 (EDSG-II) - DHS PROGRAM (ICF) COPY, AS A FALLBACK.
+#
+# No copy on an NSO domain was found: stat-gabon.org (the DGS site of the
+# time) has Wayback PDF captures of yearbooks and bulletins only, and
+# instatgabon.org (current NSO site, unreachable from here) lists only the
+# 2019-21 round. So the file is the DHS Program's FR276 (April 2013 edition,
+# DGS and ICF International).
+# =====================================================================
+country: Gabon
+iso3: GAB
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Direction Générale de la Statistique (DGS, now INSTAT Gabon), with ICF International (MEASURE DHS) -- copy from The DHS Program (fallback)
+publication_code: Enquête Démographique et de Santé 2012 (EDSG-II, rapport final, 2013)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 27
+expect_rows: 950
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/FR276/FR276.pdf"
+  save_as: gabon_dhs_2012_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: gabon_dhs_2012
+geography: Total country
+
+notes: >
+  ICF FALLBACK (no NSO copy, see header). EDSG-II, French report, DHS-6
+  layout; landscape tables drawn sideways on unrotated pages (re-read by the
+  module). Fieldwork Jan - May 2012 -> period 2012, reference_period 2012.
+  All background characteristics as printed (Libreville/Port-Gentil / Autres
+  villes / Ensemble urbain / Rural; Province = 10 rows -> region; Région =
+  Nord / Est / Ouest / Sud / Libreville/Port-Gentil -> zone). Topics: CPR
+  any/modern (7.4), demand satisfied modern (7.8.1), ANC skilled (9.1), ANC
+  4+ by residence (9.2), facility delivery (9.5), SBA (9.8), PNC 2 days
+  mother/newborn (9.9, 9.11), LBW (10.1), DTP3 / MCV1 / all basic (10.3), ARI
+  care sought incl. pharmacy (10.5), ORS (10.8), stunting / wasting /
+  overweight / underweight (11.1), EBF (11.3), anaemia children / women
+  (11.6, 11.10), ITN households (12.1), children under ITN (12.5), NMR by
+  5-year period (13.1) and 10-year by background (13.2, 13.3), MMR 316 (CI
+  178-454 from Table B.15), 7 years (14.3), HIV prevalence women / men / both
+  15-49 and men 15-59 by age (16.3) and socio-economic characteristics incl.
+  province (16.4).
+  NOT IN THIS ROUND: health insurance (no table), zinc / ORS+zinc (no zinc
+  column), all age-appropriate vaccinations.
+
+  CROSS-CHECK (report totals): mCPR 19.4, CPR 31.1, demand satisfied modern
+  33.7, ANC skilled 94.7, ANC 4+ 77.6, facility 90.2, SBA 90.0, PNC mother
+  58.8, DTP3 75.0, all basic 31.6, stunting 16.5, anaemia children 60.2 /
+  women 60.6, ITN households 36.1, children under ITN 38.8, MMR 316, HIV women
+  5.8 / men 2.2 / total 4.1 / men 15-59 2.7.

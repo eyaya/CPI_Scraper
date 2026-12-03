@@ -1,0 +1,63 @@
+# =====================================================================
+# DR CONGO DHS 2023-24 (EDS-RDC III) - DHS PROGRAM (ICF) COPY, FALLBACK.
+#
+# No copy hosted by the Institut National de la Statistique (INS) was found:
+#   * ins-rdc.org answers 403 to scripts; its Wayback captures (CDX over the
+#     whole domain, all years, incl. /files/sites/default/files/ and
+#     /wp-content/uploads/) hold no EDS-RDC III file (only the 2013-14 report);
+#   * the INS's other domain ins.cd no longer resolves; its captures stop in
+#     2022 (EDS 2013-14 summary, MICS 2018);
+#   * plan.gouv.cd (Ministry of Plan) captures hold no EDS file.
+# The report is the INS's publication ("RDC-Institut National de la
+# Statistique, École de Santé Publique de Kinshasa et ICF"), fetched from the
+# DHS Program mirror (FR393, 958 pp, French). If the INS posts it, point `url`
+# at the INS file. Earlier round: drc_dhs_2013.yaml.
+# =====================================================================
+country: DR_Congo
+iso3: COD
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS) and École de Santé Publique de Kinshasa, with ICF (The DHS Program) -- copy from The DHS Program (fallback)
+publication_code: Enquête Démographique et de Santé III (EDS-RDC III) 2023-2024 (final report, 2025)
+frequency: ad_hoc
+expect_topics: 30
+expect_rows: 1500
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/FR393/FR393.pdf"
+  save_as: drc_dhs_2023_24_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: drc_dhs_2023
+geography: Total country
+
+notes: >
+  EDS-RDC III 2023-2024 (DHS-8, French), 25 tables + the MMR line, all
+  background characteristics as printed (residence, 26 provinces -> region,
+  education, wealth quintile, age, sex, birth order, ...). Fieldwork 6 Oct
+  2023 - 1 Feb 2024 -> period 2023, reference_period 2023/24.
+  Topics: CPR any/modern, married and sexually active unmarried (7.5), demand
+  satisfied modern (7.15.1), NMR (8.1 by 5-yr window with 95% CI; 8.2 5-yr;
+  8.3 10-yr), ANC skilled (9.1), ANC 4+ / 8+ (9.2), facility delivery (9.7),
+  SBA (9.9), PNC within 2 days mother/newborn (9.11, 9.14), DTP3 / MCV1 / all
+  basic / national schedule (10.4), ARI care sought (10.6), ORS / zinc /
+  ORS+zinc (10.11), stunting / wasting / overweight / underweight (11.1), EBF
+  (11.4), anaemia children/women (11.12, 11.17), ITN household (12.1),
+  children under ITN (12.6), HIV prevalence women / men / total 15-49 (14.3
+  age, 14.4 socio-economic, 14.5 demographic), MMR (18.4, 7-year period,
+  746 [609, 882]), health insurance women/men (21.4.1, 21.4.2). ANC,
+  delivery and PNC tables print NAISSANCES VIVANTES / MORT-NÉS / NAISSANCES
+  VIVANTES ET MORT-NÉS blocks: each kept as its own population (2-year window).
+  "<0.1" HIV cells are 0.0 flagged "printed as <0.1".
+  NOT IN THIS ROUND: low birth weight (Table 10.1 prints only the % with a
+  reported weight, no "< 2.5 kg" column).
+
+  CROSS-CHECK (report totals; DHS API agrees where it carries the same
+  definition): stunting 44.7, wasting 7.2, underweight 25.0, mCPR 10.7, CPR
+  19.0, ANC 4+ 44.9, facility 83.3, SBA 85.0, DTP3 46.0, ITN households 69.4,
+  children under ITN 57.0, EBF 52.3, HIV 1.2 / 0.7 / 1.0, NMR 24 [20, 27],
+  MMR 746. Anaemia (51.1 women, 69.6 children) uses the 2024 WHO thresholds
+  printed in the report; the DHS API's older-definition figures differ.

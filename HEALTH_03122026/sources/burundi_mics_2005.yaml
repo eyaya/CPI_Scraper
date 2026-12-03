@@ -1,0 +1,55 @@
+# =====================================================================
+# BURUNDI MICS3 2005 FROM UNICEF'S MICS COPY -- UNICEF MICS FALLBACK.
+#
+# No ISTEEBU/INSBU-hosted copy of the report was found (isteebu.bi and
+# insbu.bi carry no ENECEF/MICS 2005 file). The final report ("Enquête
+# Nationale d'Évaluation des Conditions de vie de l'Enfant et de la Femme au
+# Burundi - 2005, Rapport définitif", 192 pages, text layer present) is read
+# from UNICEF's MICS file
+#   mics-surveys-prod.s3.amazonaws.com/MICS3/Eastern and Southern Africa/Burundi/2005/Final/Burundi 2005 MICS_French.pdf
+# via its Wayback `id_` capture of 2022-01-24 (the 2021-04-10 capture is
+# truncated at 1 MiB).
+# Implementing agency ("Agence d'Exécution"): Institut de Statistiques et
+# d'Études Économiques du Burundi (ISTEEBU, now INSBU); UNICEF support.
+# =====================================================================
+country: Burundi
+iso3: BDI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut de Statistiques et d'Études Économiques du Burundi (ISTEEBU, now INSBU); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Enquête Nationale d'Évaluation des Conditions de vie de l'Enfant et de la Femme au Burundi - 2005 (MICS3), Rapport définitif
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 11
+expect_rows: 230
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20220124071345id_/https://mics-surveys-prod.s3.amazonaws.com/MICS3/Eastern%20and%20Southern%20Africa/Burundi/2005/Final/Burundi%202005%20MICS_French.pdf"
+  save_as: burundi_mics_2005_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: burundi_mics_2005
+geography: Total country
+
+notes: >
+  MICS3 (French). Group headings printed beside / broken across the rows, so
+  the module rebuilds each table with parsers/_mics_rows.py (printed rows
+  paired in order with the declared labels, every label word checked)
+  before the shared MICS reader. 7 tables: sexe, 5 régions (-> region, as in
+  the Burundi DHS rounds), milieu, âge, niveau d'éducation, indice de
+  bien-être, nombre d'enfants vivants. Fieldwork 2005 -> period 2005.
+  Topics: DTP3, measles, "Tous" -> fully vaccinated (CH.2), ARI care sought
+  (CH.6), ITN households (CH.10), children under ITN (CH.11), CPR any/modern
+  (RH.1), ANC skilled (RH.3, breakdowns only), SBA and facility delivery
+  (RH.5).
+  RH.3 TOTAL NOT EMITTED: printed "100.0" for any skilled provider where its
+  cells (5.3 + 87.2) and the summary table give 92.4.
+  NOT IN THIS ROUND: anthropometry, EBF (not tabulated), ORS (packet and
+  pre-packaged printed separately), zinc, ANC 4+, NMR (indirect), PNC,
+  insurance, anaemia, HIV, MMR (sisterhood).
+  CROSS-CHECK (Total rows): DTP3 62.7, measles 77.9, all 45.8, ARI 37.8, ITN
+  households 7.7, children under ITN 8.3, CPR any 9.1 / modern 7.5, SBA 33.6,
+  facility 28.5.

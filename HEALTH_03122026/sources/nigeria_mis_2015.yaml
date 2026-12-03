@@ -1,0 +1,45 @@
+# =====================================================================
+# NIGERIA MIS 2015 -- DHS PROGRAM (ICF) FALLBACK COPY.
+#
+# Implemented by the National Malaria Elimination Programme (NMEP), the
+# National Population Commission (NPopC) and the National Bureau of
+# Statistics (NBS), with ICF International (The DHS Program). The NSO is a
+# named implementing partner, so the survey counts under the MIS rule.
+#
+# No copy on an NPC or NBS domain was found (Wayback indexes of
+# nationalpopulation.gov.ng and population.gov.ng hold no NMIS PDF; NPC's NMIS
+# dataset page linked the DHS Program file MIS20). So that copy is used.
+# =====================================================================
+country: Nigeria
+iso3: NGA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Malaria Elimination Programme (NMEP), National Population Commission (NPopC), National Bureau of Statistics (NBS), with ICF -- copy from The DHS Program (fallback)
+publication_code: Nigeria Malaria Indicator Survey 2015 (final report, 2016)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 3
+expect_rows: 125
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/MIS20/MIS20.pdf"
+  save_as: nigeria_mis_2015_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: nigeria_mis_2015
+geography: Total country
+
+notes: >
+  2015 NMIS, fieldwork October - November 2015; survey "Nigeria MIS 2015",
+  survey_type mis. National tables: six zones -> zone; state tables: 36
+  states + FCT -> region, breakdown_label "State" (their Total rows dropped
+  as duplicates). Topics: ITN households (5.1.1, 5.1.2), children under ITN
+  (5.8, zones only), anaemia children 6-59 months, Hb < 11.0 g/dl (6.2.1,
+  6.2.2). North East estimates exclude rural Borno. Only three in-scope
+  topics, so CHECKS holds three totals.
+
+  CROSS-CHECK (report totals): ITN households 68.8, children under ITN 43.6,
+  anaemia children 68.4.

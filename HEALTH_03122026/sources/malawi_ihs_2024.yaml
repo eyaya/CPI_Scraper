@@ -1,0 +1,40 @@
+# =====================================================================
+# MALAWI IHS6 2024/25 -- NSO MALAWI'S OWN FILE (current CMS).
+#
+# NSO Malawi attaches the IHS6 Cross Section Report on its CMS (found
+# 2026-11-30 from the nsomalawi.mw home page). Implementing agency: National
+# Statistical Office (NSO), with World Bank support (SADC Regional Statistical
+# Capacity Building Project); Dzaleka refugee-camp sample with UNHCR.
+# =====================================================================
+country: Malawi
+iso3: MWI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: "National Statistical Office (NSO) Malawi, with the World Bank"
+publication_code: "Sixth Integrated Household Survey (IHS6) 2024-2025, Cross Section Report"
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 3
+expect_rows: 120
+
+discover:
+  method: static_url
+  url: "https://cms.nsomalawi.mw/api/download/774/IHS6_Cross_Section-Report.pdf"
+  save_as: malawi_ihs_2024_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: malawi_ihs_2024
+geography: Total country
+
+notes: >
+  Fieldwork July 2024 - June 2025 -> period 2024, reference_period 2024/25.
+  Empty cells are printed blank, so tables are read with lead=1 (label + first
+  number). Table 4.1 illness/injury in the two weeks; 4.7 delivery in hospital
+  (child born in the last 24 months); 4.10 any functional difficulty, persons
+  5+ (disability_prevalence). Residence, region, sex, age (4.10), 32 districts
+  + Dzaleka Camp (refugee camp, printed under District, excluded from national
+  figures). Not available: consultation total, skilled attendance total,
+  anthropometry totals, insurance. CROSS-CHECK: ill 35.3, facility 96.9, any
+  difficulty 13.7.

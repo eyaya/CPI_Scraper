@@ -1,0 +1,59 @@
+# =====================================================================
+# MOZAMBIQUE DHS 2022 (IDS 2022-23) FROM INE MOÇAMBIQUE'S OWN WEBSITE.
+#
+# INE's Liferay document library, folder 190711 "Inquérito Demográfico e de
+# Saúde" (Estatísticas > Censos e Inquéritos > Inquéritos), entry 251844
+# "IDS 2022-23 Relatorio Final" (view_file/251844; 848 pages, 8.3 MB, posted
+# May 2024). The download path below was read off that view_file page and is
+# pinned. NSO-hosted, not the DHS Program copy (FR389). A Wayback capture of
+# the same URL exists (20241013202918) if the portal goes down.
+# The folder also holds the Key Indicators Report (entry 190734 / 190811,
+# July 2023, 59 pages) -- not used.
+# ANAEMIA EDITION: this is INE's May 2024 file (WHO 2017 cut-offs); ICF later
+# re-issued FR389 with anaemia revised to the 2024 WHO cut-offs.
+# =====================================================================
+country: Mozambique
+iso3: MOZ
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE Moçambique), Ministério da Saúde (MISAU), with ICF (The DHS Program)
+publication_code: Inquérito Demográfico e de Saúde em Moçambique (IDS) 2022-23 (relatório final, 2024)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 30
+expect_rows: 950
+
+discover:
+  method: static_url
+  url: "https://www.ine.gov.mz/documents/20119/190711/IDS%202022-23%20Relatorio%20Final.pdf/d68ebfb7-9c80-550f-dd2a-9e12684e9ff4?version=1.0&t=1715155917218&download=true"
+  save_as: mozambique_ids_2022_23_relatorio_final.pdf
+  download_timeout: 900
+
+parser: mozambique_dhs_2022
+geography: Total country
+
+notes: >
+  DHS-8 questionnaire, Portuguese report; population strings in English,
+  breakdown labels and values as printed. Fieldwork 2022-2023 -> period 2022,
+  reference_period 2022/23. Província = the 11 provinces incl. Cidade de
+  Maputo -> region. Topics: health insurance women/men (3.9.1, 3.9.2), CPR
+  any/modern for currently married women (7.4.2), demand satisfied by modern
+  methods (7.14.1), NMR (8.1 by 5-year period with 95% CI; 8.2 5-year by sex
+  and residence; 8.3 10-year by other characteristics), ANC skilled / 4+ / 8+
+  (9.1, 9.2), facility delivery (9.8), SBA (9.11), PNC mother / newborn within
+  2 days (9.13, 9.16), DTP3, MCV1, fully vaccinated basic / national (10.4),
+  ARI care sought (10.7), ORS / zinc / ORS+zinc (10.12), stunting / wasting /
+  overweight / underweight (11.1), EBF (11.4), anaemia children / women
+  (11.12, 11.17), ITN households (12.1), children under ITN (12.6), MMR with
+  CI (14.4). ANC / delivery / PNC tables print NASCIDOS VIVOS / NADOS-MORTOS /
+  NASCIDOS VIVOS E NADOS-MORTOS blocks: each kept as its own population.
+  NOT IN THIS ROUND: HIV prevalence (no HIV testing), low birth weight (10.1
+  prints only the share of births with a reported weight).
+
+  CROSS-CHECK (report totals): mCPR 25.4, CPR 26.4, demand satisfied modern
+  48.0, NMR 24 (5-yr) / 24 [20, 29] (0-4 years), ANC skilled 87.0, ANC 4+
+  48.6, facility 64.6, SBA 67.5, PNC mother 35.8, PNC newborn 40.9, DTP3
+  50.4, all basic 38.0, ORS 49.8, stunting 36.7, wasting 3.8, EBF 55.5,
+  anaemia children 72.5 / women 51.8, ITN households 56.5, children under ITN
+  42.5, insurance women 1.4 / men 3.4, MMR 233 (131, 335).

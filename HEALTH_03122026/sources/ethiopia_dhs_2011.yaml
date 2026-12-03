@@ -1,0 +1,52 @@
+# =====================================================================
+# ETHIOPIA DHS 2011 FROM ESS'S OWN FILE (WAYBACK id_ CAPTURE).
+#
+# ESS uploaded the full 2011 EDHS report to its WordPress media library:
+#   ess.gov.et/wp-content/uploads/2026/07/2011-ethiopia-dhs-final-report.pdf
+# ess.gov.et does not resolve from this machine; the Internet Archive's
+# 2026-07-16 `id_` capture returns ESS's original bytes (450 pages, complete).
+# Not the DHS Program copy. (CSA's older statsethiopia.gov.et upload of
+# 2019 is a 143 KB file, not the report.)
+# Implemented by the Central Statistical Agency (CSA, now ESS) with ICF
+# International; HIV testing by EHNRI.
+# =====================================================================
+country: Ethiopia
+iso3: ETH
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Central Statistical Agency (CSA, now Ethiopian Statistical Service), with ICF International (MEASURE DHS)
+publication_code: Ethiopia Demographic and Health Survey 2011 (final report, 2012)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 22
+expect_rows: 700
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20260716191744id_/https://ess.gov.et/wp-content/uploads/2026/07/2011-ethiopia-dhs-final-report.pdf"
+  save_as: ethiopia_dhs_2011_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: ethiopia_dhs_2011
+geography: Total country
+
+notes: >
+  2011 EDHS (DHS-6), fieldwork 27 Dec 2010 - 3 Jun 2011 -> period 2010,
+  reference_period 2010/11. 11 regions -> region. Several tables (7.3, 11.1)
+  are printed as rotated text and are re-read in reading order by the module.
+  Tables: CPR any/modern (7.3), demand satisfied modern (7.7), NMR (8.1
+  5-yr; 8.2/8.3 10-yr), ANC skilled (9.1), ANC 4+ by residence (9.2),
+  facility delivery (9.6), SBA (9.7), PNC mother 2 days (9.9), low birth
+  weight (10.1), DTP3 / measles / all basic (10.3), ARI care sought (10.5),
+  ORS (10.8), stunting / wasting / overweight / underweight (11.1), EBF < 6
+  months (11.3), anaemia children / women (11.7, 11.11.1), HIV women / men /
+  total 15-49 (13.3, 13.4), MMR 676 (CI 541-810), 7 years (15.3).
+  NOT IN THIS ROUND: newborn PNC, zinc / ORS+zinc (no zinc column), fully
+  vaccinated (national), ITN (no malaria module), health insurance, ANC 8+.
+
+  CROSS-CHECK (report totals): CPR 28.6 / mCPR 27.3, demand satisfied modern
+  50.7, ANC skilled 33.9, ANC 4+ 19.1, facility 9.9, SBA 10.0, DTP3 36.5,
+  measles 55.7, basic 24.3, stunting 44.4, wasting 9.7, underweight 28.7,
+  anaemia children 44.2 / women 16.6, HIV 1.9 / 1.0 / 1.5, MMR 676.

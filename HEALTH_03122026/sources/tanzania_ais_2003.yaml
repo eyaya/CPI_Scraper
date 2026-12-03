@@ -1,0 +1,36 @@
+# =====================================================================
+# TANZANIA AIS 2003-04 (THIS) -- DHS PROGRAM (ICF) COPY: FALLBACK.
+#
+# The file NBS serves under this survey's name (nbs.go.tz/nbs/takwimu/this2003-04/Tanzania
+# HIVAIDS Indicator Survey 2003-2004.pdf) is the NADA data-catalogue metadata, not the
+# report; no other NBS / OCGS copy is archived. So The DHS Program's copy (AIS1) is used.
+# Coverage: Tanzania Mainland only.
+# Implementing agencies: National Bureau of Statistics (NBS) for the Tanzania Commission
+# for AIDS (TACAIDS), with the National AIDS Control Programme; ORC Macro.
+# =====================================================================
+country: Tanzania
+iso3: TZA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Tanzania Commission for AIDS (TACAIDS), National Bureau of Statistics (NBS), with ORC Macro (MEASURE DHS+) -- copy from The DHS Program (fallback)
+publication_code: Tanzania HIV/AIDS Indicator Survey 2003-04 (final report, 2005)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 1
+expect_rows: 150
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/AIS1/AIS1.pdf"
+  save_as: tanzania_ais_2003_04_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: tanzania_ais_2003
+geography: Total country
+
+notes: >
+  THIS 2003-04 (Mainland only): HIV prevalence women / men / total 15-49 by age (8.2), background characteristics incl. the 21 Mainland regions (8.3) and socio-demographic characteristics (8.4). Fieldwork December 2003 - March 2004 -> period 2003, reference_period 2003/04. NOT IN THIS ROUND: no other in-scope table in this survey.
+
+  CROSS-CHECK (report totals): HIV women 7.7 / men 6.3 / total 7.0.

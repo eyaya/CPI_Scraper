@@ -1,0 +1,60 @@
+# =====================================================================
+# TUNISIA MICS6 2018 FROM UNICEF'S MICS COPY -- UNICEF MICS FALLBACK.
+#
+# No INS-hosted copy of the MICS6 report exists: the Wayback CDX index of
+# ins.tn (and beta.ins.tn, ins.nat.tn) holds the MICS4 2011-12 report, the
+# MICS6 launch press release (25 June 2019) and the MICS 2023 booklet, but no
+# MICS6 report. The final report ("Enquête par grappes à indicateurs
+# multiples (MICS6) Tunisie 2018, Rapport des résultats de l'enquête", INS and
+# UNICEF 2019, version of 2022-03-23, 491 pages, text layer present) is
+# therefore read from UNICEF's MICS file
+#   mics-surveys-prod.s3.amazonaws.com/MICS6/Middle East and North Africa/Tunisia/2018/Survey findings/Tunisia 2018 MICS [20220323]_French.pdf
+# via its Wayback `id_` capture (2024-08-12).
+# Implementing agency: Institut National de la Statistique (INS), with the
+# sector ministries; Global MICS Programme, technical support UNICEF.
+# =====================================================================
+country: Tunisia
+iso3: TUN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Enquête par grappes à indicateurs multiples (MICS6) Tunisie 2018, Rapport des résultats de l'enquête
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 26
+expect_rows: 800
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20240812122440id_/https://mics-surveys-prod.s3.amazonaws.com/MICS6/Middle%20East%20and%20North%20Africa/Tunisia/2018/Survey%20findings/Tunisia%202018%20MICS%20%5B20220323%5D_French.pdf"
+  save_as: tunisia_mics_2018_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: tunisia_mics_2018
+geography: Total country
+
+notes: >
+  MICS6 in French, read with the shared MICS reader (parsers/mics_report.py,
+  lang="fr") after page preparation in the round module. All background
+  characteristics as printed: milieu de résidence, the 7 statistical regions
+  (-> zone, not region: they group the 24 governorates), âge, instruction,
+  difficultés fonctionnelles, wealth quintile, sex, ... Fieldwork March-May
+  2018 -> period 2018, survey_type mics.
+  Topics: CPR any/modern (TM.3.1), demand satisfied modern (TM.3.3), ANC
+  skilled / 4+ / 8+ (TM.4.1, TM.4.2), facility delivery (TM.6.1), SBA
+  (TM.6.2), LBW among weighed births (TM.7.1), PNC newborn / mother (TM.8.2,
+  TM.8.7), NMR 5-year (CS.2, CS.3), DTP3, MCV1, full basic (12-23 months),
+  basic / all antigens (24-35 months) (TC.1.2), ORS / zinc / ORS+zinc
+  (TC.3.3), ARI care sought (TC.5.1), EBF (TC.7.3), stunting / wasting /
+  overweight / underweight (TC.8.1), health insurance (EQ.2.x).
+  NOT IN THIS ROUND: ITN (not collected), anaemia, HIV prevalence, maternal
+  mortality (not measured).
+
+  CROSS-CHECK (report totals): CPR any 50.7 / modern 44.3, demand satisfied
+  modern 62.8, ANC skilled 95.3, ANC 4+ 84.1, ANC 8+ 37.4, facility 99.7, SBA
+  99.5, LBW 7.4, PNC newborn 96.8 / mother 88.8, NMR 9, DTP3 85.1, MCV1 86.7,
+  full basic 79.1, ORS 39.6, zinc 3.9, ORS+zinc 1.6, ARI 97.5, EBF 13.5,
+  stunting 8.3, wasting 2.1, overweight 17.2, underweight 1.5, insurance
+  women 78.2 / men 62.3.

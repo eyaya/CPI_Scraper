@@ -1,0 +1,49 @@
+# =====================================================================
+# CHAD MICS4 2010 FROM UNICEF'S MICS COPY -- UNICEF MICS FALLBACK.
+#
+# No INSEED-hosted copy of the 2010 report was found. The final report
+# ("Enquête par grappes à indicateurs multiples Tchad 2010, Rapport final, mai
+# 2011", 364 pages, text layer present) is read from UNICEF's MICS file
+#   mics-surveys-prod.s3.amazonaws.com/MICS4/West and Central Africa/Chad/2010/Final/Chad 2010 MICS_French.pdf
+# via its Wayback `id_` capture of 2022-05-10.
+# Implementing agency: Institut National de la Statistique, des Études
+# Économiques et Démographiques (INSEED) - every table is sourced "INSEED,
+# MICS, Tchad, 2010"; UNICEF technical and financial support.
+# =====================================================================
+country: Chad
+iso3: TCD
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique, des Études Économiques et Démographiques (INSEED); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Enquête par grappes à indicateurs multiples (MICS4) Tchad 2010, Rapport final (mai 2011)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 17
+expect_rows: 650
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20220510033108id_/https://mics-surveys-prod.s3.amazonaws.com/MICS4/West%20and%20Central%20Africa/Chad/2010/Final/Chad%202010%20MICS_French.pdf"
+  save_as: chad_mics_2010_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: chad_mics_2010
+geography: Total country
+
+notes: >
+  MICS4 (French). Most tables span two pages ("(suite)") and print the
+  national Total on both; the reprint must be identical to the first page's
+  Total and is kept once. Rows rebuilt with parsers/_mics_rows.rebuild_vocab.
+  11 tables: sexe, 22 régions (-> region), milieu, âge, instruction, quintile,
+  religion du chef de ménage, nombre d'enfants vivants, âge de la mère, lieu
+  d'accouchement, visites prénatales. Fieldwork 2010 -> period 2010,
+  survey_type mics. RH.6 mother's-age labels restored ("20" -> "20-34",
+  "35" -> "35-49"); RH.8 "Inférieur à 20" not emitted (cells lost in the PDF).
+  CROSS-CHECK (Total rows): underweight 30.3, stunting 38.7, wasting 15.7,
+  overweight 2.8, EBF 3.4, DTC3 19.7, measles 36.0, all 7.5, ARI 26.1, ITN
+  households 42.0, children under ITN 9.8, CPR any 4.8 / modern 1.6, ANC
+  skilled 53.2, ANC 4+ 23.1, SBA 22.7, facility 15.8.
+  NOT IN THIS ROUND: ORS (packet / pre-packaged separate), zinc, NMR, demand
+  satisfied, ANC 8+, PNC, insurance, LBW, anaemia, HIV, MMR.

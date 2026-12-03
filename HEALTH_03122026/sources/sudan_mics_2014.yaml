@@ -1,0 +1,61 @@
+# =====================================================================
+# SUDAN MICS 2014 (MICS5) FROM THE CENTRAL BUREAU OF STATISTICS' OWN FILE
+# (Wayback `id_` capture; cbs.gov.sd no longer resolves).
+#
+# CBS served the final report (December 2015, 395 pages, text layer) under an
+# ARABIC file name ("the final report of the multiple indicator survey 2014")
+# at cbs.gov.sd/resources/uploads/files/... - the document itself is the
+# ENGLISH edition. The Internet Archive's `id_` capture of 2019-04-22 returns
+# CBS's original bytes. Not the UNICEF copy (UNICEF Sudan also hosts the
+# report, 453 pages, as media/1146).
+# Implementing agency: Central Bureau of Statistics (CBS, Ministry of
+# Cabinet); Global MICS Programme, UNICEF technical and financial support.
+# First health round for Sudan in this indicator.
+# =====================================================================
+country: Sudan
+iso3: SDN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Central Bureau of Statistics (CBS); UNICEF (Global MICS Programme)
+publication_code: Sudan Multiple Indicator Cluster Survey 2014, Final Report (December 2015)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 20
+expect_rows: 700
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20190422001308id_/http://cbs.gov.sd/resources/uploads/files/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B3%D8%AD%20%D9%85%D8%AA%D8%B9%D8%AF%20%D8%A7%D9%84%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA%202014.pdf"
+  save_as: sudan_mics_2014_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 1200
+
+parser: sudan_mics_2014
+geography: Total country
+
+notes: >
+  MICS5 (English) typeset by CBS outside the MICS template; read with the
+  shared MICS reader after the module normalises the pages (national row
+  "Sudan" -> Total, group headings printed on the first row's line,
+  untitled continuation pages). 15 tables, all background characteristics
+  as printed: 18 states (region; labels as printed, incl. "North Darfor"
+  and the misprint "South ordofan" in CH.10), area, age, mother's
+  education, wealth, ... Fieldwork Aug - Nov 2014 -> period 2014,
+  survey_type mics.
+  Topics: NMR 5-year (CM.2a, CM.2b), stunting / wasting / overweight /
+  underweight (NU.2), EBF (NU.4), DPT3 12-23m and measles / full 24-35m
+  (CH.2), any ORS / any zinc (CH.7), ARI care sought (CH.10), CPR any /
+  modern (RH.5), ANC skilled (RH.7), ANC 4+ (RH.8), SBA (RH.10), facility
+  delivery (RH.11), PNC newborn / mother (RH.13, RH.15).
+  PRINTED AS-IS: RH.10 skilled attendance for the poorest quintile prints
+  ".0" (its attendant columns sum to ~48); kept. RH.8 prints no wealth rows.
+  NOT IN THIS ROUND: ORS+zinc, demand satisfied modern (any method only),
+  ANC 8+, LBW (adjusted estimate), ITN (no malaria tables), anaemia, HIV,
+  MMR, health insurance.
+
+  CROSS-CHECK (report totals): NMR 32.6, underweight 33.0, stunting 38.2,
+  wasting 16.3, overweight 3.0, EBF 55.4, DPT3 73.9, MCV1 (24-35m) 80.8,
+  full (24-35m) 62.7, ORS 19.6, zinc 15.2, ARI 48.3, CPR any 12.2 / modern
+  11.7, ANC skilled 79.1, ANC 4+ 50.7, SBA 77.5, facility 27.7, PNC newborn
+  27.7 / mother 26.6.

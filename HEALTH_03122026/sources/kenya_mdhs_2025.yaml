@@ -1,0 +1,37 @@
+# =====================================================================
+# KENYA DHS 2025 (2025-26 KENYA MINI DHS) FROM KNBS'S OWN FILE.
+#
+# KNBS posted the full report in November 2026:
+#   /wp-content/uploads/2026/11/2025-26-Kenya-Mini-Demographic-and-Health-Survey.pdf
+# (a second upload, ...Survey1.pdf, adds a cover page). Not the DHS Program copy (FR402).
+# Named kenya_mdhs_2025.yaml (as ethiopia_mdhs_*), not kenya.yaml, because existing Kenya descriptors are not
+# to be modified in this pass; kenya.yaml (2022 KDHS) is left as is.
+# Implementing agencies: Kenya National Bureau of Statistics (KNBS) with the Ministry of
+# Health; ICF (The DHS Program) technical assistance.
+# =====================================================================
+country: Kenya
+iso3: KEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Kenya National Bureau of Statistics (KNBS), Ministry of Health, with ICF (The DHS Program)
+publication_code: Kenya Mini Demographic and Health Survey 2025-26 (final report, October 2026)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 25
+expect_rows: 1100
+
+discover:
+  method: static_url
+  url: "https://www.knbs.or.ke/wp-content/uploads/2026/11/2025-26-Kenya-Mini-Demographic-and-Health-Survey.pdf"
+  save_as: kenya_dhs_2025_26_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: kenya_mdhs_2025
+geography: Total country
+
+notes: >
+  2025-26 KMDHS (DHS-8 questionnaires, fewer modules). Tables X.Y by background characteristics and X.YC by the 47 counties -> region. Fieldwork November 2025 - February 2026 -> period 2025, reference_period 2025/26. Topics: CPR any/modern (7.4.2/C), demand satisfied modern (7.14.1/C), NMR (8.1 with CI, 8.2, 8.3), ANC skilled (9.1/C), ANC 4+ / 8+ (9.2/C), facility delivery (9.7/C), SBA (9.9/C), PNC 2 days mother (9.11/C) / newborn (9.14/C), LBW (10.1/C), DTP3 / MR1 / fully basic / fully national (10.4), ARI care (10.6.1), ORS / zinc / ORS+zinc (10.11), EBF (11.3), ITN households (12.1/C), children under ITN (12.6/C), health insurance (2.11/C), MMR 263 (CI 121-405, 7 years, 15.4). NOT IN THIS ROUND: anthropometry, anaemia, HIV (no biomarkers or anthropometry in the Mini DHS), disability.
+
+  CROSS-CHECK (report totals): CPR 60.7, mCPR 56.1, demand satisfied modern 73.7, ANC skilled 97.9, ANC 4+ 72.4, ANC 8+ 9.5, facility 91.1, SBA 91.9, PNC mother 84.6 / newborn 85.5, LBW 9.1, DTP3 89.9, MR1 88.7, fully basic 79.5, fully national 45.6, ARI care 74.5, ORS 41.4, zinc 36.2, ORS+zinc 26.2, EBF 71.5, ITN households 40.6, children under ITN 41.7, insurance 40.3, NMR 19, MMR 263.

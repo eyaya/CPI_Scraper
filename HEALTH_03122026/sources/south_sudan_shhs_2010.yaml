@@ -1,0 +1,54 @@
+# =====================================================================
+# SOUTH SUDAN HOUSEHOLD HEALTH SURVEY 2010 (SHHS 2, MICS4 methodology) FROM
+# THE WAYBACK MACHINE'S COPY OF THE NATIONAL BUREAU OF STATISTICS' OWN FILE.
+#
+# NBS served the Final Report (August 2013, 302 pages) at
+#   nbs.gov.ss/wp-content/uploads/2024/07/South-Sudan-2010-MICS_English.pdf
+# (now 404 live). The Internet Archive holds an `id_` capture (2024-07-03),
+# which returns NBS's original bytes: the NSO's own publication, not the
+# UNICEF MICS copy (UNICEF lists the survey as South Sudan MICS4 2010).
+# Implementing agencies: National Bureau of Statistics (NBS) and Ministry of
+# Health, with financial and technical support from UNICEF and partners;
+# "largely based on the methodology of the UNICEF supported MICS".
+# First health round for South Sudan in this indicator.
+# =====================================================================
+country: South_Sudan
+iso3: SSD
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS) and Ministry of Health of South Sudan; UNICEF
+publication_code: South Sudan Household Health Survey 2010 (SHHS 2), Final Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 17
+expect_rows: 460
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20240703132311id_/https://nbs.gov.ss/wp-content/uploads/2024/07/South-Sudan-2010-MICS_English.pdf"
+  save_as: south_sudan_shhs_2010_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: south_sudan_shhs_2010
+geography: Total country
+
+notes: >
+  SHHS 2 (MICS4 methodology), read with the shared MICS reader
+  (parsers/mics_report.py); the module normalises the pages first. 12
+  tables, all background characteristics as printed: 10 states (region),
+  residence, age, education, wealth, ... Fieldwork late Mar - Jun 2010 ->
+  period 2010, survey "South Sudan SHHS 2010", survey_type mics.
+  Topics: NMR 5-year (CM.2, CM.3), stunting / wasting / overweight /
+  underweight (NU.1), EBF (NU.3), DTP3 / MCV1 / all basic (CH.2), ORS (CH.4),
+  zinc (CH.6), CPR any / modern (RH.4), ANC skilled (RH.6), ANC 4+ (RH.7),
+  SBA (RH.9), facility delivery (RH.10).
+  NOT IN THIS ROUND: ARI care (CH.7 has no table text), ITN (long-lasting
+  nets only), ORS+zinc, demand satisfied modern, ANC 8+, PNC, LBW, anaemia,
+  HIV, MMR, health insurance.
+
+  CROSS-CHECK (report totals): NMR 43, underweight 27.6, stunting 31.1,
+  wasting 22.7, overweight 6.0, EBF 45.1, DTP3 15.1, MCV1 26.3, all basic
+  6.3, ORS 38.6, zinc 2.3, CPR any 4.0 / modern 1.2, ANC skilled 40.3, ANC 4+
+  17.3, SBA 19.4, facility 11.5.

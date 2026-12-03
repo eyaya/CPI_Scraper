@@ -1,0 +1,35 @@
+# =====================================================================
+# TANZANIA AIS 2011-12 (THMIS) -- DHS PROGRAM (ICF) COPY: FALLBACK.
+#
+# NBS's site holds only the 2011-12 THMIS HIV and malaria fact sheets (nbs.go.tz/nbs/takwimu/
+# this2012/); the Internet Archive's index of PDFs on nbs.go.tz / ocgs.go.tz holds no copy
+# of the report. So The DHS Program's copy (AIS11) is used.
+# Implementing agencies: National Bureau of Statistics (NBS) with OCGS Zanzibar, for TACAIDS
+# and the Zanzibar AIDS Commission; ICF International.
+# =====================================================================
+country: Tanzania
+iso3: TZA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS), Office of the Chief Government Statistician (OCGS) Zanzibar, TACAIDS, ZAC, with ICF International (MEASURE DHS) -- copy from The DHS Program (fallback)
+publication_code: Tanzania HIV/AIDS and Malaria Indicator Survey 2011-12 (final report, March 2013)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 3
+expect_rows: 330
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/AIS11/AIS11.pdf"
+  save_as: tanzania_ais_2011_12_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: tanzania_ais_2011
+geography: Total country
+
+notes: >
+  2011-12 THMIS: HIV prevalence women / men / total 15-49 (9.3 age, 9.4 socioeconomic incl. 30 regions, 9.5 demographic); ITN households (10.1); children under ITN (10.7). Fieldwork December 2011 - May 2012. NOT IN THIS ROUND: ANC skilled (no ANC provider table), anaemia (severe only).
+
+  CROSS-CHECK (report totals): HIV women 6.2 / men 3.8 / total 5.1, ITN households 90.9, children under ITN 72.0.

@@ -1,0 +1,43 @@
+# =====================================================================
+# NIGERIA MIS 2010 -- DHS PROGRAM (ICF) FALLBACK COPY.
+#
+# Implemented by the National Population Commission (NPC) and the National
+# Malaria Control Programme (NMCP), with ICF International (MEASURE DHS). NPC
+# (federal statistical agency) is an implementing partner, so the survey
+# counts under the MIS rule; the National Bureau of Statistics is not named.
+#
+# No NPC-hosted copy is retrievable: population.gov.ng/images/2010 Nigeria MIS
+# Final Report.pdf is in the Wayback Machine only as a 404 page, and NPC's NMIS
+# dataset page linked the DHS Program file (MIS8). So that copy is used.
+# =====================================================================
+country: Nigeria
+iso3: NGA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Population Commission (NPC), National Malaria Control Programme (NMCP), with ICF International -- copy from The DHS Program (fallback)
+publication_code: Nigeria Malaria Indicator Survey 2010 (final report, 2012)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 3
+expect_rows: 65
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/MIS8/MIS8.pdf"
+  save_as: nigeria_mis_2010_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: nigeria_mis_2010
+geography: Total country
+
+notes: >
+  2010 NMIS, fieldwork October - December 2010; survey "Nigeria MIS 2010",
+  survey_type mis. Six zones -> zone (no states); "Areas for LLIN malaria
+  campaigns" kept as its own breakdown. Topics: ITN households (5.1),
+  children under ITN (5.6), anaemia children 6-59 months, Hb < 11.0 g/dl
+  (6.2). Only three in-scope topics, so CHECKS holds three totals.
+
+  CROSS-CHECK (report totals): ITN households 41.5, children under ITN 28.9,
+  anaemia children 71.6.

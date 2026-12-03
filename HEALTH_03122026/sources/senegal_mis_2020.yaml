@@ -1,0 +1,41 @@
+# =====================================================================
+# SENEGAL MIS 2020 (EIPS 2020-2021) FROM ANSD'S OWN WEBSITE.
+#
+# ANSD hosts the final report of the Enquête sur les Indicateurs du Paludisme
+# au Sénégal 2020-2021 (Janvier 2022, 155 pages; the DHS Program's MIS38) at
+#   ansd.sn/sites/default/files/2023-04/MIS38.pdf
+# linked from ansd.sn/enquete. NSO-hosted, not the ICF mirror.
+# Implementing agencies: ANSD, in collaboration with the Programme National de
+# Lutte contre le Paludisme (PNLP, MSAS); ICF (The DHS Program).
+# =====================================================================
+country: Senegal
+iso3: SEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Agence Nationale de la Statistique et de la Démographie (ANSD), with the Programme National de Lutte contre le Paludisme (MSAS) and ICF (The DHS Program)
+publication_code: Enquête sur les Indicateurs du Paludisme au Sénégal (EIPS) 2020-2021 (rapport final, 2022)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 2
+expect_rows: 55
+
+discover:
+  method: static_url
+  url: "https://www.ansd.sn/sites/default/files/2023-04/MIS38.pdf"
+  save_as: senegal_mis_2020_final_report.pdf
+  download_timeout: 900
+
+parser: senegal_mis_2020
+geography: Total country
+
+notes: >
+  Malaria indicator survey, survey_type mis. Fieldwork December 2020 -
+  January 2021 -> period 2020, reference_period 2020/21. Topics: ITN household
+  ownership (3.1) and children under 5 under an ITN (3.6), with residence,
+  "Grande région" (4 zones -> zone), age, sex, wealth, and the "District
+  sanitaire" block: the regions Tambacounda, Kolda, Kédougou (-> region) each
+  followed by their health districts (-> health_district).
+  NOT IN THIS ROUND: other health topics (MIS); anaemia (only Hb < 8 g/dl).
+
+  CROSS-CHECK (report totals): ITN households 75.3, children under ITN 46.5.

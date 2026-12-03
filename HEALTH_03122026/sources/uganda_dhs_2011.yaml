@@ -1,0 +1,55 @@
+# =====================================================================
+# UGANDA DHS 2011 FROM UBOS'S OWN FILE.
+#
+# UBOS hosts the 2011 UDHS main report on ubos.org:
+#   /wp-content/uploads/publications/03_20182011_UDHS_MAIN_REPORT.pdf (3.1 MB, live 2026-11)
+# Internet Archive `id_` capture of the same path: 20181113230750 (and of the
+# older path ubos.org/onlinefiles/uploads/ubos/UDHS/UDHS2011.pdf, 20141127093532).
+# Not the DHS Program copy.
+# =====================================================================
+country: Uganda
+iso3: UGA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Uganda Bureau of Statistics (UBOS), with ICF International (MEASURE DHS)
+publication_code: Uganda Demographic and Health Survey 2011 (final report, 2012)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 27
+expect_rows: 700
+
+discover:
+  method: static_url
+  url: "https://www.ubos.org/wp-content/uploads/publications/03_20182011_UDHS_MAIN_REPORT.pdf"
+  save_as: uganda_dhs_2011_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: uganda_dhs_2011
+geography: Total country
+
+notes: >
+  2011 UDHS (DHS-6), 20 tables + ANC 4+ (Table 9.2, residence only) + MMR
+  (15.3). Fieldwork end of June - early December 2011. Background
+  characteristics as printed: residence, 10 regions -> region (Kampala, Central
+  1, Central 2, East Central, Eastern, Karamoja, North, West Nile, Western,
+  Southwest), education, wealth, age, birth order, ...  Wide tables are set
+  with rotated text and small tables beside prose; the parser turns pages
+  upright and clips the prose column (8.1, 8.3, 9.2, 10.5, 15.3).
+  Topics: CPR any/modern (7.3), demand satisfied modern (7.11), NMR (8.1
+  windows; 8.2/8.3 10-yr), ANC skilled (9.1), ANC 4+ (9.2), facility delivery
+  (9.6), SBA (9.7), PNC 2 days mother/newborn (9.8, 9.10), LBW (10.1), DTP3 /
+  MCV1 / all basic (10.3), ARI care sought (10.5), ORS / zinc (10.8), stunting
+  / wasting / overweight / underweight (11.1), EBF (11.3, bands within 0-5
+  months), anaemia children/women (11.7, 11.11), ITN households (12.1),
+  children under ITN (12.5), MMR 438 (CI 368-507, 15.3).
+  NOT IN THIS ROUND: HIV prevalence (not tested in the UDHS; the separate 2011
+  Uganda AIDS Indicator Survey is out of scope), health insurance (by type and
+  "None" only), ORS+zinc (no combined column), fully vaccinated by national
+  schedule (only "all basic" printed).
+
+  CROSS-CHECK (report totals): stunting 33.4, wasting 4.7, underweight 13.8,
+  mCPR 26.0, demand satisfied modern 40.5, NMR 27 (0-4 yrs), SBA 58.0,
+  facility 57.4, DTP3 71.5, anaemia children 49.3 / women 23.0, ITN households
+  59.8, ANC 4+ 47.6, MMR 438.

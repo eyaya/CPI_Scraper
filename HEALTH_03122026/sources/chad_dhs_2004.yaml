@@ -1,0 +1,46 @@
+# =====================================================================
+# CHAD DHS 2004 (EDST-II) - DHS PROGRAM (ICF) COPY, FALLBACK.
+#
+# No NSO-hosted copy exists: the Internet Archive's captures of INSEED's
+# domains (inseed.td, inseed-tchad.org; CDX search of all archived PDFs, Nov
+# 2026) hold only the EDST-I 1996-97 report, the EDST-II preliminary report and
+# key-indicator sheet, and the 2014-15 EDS-MICS. The DHS Program's FR170 is
+# used. Implementing agency: Institut National de la Statistique, des Études
+# Économiques et Démographiques (INSEED); ORC Macro technical assistance.
+# =====================================================================
+country: Chad
+iso3: TCD
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique, des Études Économiques et Démographiques (INSEED), with ORC Macro (MEASURE DHS) -- copy from The DHS Program (fallback)
+publication_code: Enquête Démographique et de Santé, Tchad 2004 (EDST-II, final report, 2005)
+frequency: ad_hoc
+verify_ssl: true
+expect_topics: 17
+expect_rows: 420
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/FR170/FR170-TD04.pdf"
+  save_as: chad_dhs_2004_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: chad_dhs_2004
+geography: Total country
+
+notes: >
+  EDST-II (DHS-4, French). Fieldwork July 2004 - January 2005 ->
+  period 2004, reference_period 2004/05. 8 survey zones -> breakdown zone.
+  Tables: 5.5.1 CPR, 9.1 ANC skilled, 9.2 ANC 4+, 9.7 facility, 9.8 SBA, 9.13
+  vaccinations, 9.15 ARI, 9.20 ORS, 12.2 EBF, 12.5 nutrition (NCHS), 13.1-13.3
+  NMR, 14.4 MMR (0-6 years).
+  NOT IN THIS ROUND: HIV and anaemia (not tested), ITN (any net only), PNC
+  within 2 days (7 days only), LBW, demand satisfied modern, zinc, newborn
+  PNC, overweight, insurance.
+
+  CROSS-CHECK (report totals): CPR 2.8, mCPR 1.6, ANC skilled 42.6, ANC 4+
+  17.8, facility 13.2, SBA 20.7, DTP3 20.1, MCV1 22.8, basic 11.3, ARI 11.8,
+  ORS 15.1, EBF 2.1, stunting 40.9, wasting 13.5, underweight 36.7, NMR
+  10-yr 48, MMR 1099.

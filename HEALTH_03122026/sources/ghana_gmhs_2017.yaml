@@ -1,0 +1,40 @@
+# =====================================================================
+# GHANA MATERNAL HEALTH SURVEY 2017 FROM GSS'S OWN FILE (WAYBACK).
+#
+# GSS posted the full 2017 GMHS report (August 2018, 319 pages) at
+#   /docfiles/publications/Maternal/For%20website.pdf
+# The Internet Archive holds it as an `id_` capture of 2018-09-21 15:57:34
+# (CDX timestamp 20180921155734, 5.7 MB), GSS's original bytes - not the DHS
+# Program copy (FR340). Only the synopsis survives under /gssmain/.
+# =====================================================================
+country: Ghana
+iso3: GHA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ghana Statistical Service (GSS), Ghana Health Service (GHS), with ICF (The DHS Program)
+publication_code: Ghana Maternal Health Survey 2017 (final report, 2018)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 1
+expect_rows: 4
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20180921155734id_/http://www.statsghana.gov.gh:80/docfiles/publications/Maternal/For%20website.pdf"
+  save_as: ghana_gmhs_2017_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: ghana_gmhs_2017
+geography: Total country
+
+notes: >
+  Maternal mortality ratio only (Table 8.4, 7 years preceding the survey,
+  per 100,000 live births, with 95% CI), national and by zone (Coastal /
+  Middle / Northern; zones are groups of regions, so geography stays Total
+  country). survey "Ghana MHS 2017", survey_type household_survey. Fieldwork
+  15 Jun - 12 Oct 2017 -> period and reference_period 2017.
+
+  CROSS-CHECK (report): MMR 310 [217, 402]; Coastal 336 [151, 521], Middle
+  296 [177, 414], Northern 276 [186, 365].

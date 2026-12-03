@@ -1,0 +1,37 @@
+# =====================================================================
+# GHANA GLSS 7 (2016/17) MAIN REPORT -- GSS'S OWN FILE (Wayback id_ capture of
+# 2022-11-03 of statsghana.gov.gh/gssmain/fileUpload/pressrelease/GLSS7 MAIN
+# REPORT_FINAL.pdf; the 2020-09-27 capture is truncated). Implementing
+# agency: Ghana Statistical Service (GSS).
+# =====================================================================
+country: Ghana
+iso3: GHA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: "Ghana Statistical Service (GSS)"
+publication_code: "Ghana Living Standards Survey Round 7 (GLSS 7), Main Report, 2019"
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 3
+expect_rows: 100
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20221103034327id_/https://www.statsghana.gov.gh/gssmain/fileUpload/pressrelease/GLSS7%20MAIN%20REPORT_FINAL.pdf"
+  save_as: ghana_glss_2016_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: ghana_glss_2016
+geography: Total country
+
+notes: >
+  Fieldwork Oct 2016 - Oct 2017 -> period 2016, reference_period 2016/17. 4.1
+  illness/injury and 4.3 consulted: Ghana row only, age x sex (the locality
+  rows are contributions to the national rate, not rates); 4.15 modern
+  contraceptive method, women 15-49, 10 regions; 4.20 health insurance
+  registered / covered, any scheme and NHIS (column meaning from the text,
+  section 4.12), regions and localities. CROSS-CHECK: ill 14.7 (text says
+  15.0), consulted 45.3, modern 18.1, registered 77.7 / covered 51.7, NHIS
+  registered 77.0 / covered 44.9.

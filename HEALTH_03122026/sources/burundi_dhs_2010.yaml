@@ -1,0 +1,47 @@
+# =====================================================================
+# BURUNDI DHS 2010 (EDSB-II) FROM ISTEEBU'S OWN FILE (Wayback `id_`).
+#
+# ISTEEBU served the final report at
+#   www.isteebu.bi/wp-content/uploads/2020/10/Burundi-EDS-2010-FINAL-REPORT.pdf
+# (5.3 MB, 420 pages; earlier also at isteebu.bi/images/enquetes/eds 2010.pdf).
+# The site is gone (replaced by insbu.bi); the Internet Archive's `id_`
+# capture of 2021-12-28 returns ISTEEBU's original bytes. Not the ICF mirror.
+# =====================================================================
+country: Burundi
+iso3: BDI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut de Statistiques et d'Etudes Economiques du Burundi (ISTEEBU) and Institut National de Santé Publique (INSP), with ICF International
+publication_code: Enquête Démographique et de Santé au Burundi 2010 (EDSB-II, final report, 2012)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 27
+expect_rows: 650
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20211228234614id_/https://www.isteebu.bi/wp-content/uploads/2020/10/Burundi-EDS-2010-FINAL-REPORT.pdf"
+  save_as: burundi_dhs_2010_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: burundi_dhs_2010
+geography: Total country
+
+notes: >
+  EDSB-II 2010 (fieldwork Aug 2010 - Jan 2011 -> period 2010,
+  reference_period 2010/11), French report, DHS-6. 5 regions (Bujumbura
+  Mairie, Nord, Centre-Est, Ouest, Sud) -> region. Tables: CPR (7.4), demand
+  satisfied modern (7.8), ANC skilled (8.1), ANC 4+ by residence (8.2),
+  facility (8.5), SBA (8.6), PNC 2 days mother/newborn (8.7, 8.9), LBW (9.1),
+  vaccination (9.3), ARI (9.5), ORS / zinc (9.9), stunting etc. (10.1), EBF
+  (10.3), anaemia children/women (10.7, 10.11.1), ITN households (11.1), NMR
+  (12.1 by period; 12.2-12.3 10-year), MMR 500 (13.4), HIV prevalence
+  women/men/total 15-49 by age and socio-economic characteristics (15.3, 15.4).
+  NOT IN THIS ROUND'S REPORT: any health insurance (by type only), children
+  under an ITN (LLIN only), ORS+zinc.
+  CROSS-CHECK: mCPR 17.7, demand satisfied modern 33.0, ANC skilled 98.9,
+  ANC 4+ 33.4, facility 59.5, SBA 60.3, PNC mother 29.8, all basic 83.0,
+  stunting 57.7, EBF 69.3, anaemia children 44.5 / women 18.5, ITN households
+  52.0, HIV 1.7 / 1.0 / 1.4, MMR 500.

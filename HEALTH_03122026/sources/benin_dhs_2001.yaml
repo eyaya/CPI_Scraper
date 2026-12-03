@@ -1,0 +1,56 @@
+# =====================================================================
+# BENIN DHS 2001 (EDSB-II) FROM THE WAYBACK MACHINE'S COPY OF INSAE'S FILE.
+#
+# Implemented by the Institut National de la Statistique et de l'Analyse
+# Économique (INSAE, now INStaD) with ORC Macro (MEASURE DHS+).
+# INSAE served the final report on its former domain insae-bj.org as
+#   /2012/jupiter/metho/Enquêtes/EDS/EDSB2/Rapport EDSB-2.pdf
+# (URL-encoded below as Enqu%eates, the server's Latin-1 path). The Internet
+# Archive holds a complete `id_` capture (2011-11-13; 9.5 MB, 401 pages,
+# text layer present). NSO-hosted, not the ICF mirror (FR133).
+# Later rounds: benin_dhs_2006.yaml, benin_dhs_2011.yaml, benin.yaml (2017-18).
+# =====================================================================
+country: Benin
+iso3: BEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et de l'Analyse Économique (INSAE, now INStaD), with ORC Macro (MEASURE DHS+)
+publication_code: Enquête Démographique et de Santé, Bénin 2001 (EDSB-II, rapport final, 2002)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 18
+expect_rows: 450
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20111113161709id_/http://www.insae-bj.org/2012/jupiter/metho/Enqu%eates/EDS/EDSB2/Rapport%20EDSB-2.pdf"
+  save_as: benin_dhs_2001_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: benin_dhs_2001
+geography: Total country
+
+notes: >
+  EDSB-II, French report, DHS-4 layout; landscape tables drawn sideways on
+  unrotated pages (re-read by the module, as for 2011-12). Fieldwork
+  August - November 2001 -> period 2001, reference_period 2001. Six
+  départements of the time -> region (Atlantique printed as Ensemble
+  Atlantique / Atlantique / Cotonou, all kept); residence Ensemble urbain /
+  Cotonou / Autres villes / Rural. Topics: CPR any/modern, currently
+  married women (5.5), NMR by 5-year period (8.1) and 10-year by
+  background (8.3, 8.4), ANC 4+ by residence (9.2, transposed), LBW among
+  all births (9.7), PNC within 2 days for non-facility births (9.8), DTP3 /
+  measles / all basic (9.10), ARI care sought (9.12), children under an ITN
+  last night (9.15), ORS (9.20), EBF (10.2), anaemia children / women
+  (10.10, 10.11), stunting / wasting / underweight (10.13).
+  NOT IN THIS ROUND: ANC skilled, facility delivery, SBA (no summary
+  columns in 9.1 / 9.5 / 9.6), demand satisfied modern (any-method only),
+  ITN household ownership (any net only), MMR, HIV, health insurance.
+
+  CROSS-CHECK (report totals): CPR 18.6, mCPR 7.2, ANC 4+ 61.6, NMR (10
+  years) 41.4, NMR 0-4 years 38.4, LBW 7.7, PNC 12.2, DTP3 72.5, measles
+  68.0, all basic 59.0, ARI 29.3, ITN children 7.4, ORS 23.3, EBF 37.9,
+  anaemia children 81.9 / women 64.3, stunting 30.7, wasting 7.5,
+  underweight 22.9.

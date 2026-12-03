@@ -1,0 +1,67 @@
+# =====================================================================
+# LIBERIA DHS 2013 FROM THE WAYBACK MACHINE'S COPY OF LISGIS'S OWN FILE.
+#
+# LISGIS lists its survey reports under lisgis.gov.lr/admin_area/surveys/pdf/.
+# The full 2013 LDHS report was uploaded there as
+#   2024062564963772013 LDHS FR291.pdf
+# (FR291 is the DHS Program's report number; this is LISGIS's upload.) The
+# Internet Archive holds an `id_` capture (2024-07-10, 7.7 MB), which returns
+# LISGIS's original bytes: the NSO's own publication, not the DHS Program (ICF)
+# mirror.
+# Implementing agencies: Liberia Institute of Statistics and Geo-Information
+# Services (LISGIS), with the Ministry of Health and Social Welfare, the
+# National AIDS Control Program and the National Public Health Reference
+# Laboratory; ICF International (MEASURE DHS) technical assistance.
+# =====================================================================
+country: Liberia
+iso3: LBR
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Liberia Institute of Statistics and Geo-Information Services (LISGIS), with Ministry of Health and Social Welfare and ICF International (MEASURE DHS)
+publication_code: Liberia Demographic and Health Survey 2013 (final report, 2014)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 26
+expect_rows: 900
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20240710032550id_/https://lisgis.gov.lr/admin_area/surveys/pdf/2024062564963772013%20LDHS%20FR291.pdf"
+  save_as: liberia_dhs_2013_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: liberia_dhs_2013
+geography: Total country
+
+notes: >
+  2013 LDHS (DHS-6), 21 tables plus Table 9.2's "4+" row and the Table 16.3
+  MMR line, all background characteristics as printed: residence (Urban, of
+  which Greater Monrovia / Other urban, Rural), 15 counties (-> region), 5
+  statistical regions = groups of counties (-> zone), education, wealth
+  quintile, age, sex, birth order, ... Fieldwork March - July 2013 -> period
+  2013, reference_period 2013. Topics: CPR any/modern (7.3.1), demand
+  satisfied by modern methods (7.10.1), neonatal mortality (8.1 by 5-year
+  window; 8.2/8.3 10-year), prenatal care from a skilled provider (9.1), 4+
+  prenatal visits by residence (9.2), facility delivery (9.5), skilled birth
+  attendance (9.6), PNC in 2 days mother/newborn (9.7, 9.9), low birth weight
+  (10.1), DTP3, MCV1, all basic (10.3), ARI care sought (10.5), ORS / zinc
+  (10.8), stunting / wasting / overweight / underweight (11.1), exclusive
+  breastfeeding by age (11.3; 0-5 months row = national figure), ITN
+  household ownership (12.1), children under ITN (12.6), HIV prevalence by
+  age (14.3: "HIV-1 or HIV-2" as population "... tested for HIV", HIV-1 as
+  "... tested for HIV (HIV-1 positive)"), HIV-1 prevalence by socioeconomic
+  (14.4, incl. county and region) and demographic characteristics (14.5),
+  MMR for the 7 years before the survey with CI (16.3). "*" / "nc" cells not
+  emitted; parenthesised cells flagged.
+  NOT IN THIS ROUND: anaemia children/women (no haemoglobin testing in 2013),
+  health insurance any-coverage (3.8.x print scheme types and "None" only),
+  ORS+zinc combined, ANC 8+, fully vaccinated by national schedule (basic
+  only).
+
+  CROSS-CHECK (report totals): CPR 20.2, mCPR 19.1, demand satisfied modern
+  37.2, ANC skilled 95.9, ANC 4+ 78.1, facility 55.8, SBA 61.1, PNC mother
+  70.8 / newborn 34.6, DTP3 71.4, MCV1 74.2, basic 54.8, ORS 60.4, stunting
+  31.6, wasting 6.0, underweight 15.0, ITN households 54.6, HIV-1 15-49 1.9
+  (HIV-1 or HIV-2 2.1), MMR 1,072 [776, 1,368], NMR (0-4 yrs) 26.

@@ -1,0 +1,36 @@
+# =====================================================================
+# UGANDA MIS 2014-15 FROM THE WAYBACK MACHINE'S COPY OF UBOS'S OWN FILE.
+#
+# UBOS served the 2014-15 UMIS report at
+#   ubos.org/onlinefiles/uploads/ubos/UMIS/2014-15 Uganda Malaria Indicator Survey.pdf
+# The Internet Archive holds an `id_` capture (2015-11-13), UBOS's original bytes.
+# Not the DHS Program copy (MIS21).
+# Implementing agencies: Uganda Bureau of Statistics (UBOS) and the National Malaria
+# Control Programme (NMCP); ICF International.
+# =====================================================================
+country: Uganda
+iso3: UGA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Uganda Bureau of Statistics (UBOS), National Malaria Control Programme, with ICF International (The DHS Program)
+publication_code: Uganda Malaria Indicator Survey 2014-15 (final report, 2015)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 3
+expect_rows: 65
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20151113153533id_/http://www.ubos.org/onlinefiles/uploads/ubos/UMIS/2014-15%20Uganda%20Malaria%20Indicator%20Survey.pdf"
+  save_as: uganda_mis_2014_15_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: uganda_mis_2014
+geography: Total country
+
+notes: >
+  2014-15 UMIS, 3 tables: ITN households (3.1), children under ITN (3.6), ANC skilled, most recent birth in 5 years (3.10). The 10 regions -> region; Karamoja (special zone) -> special_area. Fieldwork December 2014 - January 2015. NOT IN THIS ROUND: anaemia (severe only).
+
+  CROSS-CHECK (report totals): ITN households 90.2, children under ITN 74.3, ANC skilled 95.4.

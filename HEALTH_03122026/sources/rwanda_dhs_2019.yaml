@@ -1,0 +1,53 @@
+# =====================================================================
+# RWANDA DHS 2019-20 (RDHS-VI) FROM NISR'S OWN SITE.
+#
+# NISR's file documents/2025-01/Rwanda%20DHS%202019-20_FINAL%20REPORT_N.pdf
+# (5.7 MB, 619 pages), downloaded directly from statistics.gov.rw (the www.
+# host does not answer; the bare host does). Wayback capture also exists
+# (20250510181102). NSO-hosted, not the ICF mirror.
+# =====================================================================
+country: Rwanda
+iso3: RWA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Institute of Statistics of Rwanda (NISR), with the Ministry of Health and ICF (The DHS Program)
+publication_code: Rwanda Demographic and Health Survey 2019-20 (final report, 2021)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 30
+expect_rows: 950
+
+discover:
+  method: static_url
+  url: "https://statistics.gov.rw/sites/default/files/documents/2025-01/Rwanda%20DHS%202019-20_FINAL%20REPORT_N.pdf"
+  save_as: rwanda_dhs_2019_final_report.pdf
+  download_timeout: 600
+
+parser: rwanda_dhs_2019
+geography: Total country
+
+notes: >
+  2019-20 RDHS (fieldwork 9 Nov 2019 - Jul 2020, paused Apr-Jun 2020 -> period
+  2019, reference_period 2019/20). 24 DHS-7 tables plus 4 district tables
+  (Appendix D), all background characteristics as printed (residence, 5
+  provinces printed as City of Kigali / South / West / North / East -> region,
+  wealth, education, ...; 30 districts -> district for CPR, 10-year NMR,
+  stunting/wasting/overweight/underweight, children under ITN).
+  Topics: insurance women/men (3.9.1, 3.9.2), CPR any/modern (7.4), demand
+  satisfied modern (7.13.1), NMR (8.1-8.3, D.5), ANC skilled (9.1), ANC 4+ by
+  residence only (9.2, transposed table), facility delivery (9.5), SBA (9.6),
+  PNC 2 days mother/newborn (9.9, 9.11), LBW (10.1), DTP3 / MCV1 / all basic /
+  all age-appropriate (10.3), ARI care sought (10.5), ORS / zinc / ORS+zinc
+  (10.10), stunting etc. (11.1, D.6), EBF by age (11.3; 0-5 months = national),
+  anaemia children/women (11.8, 11.11), ITN households (12.1), children under
+  ITN (12.7, D.9), MMR 203 (CI 125-281) for the 5 years preceding (14.5).
+  Births-based tables use the 5-year window (DHS-7).
+  NOT IN THIS ROUND'S REPORT: HIV prevalence (tested, but no prevalence
+  chapter in the final report), ANC 8+, household-population insurance (only
+  "households with at least one member covered", not taken).
+
+  CROSS-CHECK (report totals): stunting 33.1, wasting 1.1, underweight 7.7,
+  EBF 80.9, NMR 19, mCPR 58.4, demand satisfied modern 75.2, ANC 4+ 47.2, SBA
+  94.2, facility 93.1, DTP3 99.0, MCV1 97.8, all basic 95.5, anaemia children
+  36.6 / women 13.1, ITN households 66.4, children under ITN 55.6, MMR 203.

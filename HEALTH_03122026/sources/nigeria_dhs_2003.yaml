@@ -1,0 +1,54 @@
+# =====================================================================
+# NIGERIA DHS 2003 FROM THE WAYBACK MACHINE'S COPY OF NPC'S OWN FILE.
+#
+# Conducted by the National Population Commission (NPC), with ORC Macro
+# (MEASURE DHS+). The National Bureau of Statistics (then the Federal Office
+# of Statistics) is not named as a partner.
+#
+# NPC served the complete report at population.gov.ng/dhs2003_complete.pdf
+# (linked from its dhs2003.htm page); the Internet Archive holds an `id_`
+# capture (2006-06-24, 3.9 MB, 348 pages, text layer present). Not the DHS
+# Program copy (FR148).
+# =====================================================================
+country: Nigeria
+iso3: NGA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Population Commission (NPC), with ORC Macro (MEASURE DHS+)
+publication_code: Nigeria Demographic and Health Survey 2003 (final report, 2004)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 16
+expect_rows: 380
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20060624225230id_/http://population.gov.ng:80/dhs2003_complete.pdf"
+  save_as: nigeria_dhs_2003_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: nigeria_dhs_2003
+geography: Total country
+
+notes: >
+  2003 NDHS (DHS-4), fieldwork March - August 2003. The six geopolitical zones
+  are printed under the heading "Region" -> zone; no state estimates. Topics:
+  CPR any/modern (5.5), NMR (8.1 by period; 8.3/8.4 10-yr), ANC 4+ by
+  residence (9.2, transposed, custom reader), facility (9.5), PNC within 2
+  days for women whose last birth was OUTSIDE a facility (9.8, own
+  population), DTP3, measles, all basic (9.11), ORS (9.18), ITN households
+  (10.1), children under ITN (10.2), stunting / wasting / underweight (11.10,
+  NCHS/CDC/WHO reference, not WHO 2006 standards), EBF (11.2, by age; "<6"
+  months row is the total).
+  NOT IN THIS ROUND: ANC skilled and SBA (no "skilled provider" column),
+  demand satisfied modern (any-method only), LBW (distribution of all births,
+  mostly not weighed), ARI care (printed for ARI and/or fever), overweight,
+  zinc, ORS+zinc, newborn PNC, ANC 8+, fully vaccinated (national), anaemia,
+  HIV prevalence, insurance, MMR.
+
+  CROSS-CHECK (report totals): CPR 12.6, mCPR 8.2, stunting 38.3, wasting 9.2,
+  underweight 28.7, EBF 17.2, DTP3 21.4, measles 35.9, all basic 12.9,
+  facility 32.6, ANC 4+ 47.4, PNC 2 days 23.2, ORS 18.2, ITN households 2.2,
+  children under ITN 1.2.

@@ -1,0 +1,53 @@
+# =====================================================================
+# COTE D'IVOIRE AIS 2005 (EIS-CI 2005) FROM INS'S OWN FILE (Wayback `id_`).
+#
+# The Enquête sur les Indicateurs du Sida 2005 was implemented by the
+# Institut National de la Statistique (INS) with the Ministère de la Lutte
+# contre le Sida and Projet RETRO-CI (HIV testing), with ORC Macro (MEASURE
+# DHS). INS served the final report at
+#   www.ins.ci/EDS & MICS/EIS2005_Rapport_final.pdf
+# (later also at /n/templates/docss/EIS2005_Rapport_final.pdf, same digest).
+# The Internet Archive's `id_` capture of 2015-11-13 returns INS's original
+# bytes (2.0 MB, 283 pages, text layer). ins.ci now serves a hosting default
+# page. Not the DHS Program (ICF) copy (AIS5).
+# =====================================================================
+country: Cote_dIvoire
+iso3: CIV
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), Ministère de la Lutte contre le Sida, with ORC Macro (MEASURE DHS)
+publication_code: Enquête sur les Indicateurs du Sida, Côte d'Ivoire 2005 (EIS-CI 2005, rapport final, 2006)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 9
+expect_rows: 300
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20151113144102id_/http://www.ins.ci/EDS%20&%20MICS/EIS2005_Rapport_final.pdf"
+  save_as: cote_divoire_ais_2005_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: cote_divoire_ais_2005
+geography: Total country
+
+notes: >
+  EIS-CI 2005, AIDS Indicator Survey (survey_type ais), French report.
+  Fieldwork Aug - Oct 2005 -> period 2005, reference_period 2005. All
+  background characteristics as printed (11 régions statistiques incl. Ville
+  d'Abidjan -> region). Topics: ITN household ownership (2.9), children
+  under ITN (2.10), ANC from a health professional (4.10), ANC 4+ by
+  residence (4.11, transposed), facility delivery (4.12), assistance by a
+  health professional (4.13), NMR by 5-year period (5.1) and 10-year by
+  background (5.2, 5.3), MMR 543 for the 7 years 0-6 before the survey
+  (6.4), HIV prevalence women / men / both 15-49 (13.3 age, 13.4
+  socio-demographic).
+  NOT IN THIS ROUND (AIS questionnaire): contraception, FP demand,
+  vaccination, ARI / diarrhoea treatment, anthropometry, breastfeeding,
+  anaemia, birth weight, postnatal care, health insurance.
+
+  CROSS-CHECK (report totals): ITN households 2.5, children under ITN 1.3,
+  ANC professional 87.3, ANC 4+ 45.3, facility 55.5, assisted delivery 55.1,
+  NMR (0-4 years) 41, MMR 543, HIV women 6.4 / men 2.9 / total 4.7.

@@ -1,0 +1,58 @@
+# =====================================================================
+# ZIMBABWE MICS 2019 (MICS6) FROM THE WAYBACK MACHINE'S COPY OF ZIMSTAT'S
+# OWN FILE.
+#
+# ZIMSTAT served the Survey Findings Report (628 pages, November 2019) at
+#   www.zimstat.co.zw/wp-content/uploads/publications/Social/Health/MICS2019/MICS-2019.pdf
+# (the live path now redirects to a 404 page). The Internet Archive holds an
+# `id_` capture (2020-11-27), which returns ZIMSTAT's original bytes: the NSO's
+# own publication, not the UNICEF MICS copy. (MICS-2019-Findings.pdf on the
+# same path is the 80-page Snapshots of Key Findings; not used.)
+# Implementing agency: Zimbabwe National Statistics Agency (ZIMSTAT), Global
+# MICS Programme, technical support from UNICEF; funding from the Government,
+# UNICEF, EU, DFID, Embassy of Sweden and UNFPA.
+# =====================================================================
+country: Zimbabwe
+iso3: ZWE
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Zimbabwe National Statistics Agency (ZIMSTAT); UNICEF (Global MICS Programme)
+publication_code: Zimbabwe Multiple Indicator Cluster Survey 2019, Survey Findings Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 25
+expect_rows: 750
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20201127110704id_/http://www.zimstat.co.zw/wp-content/uploads/publications/Social/Health/MICS2019/MICS-2019.pdf"
+  save_as: zimbabwe_mics_2019_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: zimbabwe_mics_2019
+geography: Total country
+
+notes: >
+  MICS6, read with the shared MICS reader (parsers/mics_report.py); the
+  module joins space-separated thousands and normalises the pages first. 20
+  tables, all background characteristics as printed: area, 10 provinces
+  (region), education, age, wealth, religion, functional difficulties, ...
+  Fieldwork Jan-Apr 2019 -> period 2019, survey_type mics.
+  Topics: ANC skilled / 4+ / 8+ (TM.4.1, TM.4.2), facility delivery (TM.6.1),
+  SBA (TM.6.2), crude LBW (TM.7.1), PNC newborn / mother (TM.8.2, TM.8.7),
+  MMR (TM.9.3, national), NMR 5-year (CS.2, CS.3), DTP3 / MCV1 / basic
+  (12-23 months) and basic / all antigens (24-35 months) (TC.1.2), ORS /
+  zinc / ORS+zinc (TC.3.3), ITN households (TC.6.1), children under ITN
+  (TC.6.7), EBF (TC.7.3), stunting / wasting / overweight / underweight
+  (TC.8.1), health insurance women / men / children 5-17 / under 5 (EQ.2.x).
+  NOT IN THIS ROUND: contraception / demand for FP (no module), ARI
+  care-seeking (no table), anaemia, HIV prevalence.
+
+  CROSS-CHECK (report totals): ANC skilled 93.3, ANC 4+ 71.5, ANC 8+ 10.2,
+  facility 85.5, SBA 86.0, LBW 8.7, PNC newborn 90.9 / mother 82.1, MMR 462,
+  NMR 31, DTP3 91.0, MCV1 87.9, basic 84.5 (12-23m) / 85.9 (24-35m), all
+  antigens 50.7, ORS 32.8, zinc 22.5, ORS+zinc 16.5, ITN hh 36.8, children
+  under ITN 14.9, EBF 41.9, stunting 23.5, wasting 2.9, overweight 2.5,
+  underweight 9.7, insurance women 9.5 / men 8.4 / 5-17 5.6 / under-5 6.2.

@@ -1,0 +1,61 @@
+# =====================================================================
+# RWANDA DHS 2010 FROM NISR'S OWN WEBSITE.
+#
+# The survey was implemented by the National Institute of Statistics of
+# Rwanda (NISR) with the Ministry of Health (MOH); ICF International (MEASURE
+# DHS) gave technical assistance. NISR hosts the full final report on its
+# survey page (Data sources > Surveys > DHS > "Demographic and Health Survey
+# 2010"), file
+#   /sites/default/files/documents/2025-01/
+#   Rwanda Demographic and Health Survey 2010 - Final Report.pdf
+# (4.1 MB). It is the NSO's own copy, not the DHS Program's FR259.
+# =====================================================================
+country: Rwanda
+iso3: RWA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Institute of Statistics of Rwanda (NISR), with the Ministry of Health and ICF International (MEASURE DHS)
+publication_code: Rwanda Demographic and Health Survey 2010 (final report, 2012)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 28
+expect_rows: 790
+
+discover:
+  method: static_url
+  url: "https://statistics.gov.rw/sites/default/files/documents/2025-01/Rwanda%20Demographic%20and%20Health%20Survey%202010%20-%20Final%20Report.pdf"
+  save_as: rwanda_dhs_2010_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: rwanda_dhs_2010
+geography: Total country
+
+notes: >
+  2010 RDHS (DHS-6), 29 table specs + the ANC 4+ row (9.2, transposed, by
+  residence) and the MMR line (16.4), all background characteristics as
+  printed (residence, 5 provinces -> region, education, wealth quintile, age,
+  ...). Fieldwork September 2010 - March 2011 -> period 2010,
+  reference_period 2010/11. Rotated table pages are read in the text's own
+  direction; space-separated thousands are rejoined (see the parser docstring).
+  Topics: health insurance for households (2.15) and women / men 15-49
+  (2.16), CPR any/modern married (7.4), demand satisfied modern (7.10.1), NMR
+  (8.1 by 5-yr window; 8.2 / 8.3 10-yr, no Total), ANC skilled (9.1) and 4+
+  (9.2), facility delivery (9.5), SBA (9.6), PNC mother (9.7) and newborn
+  (9.9) in 2 days, low birth weight (10.1), DPT3 / measles / all basic
+  (10.3), ARI care sought (10.5), ORS (10.8), stunting / wasting /
+  overweight / underweight (11.1), EBF 0-5 months (11.3), anaemia children
+  (11.7) and women (11.11), ITN households (12.1), children under ITN (12.3),
+  HIV women / men / total (14.5, 14.6), MMR 476 for 0-4 years before the
+  survey (16.4, no CI printed).
+  NOT IN THIS ROUND: zinc / ORS+zinc (no zinc column), ANC 8+, national
+  schedule vaccination.
+
+  CROSS-CHECK (report totals): insurance households 77.8 / women 71.4 / men
+  66.3, CPR 51.6, mCPR 45.1, demand satisfied modern 62.4, ANC skilled 98.0,
+  ANC 4+ 35.4, facility 68.9, SBA 69.0, PNC mother 17.6, PNC newborn 4.7,
+  LBW 6.2, DPT3 96.8, measles 95.0, all basic 90.1, ARI care 50.2, ORS 29.1,
+  stunting 44.2, wasting 2.8, underweight 11.4, EBF 84.9, anaemia children
+  38.1 / women 17.3, ITN hh 82.0, children ITN 69.6, HIV women 3.7 / men 2.2
+  / total 3.0, MMR 476.

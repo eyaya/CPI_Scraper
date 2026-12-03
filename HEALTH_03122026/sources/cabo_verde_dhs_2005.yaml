@@ -1,0 +1,53 @@
+# =====================================================================
+# CABO VERDE DHS 2005 (IDSR-II) FROM INE CABO VERDE'S OWN PUBLICATION STORE.
+#
+# INE's publication backend lists publication 662 (the IDSR-II final report);
+# GenericFile/GetFile?codePublication=662&publicationType=divulgacao returns its
+# one attachment "cv_idsr-ii" (4,092,855 bytes), served from the upload URL
+# below. NSO-hosted. 340 pages, text layer present (14 blank divider pages).
+# Earlier copy: ine.cv/actualise/publicacao/files/...CV_IDSR-II.pdf (Wayback
+# 20121113183601). Survey run by INE and the Ministério da Saúde with technical
+# assistance from Macro International (MEASURE DHS).
+# =====================================================================
+country: Cabo_Verde
+iso3: CPV
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE) and Ministério da Saúde, with Macro International
+publication_code: Segundo Inquérito Demográfico e de Saúde Reprodutiva (IDSR-II) Cabo Verde 2005 (relatório final, Junho 2008)
+frequency: ad_hoc
+expect_topics: 13
+expect_rows: 370
+
+discover:
+  method: static_url
+  url: "https://bdmi.ine.cv/site_deploy_api/Uploads/20250401_140407_863c81bd-aa49-4e24-a216-eba61617e664.pdf"
+  save_as: cabo_verde_dhs_2005_final_report.pdf
+  download_timeout: 600
+
+parser: cabo_verde_dhs_2005
+geography: Total country
+
+notes: >
+  DHS-4-era report in Portuguese ("Quadro X.Y"). Fieldwork Jul - Nov 2005 ->
+  period 2005. Domains: the 9 inhabited islands -> region; Santiago's three
+  sub-domains (Praia Urbano, Santiago Norte, Resto Santiago, which add up to
+  Santiago) -> zone, so Santiago is never double counted; Barlavento /
+  Sotavento (HIV table) -> zone. Topics: CPR any/modern (5.5.2), ANC 4+
+  (8.2, transposed), PNC mother 0-2 days for births OUTSIDE a facility only
+  (8.8, as printed), DTP3 / measles / "Todas" (-> fully_vaccinated_basic)
+  (8.9), ORS packet (8.13), EBF (9.2), anaemia children / women (9.8, 9.9),
+  NMR by 5-year period (10.1) and 10-year by background (10.2, 10.3), HIV
+  women 15-49 / men 15-59 / total (12.3).
+  NOT EMITTED BECAUSE NOT PRINTED AS A FIGURE (would need summing): ANC
+  skilled provider (8.1), skilled birth attendance (8.6), facility delivery
+  (8.5). NOT IN THIS ROUND'S REPORT: MMR, anthropometry, LBW %, zinc,
+  demand satisfied by modern methods (7.3 = any method only), ITN,
+  insurance, ANC 8+. ARI (8.10) is "treated in a PUBLIC facility" among
+  children with ARI OR fever: a different quantity, not emitted.
+
+  CROSS-CHECK (report totals): CPR 61.3 / modern 57.1, ANC 4+ 72.3, PNC
+  (non-facility births) 26.0, DTP3 84.4, measles 88.7, all vaccines 73.6, ORS
+  99.8, EBF (<6 months) 59.6, anaemia children 52.1 / women 28.6, NMR 17
+  (0-4 years) / 23 (10-year), HIV 0.4 women / 1.1 men / 0.8 total.

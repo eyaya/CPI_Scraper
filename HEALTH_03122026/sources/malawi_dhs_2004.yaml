@@ -1,0 +1,59 @@
+# =====================================================================
+# MALAWI DHS 2004 -- DHS PROGRAM (ICF) COPY: FALLBACK, NOT NSO-HOSTED.
+#
+# The survey was implemented by the National Statistical Office (NSO) with
+# ORC Macro (MEASURE DHS+) technical assistance. NSO's former sites
+# (www.nso.malawi.net and www.nsomalawi.mw/images/stories/data_on_line/
+# demography/dhs2004/) held only the "DHS 2004 Stats Flash" and the
+# preliminary report (Wayback CDX checked 2026-11-27); the current CMS
+# (cms.nsomalawi.mw/api/web/publications) has no 2004 MDHS item. The final
+# report is therefore taken from the DHS Program's copy (FR175).
+# =====================================================================
+country: Malawi
+iso3: MWI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Statistical Office (NSO), with ORC Macro (MEASURE DHS+) -- copy from The DHS Program (fallback)
+publication_code: Malawi Demographic and Health Survey 2004 (final report, 2005)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 20
+expect_rows: 770
+
+discover:
+  method: static_url
+  url: "https://www.dhsprogram.com/pubs/pdf/FR175/FR-175-MW04.pdf"
+  save_as: malawi_dhs_2004_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: malawi_dhs_2004
+geography: Total country
+
+notes: >
+  2004 MDHS (DHS-4), 18 table specs + the ANC 4+ row (9.2, transposed, by
+  residence) and the MMR line (13.3), all background characteristics as
+  printed (residence, 3 regions -> region, 10 districts + "Other districts"
+  -> district, education, wealth quintile, age, ...). Fieldwork October 2004
+  - January 2005 -> period 2004, reference_period 2004/05. Rotated pages are
+  read in the text's own direction; Tables 10.9 / 14.3 are clipped to their
+  own column; continuation pages are joined (see the parser docstring).
+  Topics: CPR any/modern married (5.5), NMR (8.1 by 5-yr window; 8.2 / 8.3
+  10-yr, no Total), ANC 4+ (9.2), birth weight under 2.5 kg as a share of
+  ALL births (9.9; own population), PNC mother within 2 days (9.10), DPT3 /
+  measles / all vaccinations (9.15), ORS (9.19), EBF under 6 months (10.2),
+  anaemia children (10.8) and women (10.9), stunting / wasting / underweight
+  (10.11), HIV women / men / total (12.4, 12.6; Lilongwe observed estimate
+  not shown in the report), ITN households (14.1), children under ITN
+  (14.3), MMR 984 for 0-6 years before the survey (13.3, no CI printed).
+  NOT IN THIS ROUND: ANC skilled provider and SBA (no skilled column; never
+  derived), facility delivery (public / private only), ARI care sought (ARI
+  and/or fever combined), demand satisfied by modern methods, overweight,
+  zinc, newborn PNC, health insurance, ANC 8+.
+
+  CROSS-CHECK (report totals): CPR 32.5, mCPR 28.1, ANC 4+ 57.1, PNC 2 days
+  20.6, LBW (all births) 5.3, DPT3 81.5, measles 78.7, all vaccinations
+  64.4, ORS 61.1, EBF 53.3, anaemia children 73.2 / women 44.3, stunting
+  47.8, wasting 5.2, underweight 22.0, ITN hh 27.4, children ITN 14.8, HIV
+  women 13.3 / men 10.2 / total 11.8, MMR 984.

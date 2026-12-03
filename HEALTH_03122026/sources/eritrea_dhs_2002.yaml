@@ -1,0 +1,50 @@
+# =====================================================================
+# ERITREA DHS 2002 -- DHS PROGRAM (ORC MACRO) FALLBACK COPY.
+#
+# No NSO-hosted copy is retrievable: every Eritrean government host
+# (nso.gov.er, erinso.gov.er, nseo.gov.er ...) is NXDOMAIN, and the Internet
+# Archive's CDX index holds no capture of any of them. So the DHS Program
+# copy (FR137) is used. The survey was implemented by the National
+# Statistics and Evaluation Office (NSEO, now the National Statistics Office)
+# with ORC Macro (MEASURE DHS+).
+# =====================================================================
+country: Eritrea
+iso3: ERI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Statistics and Evaluation Office (NSEO, now NSO), with ORC Macro -- copy from The DHS Program (fallback)
+publication_code: Eritrea Demographic and Health Survey 2002 (final report, 2003)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 16
+expect_rows: 400
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/FR137/FR137.pdf"
+  save_as: eritrea_dhs_2002_final_report.pdf
+  download_timeout: 600
+
+parser: eritrea_dhs_2002
+geography: Total country
+
+notes: >
+  EDHS 2002 (fieldwork Mar-Jul 2002), English, DHS-4 layout. The six zobas
+  -> region; residence as Total urban / Asmara / Other towns / Rural.
+  Tables: CPR any/modern (5.11), NMR (8.1 by period; 8.2-8.3 10-year), ANC
+  4+ by residence (9.2), LBW as a share of ALL births incl. not weighed
+  (9.7), PNC mother within 2 days for non-institutional births (9.8),
+  vaccination (9.12; "Total 2002" read as Total, the 1995 row not emitted),
+  ARI care (9.13), ORS (9.17), children under ITN (9.19), EBF (10.2, "<6"
+  row), stunting / wasting / underweight (10.10, 10.11).
+  NOT IN THIS ROUND: skilled ANC, skilled birth attendance and facility
+  delivery (Tables 9.1, 9.5, 9.6 print the distribution only, no summary
+  column -- never summed); demand satisfied modern (any method only);
+  household ITN ownership (Table 2.11 is any net); overweight (no +2 SD
+  column); zinc; newborn PNC; anaemia, HIV (no testing); MMR (not
+  estimated); insurance; ANC 8+.
+  CROSS-CHECK (report totals): CPR any 8.0 / modern 5.1, ANC 4+ 40.9, LBW
+  2.2, PNC mother 1.9, DPT3 82.8, measles 84.2, all basic 75.9, ARI 43.6,
+  ORS 44.7, children under ITN 4.2, EBF 52.0, stunting 37.6, wasting 12.6,
+  underweight 39.6.

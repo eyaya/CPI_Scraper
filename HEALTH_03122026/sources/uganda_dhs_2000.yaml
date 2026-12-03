@@ -1,0 +1,36 @@
+# =====================================================================
+# UGANDA DHS 2000-01 FROM UBOS'S OWN FILE.
+#
+# UBOS hosts the 2000-01 UDHS final report at
+#   /wp-content/uploads/publications/03_2018Uganda_DHS_2000-01_Final_Report.pdf (live Nov 2026;
+#   Wayback 2020-04-16; earlier at onlinefiles/uploads/ubos/pdf documents/, Wayback 2014).
+# Not the DHS Program copy (FR128).
+# Implementing agencies: Uganda Bureau of Statistics (UBOS) with the Ministry of Health;
+# ORC Macro (MEASURE DHS+) technical assistance.
+# =====================================================================
+country: Uganda
+iso3: UGA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Uganda Bureau of Statistics (UBOS), with ORC Macro (MEASURE DHS+)
+publication_code: Uganda Demographic and Health Survey 2000-2001 (final report, 2001)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 15
+expect_rows: 320
+
+discover:
+  method: static_url
+  url: "https://www.ubos.org/wp-content/uploads/publications/03_2018Uganda_DHS_2000-01_Final_Report.pdf"
+  save_as: uganda_dhs_2000_01_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: uganda_dhs_2000
+geography: Total country
+
+notes: >
+  2000-01 UDHS (DHS-4), 10 tables + ANC 4+ (9.2, national only) + MMR (text beside 12.3). The 4 regions -> region; residence, education, wealth, DISH/CREHP project districts (project_districts), age, ... Fieldwork September 2000 - March 2001 -> period 2000, reference_period 2000/01. Topics: CPR any/modern (5.5), NMR (8.1-8.3), ANC 4+ (9.2), facility delivery (9.6), PNC within 2 days for the mother, non-institutional births (9.9), DTP3 / measles / all basic (9.12), ORS (9.19), EBF (10.2, '<6' row = national), stunting / wasting / underweight (10.10, NCHS reference), MMR 505 (10 years, no CI). NOT IN THIS ROUND: ANC skilled, SBA (distributions only), LBW (share of all births), demand satisfied modern, ARI care (ARI and/or fever), ITN (any net only), anaemia (distribution only, no any-anaemia column), HIV (not tested), zinc.
+
+  CROSS-CHECK (report totals): CPR 22.8, mCPR 18.2, ANC 4+ 41.9, facility 36.6, PNC mother 5.8, DTP3 46.1, measles 56.8, all basic 36.7, ORS 33.5, EBF 63.2, stunting 39.1, wasting 4.1, underweight 22.8, MMR 505.

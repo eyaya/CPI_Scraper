@@ -1,0 +1,45 @@
+# =====================================================================
+# SEYCHELLES 2022 POPULATION AND HOUSING CENSUS -- FUNCTIONAL LIMITATION
+# THEMATIC REPORT -- NSO'S OWN FILE (Wayback `id_` capture).
+#
+# The National Bureau of Statistics serves the report at
+#   www.nbs.gov.sc/downloads/1766-functional-limitation-thematic-report/download
+# The Internet Archive's `id_` capture of 2025-08-04 returns the original bytes
+# (1.25 MB, 30 pages, text layer present).
+# Implementing agency: National Bureau of Statistics (NBS), Seychelles.
+# =====================================================================
+country: Seychelles
+iso3: SYC
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS), Seychelles
+publication_code: Seychelles Population and Housing Census 2022, Functional Limitation Thematic Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 1
+expect_rows: 75
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20250804161418id_/https://www.nbs.gov.sc/downloads/1766-functional-limitation-thematic-report/download"
+  save_as: seychelles_phc_2022_functional_limitation_report.pdf
+  download_timeout: 600
+
+parser: seychelles_census_2022
+geography: Total country
+
+notes: >
+  Disability prevalence (Washington Group short set, persons 5+, a lot of
+  difficulty or cannot do at all in at least one of six domains), males /
+  females / persons as three populations: Table 2.4 by age group (5-14 ...
+  65+) and national; Table 2.3 by district (26 districts + Silhouette Island,
+  male and female only -- no both-sexes rate is printed). Table 2.3's Total
+  row equals Table 2.4's and is asserted, not emitted twice. Census 2022 ->
+  period 2022, survey_type census.
+  NOT IN THIS ROUND: degree-of-difficulty and disability-type distributions
+  (different quantities). The 2010 census report (Tables D17-D19) prints
+  disability COUNTS only, so no rate is taken from it (not derived).
+
+  CROSS-CHECK (report totals): persons 4.2 (3,356 / 79,080), males 3.7,
+  females 4.8.

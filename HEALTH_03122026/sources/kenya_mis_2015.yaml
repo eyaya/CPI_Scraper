@@ -1,0 +1,36 @@
+# =====================================================================
+# KENYA MIS 2015 FROM KNBS'S OWN FILE.
+#
+# KNBS serves the full 2015 KMIS report at
+#   /wp-content/uploads/2023/09/2015-Kenya-Malaria-Indicator-Survey-Report.pdf
+# (earlier through its phocadownload / wpdm download links, Wayback 2016-2020).
+# Not the DHS Program copy (MIS22).
+# Implementing agencies: National Malaria Control Programme (NMCP), Ministry of Health,
+# and the Kenya National Bureau of Statistics (KNBS); ICF International.
+# =====================================================================
+country: Kenya
+iso3: KEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Malaria Control Programme (Ministry of Health), Kenya National Bureau of Statistics (KNBS), with ICF International (The DHS Program)
+publication_code: Kenya Malaria Indicator Survey 2015 (final report, 2016)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 3
+expect_rows: 50
+
+discover:
+  method: static_url
+  url: "https://www.knbs.or.ke/wp-content/uploads/2023/09/2015-Kenya-Malaria-Indicator-Survey-Report.pdf"
+  save_as: kenya_mis_2015_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: kenya_mis_2015
+geography: Total country
+
+notes: >
+  2015 KMIS, 3 tables: ITN households (3.1, LLIN columns: the nets distributed are LLINs), children under ITN (3.6), ANC skilled, most recent birth in 2 years (4.1). Breakdowns: residence, malaria endemicity zone (5), education, wealth, age, sex. Fieldwork July - August 2015. NOT IN THIS ROUND: anaemia (distribution for children 6 months - 14 years only, no any-anaemia column); no other in-scope module.
+
+  CROSS-CHECK (report totals): ITN households 62.5, children under ITN 56.1, ANC skilled 93.7.

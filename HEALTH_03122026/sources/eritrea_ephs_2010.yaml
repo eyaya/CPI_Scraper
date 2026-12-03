@@ -1,0 +1,56 @@
+# =====================================================================
+# ERITREA POPULATION AND HEALTH SURVEY 2010 -- FAFO COPY (fallback).
+#
+# Carried out by the National Statistics Office (NSO) of Eritrea; Fafo AIS
+# (Oslo) gave technical assistance and is the NSO's co-publisher (citation:
+# "National Statistics Office (NSO) [Eritrea] and Fafo AIS. 2013"). No
+# NSO-hosted copy is retrievable: every .gov.er host is NXDOMAIN and the
+# Internet Archive holds no capture of one. The report (August 2013, 574
+# pages, text layer present) is read from Fafo's copy. A second copy sits on
+# afro.who.int (ephs2010_final_report_v4.pdf); Fafo's is used as the
+# partner's own publication.
+# =====================================================================
+country: Eritrea
+iso3: ERI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Statistics Office (NSO) of Eritrea, with Fafo AIS -- copy from Fafo (fallback)
+publication_code: Eritrea Population and Health Survey 2010 (final report, August 2013)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 20
+expect_rows: 600
+
+discover:
+  method: static_url
+  url: "https://www.fafo.no/images/pub/2013/EPHS2010.pdf"
+  save_as: eritrea_ephs_2010_final_report.pdf
+  download_timeout: 600
+
+parser: eritrea_ephs_2010
+geography: Total country
+
+notes: >
+  EPHS2010 (fieldwork Jan-Jul 2010), English, DHS-model tables numbered
+  "Table 9-1". Six zobas -> region; residence Total urban / Asmara / Other
+  Town / Rural. Tables: CPR any/modern (5-7), NMR (8-1 by period; 8-2, 8-3
+  10-year, birth-size rows dropped as 5-year rates), skilled ANC (9-1), ANC
+  4+ by residence (9-2), facility delivery (9-5), SBA (9-6), LBW among
+  weighed births (10-1), vaccination (10-3), ARI care (10-5), ORS (10-8,
+  sideways, second page untitled), stunting / wasting / overweight /
+  underweight (11-1, sideways, second page untitled), EBF (11-3, 0-5 row),
+  children under ITN (12-2), HIV women / men / total 15-49 (14-4 by age,
+  14-5 by background), MMR 486 for 0-4 years before the survey (17-2).
+  Table 14-4 prints "25-39" between 30-34 and 40-44: label kept, age_group
+  35-39.
+  NOT IN THIS ROUND: demand satisfied modern (Table 7-4: any method only);
+  mother's PNC within 2 days (Table 9-7 prints <4 h / 4-23 h / 1-2 days
+  separately -- never summed); newborn PNC; household ITN ownership (Table
+  12-1 is any net); zinc; anaemia (not tested); insurance; ANC 8+; Table
+  14-6 (HIV by demographic characteristics) not read.
+  CROSS-CHECK (report totals): CPR any 8.4 / modern 7.1, skilled ANC 88.5,
+  ANC 4+ 57.4, facility 33.7, SBA 34.1, LBW 6.9, DPT3 92.8, measles 91.4,
+  all basic 83.0, ARI 44.8, ORS 43.4, stunting 50.3, wasting 15.3,
+  overweight 1.9, underweight 38.8, EBF 68.7, children under ITN 20.4, HIV
+  women 1.13 / men 0.50 / total 0.93, MMR 486.

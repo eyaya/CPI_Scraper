@@ -1,0 +1,52 @@
+# =====================================================================
+# UGANDA DHS 2016 FROM UBOS'S OWN FILE.
+#
+# UBOS hosts the 2016 UDHS main report on ubos.org:
+#   /wp-content/uploads/publications/07_2018UDHS_2016_FInal.pdf (9.7 MB, live 2026-11)
+# Internet Archive `id_` capture of the same path: 20181113230735. UBOS also
+# served a larger copy at /wp-content/uploads/2018/03/Uganda_DHS_2016_Report.pdf
+# (captured 20181114081102). Not the DHS Program copy.
+# =====================================================================
+country: Uganda
+iso3: UGA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Uganda Bureau of Statistics (UBOS), with ICF (The DHS Program)
+publication_code: Uganda Demographic and Health Survey 2016 (final report, 2018)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 29
+expect_rows: 1000
+
+discover:
+  method: static_url
+  url: "https://www.ubos.org/wp-content/uploads/publications/07_2018UDHS_2016_FInal.pdf"
+  save_as: uganda_dhs_2016_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: uganda_dhs_2016
+geography: Total country
+
+notes: >
+  2016 UDHS (DHS-7), 21 tables + ANC 4+ (Table 9.2, residence only) + MMR
+  (15.4). Fieldwork 20 June - 16 December 2016. Background characteristics as
+  printed: residence, 15 regions -> region, "Special area" (island districts,
+  mountain districts, Greater Kampala) -> special_area, education, wealth,
+  disability status, age, birth order, ...
+  Topics: CPR any/modern (7.4.1; currently married and sexually active
+  unmarried women), demand satisfied modern (7.13.1), NMR (8.1 windows; 8.2
+  5-yr; 8.3 10-yr), ANC skilled (9.1), ANC 4+ (9.2), facility delivery (9.5),
+  SBA (9.6), PNC 2 days mother/newborn (9.9, 9.11), LBW (10.1), DTP3 / MCV1 /
+  all basic / all age-appropriate (10.3), ARI care sought (10.5), ORS / zinc /
+  ORS+zinc (10.10), stunting / wasting / overweight / underweight (11.1), EBF
+  (11.3, age bands within 0-5 months), anaemia children/women (11.8, 11.13.1),
+  ITN households (12.1), children under ITN (12.7), MMR 336 (CI 272-401, 15.4).
+  NOT IN THIS ROUND: HIV prevalence (no testing; UPHIA 2016 tested), health
+  insurance (by type among those who had heard of it only; no "any" column).
+
+  CROSS-CHECK (report totals): stunting 28.9, wasting 3.5, underweight 10.5,
+  mCPR 34.8, demand satisfied modern 51.7, NMR 27, SBA 74.2, facility 73.4,
+  DTP3 78.6, all basic 55.2, anaemia children 52.8 / women 31.7, ITN
+  households 78.4, ANC 4+ 59.9, MMR 336.

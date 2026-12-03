@@ -1,0 +1,51 @@
+# =====================================================================
+# ETHIOPIA DHS 2016 FROM CSA'S OWN FILE (WAYBACK id_ CAPTURE).
+#
+# CSA's site statsethiopia.gov.et served the full 2016 EDHS report through
+# its download manager; the Internet Archive holds the 2023-04-09 capture
+# (17 MB) of /download/ethiopia-demographic-health-survey-report-2016/
+# ?wpdmdl=6847, which returns CSA's original bytes. (ESS's newer upload
+# ess.gov.et/wp-content/uploads/2026/02/2016-ethiopian-dhs-final-report.pdf
+# is archived only truncated at 5 MiB.) Not the DHS Program copy.
+# Implemented by the Central Statistical Agency (CSA, now ESS), with ICF.
+# =====================================================================
+country: Ethiopia
+iso3: ETH
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Central Statistical Agency (CSA, now Ethiopian Statistical Service), with ICF (The DHS Program)
+publication_code: Ethiopia Demographic and Health Survey 2016 (final report, 2017)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 24
+expect_rows: 750
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20230409023855id_/https://www.statsethiopia.gov.et/download/ethiopia-demographic-health-survey-report-2016/?wpdmdl=6847&refresh=64303098c54ca1680879768"
+  save_as: ethiopia_dhs_2016_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: ethiopia_dhs_2016
+geography: Total country
+
+notes: >
+  2016 EDHS (DHS-7), fieldwork 18 Jan - 27 Jun 2016 -> period 2016. 11
+  regions (9 regional states + Addis Ababa, Dire Dawa) -> region. Tables: CPR
+  any/modern (7.4), demand satisfied modern (7.10.1), NMR (8.1 5-yr windows;
+  8.2/8.3 10-yr, birth-size rows dropped as 5-yr rates), ANC skilled (9.1),
+  ANC 4+ by residence (9.2), facility delivery (9.8), SBA (9.9), PNC mother /
+  newborn 2 days (9.12, 9.14), low birth weight (10.1), DTP3 / measles /
+  all basic / all age-appropriate (10.3), ARI care sought (10.8), ORS / zinc
+  / ORS+zinc (10.13), stunting / wasting / overweight / underweight (11.1),
+  EBF by age < 6 months (11.3), anaemia children / women (11.7, 11.11.1).
+  NOT IN THIS ROUND: MMR (only the pregnancy-related mortality ratio, 412, is
+  printed: a different indicator), HIV (no testing), ITN (no malaria
+  module), health insurance (coverage by type only, no "any" column), ANC 8+.
+
+  CROSS-CHECK (report totals): CPR 35.9 / mCPR 35.3, demand satisfied modern
+  60.6, ANC skilled 62.4, ANC 4+ 31.8, facility 26.2, SBA 27.7, DTP3 53.2,
+  measles 54.3, basic 38.5, stunting 38.4, wasting 9.9, underweight 23.6,
+  anaemia children 56.9 / women 23.6.

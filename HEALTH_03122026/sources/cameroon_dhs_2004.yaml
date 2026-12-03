@@ -1,0 +1,61 @@
+# =====================================================================
+# CAMEROON DHS 2004 (EDSC-III) FROM THE INS'S OWN FILE (Wayback `id_`).
+#
+# The survey was implemented by the Institut National de la Statistique
+# (INS), Ministère de la Planification, de la Programmation du Développement
+# et de l'Aménagement du Territoire, with ORC Macro (MEASURE DHS). The INS
+# served the full French final report on its former domain:
+#   http://www.statistics-cameroon.org/pdf/EDS III/EDS Cameroun 2004/EDS doc uniq.pdf
+# The Internet Archive's `id_` capture of 2007-10-09 returns the INS's
+# original bytes (3.1 MB, 334 pages, text layer; same digest as the
+# 2007-07-05 capture; the 2008-08-28 capture is truncated - do not use it).
+# The INS's current site (ins-cameroun.cm, media REST endpoint) lists only
+# the 2011 and 2018 reports. Not the DHS Program (ICF) copy (FR163).
+# Later rounds: cameroon_dhs_2011.yaml, cameroon.yaml (2018).
+# =====================================================================
+country: Cameroon
+iso3: CMR
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), Ministère de la Planification, de la Programmation du Développement et de l'Aménagement du Territoire, with ORC Macro (MEASURE DHS)
+publication_code: Enquête Démographique et de Santé du Cameroun 2004 (EDSC-III, rapport final, 2005)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 22
+expect_rows: 780
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20071009003828id_/http://www.statistics-cameroon.org/pdf/EDS%20III/EDS%20Cameroun%202004/EDS%20doc%20uniq.pdf"
+  save_as: cameroon_dhs_2004_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: cameroon_dhs_2004
+geography: Total country
+
+notes: >
+  EDSC-III, French report, DHS-4 layout. Fieldwork Feb - Aug 2004 -> period
+  2004, reference_period 2004. All background characteristics as printed
+  (Yaoundé/Douala / Autres villes / Ensemble urbain / Rural; 12 survey
+  regions = 10 provinces with Douala and Yaoundé apart -> region; education,
+  wealth, age, ...). Topics: CPR any/modern (5.5), ANC trained personnel
+  (8.1), ANC 4+ by residence (8.2, transposed), skilled assistance (8.6),
+  postnatal check 0-2 days for non-institutional births (8.8), DTP3 / measles
+  / all basic (8.11), care sought for ARI and/or fever (8.13), ORS sachets
+  (8.16), ITN households (9.1), children under ITN (9.2), EBF (10.2),
+  anaemia children / women (10.8, 10.9), stunting / wasting / underweight
+  (10.11), NMR by 5-year period (11.1), 10-year by background (11.2, 11.3),
+  MMR 669 for the 7 years 0-6 before the survey (12.4), HIV prevalence women
+  / men / both 15-49 and men 15-59 (16.3 age, 16.4 socio-demographic).
+  NOT IN THIS ROUND: facility delivery (no "% in facility" column in 8.5),
+  demand satisfied modern (total only in 7.3), overweight, low birth weight,
+  zinc, ORS+zinc, newborn PNC, health insurance.
+
+  CROSS-CHECK (report totals): CPR 26.0, mCPR 12.5, ANC trained 83.4, ANC 4+
+  60.4, SBA 61.8, PNC 28.9, DTP3 65.4, measles 64.8, all basic 48.2, ARI
+  care 39.9, ORS 16.8, ITN households 1.4, children under ITN 0.9, EBF 23.5,
+  anaemia children 68.3 / women 44.9, stunting 31.7, wasting 5.0,
+  underweight 18.1, NMR (0-4 years) 29, MMR 669, HIV women 6.8 / men 4.1 /
+  total 5.5 / men 15-59 3.9.

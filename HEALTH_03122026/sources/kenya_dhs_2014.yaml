@@ -1,0 +1,53 @@
+# =====================================================================
+# KENYA DHS 2014 FROM KNBS'S OWN FILE.
+#
+# KNBS hosts the full 2014 KDHS report (single volume) on knbs.or.ke:
+#   /wp-content/uploads/2023/09/Kenya-Demographic-and-Health-Survey-2014-Full-Report.pdf
+# The Internet Archive holds an `id_` capture of the same path
+# (20240717014420) if the live file moves. Not the DHS Program copy.
+# =====================================================================
+country: Kenya
+iso3: KEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Kenya National Bureau of Statistics (KNBS), with ICF International (The DHS Program)
+publication_code: Kenya Demographic and Health Survey 2014 (final report, 2015)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 26
+expect_rows: 1400
+
+discover:
+  method: static_url
+  url: "https://www.knbs.or.ke/wp-content/uploads/2023/09/Kenya-Demographic-and-Health-Survey-2014-Full-Report.pdf"
+  save_as: kenya_dhs_2014_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: kenya_dhs_2014
+geography: Total country
+
+notes: >
+  2014 KDHS (DHS-7), 28 tables. Background tables print the 8 former
+  provinces under "Region"; county tables (X.YC) print the 47 counties.
+  Province rows -> breakdown former_province in every table (also tables
+  printing provinces only: 7.12, 8.2, 9.7, 9.9, 10.1, 10.4, 10.7); region =
+  the 47 counties only (province subtotals inside X.YC dropped).
+  Fieldwork 7 May - 20 Oct 2014. Topics: CPR any/modern (7.4/C), demand
+  satisfied modern (7.12), neonatal mortality (8.1 5-yr windows; 8.2/8.3
+  10-yr), ANC skilled (9.1/C), facility delivery (9.5/C), SBA (9.6/C), PNC
+  in 2 days mother/newborn (9.7, 9.9), low birth weight (10.1), DTP3,
+  measles, fully basic, fully vaccinated incl. PCV (10.3/C), ARI care sought
+  (10.4), ORS / zinc / ORS+zinc (10.7), stunting / wasting / overweight /
+  underweight (11.1/C), exclusive breastfeeding by age <6 months (11.3), ITN
+  household ownership (12.1/C), children under ITN (12.5/C), MMR 362 (CI
+  254-471), 7 years before the survey (17.3 summary line).
+  NOT IN THIS ROUND: HIV prevalence and anaemia (no testing), health
+  insurance (no "any insurance" column in 14.10.1/2), ANC 4+ (9.2 is
+  transposed), ANC 8+ (DHS-8 only).
+
+  CROSS-CHECK (report totals): stunting 26.0, wasting 4.0, underweight 11.0,
+  DTP3 89.9, measles 87.1, fully basic 79.4, mCPR 53.2, demand satisfied
+  modern 70.7, ANC skilled 95.5, facility 61.2, SBA 61.8, ITN households
+  58.7, MMR 362.

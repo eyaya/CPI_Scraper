@@ -1,0 +1,63 @@
+# =====================================================================
+# GUINEA-BISSAU MICS 2014 (MICS5) FROM THE NSO'S OWN SITE.
+#
+# INE Guinea-Bissau lists every MICS report on its "Relatórios" page
+#   www.stat-guinebissau.com/Menu_principal/Pubicações/relatorios.html
+# and serves the MICS5 final report at Menu_principal/Pubicações/MICS/MICS5-2014.pdf
+# (3.2 MB, 255 A3 sheets of two printed pages, text layer present). Not the
+# UNICEF copy. Implementing agency: Instituto Nacional de Estatística (INE),
+# Ministério da Economia e Finanças / Direcção-Geral do Plano; Global MICS
+# Programme, UNICEF technical and financial support.
+# =====================================================================
+country: Guinea-Bissau
+iso3: GNB
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE Guiné-Bissau); UNICEF (Global MICS Programme)
+publication_code: Inquérito aos Indicadores Múltiplos (MICS5) 2014, Relatório Final
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 23
+expect_rows: 650
+
+discover:
+  method: static_url
+  url: "https://www.stat-guinebissau.com/Menu_principal/Pubica%C3%A7%C3%B5es/MICS/MICS5-2014.pdf"
+  save_as: guinea_bissau_mics_2014_final_report.pdf
+  download_timeout: 1200
+
+parser: guinea_bissau_mics_2014
+geography: Total country
+
+notes: >
+  MICS5 (Portuguese), shared MICS reader (lang en, spreads: each A3 sheet read
+  as its left and right page; the tables are printed rotated inside each
+  page) after guinea_bissau_mics_common normalises the titles and
+  continuation titles, multi-line headings and labels; a comma followed by one
+  digit is a decimal comma (RH.7 and others mix "0,0" into point-decimal
+  tables) and "-.3" is -0.3. 16 tables, all background characteristics as
+  printed: 9 regions (region) and 4 provinces Norte / Leste / Sul / SAB
+  (province), meio de residência, nível de instrução, idade, índice de
+  bem-estar económico, ... Fieldwork 2014 -> period 2014, survey_type mics.
+  Topics: NMR 5-year (CM.2, CM.3), underweight / stunting / wasting /
+  overweight (NU.2), EBF (NU.4), DTP3 (Penta 3) / MCV1 / basic (CH.2), ORS /
+  zinc / ORS+zinc (CH.7), ARI care sought (CH.10), ITN households (CH.14),
+  children under ITN (CH.18), CPR any/modern (RH.5), ANC skilled / 4+ (RH.7,
+  RH.8), SBA (RH.10), facility delivery (RH.11), PNC newborn / mother (RH.13,
+  RH.15).
+  Line repairs (FIXES, each documented in the module): RH.5 drops an
+  "Em falta/NS" education row printed without totals or N; RH.10 re-assembles
+  one split "Outro/NS/Em falta" row (order fixed by the printed arithmetic);
+  RH.13 drops one split row whose cell order cannot be determined.
+  NOT IN THIS ROUND: low birth weight (NU.1 prints only the MICS5 estimate for
+  all last births), demand satisfied by modern methods (RH.6 is any method),
+  ANC 8+, health insurance, anaemia, HIV. Maternal mortality (RH.20) not
+  emitted: the ratio is printed as 900 while footnote d says "por 1.000
+  nados-vivos".
+
+  CROSS-CHECK (report totals): NMR 35.8, underweight 17.0, stunting 27.6,
+  wasting 6.0, overweight 2.3, EBF 52.5, DTP3 82.9, MCV1 81.3, basic 64.2,
+  ORS 35.1, zinc 27.8, ORS+zinc 16.5, ARI 34.3, ITN households 89.7, children
+  under ITN 80.6, CPR any 16.0 / modern 14.4, ANC skilled 92.4, ANC 4+ 64.9,
+  SBA 45.0, facility 44.0, PNC newborn 55.4 / mother 48.4.

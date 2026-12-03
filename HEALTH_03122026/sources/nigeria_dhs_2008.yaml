@@ -1,0 +1,59 @@
+# =====================================================================
+# NIGERIA DHS 2008 -- DHS PROGRAM (ICF) FALLBACK COPY.
+#
+# Implemented by the National Population Commission (NPC), with ICF Macro
+# (MEASURE DHS). The National Bureau of Statistics (NBS) is thanked in the
+# foreword and one NBS officer is listed among survey staff; it is not an
+# implementing partner.
+#
+# No full report on an NPC domain is retrievable:
+#  * NPC's path population.gov.ng/files/2008 NDHS FINAL REPORT.pdf has one
+#    Wayback capture (2011-05-15), but that file is a 4-page press release
+#    ("2008 NDHS FINAL REPORT RELEASED"), not the report;
+#  * population.gov.ng/images/ndhs_data/ndhs_2013/2008_ndhs_final_report.pdf
+#    is in the Wayback Machine only as a 404 page;
+#  * NPC's NDHS dataset page linked the DHS Program file (FR222).
+# So the DHS Program copy (FR222, November 2009) is used.
+# =====================================================================
+country: Nigeria
+iso3: NGA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Population Commission (NPC), with ICF Macro (MEASURE DHS) -- copy from The DHS Program (fallback)
+publication_code: Nigeria Demographic and Health Survey 2008 (final report, 2009)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 20
+expect_rows: 900
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/FR222/FR222.pdf"
+  save_as: nigeria_dhs_2008_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: nigeria_dhs_2008
+geography: Total country
+
+notes: >
+  2008 NDHS (DHS-5), fieldwork June - October 2008. Chapter tables print the
+  six zones (-> zone); states (36 + FCT) come from the Appendix A tables
+  (A-9.1, A-9.5, A-9.6, A-10.3, A-11.1, A-12.1, A-12.2) -> region,
+  breakdown_label "State" (appendix Total rows dropped as duplicates).
+  Topics: NMR (8.1 by period; 8.3/8.4 10-yr), ANC skilled (9.1), ANC 4+ by
+  residence (9.2, transposed, custom reader), facility (9.5), SBA (9.6), LBW
+  (10.1), DTP3, measles, all basic (10.3), ARI care (10.8), ORS / zinc
+  (10.12), stunting etc. (11.1), EBF (11.3, by age; 0-5 months row is the
+  total), ITN households (12.1), children under ITN (12.2), MMR 545 (CI
+  475-615 from the chapter text), 0-6 years before the survey (14.3).
+  NOT IN THIS ROUND: CPR (Tables 5.5 / A-5.5 printed transposed), demand
+  satisfied by modern methods (any-method only), PNC within 2 days (no such
+  column), health insurance (no "any" column), ORS+zinc, newborn PNC, fully
+  vaccinated (national), ANC 8+, anaemia, HIV prevalence.
+
+  CROSS-CHECK (report totals): stunting 40.6, wasting 13.9, underweight 23.1,
+  EBF 13.1, DTP3 35.4, measles 41.4, all basic 22.7, SBA 38.9, facility 35.0,
+  ANC skilled 57.7, ANC 4+ 44.8, LBW 7.6, ITN households 8.0, children under
+  ITN 5.5, MMR 545.

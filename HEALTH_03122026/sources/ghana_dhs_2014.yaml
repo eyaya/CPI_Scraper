@@ -1,0 +1,63 @@
+# =====================================================================
+# GHANA DHS 2014 FROM THE WAYBACK MACHINE'S COPY OF GSS'S OWN FILE.
+#
+# GSS served the full 2014 GDHS report at
+#   /gssmain/fileUpload/pressrelease/2014%20GDHS%20%20Report.pdf
+# (earlier at /docfiles/publications/, same file). The Internet Archive holds
+# it as an `id_` capture of 2019-07-11 19:58:55 (CDX timestamp
+# 20190711195855, 4.5 MB, 530 pages), which returns GSS's original bytes: the
+# NSO's own publication, not the DHS Program (ICF) mirror (FR307). GSS's
+# rebuilt site links no file ("fileUrl":"#").
+# =====================================================================
+country: Ghana
+iso3: GHA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ghana Statistical Service (GSS), Ghana Health Service (GHS), with ICF International (The DHS Program)
+publication_code: Ghana Demographic and Health Survey 2014 (final report, 2015)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 27
+expect_rows: 950
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20190711195855id_/http://www.statsghana.gov.gh:80/gssmain/fileUpload/pressrelease/2014%20GDHS%20%20Report.pdf"
+  save_as: ghana_dhs_2014_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: ghana_dhs_2014
+geography: Total country
+
+notes: >
+  2014 GDHS (DHS-6), 22 tables (HIV tables read once per sex), all
+  background characteristics as printed (residence, 10 regions, wealth
+  quintile, education, age, birth order, ethnicity, religion, ...).
+  Fieldwork early Sep - mid-Dec 2014 -> period 2014, reference_period 2014.
+  The PDF draws wide tables as rotated text; the module reads pages in the
+  text's own orientation (see the parser docstring).
+  Topics: CPR any/modern (7.4.1), demand satisfied by modern methods (7.10),
+  neonatal mortality (8.1 by 5-year window; 8.2/8.3 10-year, by background),
+  ANC skilled (9.1) and 4+ visits (9.2, by residence only), facility
+  delivery (9.5), SBA (9.6) - all births/most recent birth in 5 years;
+  postnatal check in 2 days mother/newborn (9.7, 9.9; 2 years), low birth
+  weight (10.1), DTP3 (pentavalent 3), MCV1, all basic, all age-appropriate
+  (= national schedule) (10.3.1), ORS / zinc (10.8), stunting / wasting /
+  overweight / underweight (11.1), exclusive breastfeeding 0-5 months (11.3),
+  anaemia children/women (11.7, 11.11), ITN household ownership (12.1),
+  children under ITN (12.5), HIV prevalence women / men / total 15-49 (14.3
+  by age, 14.4 socio-economic, 14.5 demographic). Suppressed (*) and na cells
+  not emitted; parenthesised cells flagged; "<0.1" emitted as 0.0, flagged.
+  NOT IN THIS ROUND: maternal mortality ratio (no chapter; see
+  ghana_gmhs_2017), ARI care sought (10.5 prints prevalence only), ORS+zinc,
+  ANC 8+, health insurance any-coverage (15.10.x print scheme types only).
+
+  CROSS-CHECK (report totals): mCPR 22.2, CPR 26.7, demand satisfied modern
+  39.2, ANC skilled 97.3, ANC 4+ 87.3, facility 73.1, SBA 73.7, PNC mother
+  81.1 / newborn 22.8, LBW 9.5, DTP3 88.5, MCV1 89.3, basic 77.3, all
+  age-appropriate 57.7, ORS 48.6, zinc 7.4, stunting 18.8, wasting 4.7,
+  underweight 11.0, EBF 52.3, anaemia children 65.7 / women 42.4, ITN
+  households 68.3, children under ITN 46.6, NMR 0-4 yrs 29, HIV women 2.8 /
+  men 1.1 / total 2.0.

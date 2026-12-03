@@ -1,0 +1,49 @@
+# =====================================================================
+# LIBERIA MIS 2016 FROM THE WAYBACK MACHINE'S COPY OF LISGIS'S OWN FILE.
+#
+# LISGIS uploaded the full 2016 LMIS report as
+#   lisgis.gov.lr/admin_area/surveys/pdf/20240625689780mi2016MIS27.pdf
+# The Internet Archive holds an `id_` capture (2024-07-10, 3.6 MB), which
+# returns LISGIS's original bytes: the NSO's own publication, not the DHS
+# Program (ICF) mirror.
+# Implementing agencies: National Malaria Control Program (NMCP) of the Ministry of Health in
+# collaboration with LISGIS; ICF technical assistance.
+# =====================================================================
+country: Liberia
+iso3: LBR
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Malaria Control Program (NMCP, MOH), Liberia Institute of Statistics and Geo-Information Services (LISGIS), with ICF (The DHS Program)
+publication_code: Liberia Malaria Indicator Survey 2016 (final report, 2017)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 12
+expect_rows: 200
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20240710032537id_/https://lisgis.gov.lr/admin_area/surveys/pdf/20240625689780mi2016MIS27.pdf"
+  save_as: liberia_mis_2016_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: liberia_mis_2016
+geography: Total country
+
+notes: >
+  2016 LMIS, 7 tables plus Table 3.2's "4+" row, all background
+  characteristics as printed: residence, 6 statistical regions (-> zone),
+  education, wealth quintile, age, sex. Fieldwork 22 September - 26 November
+  2016 -> period 2016, reference_period 2016, survey_type mis. Topics: CPR
+  any/modern among ALL women 15-49 (2.11), ANC skilled provider (3.1), ANC 4+
+  by residence (3.2), facility delivery of the most recent birth (3.3), PNC
+  for the mother within 2 days (3.5), ITN household ownership (4.1), children
+  under an ITN (4.13), DTP3, MCV1, all basic and all age-appropriate
+  vaccinations (6.2).
+  NOT IN THIS ROUND: anaemia (only Hb <8.0 g/dl printed), skilled birth
+  attendance (no table); everything outside the MIS questionnaire.
+
+  CROSS-CHECK (report totals): CPR all women 31.0, mCPR 30.7, ANC skilled
+  97.9, ANC 4+ 79.2, facility 76.2, PNC mother 77.2, ITN households 61.5,
+  children under ITN 43.7, DTP3 68.0, MCV1 73.7, all basic 45.4.

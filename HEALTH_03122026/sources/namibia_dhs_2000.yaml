@@ -1,0 +1,56 @@
+# =====================================================================
+# NAMIBIA DHS 2000 -- DHS PROGRAM (ICF) FALLBACK COPY.
+#
+# No copy hosted by the Central Bureau of Statistics (then part of the
+# National Planning Commission, now the Namibia Statistics Agency) could be
+# found: the Wayback Machine holds no NDHS PDF for cbs.gov.na, npc.gov.na or
+# nsa.org.na / www.nsa.org.na. So the DHS Program copy (FR141) is used.
+# Implementing agencies: "undertaken by the Ministry of Health and Social
+# Services in collaboration with the Central Bureau of Statistics of the
+# National Planning Commission" (CBS drew the sample and mapped and located
+# the sampling points); MEASURE DHS/ORC Macro technical assistance.
+# =====================================================================
+country: Namibia
+iso3: NAM
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ministry of Health and Social Services (MoHSS) in collaboration with the Central Bureau of Statistics (CBS, National Planning Commission), with ORC Macro (MEASURE DHS) -- copy from The DHS Program (fallback)
+publication_code: Namibia Demographic and Health Survey 2000 (final report, 2003)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 16
+expect_rows: 400
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/FR141/FR141.pdf"
+  save_as: namibia_dhs_2000_final_report.pdf
+  download_timeout: 900
+
+parser: namibia_dhs_2000
+geography: Total country
+
+notes: >
+  2000 NDHS (DHS-4). Fieldwork September-December 2000 -> period 2000,
+  reference_period 2000. The 13 regions -> region; the four MoHSS health
+  directorates -> directorate (NMR is printed by directorate only).
+  Topics: CPR any/modern for currently married women by age (4.4) and for
+  sexually active women by background characteristics (4.5), NMR by 5-year
+  period (7.1) and 10-year NMR by background (7.2, with total) and
+  demographic characteristics (7.3), MMR 271 (8.3, 10 years, no CI), ANC 4+
+  (9.2, national only), facility delivery (9.4), low birth weight as a share
+  of ALL births in 5 years (9.6), DTP3 / measles / all basic (9.11), ARI care
+  sought (9.12), ORS (9.18), EBF age rows <2 / 2-3 / 4-5 (10.2; no under-6
+  row printed), stunting / wasting / underweight (10.6, NCHS/CDC/WHO
+  reference).
+  NOT IN THIS ROUND: ANC skilled and SBA (provider distributions only, no
+  skilled column), PNC within 2 days (by provider only), demand satisfied by
+  modern methods (any method only), ITN measures (any bednet, children
+  only), HIV prevalence and anaemia (no testing), overweight, zinc, newborn
+  PNC, ANC 8+, health insurance, national-schedule vaccination.
+
+  CROSS-CHECK (report totals): CPR married 43.7 / mCPR married 42.6, CPR
+  sexually active 52.2, NMR 19.9 (0-4 years) / 22.3 (10 years), ANC 4+ 69.1,
+  facility 74.7, LBW 8.0, DTP3 79.3, measles 80.4, all basic 64.8, ARI care
+  53.1, ORS 61.1, stunting 23.6, wasting 9.1, underweight 24.0, MMR 271.

@@ -1,0 +1,57 @@
+# =====================================================================
+# UGANDA DHS 2022 FROM UBOS'S OWN FILE.
+#
+# UBOS hosts the UDHS 2022 main report on ubos.org:
+#   /wp-content/uploads/publications/UDHS-2022-Report.pdf (17.6 MB, live 2026-11)
+# The Internet Archive holds `id_` captures of the same path (20240709213225,
+# 20260205092014) if the live file moves. UBOS produced this report itself (ICF
+# withdrew technical assistance during the survey), so there is no DHS Program
+# (ICF) edition to fall back on.
+# =====================================================================
+country: Uganda
+iso3: UGA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Uganda Bureau of Statistics (UBOS)
+publication_code: Uganda Demographic and Health Survey 2022 (UDHS-7, final report, 2024)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 22
+expect_rows: 600
+
+discover:
+  method: static_url
+  url: "https://www.ubos.org/wp-content/uploads/publications/UDHS-2022-Report.pdf"
+  save_as: uganda_dhs_2022_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: uganda_dhs_2022
+geography: Total country
+
+notes: >
+  UDHS 2022, 16 tables + ANC 4+ (Table 9.2, residence only) + MMR (16.4).
+  Fieldwork June - December 2022. Background characteristics as printed
+  (residence, 14 sub-regions -> region, education, wealth quintile, age,
+  mother's age, birth order, sex, ...); national row printed "Uganda" in some
+  tables -> total. Most tables are typeset with rotated text; the parser turns
+  those pages upright. Five typesetting slips are repaired line-for-line in
+  the parser's _ERRATA (missing "100" Total cells in 9.8 and 9.10, a wrong
+  heading in 7.4, "5.725" births in 9.6, "23t.0" and spreadsheet-date age
+  labels in 10.3/10.5); no published percentage is altered.
+  Topics: CPR any/modern (7.4), demand satisfied modern (7.11, printed "7. 1"),
+  NMR (8.1 5-yr windows; 8.2/8.3 10-yr), ANC skilled (9.1, women with a birth
+  in the 3 years as printed), ANC 4+ (9.2), facility delivery (9.5), SBA (9.6),
+  PNC 2 days mother/newborn (9.8, 9.10), LBW (10.1), DTP3 / MCV1 / all basic /
+  all age-appropriate (10.3), ARI care sought (10.5), stunting / wasting /
+  overweight / underweight (11.1), children under ITN (12.6), MMR 189 (CI
+  135-242, 16.4).
+  NOT IN THIS ROUND: anaemia and HIV (no testing), health insurance (figure
+  only), ORS/zinc (no table), household ITN ownership (12.1 prints an "ITN"
+  column of ~100% beside "any net" of ~82% - unusable), exclusive breastfeeding
+  (11.6/11.7 internally inconsistent).
+
+  CROSS-CHECK (report totals): stunting 24.4, wasting 3.2, underweight 9.7,
+  mCPR 38.3, demand satisfied modern 57.8, SBA 88.4, facility 86.4, DTP3 79.4,
+  all basic 62.5, ARI care 83.7, ANC 4+ 67.8, NMR 22 (0-4 yrs), MMR 189.

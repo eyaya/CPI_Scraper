@@ -1,0 +1,35 @@
+# =====================================================================
+# GHANA GLSS 5 (2005/06) -- GSS'S OWN FILE (Wayback id_ capture of 2022-06-20
+# of statsghana.gov.gh/gssmain/fileUpload/Living conditions/glss5_report.pdf).
+# Implementing agency: Ghana Statistical Service (GSS).
+# =====================================================================
+country: Ghana
+iso3: GHA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: "Ghana Statistical Service (GSS)"
+publication_code: "Ghana Living Standards Survey, Report of the Fifth Round (GLSS 5), 2008"
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 4
+expect_rows: 220
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20220620224053id_/https://statsghana.gov.gh/gssmain/fileUpload/Living%20conditions/glss5_report.pdf"
+  save_as: ghana_glss_2005_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: ghana_glss_2005
+geography: Total country
+
+notes: >
+  Fieldwork 4 Sep 2005 - 3 Sep 2006 -> period 2005, reference_period 2005/06.
+  Cross-tabulations read with hhs_report.parse_grid: 3.1 illness/injury in the
+  two weeks and 3.3 consulted a health practitioner (age group x locality x
+  sex), 3.12 any contraceptive method, women 15-49 (age x locality), 3.21
+  persons covered by health insurance (region, locality; Male/Female columns
+  are population shares, not emitted). CROSS-CHECK: ill 20.8, consulted 59.9,
+  CPR any 24.2, covered 8.1.

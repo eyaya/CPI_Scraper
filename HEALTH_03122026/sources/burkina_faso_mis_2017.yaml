@@ -1,0 +1,39 @@
+# =====================================================================
+# BURKINA FASO MIS 2017-18 (EIPBF 2017-18) FROM THE WAYBACK MACHINE'S
+# COPY OF INSD'S OWN FILE.
+#
+# INSD served the report at /n/contenu/enquetes_recensements/enquete_palu/
+# EIPBF_2018.pdf; the Internet Archive holds an `id_` capture (2019-08-28,
+# 3.1 MB) returning INSD's original bytes (identical to the DHS Program's
+# MIS32). Implementing agencies: INSD with the PNLP and CNRFP; ICF technical
+# assistance.
+# =====================================================================
+country: Burkina Faso
+iso3: BFA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et de la Démographie (INSD), with PNLP, CNRFP and ICF (The DHS Program)
+publication_code: Enquête sur les Indicateurs du Paludisme au Burkina Faso 2017-2018 (EIPBF 2017-18, final report, 2018)
+frequency: ad_hoc
+verify_ssl: true
+expect_topics: 2
+expect_rows: 50
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20190828083843id_/http://www.insd.bf:80/n/contenu/enquetes_recensements/enquete_palu/EIPBF_2018.pdf"
+  save_as: burkina_faso_mis_2017_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: burkina_faso_mis_2017
+geography: Total country
+
+notes: >
+  EIPBF 2017-18 (French), survey_type mis. Fieldwork November 2017 -
+  March 2018 -> period 2017, reference_period 2017/18. 13 regions. Topics:
+  ITN households (3.1), children under ITN (3.7).
+  NOT IN THIS ROUND: anaemia (Hb < 8 only), ANC (IPTp only).
+
+  CROSS-CHECK (report totals): ITN households 75.3, children under ITN 54.4.

@@ -1,0 +1,64 @@
+# =====================================================================
+# GHANA MICS 2017/18 (MICS6) FROM THE WAYBACK MACHINE'S COPY OF GSS'S OWN FILE.
+#
+# GSS served the full Survey Findings Report (641 pages) at
+#   statsghana.gov.gh/gssmain/fileUpload/pressrelease/MICS%206.pdf
+# (the same file, identical digest, was also served as
+#   .../pressrelease/MICS%20SFR%20final_compressed.pdf, captured 2021-03-11).
+# The Internet Archive holds an `id_` capture (2024-07-01), which returns
+# GSS's original bytes: the NSO's own publication, not the UNICEF MICS copy.
+# Implementing agencies: Ghana Statistical Service (GSS), in collaboration
+# with the Ministry of Health, Ghana Health Service, Ministry of Education,
+# Ghana Education Service, Ministry of Sanitation and Water Resources and
+# Ministry of Gender, Children and Social Protection; Global MICS Programme,
+# technical support from UNICEF.
+# (GSS also served a 2018 "Summary report - consolidated Snapshots"; not used.)
+# =====================================================================
+country: Ghana
+iso3: GHA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ghana Statistical Service (GSS), with MoH, GHS, MoE, GES, MoSWR and MoGCSP; UNICEF (Global MICS Programme)
+publication_code: Ghana Multiple Indicator Cluster Survey (MICS 2017/18), Survey Findings Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 27
+expect_rows: 950
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20240701173356id_/https://statsghana.gov.gh/gssmain/fileUpload/pressrelease/MICS%206.pdf"
+  save_as: ghana_mics_2017_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: ghana_mics_2017
+geography: Total country
+
+notes: >
+  MICS6, read with the shared MICS reader (parsers/mics_report.py). 22 tables,
+  all background characteristics as printed: area (residence), 10 regions,
+  education, age, wealth index quintile, functional difficulties, sex, place
+  of delivery, ... Fieldwork 15 Oct 2017 - 15 Jan 2018 -> period 2017,
+  reference_period 2017/18, survey_type mics.
+  Topics: CPR any/modern (TM.3.1), demand satisfied by modern methods (TM.3.3),
+  ANC skilled / 4+ / 8+ (TM.4.1, TM.4.2), facility delivery (TM.6.1), skilled
+  attendance (TM.6.2), post-natal health check newborn / mother (TM.8.2,
+  TM.8.7), neonatal mortality 5-year (CS.2, CS.3), DTP3 (Penta 3), MCV1, full
+  basic (TC.1.2, 12-23 months) and basic / all antigens (TC.1.2 Cont'd,
+  24-35 months), ORS / zinc / ORS+zinc (TC.3.3), ARI care sought (TC.5.1),
+  ITN households (TC.6.1), children under ITN (TC.6.7), exclusive
+  breastfeeding (TC.7.3), stunting / wasting / overweight / underweight
+  (TC.8.1), health insurance women / men / children 5-17 / under 5 (EQ.2.x).
+  Suppressed cells (*) not emitted; parenthesised cells flagged.
+  NOT IN THIS ROUND: low birth weight (TM.7.1 prints only infants weighed),
+  anaemia, HIV prevalence, maternal mortality (not measured).
+  Report quirks: TM.4.1 prints no Volta row; TM.3.3 prints no 45-49 row.
+
+  CROSS-CHECK (report totals): CPR any 27.2 / modern 24.3, demand satisfied
+  modern 39.9, ANC skilled 97.1, ANC 4+ 85.0, ANC 8+ 26.4, facility 77.9, SBA
+  78.9, PNC newborn 90.6 / mother 84.6, NMR 27, DTP3 90.5, MCV1 86.5, full
+  basic 78.1, ORS 47.8, zinc 37.1, ORS+zinc 27.2, ARI 55.5, ITN households
+  56.7, children under ITN 48.6, EBF 42.9, stunting 17.5, wasting 6.8,
+  underweight 12.6, insurance women 55.6 / men 40.2.

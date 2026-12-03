@@ -1,0 +1,55 @@
+# =====================================================================
+# SOUTH AFRICA DHS 2016 -- DHS PROGRAM (ICF) FALLBACK COPY.
+#
+# Stats SA is behind Incapsula; its publication folder
+# statssa.gov.za/publications/Report 03-00-09/ (all Wayback captures listed
+# via the CDX API) holds only the Key Indicators Report (Report 03-00-092016.pdf,
+# May 2017, 76 pages) and a Data_Quality_Report.pdf. No NSO-hosted copy of the
+# final report (January 2019) exists, so the DHS Program copy (FR337) is used.
+# Implemented by the National Department of Health (NDoH), Statistics South
+# Africa (Stats SA) and the South African Medical Research Council (SAMRC),
+# with ICF. (The 2003 SADHS was run by the Department of Health with the MRC,
+# fieldwork by a private firm; Stats SA was not an implementing partner, so it
+# is out of scope. The 1998 SADHS predates the 2000 window.)
+# =====================================================================
+country: South_Africa
+iso3: ZAF
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Department of Health (NDoH), Statistics South Africa (Stats SA), South African Medical Research Council (SAMRC), with ICF -- copy from The DHS Program (fallback)
+publication_code: South Africa Demographic and Health Survey 2016 (final report, January 2019)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 26
+expect_rows: 850
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/FR337/FR337.pdf"
+  save_as: south_africa_dhs_2016_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: south_africa_dhs_2016
+geography: Total country
+
+notes: >
+  SADHS 2016 (DHS-7), 21 table specs + ANC 4+ by residence (9.2, transposed)
+  and the "Total 15-49" rows of the age-15+ tables; 9 provinces -> region,
+  population group -> population_group. Fieldwork Jun - Nov 2016 -> period
+  2016. Topics: CPR any/modern among sexually active women (7.3.2), demand
+  satisfied modern among in-union women (7.11.1), NMR (8.1 by period, 8.2
+  5-yr), ANC skilled (9.1), ANC 4+ (9.2), facility (9.5), SBA (9.6), PNC
+  mother / newborn in 2 days (9.9, 9.11), LBW (10.1), DTaP3, measles, all
+  basic, all age-appropriate (10.4), ARI care (10.8), ORS / zinc / ORS+zinc
+  (10.14), anthropometry (11.1), EBF by age band (11.3), anaemia children
+  (11.10) / women 15+ and 15-49 (16.13.1), medical aid women / men 15+ and
+  15-49 (15.1), HIV women/men/total 15-49 (13.4).
+  NOT IN THIS ROUND: maternal mortality ratio (only the pregnancy-related
+  mortality ratio is estimated), ITN indicators (no malaria chapter), ANC 8+.
+
+  CROSS-CHECK (report totals): mCPR 59.3 / CPR 59.6 (sexually active women),
+  demand satisfied modern 77.8, NMR 21, SBA 96.7, facility 95.9, ANC 4+ 75.5,
+  DTaP3 65.0, stunting 27.4, anaemia children 61.3 / women 15-49 33.3,
+  medical aid women 15+ 15.5, HIV women 27.3 / men 14.4 / total 21.2.

@@ -1,0 +1,52 @@
+# =====================================================================
+# SENEGAL DHS 2014 (EDS-CONTINUE 2014) FROM ANSD'S OWN WEBSITE.
+#
+# ANSD hosts the round's full tables report ("Tableaux", June 2015, 139 pages)
+# at
+#   ansd.sn/sites/default/files/2022-11/Tableaux%20EDS-C%202014_1.pdf
+# (earlier at ansd.sn/ressources/rapports/Tableaux%20EDS-C%202014.pdf; Wayback
+# 20151115162136). NSO-hosted, not the ICF mirror. ANSD's narrative report
+# (EDS continue 2014_0.pdf) carries only a subset of the tables.
+# Implementing agencies: ANSD, with the Ministère de la Santé et de l'Action
+# Sociale; ICF International (The DHS Program).
+# =====================================================================
+country: Senegal
+iso3: SEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Agence Nationale de la Statistique et de la Démographie (ANSD), Ministère de la Santé et de l'Action Sociale, with ICF International (The DHS Program)
+publication_code: Enquête Démographique et de Santé Continue (EDS-Continue) 2014 - Tableaux (2015)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 25
+expect_rows: 530
+
+discover:
+  method: static_url
+  url: "https://www.ansd.sn/sites/default/files/2022-11/Tableaux%20EDS-C%202014_1.pdf"
+  save_as: senegal_dhs_2014_tableaux.pdf
+  download_timeout: 900
+
+parser: senegal_dhs_2014
+geography: Total country
+
+notes: >
+  DHS-6 questionnaire. Fieldwork January - October 2014 -> period 2014,
+  reference_period 2014. GEOGRAPHY: 4 "grandes régions" -> zone (geography
+  Total country); malaria tables also print Type de saison (survey_period) and
+  Profil épidémiologique palustre (malaria_endemicity_zone). Topics: CPR
+  any/modern (7.4), demand satisfied modern (7.10.1), NMR (8.1 by period; 8.2,
+  8.3 10-year), ANC skilled (9.1), ANC 4+ by residence (9.2, transposed), SBA
+  (9.5), facility (9.6), PNC mother / newborn within 2 days (9.7, 9.9; 2-year
+  window - 9.7's caption says 5 years but its base is the 2-year one), low
+  birth weight (10.1), DTP3 / MCV1 / all basic (10.3), ARI care (10.5), ORS /
+  zinc (10.8), stunting etc. (11.1), EBF (11.3), anaemia children (11.10), ITN
+  households (12.1), children under ITN (12.4).
+  NOT IN THIS ROUND'S REPORT: ORS+zinc, anaemia women, HIV, MMR, insurance,
+  ANC 8+, national-schedule vaccination.
+
+  CROSS-CHECK (report totals): mCPR 20.3, demand satisfied modern 42.6, ANC
+  skilled 96.2, ANC 4+ 48.1, SBA 59.1, facility 76.9, PNC 75.6 / 54.7, LBW
+  13.2, DTP3 89.3, MCV1 80.2, all basic 73.7, ARI 42.2, ORS 22.6, zinc 2.1,
+  stunting 18.7, wasting 5.9, EBF 33.0, anaemia 60.3, ITN 74.4 / 43.2.

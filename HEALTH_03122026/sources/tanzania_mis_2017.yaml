@@ -1,0 +1,35 @@
+# =====================================================================
+# TANZANIA MIS 2017 FROM NBS'S OWN FILE.
+#
+# NBS serves the full 2017 TMIS report at
+#   /nbs/takwimu/TMIS2017/2017_TMIS-Main_Report.pdf (live Nov 2026; Wayback 2019, 2025).
+# Not the DHS Program copy (MIS31).
+# Implementing agencies: National Bureau of Statistics (NBS) with OCGS Zanzibar, the
+# Ministry of Health (NMCP) and the Ministry of Health Zanzibar (ZAMEP); ICF.
+# =====================================================================
+country: Tanzania
+iso3: TZA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS), Office of the Chief Government Statistician (OCGS) Zanzibar, NMCP, ZAMEP, with ICF (The DHS Program)
+publication_code: Tanzania Malaria Indicator Survey 2017 (final report, 2018)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 2
+expect_rows: 100
+
+discover:
+  method: static_url
+  url: "https://www.nbs.go.tz/nbs/takwimu/TMIS2017/2017_TMIS-Main_Report.pdf"
+  save_as: tanzania_mis_2017_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: tanzania_mis_2017
+geography: Total country
+
+notes: >
+  2017 TMIS, 2 tables: ITN households (3.1), children under ITN (3.8). Residence, Mainland/Zanzibar, 9 zones, 31 regions -> region, wealth, age, sex. Fieldwork October - December 2017. NOT IN THIS ROUND: ANC skilled (not tabulated), anaemia (Hb < 8 g/dl only).
+
+  CROSS-CHECK (report totals): ITN households 77.9, children under ITN 54.6.

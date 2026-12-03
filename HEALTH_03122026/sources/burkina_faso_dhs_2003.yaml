@@ -1,0 +1,47 @@
+# =====================================================================
+# BURKINA FASO DHS 2003 (EDSBF-III) FROM INSD'S OWN WEBSITE.
+#
+# INSD's live site: /sites/default/files/2021-12/EDS_2003.pdf (8.3 MB, 471 pp,
+# text layer present; also archived by the Internet Archive, 2021-08-24
+# capture of /contenu/enquetes_recensements/enq_demo_sante/EDS_2003.pdf, same
+# bytes), the NSO's own copy (the DHS Program's FR154). Implementing agency:
+# Institut National de la Statistique et de la Démographie (INSD); ORC Macro
+# technical assistance.
+# =====================================================================
+country: Burkina Faso
+iso3: BFA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et de la Démographie (INSD), with ORC Macro (MEASURE DHS+)
+publication_code: Enquête Démographique et de Santé du Burkina Faso 2003 (EDSBF-III, final report, 2004)
+frequency: ad_hoc
+verify_ssl: true
+expect_topics: 19
+expect_rows: 550
+
+discover:
+  method: static_url
+  url: "https://www.insd.bf/sites/default/files/2021-12/EDS_2003.pdf"
+  save_as: burkina_faso_dhs_2003_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: burkina_faso_dhs_2003
+geography: Total country
+
+notes: >
+  EDSBF-III (DHS-4, French). Fieldwork June - December 2003 -> period
+  2003. 14 region rows (13 regions, Centre split into Ouagadougou / Centre
+  sans Ouaga.) where printed. Tables: 5.5 CPR, 8.2 ANC 4+ (transposed), 8.8
+  PNC mother (non-institutional), 8.12 vaccinations, 8.14 ARI (and/or fever),
+  8.19 ORS, 9.2 EBF, 9.10 / 9.11 anaemia, 9.14 nutrition (NCHS), 10.1-10.3
+  NMR, 11.1 / 11.2 ITN (MII), 15.3 / 15.4 HIV.
+  NOT IN THIS ROUND: ANC skilled, SBA, facility delivery (no total column),
+  LBW, MMR (no sisterhood module), demand satisfied modern, zinc, newborn
+  PNC, overweight, insurance.
+
+  CROSS-CHECK (report totals): CPR 13.8, mCPR 8.6, ANC 4+ 17.6, PNC mother
+  12.0, DTP3 57.0, MCV1 55.8, basic 43.9, ARI 32.6, ORS 18.9, EBF 18.8,
+  anaemia children 91.5 / women 53.7, stunting 38.7, wasting 18.6,
+  underweight 37.7, ITN hh 4.6, children ITN 1.6, HIV 1.8 / 1.9 / 1.8.

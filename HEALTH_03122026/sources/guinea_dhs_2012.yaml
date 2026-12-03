@@ -1,0 +1,59 @@
+# =====================================================================
+# GUINEA DHS 2012 (EDS-MICS 2012) FROM THE INS'S OWN WEBSITE.
+#
+# The Institut National de la Statistique lists the full final report on its
+# "Rapports d'enquêtes" page (stat-guinee.org/index.php/publications-ins/
+# rapports-d-enquetes) as /images/Documents/Publications/INS/rapports_enquetes/
+# INS_Enquete EDS-MICS 2012.pdf (4.0 MB, 530 pp, French). NSO-hosted copy, not
+# the DHS Program (ICF) mirror (FR280).
+# =====================================================================
+country: Guinea
+iso3: GIN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), with ICF International (MEASURE DHS)
+publication_code: Enquête Démographique et de Santé et à Indicateurs Multiples (EDS-MICS) 2012 (final report, 2013)
+frequency: ad_hoc
+expect_topics: 28
+expect_rows: 950
+
+discover:
+  method: static_url
+  url: "https://www.stat-guinee.org/images/Documents/Publications/INS/rapports_enquetes/INS_Enquete%20EDS-MICS%202012.pdf"
+  save_as: guinea_dhs_2012_final_report.pdf
+  download_timeout: 600
+
+parser: guinea_dhs_2012
+geography: Total country
+
+notes: >
+  EDS-MICS 2012 (DHS-6, French), 29 table specs + the ANC 4+ row and the MMR
+  line, all background characteristics as printed (residence, 8 administrative
+  regions incl. Conakry -> region, Conakry + 4 natural regions ->
+  natural_region, wealth quintile, education, age, ...). Fieldwork June -
+  October 2012 -> period 2012. Landscape tables are rotated text on unrotated
+  pages; the parser rotates them back (see the module docstring).
+  Topics: CPR any/modern, married women (7.4.1), demand satisfied modern
+  (7.9.1), NMR (12.1 by 5-yr window; 12.2, 12.3 10-yr by background, no
+  Total row), ANC skilled (8.1), ANC 4+ (8.2, by residence only,
+  transposed), facility delivery (8.5), SBA (8.6), PNC in 2 days
+  mother/newborn (8.7, 8.9), low birth weight (9.1), DTP3 / MCV1 / all basic
+  (9.3), ARI care sought (9.5), ORS / zinc (9.8), stunting / wasting /
+  overweight / underweight (10.1), exclusive breastfeeding (10.3, "0-5" row =
+  Total), anaemia children/women (10.7, 10.11.1), ITN household (11.1),
+  children under ITN (11.8), HIV prevalence women/men/total 15-49 (15.3 age,
+  15.4 socioeconomic incl. regions, 15.5 demographic), MMR (13.3, direct
+  estimate for 0-6 years before the survey, 724, no CI printed).
+  SBA as printed (45.3) counts the report's own "prestataire formé"
+  definition; the DHS Program's API recode gives 41.x.
+  NOT IN THIS ROUND: health insurance (not asked), ORS+zinc and
+  national-schedule vaccination (not tabulated), ANC 8+ visits, CPR for
+  sexually active unmarried women by background.
+
+  CROSS-CHECK (report totals): mCPR (married) 4.6, any method 5.6, demand
+  satisfied modern 15.8, ANC skilled 85.2, ANC 4+ 56.6, facility 40.3, SBA
+  45.3, DTP3 49.8, MCV1 61.8, all basic 36.5, ORS 34.3, stunting 31.2, wasting
+  9.6, underweight 18.0, EBF 20.5, anaemia children 76.6 / women 49.1, ITN
+  households 47.4, children under ITN 26.0, HIV women 2.1 / men 1.2 / total
+  1.7, NMR (0-4 years) 33, MMR 724.

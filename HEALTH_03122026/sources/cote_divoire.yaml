@@ -1,0 +1,65 @@
+# =====================================================================
+# COTE D'IVOIRE DHS 2021 (EDS-CI 2021) FROM ANStat'S OWN FILE (Wayback `id_`).
+#
+# The Institut National de la Statistique (INS) was dissolved and replaced by
+# the Agence Nationale de la Statistique (ANStat). ins.ci never posted the 2021
+# report (CDX of ins.ci shows only the 2021 fieldwork recruitment notices) and
+# now serves a hosting default page. ANStat serves the final report at
+#   www.anstat.ci/assets/projet/EDS2021.pdf
+# behind a Cloudflare interactive challenge (as for the population, labour and
+# GDP descriptors), so the Internet Archive's `id_` capture of 2026-05-23 is
+# used: ANStat's original bytes (28.7 MB, 766 pages; the file ANStat hosts is
+# the same report as the DHS Program's FR385). Not the DHS Program copy.
+# When anstat.ci becomes reachable, point `url` at the live file.
+# =====================================================================
+country: Cote_dIvoire
+iso3: CIV
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS, now Agence Nationale de la Statistique - ANStat), with ICF (The DHS Program)
+publication_code: Enquête Démographique et de Santé de Côte d'Ivoire 2021 (EDS-CI 2021, final report, 2023)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 30
+expect_rows: 1000
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20260523101623id_/https://www.anstat.ci/assets/projet/EDS2021.pdf"
+  save_as: cote_divoire_dhs_2021_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: cote_divoire_dhs_2021
+geography: Total country
+
+notes: >
+  EDS-CI 2021 (DHS-8, French). Fieldwork 8 Sep - 30 Dec 2021 -> period 2021,
+  reference_period 2021. Every table by background characteristics as printed
+  (residence, 14 districts under "Région" -> region, education, wealth
+  quintile, age, birth order, ...); labels in French, spellings as printed
+  (the report alternates e.g. "Bas-Sassandra" / "Bas Sassandra").
+  Topics: health insurance women/men (3.9.1, 3.9.2), CPR any/modern for
+  currently married and sexually active unmarried women (7.4.2), demand
+  satisfied modern (7.14.1), NMR (8.1 by 5-yr window, 8.2 5-yr by background,
+  8.3 10-yr), ANC skilled / 4+ / 8+ (9.1, 9.2), facility delivery (9.7), SBA
+  (9.9), PNC mother/newborn in 2 days (9.11, 9.14), DTC3 / measles / fully
+  vaccinated basic and national schedule (10.4), ARI care sought (10.6), ORS /
+  zinc / ORS+zinc (10.11), stunting / wasting / overweight / underweight
+  (11.1), exclusive breastfeeding (11.5), anaemia children/women (11.12,
+  11.17), ITN households (12.1), children under ITN (12.6), MMR 385 (CI
+  276-493, 15.5). Delivery/ANC/PNC tables print NAISSANCES VIVANTES /
+  MORT-NÉS / NAISSANCES VIVANTES ET MORT-NÉS blocks, each its own population.
+  Damaged table pages (labels lost by PyMuPDF) are re-read with pdfplumber in
+  the module.
+  NOT IN THIS ROUND: HIV prevalence (no HIV testing in EDS 2021), low birth
+  weight (Table 10.1 has no "% < 2.5 kg" column).
+
+  CROSS-CHECK (report totals): stunting 23.4, wasting 8.4, underweight 14.0,
+  CPR married any 21.0 / modern 17.9, demand satisfied modern 41.4, ANC
+  skilled 95.4, ANC 4+ 56.3, facility 80.9, SBA 84.1, PNC mother 73.6 /
+  newborn 72.2, DTC3 54.2, measles 60.3, basic 35.7, national 18.5, ORS 17.3,
+  ARI care 66.9, EBF 34.0, anaemia children 68.4 / women 60.5, ITN households
+  72.1, children under ITN 58.5, insurance women 7.0 / men 10.4, NMR (0-4 yrs)
+  30, MMR 385.

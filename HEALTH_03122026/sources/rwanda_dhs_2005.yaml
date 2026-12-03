@@ -1,0 +1,62 @@
+# =====================================================================
+# RWANDA DHS 2005 FROM THE WAYBACK MACHINE'S COPY OF THE NSO'S OWN FILE.
+#
+# The survey (RDHS-III) was carried out by the Direction de la Statistique,
+# Ministry of Finance and Economic Planning (renamed Institut National de la
+# Statistique du Rwanda in September 2005; now NISR), with ORC Macro (MEASURE
+# DHS) technical assistance. The NSO served the full English final report at
+#   www.statistics.gov.rw/IMG/pdf/dhs2005.pdf
+# The Internet Archive's `id_` capture of 2007-11-24 returns the NSO's
+# original bytes (470 pages). NISR's current site lists only a 30-page extract
+# ("Rwanda_DHS_Report_2005.pdf", front matter and summary) for this round.
+# Not the DHS Program copy.
+# =====================================================================
+country: Rwanda
+iso3: RWA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Direction de la Statistique / Institut National de la Statistique du Rwanda (now NISR), with ORC Macro (MEASURE DHS)
+publication_code: Rwanda Demographic and Health Survey 2005 (final report, 2006)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 21
+expect_rows: 560
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20071124154658id_/http://www.statistics.gov.rw/IMG/pdf/dhs2005.pdf"
+  save_as: rwanda_dhs_2005_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: rwanda_dhs_2005
+geography: Total country
+
+notes: >
+  RDHS-III 2005 (DHS-5), 18 table specs + the ANC 4+ row (8.2, transposed,
+  by residence) and the MMR line (12.4), all background characteristics as
+  printed (residence, 5 provinces -> region, education, wealth quintile, age,
+  ...). Fieldwork February - July 2005 -> period 2005. Rotated table pages are
+  read in the text's own direction (see the parser docstring).
+  Topics: CPR any/modern married (5.4), ANC 4+ (8.2), birth weight under
+  2.5 kg as a share of ALL births incl. not weighed (8.7; own population),
+  facility delivery for the most recent birth and postnatal check within 2
+  days for births outside a facility (8.8; own populations), DPT3 / measles /
+  all vaccinations (8.10), ORS (8.14), ITN households (9.1), children under
+  ITN (9.2), EBF under 6 months (10.2), anaemia children (10.8) and women
+  (10.9), stunting / wasting / underweight (10.12), NMR (11.1 by 5-yr window;
+  11.2 / 11.3 10-yr by background, no Total), HIV women / men / total (15.4,
+  15.6), MMR 750 for 2000-2004 (12.4, no CI printed).
+  NOT IN THIS ROUND: ANC skilled provider and SBA (the report's "trained
+  personnel" includes trained traditional birth attendants), facility
+  delivery for all births (no health-facility column in 8.5), ARI care
+  sought (printed for ARI and/or fever combined), demand satisfied by modern
+  methods, overweight, zinc, newborn PNC, health insurance, ANC 8+. Appendix D
+  (results by the old provinces) is not used.
+
+  CROSS-CHECK (report totals): CPR 17.4, mCPR 10.3, ANC 4+ 13.3, facility
+  (last birth) 29.3, PNC 0-2 days (births outside facility) 3.7, DPT3 87.0,
+  measles 85.6, all vaccinations 75.2, ORS 11.6, ITN hh 14.7, children ITN
+  13.0, EBF 88.4, anaemia children 56.3 / women 32.8, stunting 45.3, wasting
+  3.9, underweight 22.5, HIV women 3.6 / men 2.3 / total 3.0, MMR 750.

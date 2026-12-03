@@ -1,0 +1,62 @@
+# =====================================================================
+# THE GAMBIA MICS 2018 (MICS6) FROM GBOS'S OWN DATA PORTAL.
+#
+# GBoS's portal gbosdata.org serves publications through /downloads-file/<slug>
+# links; the full MICS6 Survey Findings Report (694 pages, text layer) is
+#   gbosdata.org/downloads-file/227-the-mics-6-survey-findings-report
+# (live; also captured by the Internet Archive as
+#   gbosdata.org/downloads-file/the-mics-6-survey-findings-report, 2019-09-22).
+# The NSO's own publication, not the UNICEF MICS copy.
+# Implementing agency: The Gambia Bureau of Statistics (GBoS), with technical
+# support from UNICEF (Global MICS Programme).
+# Earlier GBoS-hosted MICS rounds: gambia_mics_2010.yaml, gambia_mics_2005.yaml,
+# gambia_mics_2000.yaml (where built).
+# =====================================================================
+country: Gambia
+iso3: GMB
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Gambia Bureau of Statistics (GBoS); UNICEF (Global MICS Programme)
+publication_code: The Gambia Multiple Indicator Cluster Survey 2018, Survey Findings Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 27
+expect_rows: 1050
+
+discover:
+  method: static_url
+  url: "https://www.gbosdata.org/downloads-file/227-the-mics-6-survey-findings-report"
+  save_as: gambia_mics_2018_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: gambia_mics_2018
+geography: Total country
+
+notes: >
+  MICS6, read with the shared MICS reader (parsers/mics_report.py). 22 table
+  specs, all background characteristics as printed: area (residence), the 8
+  Local Government Areas (-> region), education, age, wealth index quintile,
+  ethnicity of household head, functional difficulties, sex, place of
+  delivery, ... Fieldwork January - April 2018 -> period 2018, survey_type mics.
+  Topics: CPR any/modern (TM.3.1), demand satisfied by modern methods (TM.3.3),
+  ANC skilled / 4+ / 8+ (TM.4.1, TM.4.2), facility delivery (TM.6.1), skilled
+  attendance (TM.6.2), post-natal health check newborn / mother (TM.8.2,
+  TM.8.7), neonatal mortality 5-year (CS.2, CS.3), DTP3, MCV1, full basic
+  (TC.1.2, 12-23 months) and basic / all antigens (TC.1.2, 24-35 months),
+  ORS / zinc / ORS+zinc (TC.3.3), ARI care sought (TC.5.1), ITN households
+  (TC.6.1), children under ITN (TC.6.7), exclusive breastfeeding (TC.7.3),
+  stunting / wasting / overweight / underweight (TC.8.1), health insurance
+  women / men / children 5-17 / under 5 (EQ.2.x).
+  Suppressed cells (*) not emitted; parenthesised cells flagged.
+  NOT IN THIS ROUND: low birth weight (TM.7.1 prints only infants weighed),
+  anaemia, HIV prevalence, maternal mortality (not measured).
+
+  CROSS-CHECK (report totals): CPR any 16.8 / modern 16.3, demand satisfied
+  modern 37.6, ANC skilled 99.0, ANC 4+ 75.6, ANC 8+ 4.5, facility 81.5, SBA
+  82.7, PNC newborn 87.6 / mother 86.7, NMR 31, DTP3 94.1, MCV1 86.8, full
+  basic 83.2 (12-23m) / 81.5 (24-35m), all antigens 46.2, ORS 43.9, zinc 23.1,
+  ORS+zinc 14.3, ARI 53.2, ITN households 81.8, children under ITN 56.0, EBF
+  55.2, stunting 19.0, wasting 6.2, overweight 1.2, underweight 13.9,
+  insurance women 2.4 / men 3.9 / children 5-17 1.7 / under 5 1.6.

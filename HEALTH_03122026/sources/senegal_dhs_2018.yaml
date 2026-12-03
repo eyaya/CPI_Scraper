@@ -1,0 +1,50 @@
+# =====================================================================
+# SENEGAL DHS 2018 (EDS-CONTINUE 2018) FROM ANSD'S OWN WEBSITE.
+#
+# ANSD hosts the full French final report (May 2020, 454 pages; the DHS
+# Program's FR367) at
+#   ansd.sn/sites/default/files/2022-11/RAPPORT%20MENAGE%20VFFR367_0.pdf
+# (earlier at ansd.sn/ressources/rapports/RAPPORT%20MENAGE%20VFFR367.pdf;
+# Wayback 20210228185847). NSO-hosted, not the ICF mirror.
+# Implementing agencies: ANSD, in collaboration with the Ministère de la Santé
+# et de l'Action Sociale (MSAS); ICF (The DHS Program).
+# =====================================================================
+country: Senegal
+iso3: SEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Agence Nationale de la Statistique et de la Démographie (ANSD), Ministère de la Santé et de l'Action Sociale, with ICF (The DHS Program)
+publication_code: Enquête Démographique et de Santé Continue (EDS-Continue) 2018 (rapport, 2020)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 26
+expect_rows: 550
+
+discover:
+  method: static_url
+  url: "https://www.ansd.sn/sites/default/files/2022-11/RAPPORT%20MENAGE%20VFFR367_0.pdf"
+  save_as: senegal_dhs_2018_final_report.pdf
+  download_timeout: 900
+
+parser: senegal_dhs_2018
+geography: Total country
+
+notes: >
+  DHS-7 questionnaire. Fieldwork June - December 2018 -> period 2018,
+  reference_period 2018. GEOGRAPHY: 4 zones printed under "Région" (Nord /
+  Ouest / Centre / Sud) -> zone, geography Total country, as in the 2019
+  round. Topics: CPR (7.4), demand satisfied modern (7.11.1), NMR (8.1-8.3),
+  ANC skilled (9.1), ANC 4+ (9.2, transposed), facility (9.5), SBA (9.6), PNC
+  mother / newborn (9.9, 9.11), LBW (10.1), DTP3 / MCV1 / all basic / all
+  age-appropriate (10.3), ARI care (10.5), ORS / zinc / ORS+zinc (10.10),
+  stunting etc. (11.1), EBF (11.3), ITN households (12.1), children under ITN
+  (12.7).
+  NOT IN THIS ROUND'S REPORT: anaemia (no haemoglobin testing), HIV (no
+  testing), MMR, health insurance "any" (not derived), ANC 8+.
+
+  CROSS-CHECK (report totals): mCPR 25.4, demand satisfied modern 53.3, ANC
+  skilled 97.7, ANC 4+ 58.5, SBA 74.2, facility 81.7, PNC 84.2 / 84.0, LBW
+  11.8, DTP3 92.6, MCV1 85.5, basic 76.6, age-appropriate 51.8, ARI 58.7, ORS
+  30.3, zinc 28.4, ORS+zinc 19.3, stunting 18.8, wasting 7.8, EBF 45.8, ITN
+  76.6 / 56.4.

@@ -1,0 +1,63 @@
+# =====================================================================
+# NIGERIA DHS 2023-24 ("2024 NDHS") FROM NPC'S OWN FILE.
+#
+# Implemented by the National Population Commission (NPC) under the aegis of
+# the Federal Ministry of Health and Social Welfare, with ICF (The DHS
+# Program). NPC is a federal statistical agency (not the NBS); the National
+# Bureau of Statistics is not named as a partner in this report.
+#
+# NPC's site (nationalpopulation.gov.ng/publications, a Next.js site on the
+# Sanity CMS) lists "2024 NIGERIA DEMOGRAPHIC AND HEALTH SURVEY REPORT"
+# (posted 18 Oct 2025) with its file on NPC's CMS asset store
+# cdn.sanity.io/files/5otlgtiz/production/ (project 5otlgtiz = NPC's site);
+# 1,001 pages, 23.0 MB. Not the DHS Program copy. The same listing carries the
+# 2024 NDHS Key Indicators Report (28594a04...pdf) and Summary Report
+# (9508be91...pdf, 24 pages).
+# Earlier rounds: nigeria_dhs_2018.yaml, nigeria_dhs_2013.yaml,
+# nigeria_dhs_2008.yaml, nigeria_dhs_2003.yaml; malaria indicator surveys
+# nigeria_mis_2021.yaml, nigeria_mis_2015.yaml, nigeria_mis_2010.yaml.
+# =====================================================================
+country: Nigeria
+iso3: NGA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Population Commission (NPC), Federal Ministry of Health and Social Welfare, with ICF (The DHS Program)
+publication_code: Nigeria Demographic and Health Survey 2023-24 (2024 NDHS final report, 2025)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 29
+expect_rows: 1800
+
+discover:
+  method: static_url
+  url: "https://cdn.sanity.io/files/5otlgtiz/production/85827e6e5105f14e496d9cd0bcdd92f201a54ce1.pdf"
+  save_as: nigeria_dhs_2023_24_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: nigeria_dhs_2023
+geography: Total country
+
+notes: >
+  2024 NDHS (DHS-8), fieldwork December 2023 - May 2024 -> survey "Nigeria DHS
+  2023", period 2023, reference_period 2023/24. 22 tables, all background
+  characteristics as printed: six geopolitical zones -> zone; 36 states + FCT
+  (printed under zone sub-headings) -> region, breakdown_label "State".
+  Topics: CPR any/modern (7.4.2, currently married and sexually active
+  unmarried women), demand satisfied by modern methods (7.14.1), neonatal
+  mortality (8.1 by 5-year period with CI; 8.2 5-yr; 8.3 10-yr), ANC skilled /
+  4+ / 8+ (9.1, 9.2), facility delivery (9.8), SBA (9.10), PNC in 2 days
+  mother / newborn (9.16, 9.19), DTP3, MCV1, fully vaccinated basic / national
+  (10.4), ARI care sought (10.6), ORS / zinc / ORS+zinc (10.13), stunting /
+  wasting / overweight / underweight (11.1), EBF (11.4), anaemia children /
+  women (11.12, 11.17), ITN households (12.1), children under ITN (12.6),
+  health insurance women / men (3.9.1, 3.9.2). LIVE BIRTHS / STILLBIRTHS
+  blocks kept as separate populations.
+  NOT IN THIS ROUND: maternal mortality ratio (no chapter), HIV prevalence (no
+  testing), low birth weight (not presented: under 90% of births weighed).
+
+  CROSS-CHECK (report totals): stunting 39.5, wasting 8.4, underweight 26.6,
+  EBF 28.8, DTP3 53.4, MCV1 51.4, mCPR 15.3, demand satisfied modern 37.1,
+  SBA 45.7, facility 43.3, anaemia women 46.7 / children 58.1, ITN households
+  59.2, insurance men 4.1, NMR 41 (CI 37-45).

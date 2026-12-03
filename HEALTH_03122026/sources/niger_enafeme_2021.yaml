@@ -1,0 +1,63 @@
+# =====================================================================
+# NIGER ENAFEME 2021 FROM INS'S OWN WEBSITE.
+#
+# INS's live site lists the report on its "Enquêtes Démographiques et de
+# Santé (EDS)" page (stat-niger.org/?rapport_enquete=enquetes-demographiques-
+# et-de-sante-eds): Rapport_ENAFEME_2021.pdf, 8,660,548 bytes, 405 pp, text
+# layer. Produced by the Institut National de la Statistique (INS) with the
+# technical services of the Ministère de la Santé Publique; Utica
+# International gave technical support under a contract with the INS (no
+# ICF / DHS Program role). Funded by the Government and the World Bank
+# (PDQPD). An earlier note in niger_mis_2021.yaml called ENAFEME "not a
+# DHS-type survey": its tables are in fact the DHS-7 health tables (ANC,
+# delivery, PNC, vaccination, child illness, breastfeeding, child mortality,
+# malaria) without anthropometry or biomarkers, so it is built.
+# =====================================================================
+country: Niger
+iso3: NER
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), with Utica International
+publication_code: Enquête Nationale sur la Fécondité et la Mortalité des Enfants de Moins de Cinq Ans (ENAFEME) 2021 (rapport final, mars 2022)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 21
+expect_rows: 500
+
+discover:
+  method: static_url
+  url: "http://stat-niger.org/wp-content/uploads/rapport_enquete/Rapport_ENAFEME_2021.pdf"
+  save_as: niger_enafeme_2021_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: niger_enafeme_2021
+geography: Total country
+
+notes: >
+  ENAFEME 2021 (French, DHS-7 layout, no ICF), shared French engine; the
+  module only cleans rotated-page chapter tabs, two-line headings and label
+  tails. Fieldwork April - August 2021 -> period 2021, survey_type dhs (the
+  precedent for NSO-run DHS-style surveys: Cabo Verde IDSR, Eritrea EPHS,
+  Somalia SHDS). 8 regions; residence Niamey / Autres villes / Ensemble
+  urbain / Rural, as printed.
+  Topics: CPR any/modern (7.4), demand satisfied modern (7.9.1), ANC skilled
+  (8.1), ANC 4+ (8.2, by residence only), facility delivery (8.5), SBA (8.6),
+  PNC mother / newborn within 2 days (8.9, 8.11), low birth weight (9.1),
+  DTP3 (Penta 3) / MCV1 (RR1) / all basic (9.3), ARI care sought (9.5), ORS /
+  zinc / ORS+zinc (9.10), EBF (10.2, by age), NMR by 5-year period (11.1),
+  5-year by sex and residence (11.2) and 10-year by background (11.3), ITN
+  households (12.1), children under ITN (12.7).
+  NOT IN THIS ROUND: stunting / wasting / overweight / underweight (no
+  anthropometry), anaemia, HIV, maternal mortality (not measured), ANC 8+,
+  the national-schedule vaccination indicator (no column printed), health
+  insurance (not tabulated). Table 8.2's residence bases (Niamey 257, Rural
+  5,221) differ from Table 8.1's (278, 5,200) in the report itself; kept as
+  printed.
+
+  CROSS-CHECK (report totals): CPR any 11.1 / modern 10.0, demand satisfied
+  modern 41.2, ANC skilled 84.0, ANC 4+ 37.3, facility 44.6, SBA 43.7, PNC
+  mother 33.9 / newborn 33.9, LBW 18.2, DTP3 63.5, MCV1 52.8, all basic 32.8,
+  ARI care 60.4, ORS 41.2, zinc 29.3, ORS+zinc 20.7, EBF 14.0, NMR (5 years)
+  43, ITN households 77.3, children under ITN 33.6.

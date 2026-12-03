@@ -1,0 +1,49 @@
+# =====================================================================
+# FIFTH BOTSWANA AIDS IMPACT SURVEY (BAIS V) 2021 -- UNICEF COPY (Wayback `id_`): FALLBACK.
+#
+# Statistics Botswana posted the report at
+#   statsbots.org.bw/sites/default/files/The%20Fifith%20Botswana%20AIDS%20Impact%20Survey%202021%20%28BAIS%20V%20%29%20Report.pdf
+# (also under /publications/), but both Internet Archive captures (2023-09-24)
+# are TRUNCATED at 1 MiB, and bhrims.gov.bw (NAHPA) does not resolve. So UNICEF
+# Botswana's copy of the same report is used: its `id_` capture of 2025-08-30
+# returns 18 MB, 319 pages, text layer present.
+# Implementing agencies: National AIDS & Health Promotion Agency (NAHPA); the
+# University of Maryland, Baltimore implemented it "in collaboration with ...
+# the NAHPA, MOH, Statistics Botswana, ..." (p23). Statistics Botswana is a named
+# collaborating institution (p2) and the Statistician General co-signs the foreword.
+# =====================================================================
+country: Botswana
+iso3: BWA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National AIDS & Health Promotion Agency (NAHPA), Statistics Botswana, Ministry of Health, with UMB / ICF (PEPFAR, CDC) -- copy from UNICEF Botswana (fallback)
+publication_code: The Fifth Botswana AIDS Impact Survey 2021 (BAIS V) Report (August 2023)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 1
+expect_rows: 300
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20250830225944id_/https://www.unicef.org/botswana/media/796/file/BAIS%20V%20Report.pdf.pdf"
+  save_as: botswana_bais_v_2021_report.pdf
+  download_timeout: 900
+
+parser: botswana_bais_2021
+geography: Total country
+
+notes: >
+  BAIS V: HIV prevalence for men / women / total (three populations) - Table
+  6.1 adults 15-49 and Table 6.2 adults 15-64 by residence, 27 districts
+  (region), marital status, education, wealth quintile, pregnancy status
+  (women only; men print NA); Table 6.3 by age 0-17 months ... 60-64 and the
+  printed age aggregates (Total 0-4, 0-14, 15-24, 15-49, 50-64, 15-64).
+  Fieldwork 2021 -> period 2021, survey_type ais. Rows rebuilt from word
+  coordinates (the text stream returns each column as a block). "*"
+  (denominator < 25) not emitted; parenthesised figures flagged.
+  NOT IN THIS ROUND: no other in-scope topic (no ANC, delivery, vaccination
+  or nutrition tables); viral load suppression is outside the topic list.
+
+  CROSS-CHECK (report totals): 15-49 men 11.8, women 23.8, total 17.9; 15-64
+  men 15.2, women 26.2, total 20.8.

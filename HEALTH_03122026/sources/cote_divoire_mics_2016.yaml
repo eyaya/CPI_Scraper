@@ -1,0 +1,58 @@
+# =====================================================================
+# COTE D'IVOIRE MICS 2016 (MICS5) FROM UNICEF'S MICS COPY -- UNICEF MICS FALLBACK.
+#
+# No INS-hosted copy of the final report exists: the Wayback captures of
+# www.ins.ci hold the MICS5 leaflet (n/documents/mics5/depliant_mics_VF_1.pdf),
+# the DG's presentation and "MICS5_Rapport_ resultats_cles.pdf" (key results
+# only; its single capture is truncated at 1 MB), but not the final report.
+# The report (442 pages, text layer present) is read from UNICEF's file
+#   mics-surveys-prod.s3.amazonaws.com/MICS5/West and Central Africa/Côte d'Ivoire/2016/Final/Cote d'Ivoire 2016 MICS_French.pdf
+# via its Wayback `id_` capture (2020-02-12); the live S3 object answers 403.
+# Implementing agency: Institut National de la Statistique (INS); Global
+# MICS Programme, UNICEF technical and financial support.
+# =====================================================================
+country: Cote_dIvoire
+iso3: CIV
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Enquête par grappes à indicateurs multiples (MICS5) Côte d'Ivoire 2016, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 23
+expect_rows: 700
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20200212111043id_/https://mics-surveys-prod.s3.amazonaws.com/MICS5/West%20and%20Central%20Africa/C%C3%B4te%20d%27Ivoire/2016/Final/Cote%20d%27Ivoire%202016%20MICS_French.pdf"
+  save_as: cote_divoire_mics_2016_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 1500
+
+parser: cote_divoire_mics_2016
+geography: Total country
+
+notes: >
+  MICS5 (French), shared MICS reader (lang fr) after the module normalises
+  French titles and ",9" cells. 17 table specs, all background
+  characteristics as printed: 11 regional domains (region), milieu de
+  résidence, instruction, age, groupe ethnique, indice de bien-être
+  économique, ... Total ("Ensemble") printed first; reprinted totals on
+  continuation pages kept once. Fieldwork 23 Apr - 22 Jul 2016 -> period
+  2016, survey_type mics.
+  Topics: NMR 5-year (CM.2, CM.3), stunting / wasting / overweight /
+  underweight (NU.2), EBF (NU.4), Penta 3 (12-23 m), measles and fully
+  vaccinated [basic] for 24-35 m (CH.2), ORS / zinc / ORS+zinc (CH.7), ARI
+  care sought (CH.10), ITN households (CH.14), children under ITN (CH.18), CPR
+  any/modern (RH.5), ANC skilled / 4+ (RH.7, RH.8), SBA (RH.10), facility
+  delivery (RH.11), PNC newborn / mother (RH.13, RH.15).
+  NOT IN THIS ROUND: low birth weight (estimated for all births), demand
+  satisfied modern (any method only), ANC 8+, insurance (not tabulated),
+  anaemia, HIV, MMR (not measured).
+
+  CROSS-CHECK (report totals): NMR 33, underweight 12.8, stunting 21.6,
+  wasting 6.0, EBF 23.5, Penta3 67.9, measles (24-35 m) 62.3, fully vaccinated
+  (24-35 m) 38.4, ORS 16.5, zinc 18.3, ORS+zinc 5.6, ARI 44.0, ITN households
+  75.8, children under ITN 59.7, CPR any 15.5 / modern 14.3, ANC skilled 93.2,
+  ANC 4+ 51.3, SBA 73.6, facility 69.8, PNC newborn 83.1 / mother 80.3.

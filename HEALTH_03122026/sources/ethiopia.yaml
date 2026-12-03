@@ -1,0 +1,59 @@
+# =====================================================================
+# ETHIOPIA DHS 2024-25 -- DHS PROGRAM (ICF) FALLBACK COPY.
+#
+# ESS (Ethiopian Statistical Service) posted the full report on its own site:
+#   https://ess.gov.et/wp-content/uploads/2026/07/ethiopia-demographic-and-health-survey-edhs-2024_25-detail-report.pdf
+# but ess.gov.et does not resolve from this machine, and the only Wayback
+# capture (2026-07-16) is cut off at exactly 5 MiB (no readable pages). ESS's
+# Key Indicators Report (/2026/01/edhs-2024-25-kir-01172026.pdf) and summary
+# report (/2026/07/...-summary-report.pdf) are archived in full but are not
+# the final report. So the DHS Program copy (FR399) is used; point `url` at
+# the ESS file when it can be fetched.
+# The survey was implemented by ESS, with ICF (The DHS Program); HIV testing
+# with the Ethiopian Public Health Institute (EPHI).
+# =====================================================================
+country: Ethiopia
+iso3: ETH
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ethiopian Statistical Service (ESS), with ICF (The DHS Program) -- copy from The DHS Program (fallback)
+publication_code: Ethiopia Demographic and Health Survey 2024-25 (final report, 2026)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 25
+expect_rows: 1000
+
+discover:
+  method: static_url
+  url: "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf"
+  save_as: ethiopia_dhs_2024_25_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: ethiopia_dhs_2024
+geography: Total country
+
+notes: >
+  2024-25 EDHS (DHS-8), fieldwork Aug 2024 - Apr 2025 -> period 2024,
+  reference_period 2024/25. 14 regions as printed (Tigrai, Afar, Amhara,
+  Oromia, Somali, Benishangul-Gumuz, Central Ethiopia, Sidama, South West
+  Ethiopia, South Ethiopia, Gambella, Harari, Addis Ababa, Dire Dawa) ->
+  region. Tables: health insurance women/men (3.9.1, 3.9.2), CPR any/modern
+  for currently married and sexually active unmarried women (7.4.2), demand
+  satisfied modern (7.13.1), NMR (8.1 with CI; 8.2 5-yr; 8.3 10-yr), ANC
+  skilled (9.1), ANC 4+ and 8+ (9.2), facility delivery (9.8), SBA (9.10),
+  PNC mother 2 days (9.16), PNC newborn 2 days (9.21), DTP3 / MCV1 / fully
+  vaccinated basic and national (10.4), ARI care sought (10.6), ORS / zinc /
+  ORS+zinc (10.12), stunting / wasting / overweight / underweight (11.1),
+  EBF (11.4), HIV prevalence women / men / total 15-49 (13.2 by age, 13.3 by
+  socioeconomic; region "Urban" sub-rows -> region_urban), MMR 141 (CI
+  87-195), 7 years (17.4). Live births / stillbirths / both kept as separate
+  populations. "<0.1" HIV cells not emitted.
+  NOT IN THIS ROUND: low birth weight (Table 10.1 has no < 2.5 kg column),
+  anaemia (no haemoglobin testing), ITN (no malaria module).
+
+  CROSS-CHECK (report totals): mCPR married 34.5, demand satisfied modern
+  67.7, NMR 25, ANC skilled 78.1, ANC 4+ 53.0, facility 61.4, SBA 64.0, DTP3
+  39.8, MCV1 51.1, basic 30.1, stunting 39.9, wasting 4.7, underweight 18.3,
+  EBF 57.3, insurance women 45.7 / men 52.1, HIV 1.0 / 0.5 / 0.8, MMR 141.

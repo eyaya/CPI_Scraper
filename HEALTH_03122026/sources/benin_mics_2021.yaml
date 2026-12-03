@@ -1,0 +1,58 @@
+# =====================================================================
+# BENIN MICS 2021-22 (MICS6) FROM INSTAD'S OWN FILE (Wayback `id_` capture).
+#
+# INStaD served the survey findings report at
+#   instad.bj/images/docs/insae-statistiques/enquetes-recensements/MICS/Benin MICS 2021-2022 SFR 20231222_ECDI&Malaria Adjusted.pdf
+# The Internet Archive's `id_` capture of 2024-07-29 returns INStaD's
+# original bytes (14.4 MB, 515 pages, text layer present). The earlier
+# capture (2024-03-01) is truncated at 1 MB; the live site answered 503 on
+# every try (Dec 2026). Not the UNICEF MICS copy.
+# Implementing agency: Institut National de la Statistique et de la
+# Démographie (INStaD); Global MICS Programme, UNICEF technical support.
+# =====================================================================
+country: Benin
+iso3: BEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et de la Démographie (INStaD); UNICEF (Global MICS Programme)
+publication_code: Enquête par Grappes à Indicateurs Multiples, Bénin, 2021-2022, Rapport des résultats de l'enquête (MICS6, INStaD 2023)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 27
+expect_rows: 1000
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20240729232626id_/https://instad.bj/images/docs/insae-statistiques/enquetes-recensements/MICS/Benin%20MICS%202021-2022%20SFR%2020231222_ECDI&Malaria%20Adjusted.pdf"
+  save_as: benin_mics_2021_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 1200
+
+parser: benin_mics_2021
+geography: Total country
+
+notes: >
+  MICS6 (French), shared MICS reader (lang fr) after the module normalises
+  French titles. 21 table specs, all background characteristics as printed:
+  12 départements (region), milieu de résidence, instruction, age, ethnie,
+  religion, indice de bien-être économique, difficultés fonctionnelles, ...
+  Fieldwork Oct 2021 - Jan 2022 -> period 2021, reference_period 2021/22,
+  survey_type mics.
+  Topics: CPR any/modern (TM.3.1), demand satisfied modern (TM.3.3), ANC
+  skilled / 4+ / 8+ (TM.4.1, TM.4.2), facility delivery (TM.6.1), SBA (TM.6.2),
+  PNC newborn / mother (TM.8.2, TM.8.7), NMR 5-year (CS.2, CS.3), Penta 3,
+  measles (MCV1), basic 12-23 m, basic and all antigens 24-35 m (TC.1.2), ORS
+  / zinc / ORS+zinc (TC.3.3), ARI care sought (TC.5.1), ITN households
+  (TC.6.1), children under ITN (TC.6.7), EBF (TC.7.3), stunting / wasting /
+  overweight / underweight (TC.8.1), health insurance women / men / 5-17 /
+  under 5 (EQ.2.x).
+  NOT IN THIS ROUND: low birth weight (TM.7.1 prints only newborns weighed),
+  anaemia, HIV prevalence, maternal mortality (not measured).
+
+  CROSS-CHECK (report totals): CPR any 23.1 / modern 16.9, demand satisfied
+  modern 31.8, ANC skilled 78.1, ANC 4+ 52.6, ANC 8+ 6.4, facility 90.6, SBA
+  80.8, PNC newborn 77.1 / mother 76.0, NMR 23, Penta3 67.3, measles 53.7,
+  basic 27.6 (12-23 m), ORS 14.8, zinc 16.9, ORS+zinc 10.1, ARI 34.9, ITN
+  households 58.4, children under ITN 50.4, EBF 44.9, stunting 36.5, wasting
+  8.3, underweight 21.0, insurance women 1.0 / men 1.2.

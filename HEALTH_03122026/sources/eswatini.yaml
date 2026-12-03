@@ -1,0 +1,55 @@
+# =====================================================================
+# ESWATINI (SWAZILAND) DHS 2006-07 -- DHS PROGRAM (ICF) FALLBACK COPY.
+#
+# No NSO-hosted copy of the full report is retrievable:
+#  * the CSO's former site swazistats.org.sz had an "SDHS Report" page
+#    (index.php/publications/36-sdhs-statistics, captured 2015-05-02) that
+#    names the report but links no file; no SDHS PDF under images/reports/
+#    was ever captured (MICS, LFS, census and CPI reports are);
+#  * gov.sz holds only the SDHS preliminary report
+#    (images/stories/Health/SDHS Preliminary Final report.pdf);
+#  * statistics.gov.sz / eswatinistats.gov.sz have no captured PDFs.
+# So the DHS Program copy (FR202) is used. The survey was carried out by the
+# Swaziland Central Statistical Office (CSO) with Macro International.
+# It is the only DHS round for Eswatini (later surveys are MICS).
+# =====================================================================
+country: Eswatini
+iso3: SWZ
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Central Statistical Office (CSO), with Macro International (MEASURE DHS) -- copy from The DHS Program (fallback)
+publication_code: Swaziland Demographic and Health Survey 2006-07 (final report, 2008)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 22
+expect_rows: 600
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/FR202/FR202.pdf"
+  save_as: eswatini_dhs_2006_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: eswatini_dhs_2006
+geography: Total country
+
+notes: >
+  2006-07 SDHS (DHS-5), 22 table specs + ANC 4+ by residence (9.2, transposed)
+  and the MMR line (15.3); 4 regions (Hhohho, Manzini, Shiselweni, Lubombo) ->
+  region. Fieldwork Jul 2006 - Feb 2007 -> period 2006, reference 2006/07.
+  Table 5.5 is on a landscape page re-read with rotated word boxes; 9.2 and
+  11.12.1 share lines with narrative text (clipped). Topics: CPR any/modern
+  (5.5), NMR (8.1 by 5-yr period; 8.2/8.3 10-yr), ANC skilled (9.1), ANC 4+
+  (9.2), facility delivery (9.5), SBA (9.6), LBW (10.1), DPT3, measles, all
+  basic (10.3), ORS (10.6), anthropometry (11.1), EBF by age band (11.3),
+  anaemia children / women (11.8.1, 11.12.1), ITN households / children
+  (12.1, 12.2), HIV women/men/total 15-49 (14.4, 14.5), MMR 589 (0-6 years).
+  NOT IN THIS ROUND: demand satisfied by modern methods, PNC in 2 days, ARI
+  care (tabulated only for ARI or fever combined), health insurance (no "any"
+  column), zinc, fully vaccinated (national), ANC 8+.
+
+  CROSS-CHECK (report totals): CPR 50.6, mCPR 47.7, ANC skilled 97.1, ANC 4+
+  79.3, SBA 74.3, facility 74.1, DPT3 91.7, stunting 28.9, anaemia children
+  41.8 / women 30.4, HIV women 31.2 / men 19.7 / total 25.9, MMR 589.

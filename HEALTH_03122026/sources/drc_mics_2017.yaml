@@ -1,0 +1,63 @@
+# =====================================================================
+# DR CONGO MICS-PALU 2017-18 (MICS6) FROM UNICEF'S MICS COPY --
+# UNICEF MICS FALLBACK.
+#
+# INS published the report at
+#   www.ins.cd/wp-content/uploads/2021/01/MICS6-RDC__SFR_-_20200102_sans_suivi__1_-1.pdf
+# but the only Wayback capture of that file (2021-10-24) is truncated at
+# 1,048,576 bytes and is not a readable PDF, and the live site does not
+# answer. The final report ("Enquête par grappes à indicateurs multiples avec
+# volet paludisme, MICS-Palu RDC 2017-2018, Rapport de résultats de
+# l'enquête", 601 pages, text layer present) is therefore read from UNICEF's
+# MICS file
+#   mics-surveys-prod.s3.amazonaws.com/MICS6/West and Central Africa/Congo, Democratic Republic of the/2017-2018/Survey findings/Congo, Democratic Republic of the, 2017-18 MICS SFR_French.pdf
+# via its Wayback `id_` capture (2020-04-28).
+# Implementing agency: Institut National de la Statistique (INS), Ministère
+# du Plan, in collaboration with UNICEF (Global MICS Programme); technical
+# assistance from ICF for the malaria tests; funding UNICEF, Global Fund, USAID.
+# =====================================================================
+country: DR_Congo
+iso3: COD
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), Ministère du Plan, with UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Enquête par grappes à indicateurs multiples avec volet paludisme (MICS-Palu RDC 2017-2018), Rapport de résultats de l'enquête
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 28
+expect_rows: 1550
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20200428194218id_/https://mics-surveys-prod.s3.amazonaws.com/MICS6/West%20and%20Central%20Africa/Congo%2C%20Democratic%20Republic%20of%20the/2017-2018/Survey%20findings/Congo%2C%20Democratic%20Republic%20of%20the%2C%202017-18%20MICS%20SFR_French.pdf"
+  save_as: drc_mics_2017_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: drc_mics_2017
+geography: Total country
+
+notes: >
+  MICS6 (MICS-Palu) in French, read with the shared MICS reader
+  (parsers/mics_report.py, lang="fr") after page preparation in the round
+  module (one table title per page; fieldwork Dec 2017 Kinshasa, Feb-Jul 2018 other provinces; ".1" province parts read as separate
+  specs, their repeated Total dropped). All background characteristics as
+  printed: milieu de résidence, 26 provinces (-> region), âge, instruction,
+  difficultés fonctionnelles, wealth index, sex, ... Fieldwork 2017-2018 ->
+  period 2017, reference_period 2017/18, survey_type mics.
+  Topics: CPR any/modern, demand satisfied modern, ANC skilled / 4+ / 8+,
+  facility delivery, SBA, LBW among weighed births, PNC newborn / mother, NMR
+  5-year (CS.2, CS.2.1 provinces, CS.3), DTP3, MCV1, full basic and all
+  antigens (12-23 months) and basic / all antigens (24-35 months), ORS / zinc
+  / ORS+zinc, ARI care sought, ITN households, children under ITN, EBF,
+  stunting / wasting / overweight / underweight, health insurance (EQ.2.x).
+  NOT IN THIS ROUND: anaemia (TC.6.15 gives severe anaemia < 8 g/dl only),
+  HIV prevalence and maternal mortality (not measured).
+
+  CROSS-CHECK (report totals): CPR any 28.1 / modern 17.6, demand satisfied
+  modern 30.9, ANC skilled 82.4, ANC 4+ 42.9, ANC 8+ 1.9, facility 81.5, SBA
+  85.2, LBW 7.1, PNC newborn 56.5 / mother 49.5, NMR 14, DTP3 47.6, MCV1 57.2,
+  full basic 37.5, ORS 24.1, zinc 21.8, ORS+zinc 10.6, ARI 34.2, ITN
+  households 63.0, children under ITN 51.0, EBF 53.5, stunting 41.8, wasting
+  6.5, underweight 23.1, insurance women 4.3.

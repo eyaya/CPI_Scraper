@@ -1,0 +1,38 @@
+# =====================================================================
+# MALAWI IHS3 2010/11 -- NSO MALAWI'S OWN FILE (Wayback id_ capture).
+#
+# nsomalawi.mw/images/stories/data_on_line/economics/ihs/IHS3/IHS3_Report.pdf,
+# captured 2016-12-24. Implementing agency: National Statistical Office (NSO),
+# with World Bank (LSMS-ISA) technical support.
+# =====================================================================
+country: Malawi
+iso3: MWI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: "National Statistical Office (NSO) Malawi, with the World Bank (LSMS-ISA)"
+publication_code: "Third Integrated Household Survey (IHS3) 2010-2011, Household Socio-economic Characteristics Report"
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 3
+expect_rows: 145
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20161224142707id_/http://www.nsomalawi.mw/images/stories/data_on_line/economics/ihs/IHS3/IHS3_Report.pdf"
+  save_as: malawi_ihs_2010_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: malawi_ihs_2010
+geography: Total country
+
+notes: >
+  Fieldwork March 2010 - March 2011 -> period 2010, reference_period 2010/11.
+  Table 4.1 illness/injury in the 14 days preceding the survey; 4.5 delivery
+  in hospital (health facility) of the child born in the last 24 months, women
+  12-49; 4.6 births attended by skilled health personnel. Residence incl.
+  Rural North/Centre/South, education, consumption quintile, 3 regions, 31
+  districts. Not available: consultation total, anthropometry totals (severe
+  and moderate printed separately), insurance, disability. CROSS-CHECK: ill
+  17.8, facility 83.5, SBA 83.3.

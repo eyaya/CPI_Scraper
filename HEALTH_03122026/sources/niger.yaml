@@ -1,0 +1,66 @@
+# =====================================================================
+# NIGER DHS 2012 (EDSN-MICS IV) FROM INS NIGER'S OWN WEBSITE.
+#
+# INS hosts the full final report (French, 488 pp) on its live site at
+#   /wp-content/uploads/2020/06/EDS_MICS_IV_Niger_2012.pdf (5.5 MB),
+# the NSO's own copy (its content is the DHS Program's FR277). The same
+# uploads folder holds the summary report (EDSN_MICSIV2012Rapportdesynthese.pdf),
+# the HIV leaflet and earlier rounds (EDSN-MICS1992.pdf, EDSN_MICS_1998.pdf,
+# EDS8MICS2006.pdf), not used.
+#
+# This is Niger's latest EDS: the DHS Program lists no later DHS (only the
+# 2021 Malaria Indicator Survey), and INS has published none (ENAFEME 2021 is
+# a fertility / under-5 mortality survey, not an EDS). If a later EDS final
+# report appears, it becomes niger.yaml and this file moves to
+# niger_dhs_2012.yaml.
+# =====================================================================
+country: Niger
+iso3: NER
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), with ICF International (The DHS Program)
+publication_code: Enquête Démographique et de Santé et à Indicateurs Multiples du Niger 2012 (EDSN-MICS IV, final report, 2013)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 28
+expect_rows: 850
+
+discover:
+  method: static_url
+  url: "https://www.stat-niger.org/wp-content/uploads/2020/06/EDS_MICS_IV_Niger_2012.pdf"
+  save_as: niger_dhs_2012_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: niger_dhs_2012
+geography: Total country
+
+notes: >
+  EDSN-MICS IV 2012 (DHS-6, French), 28 table specs (3 per HIV table) + the NMR periods, the
+  ANC 4+ row and the MMR line, all background characteristics as printed
+  (residence Niamey / Autres villes / Ensemble urbain / Rural, 8 regions ->
+  region, wealth quintile, education, ...). Fieldwork 10 February - 24 June
+  2012 -> period 2012.
+  Topics: CPR any/modern married (5.4), demand satisfied modern (5.9), NMR
+  (12.1 by 5-year period; 12.2, 12.3 10-year, no Total), ANC skilled (8.1),
+  ANC 4+ (8.2, by residence only, transposed), facility delivery (8.5), SBA
+  (8.6), PNC in 2 days mother/newborn (8.7, 8.9), low birth weight (9.1),
+  DTP3 / measles / all basic vaccinations (9.3), ARI care sought (9.5), ORS
+  / zinc (9.8), stunting / wasting / overweight / underweight (11.11),
+  exclusive breastfeeding (11.2, by age; "0-5" row = Total), anaemia
+  children/women (11.6, 11.7.1), ITN household (10.1), children under ITN
+  (10.6), HIV prevalence women/men/total 15-49 (15.3 age, 15.4
+  socio-economic incl. region, 15.5 sociodemographic), MMR (13.3, 7-year
+  period, with CI).
+  ANC, delivery and birth weight are for births in the 5 years preceding the
+  survey (DHS-6 window).
+  NOT IN THIS ROUND: ANC 8+, national-schedule vaccination, ORS+zinc, and
+  health insurance coverage (3.8.1/3.8.2 print types and "none" but no "any
+  insurance" column; not derived).
+
+  CROSS-CHECK (report totals, = DHS API): stunting 43.9, wasting 18.0,
+  underweight 36.4, EBF 23.3, DTP3 68.1, mCPR (married) 12.2, demand
+  satisfied modern 40.8, SBA 29.3, facility 29.8, ANC 4+ 32.8, anaemia
+  women 45.8 / children 73.4, ITN households 61.3, HIV women 0.4 / men 0.4 /
+  total 0.4, NMR (0-4 years) 24, MMR 535 [425, 645].

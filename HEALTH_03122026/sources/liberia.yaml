@@ -1,0 +1,65 @@
+# =====================================================================
+# LIBERIA DHS 2019-20 FROM THE WAYBACK MACHINE'S COPY OF LISGIS'S OWN FILE.
+#
+# LISGIS lists its survey reports under lisgis.gov.lr/admin_area/surveys/pdf/.
+# The full LDHS 2019-20 report was uploaded there as
+#   2024062540683822019-20 FR362.pdf
+# (FR362 is the DHS Program's report number; this is LISGIS's upload.) The
+# Internet Archive holds an `id_` capture (2024-07-10, 19.7 MB), which returns
+# LISGIS's original bytes: the NSO's own publication, not the DHS Program (ICF)
+# mirror. If the live file is reachable, `url` can point at it directly.
+#
+# Earlier round, also archived from LISGIS's own path, for a later descriptor:
+#   2013 LDHS final report  .../admin_area/surveys/pdf/2024062564963772013%20LDHS%20FR291.pdf
+#   (2024-07-10)
+# =====================================================================
+country: Liberia
+iso3: LBR
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Liberia Institute of Statistics and Geo-Information Services (LISGIS), with Ministry of Health and ICF (The DHS Program)
+publication_code: Liberia Demographic and Health Survey 2019-20 (final report, 2021)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 30
+expect_rows: 1200
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20240710032545id_/https://lisgis.gov.lr/admin_area/surveys/pdf/2024062540683822019-20%20FR362.pdf"
+  save_as: liberia_dhs_2019_20_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: liberia_dhs_2019
+geography: Total country
+
+notes: >
+  23 DHS-7 tables (plus Table 9.2's "4+" row and the Table 14.4 MMR line), all
+  background characteristics as printed: residence (Urban, of which Greater
+  Monrovia / Other urban, Rural), 15 counties (-> region), 5 statistical
+  regions = groups of counties (-> zone), education, wealth quintile, age,
+  sex, birth order, ... Fieldwork 16 Oct 2019 - 12 Feb 2020 -> period 2019,
+  reference_period 2019/20. Topics: health insurance women/men (3.9.1,
+  3.9.2), CPR any/modern for currently married and sexually active unmarried
+  women (7.4), demand satisfied by modern methods (7.12.1), neonatal
+  mortality (8.1, 8.2, 8.3), prenatal care from a skilled provider (9.1), 4+
+  prenatal visits by residence (9.2), facility delivery (9.6), skilled birth
+  attendance (9.7), PNC in 2 days mother/newborn (9.10, 9.12), low birth
+  weight (10.1), DTP3, MCV1, fully vaccinated basic / age-appropriate (10.4),
+  ARI care sought (10.5), ORS / zinc / ORS+zinc (10.10), stunting / wasting /
+  overweight / underweight (11.1), exclusive breastfeeding by age (11.3; 0-5
+  months row = national figure), anaemia children/women (11.8, 11.13), MMR
+  for the 7 years before the survey with CI (14.4), ITN household ownership
+  (12.1), children under ITN (12.7). Men's "Total 15-59" kept as population
+  "Men age 15-59". "*" / "nc" cells not emitted; parenthesised cells flagged.
+  NOT IN THIS ROUND: hiv_prevalence (DBS were collected for anonymised lab
+  testing, but the final report has no HIV prevalence chapter);
+  anc_8plus_visits (no 8+ category in DHS-7).
+
+  CROSS-CHECK (report totals): stunting 29.8, wasting 3.4, underweight 10.9,
+  EBF (0-5 m) 55.2, anaemia children 70.8 / women 44.5, NMR (0-4 yrs) 37,
+  DTP3 69.2, MCV1 73.8, mCPR (married) 23.9, demand satisfied modern 40.9,
+  SBA 84.4, facility 79.8, ANC 4+ 87.3, MMR 742 [485, 1,000], ITN households
+  54.7.

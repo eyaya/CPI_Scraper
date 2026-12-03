@@ -1,0 +1,50 @@
+# =====================================================================
+# SENEGAL DHS 2010 (EDS-MICS 2010-2011) FROM ANSD'S OWN WEBSITE.
+#
+# ANSD hosts the full French final report (Février 2012, 520 pages) at
+#   ansd.sn/sites/default/files/2022-11/EDS-MICS_2010-11_Rapport_final_0.pdf
+# (earlier at ansd.sn/ressources/rapports/EDS-MICS_2010-11_Rapport_final.pdf;
+# Wayback 20140920012843). NSO-hosted, not the DHS Program's FR258.
+# =====================================================================
+country: Senegal
+iso3: SEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Agence Nationale de la Statistique et de la Démographie (ANSD), with ICF Macro (MEASURE DHS)
+publication_code: Enquête Démographique et de Santé à Indicateurs Multiples (EDS-MICS) 2010-2011 (rapport final, 2012)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 27
+expect_rows: 950
+
+discover:
+  method: static_url
+  url: "https://www.ansd.sn/sites/default/files/2022-11/EDS-MICS_2010-11_Rapport_final_0.pdf"
+  save_as: senegal_dhs_2010_final_report.pdf
+  download_timeout: 600
+
+parser: senegal_dhs_2010
+geography: Total country
+
+notes: >
+  DHS-6 combined EDS-MICS, French report. Fieldwork Oct 2010 - Apr 2011 ->
+  period 2010, reference_period 2010/11. Région = the 14 administrative
+  regions -> region. Topics: CPR any/modern (7.4), demand satisfied modern
+  (7.9.1), NMR (8.1 by 5-year period; 8.2 / 8.3 10-year by background), ANC
+  skilled (9.1), ANC 4+ by residence (9.2, transposed), facility delivery
+  (9.5), SBA (9.6), PNC within 2 days mother/newborn (9.7, 9.9), low birth
+  weight (10.1), DTP3 (Penta 3) / MCV1 / all basic (10.3), ARI care sought
+  (10.5), ORS / zinc (10.9), EBF by age (11.2; 0-5 = national), anaemia
+  children/women (11.9, 11.10), stunting etc. (11.13), ITN households
+  (12.1.1), children under ITN (12.4), HIV prevalence women/men/total (14.3 by
+  age, 14.4, 14.5). Births-based tables use the 5-year window.
+  NOT IN THIS ROUND'S REPORT: health insurance "any" (3.8 has no such column),
+  ORS+zinc, national-schedule full vaccination, ANC 8+; MMR only as an
+  INDIRECT sisterhood estimate (15.4, 392, ~7-13 years before the survey) -
+  not taken.
+
+  CROSS-CHECK (report totals): mCPR 12.1, demand satisfied modern 28.3, ANC 4+
+  50.0, SBA 65.1, facility 72.8, DTP3 82.6, MCV1 82.1, stunting 26.5, wasting
+  10.1, EBF 39.0, anaemia children 76.4 / women 54.3, ITN households 62.9,
+  children under ITN 34.5, HIV 0.8 women / 0.5 men / 0.7 total.

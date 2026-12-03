@@ -1,0 +1,45 @@
+# =====================================================================
+# NIGER DHS 2006 (EDSN-MICS III) FROM INS'S OWN WEBSITE.
+#
+# INS's live site: stat-niger.org/wp-content/uploads/2020/06/EDS8MICS2006.pdf
+# (3.2 MB, 465 pp, text layer present), byte-identical to the DHS Program's
+# FR193. Implementing agencies: Institut National de la Statistique (INS)
+# with the Ministère de la Santé Publique; Macro International technical
+# assistance; HIV testing with CERMES.
+# =====================================================================
+country: Niger
+iso3: NER
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), with Macro International (MEASURE DHS) and UNICEF (MICS)
+publication_code: Enquête Démographique et de Santé et à Indicateurs Multiples du Niger 2006 (EDSN-MICS III, final report, 2007)
+frequency: ad_hoc
+verify_ssl: true
+expect_topics: 23
+expect_rows: 700
+
+discover:
+  method: static_url
+  url: "https://www.stat-niger.org/wp-content/uploads/2020/06/EDS8MICS2006.pdf"
+  save_as: niger_dhs_2006_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: niger_dhs_2006
+geography: Total country
+
+notes: >
+  EDSN-MICS III (DHS-5, French). Fieldwork January - June 2006 ->
+  period 2006. 8 regions. Tables: 5.5 CPR, 8.1 ANC skilled, 8.2 ANC 4+, 8.6
+  SBA, 8.8 PNC mother (non-institutional), 9.1 LBW, 9.3 vaccinations, 9.4 ARI
+  (and/or fever), 9.8 ORS, 10.1 / 10.2 ITN, 11.2 EBF, 11.10 / 11.11 anaemia,
+  11.14 nutrition, 12.1-12.3 NMR, 13.4 MMR, 15.3 / 15.4 HIV.
+  NOT IN THIS ROUND: facility delivery (no total column), demand satisfied
+  modern, zinc, newborn PNC, overweight, insurance, ANC 8+.
+
+  CROSS-CHECK (report totals): CPR 11.2, mCPR 5.0, ANC skilled 46.4, ANC 4+
+  14.9, SBA 32.9, PNC mother 12.3, LBW 20.5, DTP3 39.3, MCV1 47.0, basic
+  29.0, ARI 47.1, ORS 17.6, ITN hh 43.0, children ITN 7.4, EBF 13.5, anaemia
+  children 83.9 / women 45.6, stunting 50.0, wasting 10.3, underweight 44.4,
+  HIV 0.7 / 0.7 / 0.7, MMR 648.

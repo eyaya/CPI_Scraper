@@ -1,0 +1,48 @@
+# =====================================================================
+# NIGERIA MICS3 2007 FROM UNICEF'S MICS COPY -- UNICEF MICS FALLBACK.
+#
+# The NBS e-library (nigerianstat.gov.ng) carries the MICS 2011 and later
+# reports but not the 2007 one. The final report ("Nigeria Multiple
+# Indicator Cluster Survey 2007, Final Report", 294 pages, text layer
+# present, tables in the annex) is read from UNICEF's MICS file
+#   mics-surveys-prod.s3.amazonaws.com/MICS3/West and Central Africa/Nigeria/2007/Final/Nigeria 2007 MICS_English.pdf
+# via its Wayback `id_` capture of 2022-01-24 (the 2021-01-19 capture is
+# truncated at 1 MiB).
+# Implementing agency: National Bureau of Statistics (NBS); UNICEF support.
+# =====================================================================
+country: Nigeria
+iso3: NGA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Nigeria Multiple Indicator Cluster Survey 2007 (MICS3), Final Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 16
+expect_rows: 850
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20220124071309id_/https://mics-surveys-prod.s3.amazonaws.com/MICS3/West%20and%20Central%20Africa/Nigeria/2007/Final/Nigeria%202007%20MICS_English.pdf"
+  save_as: nigeria_mics_2007_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: nigeria_mics_2007
+geography: Total country
+
+notes: >
+  MICS3 (English), annex tables; comma thousands joined; tables over two
+  pages read as one (CH.2, RH.1 "(Cont'd)"; CH.10, CH.11 untitled
+  continuation). Rows rebuilt with parsers/_mics_rows.rebuild_vocab. 9
+  tables: sex, 36 states + FCT (-> region), area, 6 geopolitical zones (->
+  zone), age, education, wealth quintile, living children. Fieldwork 2007 ->
+  period 2007, survey_type mics. NU.1 "Non-standard curriculum" row dropped
+  (its figures are split over two lines and cannot be assigned to columns).
+  CROSS-CHECK (Total rows): underweight 25.3, stunting 34.3, wasting 10.8,
+  overweight 7.9, EBF 11.7, DPT3 29.6, measles 44.0, all 16.4, ARI 41.0, ITN
+  households 4.0, children under ITN 3.5, CPR any 14.7 / modern 9.1, ANC
+  skilled 61.4, SBA 44.3, facility 40.5.
+  NOT IN THIS ROUND: ORS (packet / pre-packaged separate), zinc, ANC 4+, NMR,
+  demand satisfied, PNC, insurance, LBW, anaemia, HIV, MMR.

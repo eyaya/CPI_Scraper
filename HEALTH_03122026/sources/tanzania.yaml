@@ -1,0 +1,57 @@
+# =====================================================================
+# TANZANIA DHS-MIS 2022 (TDHS-MIS 2022) FROM NBS'S OWN FILE.
+#
+# Final report "Tanzania Demographic and Health Survey and Malaria Indicator
+# Survey 2022" (MoH Mainland, MoH Zanzibar, NBS, OCGS, ICF; 2023), served by
+# NBS at /uploads/statistics/documents/ (listed on the NBS DHS page). The same
+# file is also on ocgs.go.tz/ReportOCGS/ and on NBS's older /nbs/takwimu/dhs/
+# path (Wayback 2023-11-15). NSO-hosted: not the DHS Program (ICF) mirror.
+#
+# Earlier rounds: tanzania_dhs_2015.yaml (TDHS-MIS 2015-16), tanzania_dhs_2009.yaml (2010 TDHS).
+# =====================================================================
+country: Tanzania
+iso3: TZA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS) and Office of the Chief Government Statistician (OCGS) Zanzibar, with ICF (The DHS Program)
+publication_code: Tanzania Demographic and Health Survey and Malaria Indicator Survey 2022 (final report, 2023)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 28
+expect_rows: 1800
+
+discover:
+  method: static_url
+  url: "https://www.nbs.go.tz/uploads/statistics/documents/en-1705490100-Tanzania_DHS-MIS_2022_Final_Report.pdf"
+  save_as: tanzania_dhs_mis_2022_final_report.pdf
+  download_timeout: 900
+
+parser: tanzania_dhs_2022
+geography: Total country
+
+notes: >
+  23 report tables plus the MMR line, all background characteristics as
+  printed: residence, Mainland/Zanzibar (Mainland with its urban/rural,
+  Zanzibar, Unguja, Pemba -> breakdown mainland_zanzibar), 9 zones (zone),
+  31 regions (region: 26 Mainland + 5 Zanzibar), wealth, education, age, sex,
+  birth order, ... Fieldwork 24 Feb - 21 Jul 2022 -> period 2022.
+  Topics: CPR any/modern for currently married and sexually active unmarried
+  women (7.4.2), demand satisfied by modern methods (7.14.1), neonatal mortality
+  (8.1 with 95% CI by 5-year window; 8.2 by sex/residence, 5-yr; 8.3.1 and
+  8.3.2 by additional characteristics and zone, 10-yr), ANC skilled / 4+ / 8+
+  (9.1, 9.2), facility delivery (9.7), skilled birth attendance (9.9), postnatal
+  check in 2 days mother/newborn (9.17, 9.20), DTP3, MCV1, fully vaccinated
+  basic/national (10.4), ARI care sought (10.6), ORS (10.11), stunting / wasting /
+  overweight / underweight (11.1), exclusive breastfeeding (11.4), anaemia
+  children/women, capillary blood (11.13.1, 11.14.1), ITN household ownership
+  (12.1), children under ITN (12.6), health insurance women/men (3.9.1, 3.9.2),
+  MMR 104 [59, 149] per 100,000 live births, 7 years before the survey (14.4).
+  NOT IN THIS ROUND: HIV prevalence (no testing), low birth weight (report
+  says too few weighed births to present it), zinc / ORS+zinc (not tabulated).
+
+  CROSS-CHECK (report totals): stunting 30.0, wasting 3.3, underweight 12.1,
+  EBF 64.3, anaemia children 59.1 / women 41.5, NMR 24 [20, 29], DTP3 90.0,
+  MCV1 86.7, mCPR (married) 31.1, demand satisfied modern 53.1, SBA 85.0,
+  facility 81.2, ANC 4+ 65.1, insurance women 5.8 / men 6.8, ITN households
+  67.4, MMR 104.

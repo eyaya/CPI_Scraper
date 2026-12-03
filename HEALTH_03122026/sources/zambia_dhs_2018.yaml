@@ -1,0 +1,58 @@
+# =====================================================================
+# ZAMBIA DHS 2018 FROM THE ZAMBIA STATISTICS AGENCY'S OWN WEBSITE.
+#
+# ZamStats hosts the full final report at
+#   /wp-content/uploads/2023/12/2018-Zambia-Demographic-and-Health-Survey.pdf
+# (6.3 MB). It is the NSO's own copy; its bytes are identical to the DHS
+# Program's FR361 (same MD5), i.e. ZamStats republished the agreed final file.
+# (/wp-content/uploads/2023/12/2018-ZDHS-Key-Indicator-Report.pdf is the
+# earlier key indicators report, not used.)
+# =====================================================================
+country: Zambia
+iso3: ZMB
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Zambia Statistics Agency (ZamStats), Ministry of Health, UTH Virology Laboratory, with ICF (The DHS Program)
+publication_code: Zambia Demographic and Health Survey 2018 (final report, 2019)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 31
+expect_rows: 1000
+
+discover:
+  method: static_url
+  url: "https://www.zamstats.gov.zm/wp-content/uploads/2023/12/2018-Zambia-Demographic-and-Health-Survey.pdf"
+  save_as: zambia_dhs_2018_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: zambia_dhs_2018
+geography: Total country
+
+notes: >
+  2018 ZDHS (DHS-7), 25 table specs + the ANC 4+ row and the MMR line, all
+  background characteristics as printed (residence, 10 provinces -> region,
+  wealth quintile, education, age, ...). Fieldwork July 2018 - January 2019
+  -> period 2018, reference_period 2018/19.
+  Topics: CPR any/modern married and sexually active unmarried (7.4), demand
+  satisfied modern (7.13.1), NMR (8.1 by 5-yr window, 8.2 5-yr, 8.3 10-yr),
+  ANC skilled (9.1), ANC 4+ (9.2, by residence only, transposed table),
+  facility delivery (9.5), SBA (9.6), PNC in 2 days mother/newborn (9.9,
+  9.11), low birth weight (10.1), DTP3 / MCV1 / all basic / all
+  age-appropriate (= national schedule, 10.3), ARI care sought (10.5), ORS /
+  zinc / ORS+zinc (10.11), stunting / wasting / overweight / underweight
+  (11.1), exclusive breastfeeding (11.3, by age; "0-5" row = Total), anaemia
+  children/women (11.8, 11.11), ITN household (12.1), children under ITN
+  (12.7), insurance women/men (3.9.1, 3.9.2), HIV prevalence women/men/total
+  15-49 (14.3 age, 14.4 socioeconomic incl. province, 14.5 demographic), MMR
+  (15.4, 7-year period, with CI).
+  ANC, delivery and birth weight are for births in the 5 years preceding the
+  survey (DHS-7 window), so those populations differ from the 2024 round.
+  NOT IN THIS ROUND: ANC 8+ visits (not tabulated).
+
+  CROSS-CHECK (report totals): stunting 34.6, wasting 4.2, underweight 11.8,
+  EBF 69.9, DTP3 92.1, MCV1 90.9, mCPR (married) 47.5, demand satisfied modern
+  68.5, SBA 80.4, facility 83.8, ANC 4+ 63.5, LBW 8.5, anaemia women 31.1 /
+  children 58.1, ITN households 78.3, insurance women 2.1 / men 2.9, HIV women
+  14.2 / men 7.5 / total 11.1, NMR (5-yr) 27, MMR 252 [158, 347].

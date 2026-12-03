@@ -1,0 +1,35 @@
+# =====================================================================
+# KENYA MIS 2010 -- DHS PROGRAM (ICF) COPY: FALLBACK, NO KNBS-HOSTED FILE.
+#
+# KNBS's WordPress media library (searched Nov 2026) and the Internet Archive's index of
+# PDFs on knbs.or.ke / www.knbs.or.ke hold no copy of the 2010 KMIS report, so The DHS
+# Program's copy (MIS7) is used. If KNBS posts the file, point `url` at it.
+# Implementing agencies: Division of Malaria Control (DOMC), Ministry of Public Health and
+# Sanitation, in partnership with the Kenya National Bureau of Statistics (KNBS); ICF Macro.
+# =====================================================================
+country: Kenya
+iso3: KEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Division of Malaria Control (Ministry of Public Health and Sanitation), Kenya National Bureau of Statistics (KNBS), with ICF Macro -- copy from The DHS Program (fallback)
+publication_code: 2010 Kenya Malaria Indicator Survey (final report, July 2011)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 3
+expect_rows: 50
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/MIS7/MIS7.pdf"
+  save_as: kenya_mis_2010_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: kenya_mis_2010
+geography: Total country
+
+notes: >
+  2010 KMIS, 3 tables: ITN households (4.3, ITN columns), children under ITN (4.5), ANC skilled, most recent birth in 5 years (5.6). Breakdowns: residence, malaria endemicity zone (5), education, wealth, age, sex. Fieldwork July - September 2010. NOT IN THIS ROUND: anaemia (severe / moderate / none with an 11 g/dl cut-off for children 6 months - 14 years, no DHS any-anaemia column); no other in-scope module.
+
+  CROSS-CHECK (report totals): ITN households 47.9, children under ITN 42.2, ANC skilled 85.8.

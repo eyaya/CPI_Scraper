@@ -1,0 +1,36 @@
+# =====================================================================
+# TANZANIA AIS 2007-08 (THMIS) -- DHS PROGRAM (ICF) COPY: FALLBACK.
+#
+# The Internet Archive's index of PDFs on nbs.go.tz / www.nbs.go.tz / ocgs.go.tz holds no copy
+# of the 2007-08 THMIS report and NBS's site links none, so The DHS Program's copy (AIS6)
+# is used.
+# Implementing agencies: National Bureau of Statistics (NBS) and OCGS Zanzibar, for TACAIDS
+# and the Zanzibar AIDS Commission, with the National Malaria Control Programme; Macro
+# International (MEASURE DHS).
+# =====================================================================
+country: Tanzania
+iso3: TZA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS), Office of the Chief Government Statistician (OCGS) Zanzibar, TACAIDS, ZAC, with Macro International (MEASURE DHS) -- copy from The DHS Program (fallback)
+publication_code: Tanzania HIV/AIDS and Malaria Indicator Survey 2007-08 (final report, 2008)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 4
+expect_rows: 330
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/AIS6/AIS6_05_14_09.pdf"
+  save_as: tanzania_ais_2007_08_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: tanzania_ais_2007
+geography: Total country
+
+notes: >
+  2007-08 THMIS: ANC skilled, most recent birth in 5 years (4.7); HIV prevalence women / men / total 15-49 (9.3 age, 9.4 socio-economic incl. 23 regions/islands, 9.5 demographic); ITN households (11.1); children under ITN (11.2). Fieldwork October 2007 - February 2008. NOT IN THIS ROUND: anaemia (severe only).
+
+  CROSS-CHECK (report totals): ANC skilled 97.0, HIV women 6.6 / men 4.6 / total 5.7, ITN households 39.2, children under ITN 25.7.

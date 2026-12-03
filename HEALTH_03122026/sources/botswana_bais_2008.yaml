@@ -1,0 +1,52 @@
+# =====================================================================
+# BOTSWANA AIDS IMPACT SURVEY III (BAIS III) 2008 -- NSO'S OWN FILE (Wayback `id_` capture).
+#
+# Statistics Botswana (formerly the Central Statistics Office) served the
+# Statistical Report at
+#   www.statsbots.org.bw/sites/default/files/BAIS%20III%20Statistical%20Report%202008.pdf
+# The Internet Archive's `id_` capture of 2016-11-13 returns the original bytes
+# (6.6 MB, 360 pages, text layer present).
+# Implementing agency: Central Statistics Office (now Statistics Botswana), in
+# collaboration with the National AIDS Coordinating Agency (NACA).
+# =====================================================================
+country: Botswana
+iso3: BWA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Central Statistics Office (now Statistics Botswana), in collaboration with NACA
+publication_code: Botswana AIDS Impact Survey III (BAIS III) Statistical Report (November 2009)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 1
+expect_rows: 1400
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20161113181506id_/http://www.statsbots.org.bw/sites/default/files/BAIS%20III%20Statistical%20Report%202008.pdf"
+  save_as: botswana_bais_iii_2008_statistical_report.pdf
+  download_timeout: 600
+
+parser: botswana_bais_2008
+geography: Total country
+
+notes: >
+  BAIS III, HIV prevalence of the population aged 18 months and over by sex
+  and age, Tables 72-97 (one per district / town, 26 units as printed:
+  Gaborone ... Kgalagadi North) and Table 98 (ALL Districts). Fieldwork 15 Jul
+  - 22 Oct 2008 -> period 2008, survey_type ais. Figures are WEIGHTED counts;
+  value = the printed "Percent infected - Prevalence", base_n = the weighted
+  Total tested. Rows are decoded by arithmetic (neg + pos = tested, prevalence
+  = pos / tested) because each cell is its own text line and empty sex blocks
+  print fewer cells; 3 rows have no unique consistent reading and are not
+  emitted (Gaborone 75-79, Central Serowe 80-84, Ghanzi 45-49 -- SKIPPED in
+  the module). Table 81 prints two age bands as spreadsheet dates ("9-May",
+  "14-Oct"): labels kept as printed, age_group 5-9 / 10-14. Gaborone's female
+  total prints "20.45866": kept as printed. Prevalence over 0 tested persons
+  is not emitted.
+  NOT IN THIS ROUND: no other in-scope topic (BAIS is an HIV survey). BAIS I
+  2001 (CSO) did no HIV testing; BAIS II 2004 and BAIS IV 2013 final reports
+  are not on statsbots.org.bw or in its Wayback captures (only the BAIS IV
+  preliminary Stats Brief survives).
+
+  CROSS-CHECK (Table 98 totals): men 14.2, women 20.4, both sexes 17.6.

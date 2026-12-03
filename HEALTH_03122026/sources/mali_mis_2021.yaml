@@ -1,0 +1,40 @@
+# =====================================================================
+# MALI MIS 2021 (EIP MALI 2021) FROM INSTAT'S OWN WEBSITE.
+#
+# INSTAT's live site: /laravel-filemanager/files/shares/eq/rap-eipm21_eq.pdf
+# (8.6 MB, 193 pp), the NSO's own copy of the final report (the DHS Program's
+# MIS40). Implementing agencies: Institut National de la Statistique (INSTAT)
+# with the Programme National de Lutte contre le Paludisme (PNLP); ICF
+# technical assistance.
+# =====================================================================
+country: Mali
+iso3: MLI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INSTAT), with PNLP and ICF (The DHS Program)
+publication_code: Enquête sur les Indicateurs du Paludisme au Mali 2021 (EIP Mali 2021, final report, 2022)
+frequency: ad_hoc
+verify_ssl: true
+expect_topics: 5
+expect_rows: 130
+
+discover:
+  method: static_url
+  url: "https://www.instat-mali.org/laravel-filemanager/files/shares/eq/rap-eipm21_eq.pdf"
+  save_as: mali_mis_2021_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: mali_mis_2021
+geography: Total country
+
+notes: >
+  EIP Mali 2021 (French), survey_type mis. Fieldwork 1 September - 12
+  November 2021 -> period 2021. 9 region rows. Topics: ITN households (3.1),
+  children under ITN (3.6), ANC trained provider (3.9), ANC 4+ / 8+ (3.10);
+  women with a live birth in the 2 years.
+  NOT IN THIS ROUND: anaemia (Hb < 8 only).
+
+  CROSS-CHECK (report totals): ITN households 90.9, children under ITN 73.4,
+  ANC trained provider 84.2, ANC 4+ 44.7, ANC 8+ 2.1.

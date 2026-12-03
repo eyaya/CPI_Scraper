@@ -1,0 +1,60 @@
+# =====================================================================
+# KENYA DHS 2022 FROM KNBS'S OWN FILE.
+#
+# KNBS publishes the 2022 KDHS Main Report in two volumes on knbs.or.ke.
+# Volume 1 (chapters 1-15, every indicator table) is the source; Volume 2
+# holds only the appendices (sample design, sampling errors, data quality)
+# and has no indicator tables, so it is not downloaded.
+#   Vol 1: /wp-content/uploads/2023/08/Kenya-Demographic-and-Health-Survey-2022-Main-Report-Volume-1.pdf
+#   Vol 2: /wp-content/uploads/2023/08/Kenya-Demographic-and-Health-Survey-2022-Main-Report-Volume-2.pdf
+# If the live file moves, the Internet Archive holds an `id_` capture of the
+# same KNBS path (20240521224114); an older upload sits under /2023/07/
+# (Kenya-DHS-2022-Main-Report-Volume-1.pdf). Not the DHS Program copy.
+# =====================================================================
+country: Kenya
+iso3: KEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Kenya National Bureau of Statistics (KNBS), with ICF (The DHS Program)
+publication_code: Kenya Demographic and Health Survey 2022, Main Report Volume 1 (2023)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 29
+expect_rows: 1800
+
+discover:
+  method: static_url
+  url: "https://www.knbs.or.ke/wp-content/uploads/2023/08/Kenya-Demographic-and-Health-Survey-2022-Main-Report-Volume-1.pdf"
+  save_as: kenya_dhs_2022_main_report_vol1.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: kenya_dhs_2022
+geography: Total country
+
+notes: >
+  2022 KDHS (DHS-8), 37 tables. Every indicator is printed as a background
+  table X.Y (residence, education, wealth, age, birth order, ...) plus a county
+  table X.YC (47 counties -> breakdown region; former provinces not printed).
+  The national Total is kept from X.Y only. Fieldwork 17 Feb - 31 Jul 2022.
+  Topics: CPR any/modern (7.4.2/C, currently married + sexually active
+  unmarried), demand satisfied by modern methods (7.15.1/C), neonatal
+  mortality (8.1 by 5-year window; 8.2 5-yr by sex/residence; 8.3/C 10-yr),
+  ANC skilled / 4+ / 8+ (9.1/C, 9.2/C), facility delivery (9.7/C), skilled
+  birth attendance (9.9/C), PNC in 2 days mother/newborn (9.11/C, 9.14/C),
+  low birth weight (10.1/C), DTP3, MCV1, fully vaccinated basic/national
+  (10.4/C), ARI care sought (10.6/C), ORS / zinc / ORS+zinc (10.11),
+  stunting / wasting / overweight / underweight (11.1/C), exclusive
+  breastfeeding (11.4), ITN household ownership (12.1/C), children under ITN
+  (12.6/C), health insurance, de jure household population (2.19/C),
+  disability (a lot of difficulty or cannot do in >=1 domain, adults 15+,
+  2.15.1/C women, 2.15.2/C men). Suppressed cells (*) not emitted;
+  parenthesised cells flagged.
+  NOT IN THIS ROUND: maternal mortality ratio (no maternal mortality chapter),
+  HIV prevalence (no testing), anaemia (no biomarker testing).
+
+  CROSS-CHECK (report totals): stunting 17.6, wasting 4.9, underweight 10.1,
+  EBF 59.9, DTP3 89.2, MCV1 89.0, fully basic 80.1, mCPR 56.9, demand
+  satisfied modern 74.7, ANC 4+ 66.0, facility 88.1, SBA 89.3, NMR 21,
+  ITN households 54.2, insurance 26.3.

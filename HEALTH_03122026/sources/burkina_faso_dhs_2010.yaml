@@ -1,0 +1,62 @@
+# =====================================================================
+# BURKINA FASO DHS 2010 (EDSBF-MICS IV) FROM THE WAYBACK MACHINE'S COPY OF
+# INSD'S OWN FILE.
+#
+# INSD published the full final report (French, 527 pp) at
+#   insd.bf/sites/default/files/2021-12/edsbf-mics_rapport_definitif_0.pdf
+# (also at the old site's /contenu/enquetes_recensements/enq_demo_sante/
+# edsbf_mics_rapport_definitif.pdf). The Internet Archive holds it as an
+# `id_` capture (2023-07-16), which returns INSD's original bytes: the NSO's
+# own publication (its content is the DHS Program's FR256).
+# =====================================================================
+country: Burkina Faso
+iso3: BFA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et de la Démographie (INSD), with ICF International (The DHS Program)
+publication_code: Enquête Démographique et de Santé et à Indicateurs Multiples du Burkina Faso 2010 (EDSBF-MICS IV, final report, 2012)
+frequency: ad_hoc
+verify_ssl: true
+expect_topics: 28
+expect_rows: 1000
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20230716045243id_/https://www.insd.bf/sites/default/files/2021-12/edsbf-mics_rapport_definitif_0.pdf"
+  save_as: burkina_faso_dhs_2010_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: burkina_faso_dhs_2010
+geography: Total country
+
+notes: >
+  EDSBF-MICS IV 2010 (DHS-6, French), 29 table specs (3 per HIV table) + the ANC 4+ row and the
+  MMR line, all background characteristics as printed (residence
+  Ouagadougou / Autres villes / Ensemble urbain / Rural, 13 regions ->
+  region, wealth quintile, education, ...). Fieldwork May 2010 - January
+  2011 -> period 2010, reference_period 2010/11.
+  Topics: CPR any/modern married (5.4), demand satisfied modern (5.9), NMR
+  (12.1 by 5-year period; 12.2, 12.3 10-year, no Total), ANC skilled (8.1),
+  ANC 4+ (8.2, by residence only, transposed), facility delivery (8.5), SBA
+  (8.6), PNC in 2 days mother/newborn (8.7, 8.9), low birth weight (9.1),
+  DTP3 / measles / all basic vaccinations (9.3), ARI care sought (9.5), ORS
+  / zinc (9.8), stunting / wasting / overweight / underweight (11.12),
+  exclusive breastfeeding (11.2, by age; "0-5" row = Total), anaemia
+  children/women (11.9, 11.10), ITN household (10.1), children under ITN
+  (10.4), HIV prevalence women/men/total 15-49 (15.3 age, 15.4
+  socio-economic incl. region, 15.5 demographic), MMR (13.3, 7-year period,
+  no CI printed).
+  ANC, delivery and birth weight are for births in the 5 years preceding the
+  survey (DHS-6 window), so those populations differ from the 2021 round.
+  Several landscape tables are printed as rotated text on unrotated pages;
+  the parser re-reads those pages.
+  NOT IN THIS ROUND: ANC 8+, national-schedule vaccination, ORS+zinc, health
+  insurance (not tabulated).
+
+  CROSS-CHECK (report totals, = DHS API): stunting 34.6, wasting 15.5,
+  underweight 25.7, EBF 24.8, DTP3 89.5, mCPR (married) 15.0, demand
+  satisfied modern 37.2, SBA 67.1, facility 66.3, ANC 4+ 33.7, anaemia
+  women 48.8 / children 87.8, ITN households 56.9, HIV women 1.2 / men 0.8 /
+  total 1.0, NMR (0-4 years) 28, MMR 341.

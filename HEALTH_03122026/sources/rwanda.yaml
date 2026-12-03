@@ -1,0 +1,60 @@
+# =====================================================================
+# RWANDA DHS 2025 (2025 RDHS, "DHS7") FROM NISR'S OWN SITE.
+#
+# NISR published the final report in 2026 (title page "June 2026"). Two files
+# sit on statistics.gov.rw: documents/2026-06/Rwanda-DHS-2025-Final-Report.pdf
+# and the later, larger documents/2026-08/2025%20RDHS%20Final%20Report.pdf
+# (13.9 MB, 690 pages) used here, downloaded directly from NISR (no Wayback
+# needed; a Wayback capture exists: 20261101132652). NSO-hosted, not the ICF
+# mirror.
+#
+# Earlier rounds on NISR's own domain (for the *_dhs_<year>.yaml files):
+#   2019-20 final report  documents/2025-01/Rwanda%20DHS%202019-20_FINAL%20REPORT_N.pdf
+#   2014-15 final report  documents/2025-01/Demographic%20and%20Health%20Survey%2020142015%20-%20Final%20report.pdf
+#   2010 final report     documents/2025-01/Rwanda%20Demographic%20and%20Health%20Survey%202010%20-%20Final%20Report.pdf
+# =====================================================================
+country: Rwanda
+iso3: RWA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Institute of Statistics of Rwanda (NISR), with the Ministry of Health and ICF (The DHS Program)
+publication_code: Rwanda Demographic and Health Survey 2025 (final report, 2026)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 28
+expect_rows: 1000
+
+discover:
+  method: static_url
+  url: "https://statistics.gov.rw/sites/default/files/documents/2026-08/2025%20RDHS%20Final%20Report.pdf"
+  save_as: rwanda_dhs_2025_final_report.pdf
+  download_timeout: 600
+
+parser: rwanda_dhs_2025
+geography: Total country
+
+notes: >
+  2025 RDHS (fieldwork 5 Jun - 25 Oct 2025 -> period 2025). 24 DHS-8 tables plus
+  3 district tables (Appendix D), all background characteristics as printed
+  (residence, 5 provinces -> region, wealth, education, age, sex, ...; 30
+  districts -> district for CPR, stunting/wasting/overweight/underweight, EBF).
+  Topics: household/women/men health insurance (2.14, 3.6.1, 3.6.2), CPR
+  any/modern (7.4.2: currently married and sexually active unmarried), demand
+  satisfied modern (7.15.1), NMR (8.1 with CI by 5-yr window, 8.2, 8.3), ANC
+  skilled / 4+ / 8+ (9.1, 9.2), facility delivery (9.7.1), SBA (9.9), PNC 2 days
+  mother/newborn (9.11, 9.14), LBW (10.1), DTP3 / MCV1 / fully vaccinated basic
+  and national (10.4), ARI care sought (10.6), ORS / zinc / ORS+zinc (10.13),
+  stunting / wasting / overweight / underweight (11.1, D.4), EBF (11.4, D.5),
+  MMR 149 (CI 84-215) per 100,000 for the 5 years preceding the survey (12.5),
+  HIV prevalence women / men / total by age and socioeconomic characteristics
+  (14.3, 14.4; men also 15-59).
+  NOT IN THIS ROUND'S REPORT: anaemia (tested, but results to be published
+  separately under the WHO 2024 guidelines); ITN ownership/use (no malaria
+  chapter).
+
+  CROSS-CHECK (report totals): stunting 26.8, wasting 0.9, underweight 6.1,
+  EBF 81.8, NMR 17 (CI 13-20), mCPR 64.2, CPR 69.3, demand satisfied modern
+  82.1, ANC 4+ 77.5, SBA 98.1, facility 98.1, DTP3 97.5, MCV1 96.7, insurance
+  household 86.0 / women 87.4 / men 88.2, HIV women 2.8 / men 1.5 / total 2.2,
+  MMR 149.

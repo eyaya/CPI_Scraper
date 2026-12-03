@@ -1,0 +1,57 @@
+# =====================================================================
+# MAURITANIA MICS 2015 (MICS5) FROM THE NSO'S OWN FILE (Wayback `id_` capture).
+#
+# The Office National de la Statistique served the final report at
+#   www.ons.mr/images/mics/MICS5_rapport.pdf
+# The Internet Archive's `id_` capture of 2018-02-18 returns the original
+# bytes (7.2 MB, 434 pages, text layer present). ANSADE (ONS's successor)
+# later served the same report at ansade.mr/images/mics/MICS5_rapport.pdf and
+# ansade.mr/wp-content/uploads/2022/01/MICS5_rapport.pdf. Not the UNICEF copy.
+# Implementing agency: Office National de la Statistique (ONS, now ANSADE);
+# Global MICS Programme, UNICEF technical and financial support.
+# =====================================================================
+country: Mauritania
+iso3: MRT
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Office National de la Statistique (ONS, now ANSADE); UNICEF (Global MICS Programme)
+publication_code: Enquête par grappes à indicateurs multiples (MICS5) Mauritanie 2015, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 23
+expect_rows: 700
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20180218235640id_/http://www.ons.mr:80/images/mics/MICS5_rapport.pdf"
+  save_as: mauritania_mics_2015_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 1200
+
+parser: mauritania_mics_2015
+geography: Total country
+
+notes: >
+  MICS5 (French), shared MICS reader (lang fr) after the module normalises
+  French titles, thin-space thousands and the vertical page sidebar. 16
+  tables, all background characteristics as printed: 13 wilayas (region),
+  milieu de résidence, instruction, age, langue maternelle du chef de
+  ménage, indice de bien-être économique, ... Fieldwork Jul - Nov 2015 ->
+  period 2015, survey_type mics.
+  Topics: NMR 5-year (CM.2, CM.3), stunting / wasting / overweight /
+  underweight (NU.2), EBF (NU.4), Penta 3, measles, "Toutes" (BCG, Polio 3,
+  DTP 3, PCV 3, measles per the national schedule) -> fully vaccinated
+  national (CH.2), ORS / zinc / ORS+zinc (CH.7), ARI care sought (CH.10), ITN
+  households (CH.14), children under ITN (CH.18), CPR any/modern (RH.5), ANC
+  skilled / 4+ (RH.7, RH.8), SBA (RH.10), facility delivery (RH.11), PNC
+  newborn / mother (RH.13, RH.15).
+  NOT IN THIS ROUND: low birth weight (estimated for all births), demand
+  satisfied modern (any method only), ANC 8+, insurance (not tabulated),
+  MMR, anaemia, HIV (not measured).
+
+  CROSS-CHECK (report totals): NMR 29, underweight 24.9, stunting 27.9,
+  wasting 14.8, EBF 41.4, Penta3 62.7, measles 72.4, all (national) 48.7, ORS
+  25.4, zinc 23.2, ORS+zinc 16.0, ARI 33.7, ITN households 48.5, children
+  under ITN 32.1, CPR any 17.8 / modern 15.6, ANC skilled 86.9, ANC 4+ 63.0,
+  SBA 69.3, facility 69.3, PNC newborn 57.9 / mother 57.3.

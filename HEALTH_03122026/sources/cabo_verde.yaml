@@ -1,0 +1,62 @@
+# =====================================================================
+# CABO VERDE DHS 2018 (IDSR-III) FROM INE CABO VERDE'S OWN PUBLICATION STORE.
+#
+# INE's Angular site (ine.cv) lists publication 2661 "Inquérito demográfico e
+# saúde reprodutiva (ISDR III - 2018)" (theme 21, type 2 'Publicações'; open
+# API bdmi.ine.cv/site_deploy_api/api/Publication?codeTheme=21). Its
+# attachment "rapport-final_idsr-iii.pdf" (GenericFile/GetFile?codePublication=
+# 2661&publicationType=divulgacao) is the full final report (Abril 2020, 503
+# pages), served from the upload URL below. NSO-hosted. The survey was run by
+# INE and the Ministério da Saúde e da Segurança Social with Utica
+# International, NOT ICF: there is no DHS Program copy to fall back on.
+#
+# Earlier rounds on the same store: IDSR-II 2005 (publication 662,
+# cv_idsr-ii.pdf; also ine.cv/actualise/publicacao/files/...CV_IDSR-II.pdf,
+# Wayback 20121113183601) and IDSR-I 1998 (publication 627) - both before
+# the 2008-2025 window, not built.
+# =====================================================================
+country: Cabo_Verde
+iso3: CPV
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE) and Ministério da Saúde e da Segurança Social, with Utica International
+publication_code: III Inquérito Demográfico e de Saúde Reprodutiva (IDSR-III) 2018 (relatório final, 2020)
+frequency: ad_hoc
+expect_topics: 28
+expect_rows: 850
+
+discover:
+  method: static_url
+  url: "https://bdmi.ine.cv/site_deploy_api/Uploads/20250401_162246_5dacda91-fad7-4825-8cb1-00598b3d243e.pdf"
+  save_as: cabo_verde_dhs_2018_final_report.pdf
+  download_timeout: 600
+
+parser: cabo_verde_dhs_2018
+geography: Total country
+
+notes: >
+  DHS-7-style report produced without ICF, Portuguese ("Tabela X.Y" titles,
+  thousands printed with a point). Fieldwork Feb - May 2018 -> period 2018.
+  Regional breakdown = the 10 study domains (Domínio de estudo): the 9
+  inhabited islands with Santiago split into Santiago Norte / Santiago Sul ->
+  region (concelhos are not tabulated). Topics: health insurance women/men
+  (3.7.1, 3.7.2), CPR any/modern (7.4.1), demand satisfied modern (7.12.1),
+  NMR (8.1 by 5-year period; 8.3 5-year and 8.4 10-year by background), ANC
+  skilled (9.1), ANC 4+ by residence (9.2, transposed), facility delivery
+  (9.5), SBA (9.6), PNC within 2 days mother/newborn (9.9, 9.11), low birth
+  weight (10.1), DTP3 / MCV1 / all basic / all age-appropriate (national
+  schedule) (10.3), ARI care sought (10.5), ORS / zinc / ORS+zinc (10.10),
+  stunting/wasting/overweight/underweight (11.1), EBF by age (11.3; 0-5 =
+  national), anaemia children/women (11.8, 11.12.1), HIV prevalence
+  women/men/total (13.3 by age, 13.4, 13.5).
+  NOT IN THIS ROUND'S REPORT: maternal mortality (no sibling module), ITN
+  ownership / use (no malaria chapter), ANC 8+. Table 10.10's wealth-quintile
+  block is misprinted (labels one row off) and is dropped.
+
+  CROSS-CHECK (report totals): CPR 57.5 / modern 56.3, demand satisfied modern
+  68.5, NMR 12 (0-4 years), ANC skilled 98.8, ANC 4+ 85.6, facility 97.0, SBA
+  97.3, PNC mother 87.2 / newborn 91.1, LBW 9.6, DTP3 95.0, MCV1 96.9, basic
+  90.8, age-appropriate 79.8, ORS 55.7, zinc 8.8, stunting 6.0, wasting 2.4,
+  EBF 41.8, anaemia children 42.7 / women 20.6, insurance women 33.0 / men
+  29.9, HIV 0.6 women / 0.2 men / 0.4 total.

@@ -1,0 +1,51 @@
+# =====================================================================
+# MALAWI DHS 2024 -- NSO MALAWI'S OWN COPY.
+#
+# NSO Malawi's CMS now attaches the full final report as
+# cms.nsomalawi.mw/api/download/758/2024-MDHS-Main-Report.pdf (found
+# 2026-11-27). Until then only the fact sheet, wall chart, Key Indicators
+# Report and chapter slide decks were posted, and the round was read from the
+# DHS Program's copy (FR398) as a fallback. Checked on 2026-11-27: the parser
+# gives the identical 805 rows and values from both files, and all CHECKS match.
+# =====================================================================
+country: Malawi
+iso3: MWI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Statistical Office (NSO), with ICF (The DHS Program)
+publication_code: Malawi Demographic and Health Survey 2024 (final report, 2026)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 31
+expect_rows: 780
+
+discover:
+  method: static_url
+  url: "https://cms.nsomalawi.mw/api/download/758/2024-MDHS-Main-Report.pdf"
+  save_as: malawi_dhs_2024_final_report.pdf
+  download_timeout: 600
+
+parser: malawi_dhs_2024
+geography: Total country
+
+notes: >
+  24 DHS-8 tables plus the MMR box (18.5), all background characteristics as
+  printed (residence, 3 regions, wealth, education, age, sex, birth order, ...).
+  The 2024 main report has no district tables. Fieldwork May - Aug 2024 ->
+  period 2024. Topics: health insurance women/men (3.9.1/3.9.2, "any health
+  insurance"), CPR any/modern for currently married and sexually active
+  unmarried women (7.4.2), demand satisfied by modern methods (7.15.1), NMR
+  (8.1 with CI; 8.2; 8.3), ANC skilled / 4+ / 8+ (9.1, 9.2), facility delivery
+  (9.7), SBA (9.9), PNC mother/newborn in 2 days (9.11, 9.14), low birth weight
+  (10.1), DPT3, MR1, fully vaccinated basic/national (10.4), ARI care sought
+  (10.6), ORS / zinc / ORS+zinc (10.11), stunting / wasting / overweight /
+  underweight (11.1), EBF (11.4), anaemia children/women (11.12, 11.17), ITN
+  ownership (12.1), children under ITN (12.6), MMR 224 (CI 150-297, 18.5).
+  NOT IN THIS ROUND: HIV prevalence (no HIV testing in the 2024 MDHS).
+
+  CROSS-CHECK (report totals): stunting 37.8, wasting 1.8, underweight 9.7,
+  EBF 60.1, DPT3 84.8, MR1 88.2, mCPR (married) 66.4, demand satisfied modern
+  82.1, SBA 96.3, facility 96.9, anaemia children 56.1 / women 35.7, ITN
+  households 58.5, insurance women 1.0 / men 1.8, NMR 0-4 yrs 24 [20, 28],
+  MMR 224.

@@ -1,0 +1,48 @@
+# =====================================================================
+# ESWATINI (SWAZILAND) MICS 2010 (MICS4) FROM THE WAYBACK MACHINE'S COPY OF
+# THE CENTRAL STATISTICAL OFFICE'S OWN FILE -- PARTIAL ROUND.
+#
+# CSO served the Final Report (428 pages) at
+#   www.swazistats.org.sz/images/reports/2010%20SWAZILAND%20MICS4%20REPORT.pdf
+# The Internet Archive holds an `id_` capture (2018-02-19), which returns
+# CSO's original bytes: the NSO's own publication (UNICEF's copy is not
+# retrievable: the S3 object answers 403 in every capture).
+# Implementing agency: Central Statistical Office (CSO), with the Ministry of
+# Health and partners; global MICS programme, support from UNICEF.
+# Most CM / NU / CH tables in this PDF have a broken text layer (shifted or
+# Type-3 glyph encoding); only the reproductive-health tables are read.
+# =====================================================================
+country: Eswatini
+iso3: SWZ
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Central Statistical Office (CSO) of Eswatini; UNICEF (global MICS programme)
+publication_code: Swaziland Multiple Indicator Cluster Survey 2010, Final Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 6
+expect_rows: 140
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20180219045844id_/http://www.swazistats.org.sz:80/images/reports/2010%20SWAZILAND%20MICS4%20REPORT.pdf"
+  save_as: eswatini_mics_2010_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: eswatini_mics_2010
+geography: Total country
+
+notes: >
+  MICS4, read with the shared MICS reader (parsers/mics_report.py). PARTIAL:
+  5 reproductive-health tables (4 regions, area, age, education, wealth,
+  ...): CPR any / modern (RH.4A), ANC skilled (RH.6), ANC 4+ (RH.7), SBA
+  (RH.9), facility delivery (RH.10). Period 2010, survey_type mics.
+  NOT IN THIS ROUND: NMR, nutrition, breastfeeding, vaccination, diarrhoea,
+  ARI, ITN (tables have an unreadable text layer; no OCR); demand satisfied
+  by modern methods (any method only); PNC, ANC 8+ (not tabulated); anaemia,
+  HIV, health insurance.
+
+  CROSS-CHECK (report totals): CPR any 65.2 / modern 63.0, ANC skilled 96.8,
+  ANC 4+ 76.6, SBA 82.0, facility 80.4.

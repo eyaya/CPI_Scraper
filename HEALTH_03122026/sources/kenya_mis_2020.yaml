@@ -1,0 +1,35 @@
+# =====================================================================
+# KENYA MIS 2020 -- DHS PROGRAM (ICF) COPY: FALLBACK, NO KNBS-HOSTED FILE.
+#
+# KNBS's WordPress media library (searched Nov 2026) and the Internet Archive's index of
+# PDFs on www.knbs.or.ke hold no copy of the 2020 KMIS report, so The DHS Program's copy
+# (MIS36) is used. If KNBS posts the file, point `url` at it.
+# Implementing agencies: Ministry of Health Division of National Malaria Programme (DNMP)
+# and the Kenya National Bureau of Statistics (KNBS); ICF (The DHS Program).
+# =====================================================================
+country: Kenya
+iso3: KEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Division of National Malaria Programme (Ministry of Health), Kenya National Bureau of Statistics (KNBS), with ICF (The DHS Program) -- copy from The DHS Program (fallback)
+publication_code: Kenya Malaria Indicator Survey 2020 (final report, September 2021)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 4
+expect_rows: 70
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/MIS36/MIS36.pdf"
+  save_as: kenya_mis_2020_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: kenya_mis_2020
+geography: Total country
+
+notes: >
+  2020 KMIS, 4 tables: ITN households (3.1), children under ITN (3.6), ANC skilled (3.10) and ANC 8+ (3.11), most recent live birth in 2 years. Breakdowns: residence, malaria endemicity zone (5), education, wealth, age, sex. Fieldwork November - December 2020. NOT IN THIS ROUND: ANC 4+ (4-7 and 8+ printed separately, not summed), anaemia (distribution only); no other in-scope module.
+
+  CROSS-CHECK (report totals): ITN households 49.0, children under ITN 42.0, ANC skilled 92.8, ANC 8+ 3.6.

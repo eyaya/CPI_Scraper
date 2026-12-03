@@ -1,0 +1,46 @@
+# =====================================================================
+# MADAGASCAR DHS 2008-09 (EDSMD-IV) FROM INSTAT'S OWN SITE.
+#
+# INSTAT serves the final report at
+#   www.instat.mg/documents/upload/main/INSTAT_EDSMD-IV_2008-2009_30-04-2010.pdf
+# (5.1 MB, 474 pages, live; Wayback captures exist of it and of the older
+# path www.instat.mg/pdf/eds2008-2009.pdf). NSO-hosted, not the ICF mirror.
+# =====================================================================
+country: Madagascar
+iso3: MDG
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INSTAT), with ICF Macro (MEASURE DHS)
+publication_code: Enquête Démographique et de Santé de Madagascar (EDSMD-IV) 2008-2009 (final report, 2010)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 21
+expect_rows: 700
+
+discover:
+  method: static_url
+  url: "https://www.instat.mg/documents/upload/main/INSTAT_EDSMD-IV_2008-2009_30-04-2010.pdf"
+  save_as: madagascar_dhs_2008_final_report.pdf
+  download_timeout: 900
+
+parser: madagascar_dhs_2008
+geography: Total country
+
+notes: >
+  EDSMD-IV 2008-2009 (fieldwork Nov 2008 - Aug 2009 -> period 2008,
+  reference_period 2008/09), French report, DHS-5. Wide tables are typeset
+  sideways on portrait pages and are re-read by the module. 22 regions ->
+  region; residence as Capitale / Autres Villes / Ensemble Urbain / Rural.
+  Tables: CPR any/modern (5.5), ANC skilled (8.1), ANC 4+ by residence (8.2),
+  facility (8.5), SBA (8.6), LBW (9.1), DTP3 / measles / all basic (9.3), ARI
+  care (9.5), ORS / zinc (9.9), ITN households (10.1), children under ITN
+  (10.2), EBF (11.2), anaemia children/women (11.9, 11.10), stunting (11.12),
+  NMR (12.1 by period; 12.2-12.3 10-year), MMR 498 for 2002-2009 (13.4).
+  NOT IN THIS ROUND'S REPORT: HIV prevalence (not tested), any health
+  insurance (by type only), demand satisfied by modern methods, PNC within 2
+  days, wasting/overweight/underweight (height-for-age only), ORS+zinc.
+  CROSS-CHECK: mCPR 29.2, CPR 39.9, ANC skilled 86.3, ANC 4+ 49.3, facility
+  35.3, SBA 43.9, DTP3 72.8, all basic 61.6, stunting 50.1, EBF 50.7, anaemia
+  children 50.3 / women 35.3, ITN households 57.0, children under ITN 45.8,
+  NMR (0-4 years) 24, MMR 498.

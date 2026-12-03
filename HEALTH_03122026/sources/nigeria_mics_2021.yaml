@@ -1,0 +1,63 @@
+# =====================================================================
+# NIGERIA MICS 2021 (MICS6) FROM UNICEF'S MICS COPY -- UNICEF MICS FALLBACK.
+#
+# NBS serves the report at nigerianstat.gov.ng/download/1241209
+# ("2021 Nigeria Multiple Indicator Cluster Survey.pdf", 391 MB, live), but that
+# file is a scan of the printed book (CorelDRAW print file, one page image per
+# page) with an ABBYY FineReader OCR text layer: rows are missing from its text
+# (e.g. TM.3.1 prints no Urban/Rural rows in the text) and cells are misread
+# ("n" for "na", "b_", "condor"). Using it would mean relying on OCR, which the
+# project rules out, so the same report is read from UNICEF's born-digital
+# copy (804 pages, text layer)
+#   mics-surveys-prod.s3.amazonaws.com/MICS6/West and Central Africa/Nigeria/2021/Survey findings/Nigeria 2021_MICS_SFR_English.pdf
+# via its Wayback `id_` capture (2023-01-30); the live S3 object answers 403.
+# Implementing agency: National Bureau of Statistics (NBS), with the National
+# Primary Health Care Development Agency (NPHCDA; MICS/NICS); technical support
+# from UNICEF; funded by the Government, UNICEF, Gavi and the BMGF.
+# =====================================================================
+country: Nigeria
+iso3: NGA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS), with NPHCDA; UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Nigeria Multiple Indicator Cluster Survey 2021, Survey Findings Report (MICS/NICS)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 21
+expect_rows: 1800
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20230130120916id_/https://mics-surveys-prod.s3.amazonaws.com/MICS6/West%20and%20Central%20Africa/Nigeria/2021/Survey%20findings/Nigeria%202021_MICS_SFR_English.pdf"
+  save_as: nigeria_mics_2021_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: nigeria_mics_2021
+geography: Total country
+
+notes: >
+  MICS6 (MICS/NICS), read with the shared MICS reader (parsers/mics_report.py)
+  after a light page normalisation in the module. 19 table specs, all
+  background characteristics as printed: area, 6 geopolitical zones (-> zone),
+  36 states + FCT (-> region), education, age, ethnicity, wealth index
+  quintile, ... Fieldwork September - December 2021 -> period 2021, survey_type mics.
+  Topics: CPR any/modern (TM.3.1), demand satisfied by modern methods (TM.3.3),
+  ANC skilled / 4+ / 8+ (TM.4.1, TM.4.2), facility delivery (TM.6.1), skilled
+  attendance (TM.6.2), post-natal check newborn / mother (TM.8.2, TM.8.7),
+  neonatal mortality (CS.2, CS.3), DTP3, MCV1, basic antigens, all 1YL antigens
+  (TC.1.2, 12-23 months), basic / all antigens (TC.1.2, 24-35 months), ORS /
+  zinc / ORS+zinc (TC.3.3), ARI care sought (TC.5.1), EBF (TC.7.3), health
+  insurance women / men / children 5-17 / under 5 (EQ.2.x).
+  NOT IN THIS ROUND: stunting / wasting / overweight / underweight
+  (anthropometry module dropped in 2021), ITN ownership/use (no net tables),
+  low birth weight (TM.7.1 prints only infants weighed), anaemia, HIV,
+  maternal mortality (not measured).
+
+  CROSS-CHECK (report totals): CPR any 21.7 / modern 18.2, demand satisfied
+  modern 39.9, ANC skilled 69.6, ANC 4+ 60.4, ANC 8+ 23.2, facility 49.0, SBA
+  50.7, PNC newborn 62.4 / mother 61.4, NMR 34, DTP3 56.6, MCV1 60.3, basic
+  44.2 (12-23m) / 44.0 (24-35m), all 1YL 35.6, all antigens (24-35m) 20.6, ORS
+  45.7, zinc 40.3, ORS+zinc 25.5, ARI 39.4, EBF 34.4, insurance women 2.8 /
+  men 2.7 / 5-17 2.9 / under 5 2.7.

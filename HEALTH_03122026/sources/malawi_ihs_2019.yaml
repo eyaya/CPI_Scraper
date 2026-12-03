@@ -1,0 +1,39 @@
+# =====================================================================
+# MALAWI IHS5 2019/20 -- NSO MALAWI'S OWN FILE (Wayback id_ capture).
+#
+# nsomalawi.mw/images/stories/data_on_line/economics/ihs/IHS5/IHS5_Final_Report.pdf,
+# captured 2022-04-07. Implementing agency: National Statistical Office (NSO),
+# with World Bank (LSMS-ISA) technical support.
+# =====================================================================
+country: Malawi
+iso3: MWI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: "National Statistical Office (NSO) Malawi, with the World Bank (LSMS-ISA)"
+publication_code: "Malawi Fifth Integrated Household Survey (IHS5) 2019-2020, Household Socio-economic Characteristics Report"
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 6
+expect_rows: 170
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20220407060259id_/http://www.nsomalawi.mw/images/stories/data_on_line/economics/ihs/IHS5/IHS5_Final_Report.pdf"
+  save_as: malawi_ihs_2019_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: malawi_ihs_2019
+geography: Total country
+
+notes: >
+  Fieldwork April 2019 - March 2020 -> period 2019, reference_period 2019/20.
+  Tables 4.1 + Annex 4.1 illness/injury (14 days); 4.5 + Annex 4.5 delivery in
+  hospital; 11.1 underweight / stunting / wasting totals, children 0-59
+  months; 11.3 + Annex 11.3 measles vaccine, children 9 months and older
+  (national row misprinted 9.3.0, read as 93.0 per the text). Districts (32)
+  come from the Annex tables (table ids A4.1, A4.5, A11.3). Not available:
+  consultation total, skilled attendance total, insurance, disability. CROSS-
+  CHECK: ill 26.9, facility 95.8, underweight 12.4, stunting 33.7, wasting
+  3.7, measles 93.0.

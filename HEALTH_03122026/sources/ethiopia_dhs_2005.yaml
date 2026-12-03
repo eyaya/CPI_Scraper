@@ -1,0 +1,54 @@
+# =====================================================================
+# ETHIOPIA DHS 2005 FROM ESS'S OWN FILE (WAYBACK id_ CAPTURE).
+#
+# ESS's media library holds the full 2005 EDHS report at
+#   ess.gov.et/wp-content/uploads/2005/10/dhs_survey_report_2005.pdf
+# (ess.gov.et does not resolve from this machine; the 2026-07-16 `id_`
+# capture returns ESS's original bytes, 425 pages, complete). Not the DHS
+# Program copy.
+# Implemented by the Population and Housing Census Commission Office (PHCCO,
+# merged into the Central Statistical Agency, now ESS) under the Ministry of
+# Health, with ORC Macro; published by CSA.
+# =====================================================================
+country: Ethiopia
+iso3: ETH
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Central Statistical Agency (CSA, now Ethiopian Statistical Service; survey run by its Population and Housing Census Commission Office), with ORC Macro (MEASURE DHS)
+publication_code: Ethiopia Demographic and Health Survey 2005 (final report, 2006)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 21
+expect_rows: 650
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20260716193644id_/https://ess.gov.et/wp-content/uploads/2005/10/dhs_survey_report_2005.pdf"
+  save_as: ethiopia_dhs_2005_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: ethiopia_dhs_2005
+geography: Total country
+
+notes: >
+  2005 EDHS (DHS-5), fieldwork 27 Apr - 30 Aug 2005 -> period 2005. 11
+  regions -> region. Tables: CPR any/modern (5.5), NMR (8.1 5-yr; 8.2/8.3
+  10-yr), ANC from a health professional (9.1), ANC 4+ by residence (9.2),
+  delivery assisted by a health professional (9.6), low birth weight (10.1),
+  DTP3 / measles / all basic (10.3), ARI care sought (10.5), ORS / zinc
+  (10.8), EBF < 6 months, youngest children under 3 (11.2), anaemia children
+  / women (11.9, 11.10), stunting / wasting / underweight on the NCHS/CDC/WHO
+  reference (11.11, not comparable with 2011+), ITN household ownership /
+  children under ITN (12.1, 12.2), HIV women / men / total 15-49 (14.3,
+  14.4), MMR 673 (CI 548-799), 0-6 years before the survey (15.2).
+  NOT IN THIS ROUND: demand satisfied by modern methods (any-method only),
+  facility delivery (public / private printed separately, no total column),
+  PNC within 2 days (timing distribution only), overweight (no +2 SD
+  column), fully vaccinated (national), ORS+zinc, health insurance.
+
+  CROSS-CHECK (report totals): CPR 14.7 / mCPR 13.9, ANC 27.6, ANC 4+ 12.2,
+  SBA 5.7, DTP3 31.9, measles 34.9, all basic 20.4, stunting 46.5, wasting
+  10.5, underweight 38.4, anaemia children 53.5 / women 26.6, ITN households
+  3.4, HIV 1.9 / 0.9 / 1.4, MMR 673.

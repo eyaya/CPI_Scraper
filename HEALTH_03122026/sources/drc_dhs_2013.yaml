@@ -1,0 +1,61 @@
+# =====================================================================
+# DR CONGO DHS 2013-14 (EDS-RDC II) FROM THE INS'S OWN FILE (WAYBACK).
+#
+# The round was run by the Ministère du Plan et Suivi de la Mise en oeuvre de
+# la Révolution de la Modernité (MPSMRM) and the Ministère de la Santé
+# Publique, with the Institut National de la Statistique (INS, an agency of
+# the Ministry of Plan). The INS published the full report on its own domain
+# (INS domain, not a Ministry of Plan domain):
+#   http://www.ins-rdc.org/sites/default/files/eds%202013_2014.pdf
+# held by the Internet Archive as an `id_` capture (2015-08-21; 4.27 MB,
+# 696 pp), byte-identical to the DHS Program's FR300. ins-rdc.org itself now
+# answers 403 to scripts (a 2024 capture of the same file exists under
+# /files/sites/default/files/). NSO-hosted copy, not the ICF mirror.
+# Latest round: drc.yaml.
+# =====================================================================
+country: DR_Congo
+iso3: COD
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ministère du Plan (MPSMRM) and Ministère de la Santé Publique, with the INS and ICF International
+publication_code: Enquête Démographique et de Santé en RDC 2013-2014 (EDS-RDC II, final report, 2014)
+frequency: ad_hoc
+expect_topics: 26
+expect_rows: 900
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20150821015132id_/http://www.ins-rdc.org/sites/default/files/eds%202013_2014.pdf"
+  save_as: drc_dhs_2013_14_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: drc_dhs_2013
+geography: Total country
+
+notes: >
+  EDS-RDC II 2013-2014 (DHS-6, French), 23 tables + ANC 4+ and MMR
+  lines, all background characteristics as printed (residence, the 11
+  provinces of the time -> region, education, wealth quintile, ...).
+  Fieldwork Nov 2013 - Feb 2014 -> period 2013, reference_period 2013/14.
+  Topics: CPR any/modern (7.4), demand satisfied modern (7.9.1), NMR (8.1 by
+  5-yr window; 8.2 / 8.3 10-yr), ANC skilled (9.1, most recent birth, 5 yrs),
+  ANC 4+ (9.2, by residence only), facility delivery (9.5), SBA (9.6), PNC
+  within 2 days mother/newborn (9.7, 9.9), low birth weight (10.1), DTP3 /
+  measles / all basic (10.3), ARI care sought (10.5), ORS / zinc (10.8),
+  stunting / wasting / overweight / underweight (11.1), EBF (11.3, by age;
+  0-5 row = total), anaemia children/women (11.7, 11.11.1), ITN household
+  (12.1), children under ITN (12.6), MMR (13.3, 7 years, 846, no CI
+  printed), HIV prevalence women / men / total 15-49 (15.3 age, 15.4
+  socio-economic, 15.5 socio-demographic). Landscape tables are typeset as
+  rotated text and re-read in reading order by the parser.
+  NOT IN THIS ROUND: ANC 8+, ORS+zinc, fully vaccinated per national
+  schedule, health insurance (3.8.x print each type and "Aucune" only; no
+  "any insurance" column, and 100 - "Aucune" would be derived).
+
+  CROSS-CHECK (report totals): CPR 20.4, mCPR 7.8, demand satisfied modern
+  16.3, ANC skilled 88.4, ANC 4+ 48.0, facility 79.9, SBA 80.1, DTP3 60.5,
+  measles 71.6, stunting 42.7, wasting 7.9, underweight 22.6, EBF 47.6,
+  anaemia women 38.4 / children 59.8, ITN households 70.0, children under
+  ITN 55.8, HIV 1.6 / 0.6 / 1.2, MMR 846.

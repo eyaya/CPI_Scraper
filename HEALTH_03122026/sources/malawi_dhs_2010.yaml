@@ -1,0 +1,52 @@
+# =====================================================================
+# MALAWI DHS 2010 FROM NSO MALAWI'S OWN FILE (Wayback `id_` capture).
+#
+# NSO served the report on its former Joomla site at
+#   www.nsomalawi.mw/images/stories/data_on_line/demography/MDHS2010/
+#   MDHS2010 report.pdf
+# (404 since the 2024 site rebuild). The Internet Archive's `id_` capture of
+# 2016-12-25 returns NSO's original bytes. Not the DHS Program copy.
+# =====================================================================
+country: Malawi
+iso3: MWI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Statistical Office (NSO), with ICF Macro (MEASURE DHS)
+publication_code: Malawi Demographic and Health Survey 2010 (final report, 2011)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 26
+expect_rows: 1250
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20161225015918id_/http://www.nsomalawi.mw/images/stories/data_on_line/demography/MDHS2010/MDHS2010%20report.pdf"
+  save_as: malawi_dhs_2010_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: malawi_dhs_2010
+geography: Total country
+
+notes: >
+  DHS-6 main tables by background characteristics (3 regions) plus Appendix A
+  district tables (27 districts: "Nkhata Bay and Likoma" combined; breakdown
+  `district`). Fieldwork Jun - Nov 2010 -> period 2010. Topics: CPR any/modern
+  (5.5, A-5.5.1), NMR (8.1 by 5-yr window; 8.3/8.4 10-yr), ANC skilled (9.1,
+  A-9.1), ANC 4+ by residence (9.2, transposed), facility delivery (9.5,
+  A-9.5), SBA (9.6, A-9.6), PNC mother in 2 days (9.7, A-9.7), low birth
+  weight (10.1, A-10.1), DPT3 / measles / all basic (10.3, A-10.3), ARI care
+  from a facility or provider (10.6, A-10.6), ORS / zinc (10.10, A-10.10),
+  anthropometry (11.1, A-11.1), EBF by age band (11.3), anaemia children
+  (11.7, A-11.7), anaemia non-pregnant (11.11.1, A-) and pregnant (11.11.2)
+  women, ITN households (12.1, A-12.1), children under ITN (12.3, A-12.3), HIV
+  prevalence women/men/total (14.5), MMR 675 (16.3, no CI printed).
+  NOT IN THIS ROUND: demand satisfied by modern methods (only total demand
+  satisfied printed), fully vaccinated (national schedule), ORS+zinc, newborn
+  PNC, ANC 8+, health insurance, district HIV.
+
+  CROSS-CHECK (report totals): stunting 47.1, wasting 4.0, underweight 12.8,
+  mCPR 42.2, CPR 46.1, DPT3 93.0, measles 93.0, all basic 80.9, SBA 71.4,
+  facility 73.2, ANC skilled 94.7, ANC 4+ 45.5, PNC mother 43.0, HIV women
+  12.9 / men 8.1 / total 10.6, MMR 675.

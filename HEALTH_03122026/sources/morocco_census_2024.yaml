@@ -1,0 +1,45 @@
+# =====================================================================
+# MOROCCO RGPH 2024 -- "LES PERSONNES EN SITUATION DE HANDICAP AU MAROC,
+# ANALYSE ISSUE DU RGPH DE 2024" (March 2026) -- NSO'S OWN FILE (live).
+#
+# The Haut-Commissariat au Plan (HCP) serves the report at hcp.ma/file/247343
+# (presentation page: hcp.ma/Les-personnes-en-situation-de-handicap-au-Maroc-
+# Analyse-issue-du-RGPH-de-2024-Mars-2026_a4268.html). 1.6 MB, 42 pages, text
+# layer present.
+# Implementing agency: Haut-Commissariat au Plan (HCP), in partnership with UNFPA.
+# =====================================================================
+country: Morocco
+iso3: MAR
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Haut-Commissariat au Plan (HCP), in partnership with UNFPA Maroc
+publication_code: Les personnes en situation de handicap au Maroc - Analyse issue du RGPH de 2024 (mars 2026)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 1
+expect_rows: 60
+
+discover:
+  method: static_url
+  url: "https://www.hcp.ma/file/247343"
+  save_as: morocco_rgph_2024_handicap_report.pdf
+  download_timeout: 600
+
+parser: morocco_census_2024
+geography: Total country
+
+notes: >
+  Disability prevalence (great or total incapacity in at least one of six
+  functional domains), whole population, from Tableau 7: 12 regions and
+  National x Urbain / Rural (breakdown residence within the region) and
+  Masculin / Féminin (male / female populations) and Total. Census 2024 ->
+  period 2024, survey_type census. No base counts printed.
+  NOT IN THIS ROUND: prevalence by age (text and Figure 1 only), prevalence
+  by functional domain (different quantity). Health surveys: the ENPSF
+  2011 / 2018 (Enquête nationale sur la population et la santé familiale) were
+  carried out by the Ministry of Health "in coordination with" HCP -- not an
+  HCP-implemented survey, so excluded under the statistics-office rule.
+
+  CROSS-CHECK (report totals): national 4.8 (male 4.7, female 4.8; urban 4.2,
+  rural 5.6).

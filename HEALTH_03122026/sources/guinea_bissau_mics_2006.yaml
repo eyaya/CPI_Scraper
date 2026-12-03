@@ -1,0 +1,57 @@
+# =====================================================================
+# GUINEA-BISSAU MICS 2006 (MICS3) FROM THE NSO'S OWN SITE.
+#
+# INE Guinea-Bissau lists every MICS report on its "Relatórios" page
+#   www.stat-guinebissau.com/Menu_principal/Pubicações/relatorios.html
+# and serves the MICS3 final report (in French) at
+# Menu_principal/Pubicações/MICS/MICS-2006.pdf (2.7 MB, 259 pages, text layer
+# present). Not the UNICEF copy. Implementing agency: Institut National de la
+# Statistique et du Recensement (INEC, now INE), Ministère de l'Economie;
+# Global MICS Programme with UNICEF support.
+# =====================================================================
+country: Guinea-Bissau
+iso3: GNB
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INEC, now INE Guiné-Bissau); UNICEF (Global MICS Programme)
+publication_code: Enquête par grappes à indicateurs multiples (MICS3) Guinée-Bissau 2006, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 16
+expect_rows: 380
+
+discover:
+  method: static_url
+  url: "https://www.stat-guinebissau.com/Menu_principal/Pubica%C3%A7%C3%B5es/MICS/MICS-2006.pdf"
+  save_as: guinea_bissau_mics_2006_final_report.pdf
+  download_timeout: 1200
+
+parser: guinea_bissau_mics_2006
+geography: Total country
+
+notes: >
+  MICS3 (French). Its tables print each group heading as a block of short
+  lines centred vertically beside the rows, so the module rebuilds each table
+  from its known row labels (every row must end up with exactly the table's
+  column count, else it raises) and inserts the report's own heading text
+  before each group; then the shared MICS reader (lang fr) reads it. 9
+  tables: 4 regions (SAB Capital, EST, NORD, SUD -> region), milieu, sexe,
+  âge, niveau d'instruction (mère / femme / chef de ménage), quintiles de
+  l'indice de richesse, langue maternelle du chef de ménage, nombre
+  d'enfants vivants. An N printed with "*" suppresses the figure computed on
+  it; an N in parentheses carries the 25-49 cases caution onto it.
+  Fieldwork 2006 -> period 2006, survey_type mics.
+  Topics: underweight / stunting / wasting / overweight (NU.1), EBF (NU.3),
+  DTP3 / measles / all = basic (CH.2), care sought for suspected pneumonia
+  (CH.6), ITN households (CH.10), children under ITN (CH.11), CPR any/modern
+  (RH.1), ANC skilled (RH.3), SBA and facility delivery (RH.5).
+  NOT IN THIS ROUND: NMR (CM.1 prints only indirect IMR/U5MR), ORS (no
+  "any ORS" column in CH.4), low birth weight (estimate), demand satisfied
+  modern (RH.2 is any method), ANC 4+, postnatal care, insurance, anaemia,
+  HIV, maternal mortality (RH.6 indirect estimate printed without a unit).
+
+  CROSS-CHECK (report totals): underweight 19.4, stunting 40.9, wasting 7.2,
+  overweight 8.5, EBF 16.1, DTP3 62.1, measles 75.1, all 50.0, suspected
+  pneumonia care 56.5, ITN households 43.6, children under ITN 39.0, CPR any
+  10.3 / modern 6.1, ANC skilled 77.9, SBA 38.8, facility 35.9.

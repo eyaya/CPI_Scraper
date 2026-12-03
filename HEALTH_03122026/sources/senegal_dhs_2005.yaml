@@ -1,0 +1,57 @@
+# =====================================================================
+# SENEGAL DHS 2005 (EDS-IV) FROM ANSD'S OWN WEBSITE.
+#
+# ANSD hosts the full French final report (Avril 2006, 487 pages) at
+#   ansd.sn/sites/default/files/2023-05/FR177.pdf
+# linked from ansd.sn/enquete. NSO-hosted (the file is named after the DHS
+# Program's FR177, but served by ANSD), not the ICF mirror.
+# Implementing agencies: Centre de Recherche pour le Développement Humain (CRDH)
+# for the Ministère de la Santé et de la Prévention Médicale, with ORC Macro;
+# the statistics office of the time, the Direction de la Prévision et de la
+# Statistique (DPS, ANSD's predecessor), is named in the report for the
+# sampling (RGPH-2002 frame), household listing and field supervision.
+# =====================================================================
+country: Senegal
+iso3: SEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Centre de Recherche pour le Développement Humain (CRDH) for the Ministère de la Santé et de la Prévention Médicale, with the Direction de la Prévision et de la Statistique (DPS, now ANSD) and ORC Macro (MEASURE DHS+)
+publication_code: Enquête Démographique et de Santé Sénégal 2005 (EDS-IV, rapport final, 2006)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 20
+expect_rows: 600
+
+discover:
+  method: static_url
+  url: "https://www.ansd.sn/sites/default/files/2023-05/FR177.pdf"
+  save_as: senegal_dhs_2005_final_report.pdf
+  download_timeout: 900
+
+parser: senegal_dhs_2005
+geography: Total country
+
+notes: >
+  DHS-4, French report. Fieldwork February - June 2005 -> period 2005,
+  reference_period 2005. Région = the 11 administrative regions of 2005 ->
+  region. Topics: CPR any/modern (5.5), ANC 4+ by residence (8.2, transposed),
+  PNC mother within 2 days for the most recent NON-INSTITUTIONAL birth (8.8),
+  DTP3 / MCV1 / all basic (8.11), care sought for ARI and/or fever (8.13),
+  ORS sachets (8.17), ITN households (9.1), children under ITN (9.2), EBF (10.2,
+  "Moins de 6 mois" = national), anaemia children/women (10.10, 10.11),
+  stunting / wasting / underweight on the NCHS reference (10.13), NMR (11.1
+  by 5-year period; 11.2 / 11.3 10-year), HIV prevalence women/men/total
+  (15.3 by age with the totals, 15.4 by background), MMR 401 for the 0-6
+  years before the survey (12.4, direct sisterhood estimate, no CI printed).
+  NOT IN THIS ROUND: ANC skilled provider, SBA, facility delivery (8.1, 8.5,
+  8.6 print distributions only, no summary column; not derived), low birth
+  weight (8.7 is a share of ALL births), demand satisfied by MODERN methods
+  (7.4 prints all methods only), zinc, ORS+zinc, overweight, PNC newborn,
+  health insurance, ANC 8+, national-schedule vaccination.
+
+  CROSS-CHECK (report totals): mCPR 10.3, ANC 4+ 39.8, PNC 27.5, DTP3 78.3,
+  MCV1 73.5, all basic 58.7, ARI care 40.6 (printed "40 6"), ORS 15.0, ITN
+  households 20.2, children under ITN 7.1, EBF 34.1, anaemia 82.6 children /
+  59.1 women, stunting 16.3, wasting 7.6, underweight 17.3, HIV 0.9 women /
+  0.4 men / 0.7 total, MMR 401.

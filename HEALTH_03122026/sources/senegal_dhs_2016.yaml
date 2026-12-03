@@ -1,0 +1,49 @@
+# =====================================================================
+# SENEGAL DHS 2016 (EDS-CONTINUE 2016) FROM ANSD'S OWN WEBSITE.
+#
+# ANSD hosts the full French final report (Août 2017, 380 pages) at
+#   ansd.sn/sites/default/files/2022-11/EDS-C%202016_0.pdf
+# (earlier at ansd.sn/ressources/rapports/EDS-C%202016.pdf; Wayback
+# 20171025094749). NSO-hosted, not the ICF mirror.
+# Implementing agencies: ANSD, with the Ministère de la Santé et de l'Action
+# Sociale; ICF (The DHS Program).
+# =====================================================================
+country: Senegal
+iso3: SEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Agence Nationale de la Statistique et de la Démographie (ANSD), Ministère de la Santé et de l'Action Sociale, with ICF (The DHS Program)
+publication_code: Enquête Démographique et de Santé Continue (EDS-Continue) 2016 (rapport, 2017)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 24
+expect_rows: 500
+
+discover:
+  method: static_url
+  url: "https://www.ansd.sn/sites/default/files/2022-11/EDS-C%202016_0.pdf"
+  save_as: senegal_dhs_2016_final_report.pdf
+  download_timeout: 900
+
+parser: senegal_dhs_2016
+geography: Total country
+
+notes: >
+  Fieldwork March - November 2016 -> period 2016, reference_period 2016.
+  GEOGRAPHY: 4 "grandes régions" -> zone (geography Total country). The
+  report's Annexe F prints 14-region tables for the POOLED 2015-2016 sample
+  under the chapter table numbers: not this round's estimates, not read.
+  Topics: NMR (6.1-6.3), CPR (7.2), demand satisfied modern (7.5), ANC skilled
+  (8.1), ANC 4+ (8.2, transposed), facility (8.5), SBA (8.6), PNC mother /
+  newborn (8.7, 8.9), DTP3 / MCV1 / all basic (8.12), ARI care (8.13), ORS /
+  zinc (8.16), EBF (9.2), anaemia children (9.8), stunting etc. (9.10), ITN
+  households (10.1), children under ITN (10.6).
+  NOT IN THIS ROUND'S REPORT: low birth weight (only in the pooled Annexe F),
+  ORS+zinc, anaemia women, HIV, MMR, insurance, ANC 8+, national-schedule
+  vaccination.
+
+  CROSS-CHECK (report totals): mCPR 23.1, demand satisfied modern 47.3, ANC
+  skilled 95.9, ANC 4+ 53.8, SBA 58.6, facility 75.9, PNC 75.3 / 52.8, DTP3
+  89.5, MCV1 80.6, all basic 69.8, ARI 48.1, ORS 20.5, zinc 6.8, EBF 36.4,
+  anaemia 66.1, stunting 17.0, wasting 7.2, ITN 82.4 / 66.6.

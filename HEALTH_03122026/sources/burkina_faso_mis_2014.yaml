@@ -1,0 +1,38 @@
+# =====================================================================
+# BURKINA FASO MIS 2014 (EIPBF 2014) - DHS PROGRAM (ICF) COPY, FALLBACK.
+#
+# No NSO-hosted copy exists: INSD's site and the Internet Archive's captures
+# of insd.bf (CDX search of all archived PDFs, Nov 2026) hold the EIPBF
+# 2017-18 report but not the 2014 one. The DHS Program's MIS19 is used.
+# Implementing agencies: Institut National de la Statistique et de la
+# Démographie (INSD) with the PNLP and CNRFP; ICF technical assistance.
+# =====================================================================
+country: Burkina Faso
+iso3: BFA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et de la Démographie (INSD), with PNLP and ICF (The DHS Program) -- copy from The DHS Program (fallback)
+publication_code: Enquête sur les Indicateurs du Paludisme au Burkina Faso 2014 (EIPBF 2014, final report, 2015)
+frequency: ad_hoc
+verify_ssl: true
+expect_topics: 2
+expect_rows: 50
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/MIS19/MIS19.pdf"
+  save_as: burkina_faso_mis_2014_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: burkina_faso_mis_2014
+geography: Total country
+
+notes: >
+  EIPBF 2014 (French), survey_type mis. Fieldwork 28 September - 28
+  November 2014 -> period 2014. 13 regions. Topics: ITN households (3.1),
+  children under ITN (3.6).
+  NOT IN THIS ROUND: anaemia (Hb < 8 only), ANC (IPTp tables only).
+
+  CROSS-CHECK (report totals): ITN households 89.8, children under ITN 75.3.

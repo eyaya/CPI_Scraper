@@ -1,0 +1,63 @@
+# =====================================================================
+# SIERRA LEONE DHS 2008 FROM THE WAYBACK MACHINE'S COPY OF STATS SL'S OWN FILE.
+#
+# Statistics Sierra Leone served the full 2008 SLDHS report at
+#   statistics.sl/images/StatisticsSL/Documents/sierra_leone_demographic_and_health_survey_report_2008.pdf
+# (earlier as /Reports to publish 2009/Sierra Leone Demographic and Health
+# Survey Report 2008.pdf). The Internet Archive holds an `id_` capture
+# (2020-11-16, 3.9 MB), which returns Stats SL's original bytes: the NSO's
+# own publication, not the DHS Program (ICF) mirror (FR225).
+# Implementing agencies: Statistics Sierra Leone (SSL), with the Ministry of
+# Health and Sanitation (MoHS); Macro International (MEASURE DHS) technical
+# assistance.
+# =====================================================================
+country: Sierra Leone
+iso3: SLE
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Statistics Sierra Leone (SSL), with Ministry of Health and Sanitation and Macro International (MEASURE DHS)
+publication_code: Sierra Leone Demographic and Health Survey 2008 (final report, 2009)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 25
+expect_rows: 650
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20201116112120id_/https://www.statistics.sl/images/StatisticsSL/Documents/sierra_leone_demographic_and_health_survey_report_2008.pdf"
+  save_as: sierra_leone_dhs_2008_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: sierra_leone_dhs_2008
+geography: Total country
+
+notes: >
+  2008 SLDHS (DHS-5), 20 tables plus Table 9.2's "4+" row and the Table 17.4
+  MMR line, all background characteristics as printed: residence, 4 regions
+  (-> region; no district rows in this round), education, wealth quintile,
+  age, sex, birth order, ... Fieldwork April - June 2008 -> period 2008,
+  reference_period 2008. Topics: CPR any/modern (5.5), neonatal mortality
+  (8.1 by 5-year window; 8.2/8.3 10-year), ANC skilled provider (9.1), ANC 4+
+  by residence (9.2), facility delivery (9.5), skilled birth attendance
+  (9.6), low birth weight (10.1), DTP3, MCV1, all basic (10.3), ARI care
+  sought (10.5), ORS / zinc (10.8), stunting / wasting / overweight /
+  underweight (11.1), exclusive breastfeeding by age (11.3, youngest
+  children under 3; 0-5 months row = national figure), anaemia
+  children/women (11.7, 11.13.1), ITN household ownership (12.1), children
+  under ITN (12.2), HIV prevalence women/men/total by age (14.3),
+  socioeconomic (14.4) and demographic characteristics (14.5), MMR for
+  2001-2008 (17.4, sisterhood method, no CI printed). Men's "Total 15-59" HIV
+  row kept as population "Men age 15-59 tested for HIV". "*" / "na" / "<0.1"
+  cells not emitted; parenthesised cells flagged.
+  NOT IN THIS ROUND: PNC within 2 days mother/newborn (no such column / no
+  newborn table), demand satisfied by modern methods (7.3 prints any method
+  only), health insurance (no table), ORS+zinc, ANC 8+, fully vaccinated by
+  national schedule.
+
+  CROSS-CHECK (report totals): CPR 8.2, mCPR 6.7, ANC skilled 86.9, ANC 4+
+  56.1, facility 24.6, SBA 42.4, LBW 11.0, DTP3 60.3, MCV1 59.7, basic 39.8,
+  ARI care 45.8, ORS 68.0, stunting 36.4, wasting 10.2, anaemia children
+  75.9 / women 45.2, ITN households 36.6, children under ITN 25.8, HIV 15-49
+  1.5 (women 1.7, men 1.2), MMR 857, NMR (0-4 yrs) 36.

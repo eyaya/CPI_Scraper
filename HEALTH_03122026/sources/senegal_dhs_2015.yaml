@@ -1,0 +1,49 @@
+# =====================================================================
+# SENEGAL DHS 2015 (EDS-CONTINUE 2015) FROM ANSD'S OWN WEBSITE.
+#
+# ANSD hosts the full French final report (Octobre 2016, 413 pages) at
+#   ansd.sn/sites/default/files/2022-11/Rapport%20EDS%20Continue%202015_1.pdf
+# (earlier at ansd.sn/ressources/rapports/Rapport%20EDS%20Continue%202015.pdf;
+# Wayback 20171025095848). NSO-hosted, not the ICF mirror.
+# Implementing agencies: ANSD, with the Ministère de la Santé et de l'Action
+# Sociale; ICF (The DHS Program).
+# =====================================================================
+country: Senegal
+iso3: SEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Agence Nationale de la Statistique et de la Démographie (ANSD), Ministère de la Santé et de l'Action Sociale, with ICF (The DHS Program)
+publication_code: Enquête Démographique et de Santé Continue (EDS-Continue) 2015 (rapport, 2016)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 25
+expect_rows: 530
+
+discover:
+  method: static_url
+  url: "https://www.ansd.sn/sites/default/files/2022-11/Rapport%20EDS%20Continue%202015_1.pdf"
+  save_as: senegal_dhs_2015_final_report.pdf
+  download_timeout: 900
+
+parser: senegal_dhs_2015
+geography: Total country
+
+notes: >
+  DHS-6 questionnaire. Fieldwork February - October 2015 -> period 2015,
+  reference_period 2015. GEOGRAPHY: 4 "grandes régions" -> zone (geography
+  Total country); Type de saison (survey_period), Profil épidémiologique
+  palustre (malaria_endemicity_zone). Topics: CPR (7.4), demand satisfied
+  modern (7.10.1), NMR (8.1-8.3), ANC skilled (9.1), ANC 4+ (9.2, transposed),
+  facility (9.5), SBA (9.6), PNC mother / newborn (9.7, 9.9), LBW (10.1), DTP3
+  / MCV1 / all basic (10.3), ARI care (10.5), ORS / zinc (10.9), EBF (11.2,
+  0-5 = national), anaemia children (11.8), stunting etc. (11.10), ITN
+  households (12.1), children under ITN (12.6).
+  NOT IN THIS ROUND'S REPORT: ORS+zinc, anaemia women, HIV, MMR, insurance,
+  ANC 8+, national-schedule vaccination (10.3 prints basic and basic + yellow
+  fever only).
+
+  CROSS-CHECK (report totals): mCPR 21.2, demand satisfied modern 43.6, ANC
+  skilled 95.0, ANC 4+ 46.7, SBA 53.2, facility 74.5, PNC 74.1 / 49.6, LBW
+  12.5, DTP3 88.3, MCV1 79.1, all basic 68.0, ARI 48.2, ORS 31.6, zinc 9.0,
+  EBF 33.3, anaemia 66.3, stunting 20.5, wasting 7.8, ITN 76.8 / 55.4.

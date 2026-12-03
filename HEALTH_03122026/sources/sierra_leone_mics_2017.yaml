@@ -1,0 +1,59 @@
+# =====================================================================
+# SIERRA LEONE MICS 2017 (MICS6) FROM THE WAYBACK MACHINE'S COPY OF STATS SL'S OWN FILE.
+#
+# Statistics Sierra Leone served the full Survey Findings Report (584 pages,
+# text layer) at
+#   statistics.sl/images/StatisticsSL/Documents/Publications/2017/sierra_leone_mics6_2017_report.pdf
+# (also at .../Documents/sierra_leone_mics6_2017_report.pdf, captured 2019-11-13).
+# The Internet Archive's `id_` capture (2020-11-14) returns Stats SL's original
+# bytes: the NSO's own publication, not the UNICEF MICS copy.
+# Implementing agency: Statistics Sierra Leone (Stats SL), with technical
+# support from UNICEF (Global MICS Programme); funded by the Government of
+# Sierra Leone, UNICEF, UNFPA, WHO, WFP and the EU.
+# =====================================================================
+country: Sierra Leone
+iso3: SLE
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Statistics Sierra Leone (Stats SL); UNICEF (Global MICS Programme)
+publication_code: Sierra Leone Multiple Indicator Cluster Survey 2017, Survey Findings Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 27
+expect_rows: 1150
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20201114095542id_/https://www.statistics.sl/images/StatisticsSL/Documents/Publications/2017/sierra_leone_mics6_2017_report.pdf"
+  save_as: sierra_leone_mics_2017_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: sierra_leone_mics_2017
+geography: Total country
+
+notes: >
+  MICS6, read with the shared MICS reader (parsers/mics_report.py). 22 table
+  specs, all background characteristics as printed: area (residence), 4
+  regions (-> region), 14 districts (-> district), education, age, wealth
+  index quintile, functional difficulties, ... Fieldwork May - August 2017 ->
+  period 2017, survey_type mics. Maternal and newborn care is tabulated for
+  women with a live birth in the last FIVE years (populations say so).
+  Topics: CPR any/modern (TM.3.1), demand satisfied by modern methods (TM.3.3),
+  ANC skilled / 4+ / 8+ (TM.4.1, TM.4.2), facility delivery (TM.6.1), skilled
+  attendance (TM.6.2), low birth weight (TM.7.1, crude, weighed births),
+  post-natal check newborn / mother (TM.8.2, TM.8.7), neonatal mortality
+  (CS.2, CS.3), DTP3, MCV1, full (TC.1.2), ORS / zinc / ORS+zinc (TC.3.3), ARI
+  care sought (TC.5.1), ITN households (TC.6.1), children under ITN (TC.6.7),
+  EBF (TC.7.3), stunting / wasting / overweight / underweight (TC.8.1),
+  health insurance women / men / children 5-17 / under 5 (EQ.2.x).
+  NOT IN THIS ROUND: anaemia, HIV, maternal mortality (not measured); 24-35
+  month coverage (TC.1.2 prints only card availability for that age).
+
+  CROSS-CHECK (report totals): CPR any 22.5 / modern 21.2, demand satisfied
+  modern 43.4, ANC skilled 97.4, ANC 4+ 77.5, ANC 8+ 25.1, facility 76.7, SBA
+  81.6, LBW 3.4, PNC newborn 91.9 / mother 90.4, NMR 20, DTP3 84.9, MCV1 80.7,
+  full 69.4, ORS 77.7, zinc 50.0, ORS+zinc 42.7, ARI 73.8, ITN households 70.6,
+  children under ITN 59.5, EBF 52.2, stunting 26.4, wasting 5.1, overweight
+  4.3, underweight 11.7, insurance women 2.4 / men 2.1 / 5-17 1.8 / under 5 3.9.

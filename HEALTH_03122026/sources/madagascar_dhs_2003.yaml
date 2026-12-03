@@ -1,0 +1,51 @@
+# =====================================================================
+# MADAGASCAR DHS 2003-04 (EDSMD-III) FROM INSTAT'S OWN SITE.
+#
+# Implemented by the Institut National de la Statistique (INSTAT) with ORC
+# Macro (MEASURE DHS). INSTAT serves the final report at
+#   www.instat.mg/documents/upload/main/INSTAT_EDSMD-III_2003-2004_28-02-2005.pdf
+# (9.9 MB, 456 pages, text layer present, live). NSO-hosted, not the DHS
+# Program (ICF) mirror (FR158).
+# Later rounds: madagascar_dhs_2008.yaml, madagascar.yaml (2021).
+# =====================================================================
+country: Madagascar
+iso3: MDG
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INSTAT), with ORC Macro (MEASURE DHS)
+publication_code: Enquête Démographique et de Santé de Madagascar (EDSMD-III) 2003-2004 (rapport final, 2005)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 18
+expect_rows: 450
+
+discover:
+  method: static_url
+  url: "https://www.instat.mg/documents/upload/main/INSTAT_EDSMD-III_2003-2004_28-02-2005.pdf"
+  save_as: madagascar_dhs_2003_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: madagascar_dhs_2003
+geography: Total country
+
+notes: >
+  EDSMD-III, French report, DHS-4 layout. Fieldwork November 2003 - March
+  2004 -> period 2003, reference_period 2003/04. Six provinces of the time
+  -> region; residence Capitale / Autres villes / Ensemble urbain / Rural.
+  Topics: CPR any/modern (5.5), ANC 4+ by residence (8.2, transposed), LBW
+  among all births (8.7), PNC within 2 days for non-institutional births
+  (8.8), DTP3 / measles / all basic (8.11), care sought for ARI and/or
+  fever (8.13), ORS (8.21), EBF (9.2), anaemia children / women (9.10,
+  9.11), stunting / wasting / underweight for children under 3 (background
+  rows) and under 5 (national) (9.14), NMR by 5-year period (10.1) and
+  10-year by background (10.2, 10.3), MMR 469 for 0-4 years (11.4).
+  NOT IN THIS ROUND: ANC skilled, facility delivery, SBA (no summary
+  columns), demand satisfied modern (any-method only), ITN (any net only),
+  HIV (syphilis tested, not HIV), overweight, zinc, health insurance.
+
+  CROSS-CHECK (report totals): CPR 27.1, mCPR 18.3, ANC 4+ 39.9, LBW 4.6,
+  PNC 32.1, DTP3 61.4, measles 59.0, all basic 52.9, ARI 39.3, ORS 12.4,
+  EBF 67.2, anaemia children 68.3 / women 46.0, stunting <3 44.8 / <5 47.7,
+  wasting <5 12.8, MMR 469.

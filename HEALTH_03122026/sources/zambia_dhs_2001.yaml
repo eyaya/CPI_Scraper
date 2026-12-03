@@ -1,0 +1,62 @@
+# =====================================================================
+# ZAMBIA DHS 2001-02 FROM THE ZAMBIA STATISTICS AGENCY'S OWN WEBSITE.
+#
+# The survey was carried out by the Central Statistical Office (CSO), now the
+# Zambia Statistics Agency, in partnership with the Central Board of Health;
+# ORC Macro (MEASURE DHS+) gave financial and technical assistance. ZamStats
+# hosts the full final report at
+#   /wp-content/uploads/2023/12/2001-02-ZDHS-Report.pdf
+# (3.8 MB; a duplicate upload "-1.pdf" has the same bytes). It is the NSO's own
+# copy, byte-identical (same MD5) to the file CSO served on its former Joomla
+# site (".../category/8-demorgraphy?download=31:zdhs-repot-2001-2", Wayback
+# capture 2020-11-13).
+# =====================================================================
+country: Zambia
+iso3: ZMB
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Central Statistical Office (now Zambia Statistics Agency), Central Board of Health, with ORC Macro (MEASURE DHS+)
+publication_code: Zambia Demographic and Health Survey 2001-2002 (final report, 2003)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 22
+expect_rows: 520
+
+discover:
+  method: static_url
+  url: "https://www.zamstats.gov.zm/wp-content/uploads/2023/12/2001-02-ZDHS-Report.pdf"
+  save_as: zambia_dhs_2001_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: zambia_dhs_2001
+geography: Total country
+
+notes: >
+  2001-2002 ZDHS (DHS-4), 18 table specs + the ANC 4+ row (9.2, transposed,
+  by residence) and the MMR line (15.4), all background characteristics as
+  printed (residence, 9 provinces -> region, education, wealth quintile, age,
+  ...). Fieldwork November 2001 - May 2002 -> period 2001, reference_period
+  2001/02. Tables 9.2, 10.1 and 10.2 sit inside the text column and are read
+  from the table's own column (see the parser docstring).
+  Topics: CPR any/modern married (5.5), NMR (8.1 by 5-yr window; 8.3 / 8.5
+  10-yr by background, no Total), ANC from a medically trained provider
+  (9.1) and 4+ visits (9.2), facility delivery (9.5), delivery by a medically
+  trained provider (9.6), birth weight under 2.5 kg as a share of ALL births
+  including those not weighed (9.7; its own population), postnatal check
+  within 2 days for NON-INSTITUTIONAL births only (9.8; its own population),
+  DPT3 / measles / all vaccinations (9.13), ARI treatment sought (9.15), ORS
+  (9.18), ITN households (10.1), children under ITN (10.2), EBF under 6
+  months (11.2), stunting / wasting / underweight (11.12), HIV women / men /
+  total (14.11), MMR 729 for the 7 years before the survey (15.4, no CI).
+  NOT IN THIS ROUND: demand satisfied by modern methods (only total demand
+  satisfied printed), overweight (no +2 SD column), zinc / ORS+zinc, newborn
+  PNC, anaemia (no testing), health insurance, ANC 8+, national schedule.
+
+  CROSS-CHECK (report totals; most also on the World Summit for Children
+  indicator page): CPR 34.2, mCPR 22.6, ANC trained provider 93.4, ANC 4+
+  71.6, facility 43.6, trained delivery 43.4, DPT3 80.0, measles 84.4, all
+  vaccinations 70.0, ARI treatment 69.1, ORS 53.2, stunting 46.8, wasting
+  5.0, underweight 28.1, EBF 40.1, ITN hh 13.6, children ITN 6.5, HIV women
+  17.8 / men 12.9 / total 15.6, MMR 729.

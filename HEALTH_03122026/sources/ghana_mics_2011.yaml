@@ -1,0 +1,62 @@
+# =====================================================================
+# GHANA MICS 2011 (MICS4) FROM THE WAYBACK MACHINE'S COPY OF GSS'S OWN FILE.
+#
+# GSS served the final report ("Ghana Multiple Indicator Cluster Survey with
+# an Enhanced Malaria Module and Biomarker, 2011", December 2012) at
+#   statsghana.gov.gh/gssmain/fileUpload/pressrelease/MICS4_MAIN_REPORT.pdf
+# (earlier at statsghana.gov.gh/docfiles/publications/MICS4_MAIN_REPORT.pdf).
+# The Internet Archive holds an `id_` capture (2019-07-11), which returns
+# GSS's original bytes: the NSO's own publication, not the UNICEF MICS copy.
+# Implementing agency: Ghana Statistical Service (GSS); financial and
+# technical support from UNICEF, USAID, UNFPA, the Japanese Government,
+# ICF Macro, MoH / National Malaria Control Programme and the Navrongo Health
+# Research Centre (biomarker component).
+# The PDF is A3 sheets holding two A4 pages each (the parser splits them).
+# =====================================================================
+country: Ghana
+iso3: GHA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ghana Statistical Service (GSS), with UNICEF, USAID, UNFPA, MoH/NMCP and Navrongo Health Research Centre
+publication_code: Ghana Multiple Indicator Cluster Survey with an Enhanced Malaria Module and Biomarker 2011 (final report, 2012)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 23
+expect_rows: 620
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20190711194714id_/http://www.statsghana.gov.gh:80/gssmain/fileUpload/pressrelease/MICS4_MAIN_REPORT.pdf"
+  save_as: ghana_mics_2011_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: ghana_mics_2011
+geography: Total country
+
+notes: >
+  MICS4, read with the shared MICS reader (parsers/mics_report.py, spreads
+  mode). 18 tables, all background characteristics as printed: region (10),
+  ecological zone, residence, education, age, wealth index quintile, sex,
+  birth order, ... Fieldwork mid-September - mid-December 2011 -> period
+  2011, reference_period 2011, survey_type mics.
+  Topics: NMR 10-year (CM.2, CM.3), stunting / wasting / overweight /
+  underweight (NU.1), exclusive breastfeeding (NU.3), anaemia in children
+  6-59 months (NU.15), DTP3, MCV1, full immunisation "All" -> basic (CH.2),
+  ORS (CH.4), zinc (CH.6), care sought for suspected pneumonia (CH.7), ITN
+  households (MB.2), children under ITN (MB.4), CPR any/modern (RH.4), ANC
+  skilled (RH.6), ANC 4+ (RH.7), skilled attendance (RH.9), facility delivery
+  (RH.10), post-natal health checks newborn / mother (RH.12, RH.14).
+  NOT IN THIS ROUND: demand satisfied by modern methods (RH.5 prints any
+  method only), ANC 8+, ORS+zinc, anaemia in women (not tabulated), low birth
+  weight (NU.14 is an adjusted estimate, not weighed births), health
+  insurance coverage (NHI tables print "ever registered"), HIV prevalence,
+  maternal mortality.
+
+  CROSS-CHECK (report totals): NMR 32, stunting 22.7, wasting 6.2,
+  underweight 13.4, EBF 45.7, anaemia children 57.0, DTP3 92.9, MCV1 93.7,
+  all vaccinations 84.4, ORS 35.0, zinc 0.1, suspected pneumonia to an
+  appropriate provider 41.3, ITN households 48.9, children under ITN 39.0,
+  CPR any 34.7 / modern 23.4, ANC skilled 96.4, ANC 4+ 86.6, SBA 68.4,
+  facility 67.4, PNC newborn 83.3 / mother 82.5.

@@ -1,0 +1,49 @@
+# =====================================================================
+# CAMEROON MIS 2022 (EIPC 2022) FROM THE INS'S OWN WEBSITE.
+#
+# The Enquête sur les Indicateurs du Paludisme au Cameroun 2022 was
+# implemented by the Institut National de la Statistique (INS) in close
+# collaboration with the Programme National de Lutte contre le Paludisme
+# (PNLP), with ICF (The DHS Program). The INS hosts both editions of the
+# final report on its WordPress site (found through the open media REST
+# endpoint /wp-json/wp/v2/media?search=MIS):
+#   /wp-content/uploads/2025/06/Cameroon-MIS-2022-Final-Report-FR-FINAL-14Sep2023-For-Web.pdf
+#   /wp-content/uploads/2025/06/Cameroon-MIS-2022-Final-Report-EN-FINAL-14Sep2023-For-Web.pdf
+# The French edition is used (as for the other Cameroon rounds). NSO-hosted,
+# not the DHS Program's MIS42 / MIS43.
+# =====================================================================
+country: Cameroon
+iso3: CMR
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS) and Programme National de Lutte contre le Paludisme (PNLP), with ICF (The DHS Program)
+publication_code: Enquête sur les Indicateurs du Paludisme au Cameroun 2022 (EIPC 2022, rapport final, septembre 2023)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 4
+expect_rows: 110
+
+discover:
+  method: static_url
+  url: "https://ins-cameroun.cm/wp-content/uploads/2025/06/Cameroon-MIS-2022-Final-Report-FR-FINAL-14Sep2023-For-Web.pdf"
+  save_as: cameroon_mis_2022_final_report.pdf
+  download_timeout: 900
+
+parser: cameroon_mis_2022
+geography: Total country
+
+notes: >
+  EIPC 2022, Malaria Indicator Survey (survey_type mis), French edition.
+  Fieldwork 22 Aug - 1 Dec 2022 -> period 2022, reference_period 2022. All
+  background characteristics as printed (Yaoundé/Douala / Autre urbain /
+  Ensemble urbain / Rural; 12 survey regions -> region; education, wealth,
+  ...). Topics: ITN household ownership (3.1), children under ITN (3.6), ANC
+  from a skilled provider (3.9) and ANC 4+ (3.10, landscape page re-read by
+  the module), women with a live birth in the 2 years preceding the survey.
+  NOT IN THIS ROUND (MIS questionnaire): anaemia (only Hb < 8 g/dl printed),
+  contraception, delivery and postnatal care, vaccination, diarrhoea / ARI,
+  nutrition, mortality, HIV, health insurance.
+
+  CROSS-CHECK (report totals): ITN households 72.3, children under ITN 57.5,
+  ANC skilled 88.7, ANC 4+ 64.6.

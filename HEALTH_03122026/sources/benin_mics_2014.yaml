@@ -1,0 +1,55 @@
+# =====================================================================
+# BENIN MICS 2014 (MICS5) FROM INSAE'S OWN FILE (Wayback `id_` capture).
+#
+# INSAE served the final report from its "Autres enquêtes" page as
+#   insae-bj.org/autres_enquetes.html?file=files/enquetes-recensements/autres/RAPPORT FINAL DE L'ENQUETE MICS 2014 AU BENIN.pdf
+# The Internet Archive's `id_` capture of 2017-09-29 returns INSAE's original
+# bytes (6.7 MB; 247 sheets, each two printed pages side by side; text layer
+# present). Not the UNICEF MICS copy.
+# Implementing agency: Institut National de la Statistique et de l'Analyse
+# Economique (INSAE, now INStaD); Global MICS Programme, UNICEF technical
+# support.
+# =====================================================================
+country: Benin
+iso3: BEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et de l'Analyse Economique (INSAE, now INStaD); UNICEF (Global MICS Programme)
+publication_code: Enquête par grappes à indicateurs multiples 2014 (MICS5), Rapport final (INSAE, 2015)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 24
+expect_rows: 650
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20170929054904id_/http://insae-bj.org:80/autres_enquetes.html?file=files/enquetes-recensements/autres/RAPPORT+FINAL+DE+L'ENQUETE+MICS+2014+AU+BENIN.pdf"
+  save_as: benin_mics_2014_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: benin_mics_2014
+geography: Total country
+
+notes: >
+  MICS5 (French), shared MICS reader (lang fr, spreads) after the module
+  normalises French titles. 16 tables + the RH.20 MMR line, all background
+  characteristics as printed: 12 départements (region), milieu de résidence,
+  instruction, age, indice de bien-être économique, ... Total printed first.
+  Period 2014, survey_type mics.
+  Topics: NMR 5-year (CM.2, CM.3), stunting / wasting / overweight /
+  underweight (NU.2), EBF (NU.4), Penta 3, measles, all basic (CH.2), ORS /
+  zinc / ORS+zinc (CH.7), ARI care sought (CH.10), ITN households (CH.14),
+  children under ITN (CH.18), CPR any/modern (RH.5), ANC skilled / 4+ (RH.7,
+  RH.8), SBA (RH.10), facility delivery (RH.11), PNC newborn / mother (RH.13,
+  RH.15), MMR 347 (RH.20, 7 years, sisterhood, no CI).
+  NOT IN THIS ROUND: low birth weight (estimated for all births), demand
+  satisfied modern (only any method), ANC 8+, insurance (not tabulated),
+  anaemia, HIV (not measured).
+
+  CROSS-CHECK (report totals): NMR 38, underweight 18.0, stunting 34.0,
+  wasting 4.5, EBF 41.4, Penta3 73.6, measles 68.1, all basic 50.1, ORS 25.4,
+  zinc 21.3, ORS+zinc 15.5, ARI 23.3, ITN households 75.3, children under ITN
+  72.7, CPR any 17.9 / modern 12.5, ANC skilled 82.8, ANC 4+ 58.7, SBA 77.2,
+  facility 87.0, PNC newborn 80.4 / mother 78.2, MMR 347.

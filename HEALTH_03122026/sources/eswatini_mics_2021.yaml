@@ -1,0 +1,56 @@
+# =====================================================================
+# ESWATINI MICS 2021-22 (MICS6) FROM UNICEF'S MICS COPY -- UNICEF MICS FALLBACK.
+#
+# No CSO-hosted copy of the Survey Findings Report exists: the Wayback CDX
+# indexes of swazistats.org.sz, gov.sz, eswatinistats.org.sz and cso.gov.sz
+# hold only the 2021-22 "MICS Statistical Snapshot"
+# (gov.sz/images/MICS-Statistical-Snapshot--finalized.pdf). The report is
+# therefore read from UNICEF's MICS file
+#   mics-surveys-prod.s3.amazonaws.com/MICS6/Eastern and Southern Africa/Eswatini/2021-2022/
+#   Survey findings/Eswatini 2021-22 MICS Survey Findings Report_updated_English.pdf
+# via its Wayback `id_` capture (2024-03-16).
+# Implementing agency: Central Statistical Office (CSO), Global MICS
+# Programme, technical support from UNICEF.
+# =====================================================================
+country: Eswatini
+iso3: SWZ
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Central Statistical Office (CSO) of Eswatini; UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Eswatini Multiple Indicator Cluster Survey 2021-2022, Survey Findings Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 23
+expect_rows: 560
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20240316084751id_/https://mics-surveys-prod.s3.amazonaws.com/MICS6/Eastern%20and%20Southern%20Africa/Eswatini/2021-2022/Survey%20findings/Eswatini%202021-22%20MICS%20Survey%20Findings%20Report_updated_English.pdf"
+  save_as: eswatini_mics_2021_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: eswatini_mics_2021
+geography: Total country
+
+notes: >
+  MICS6, read with the shared MICS reader (parsers/mics_report.py); the
+  module normalises the pages first. 16 tables, all background
+  characteristics as printed: 4 regions, area, education, age, wealth,
+  functional difficulties, country of delivery, ... Fieldwork Sep 2021 - Mar
+  2022 -> period 2021, reference_period 2021/22, survey_type mics.
+  Topics: CPR any / modern (TM.3.1), demand satisfied modern (TM.3.3), ANC
+  skilled / 4+ / 8+ (TM.4.1, TM.4.2), facility delivery (TM.6.1), SBA
+  (TM.6.2), crude LBW (TM.7.1), PNC newborn / mother (TM.8.2, TM.8.7), NMR
+  5-year (CS.2, CS.3), DTP3 / MCV1 / basic (TC.1.2), ORS / zinc / ORS+zinc
+  (TC.3.3), EBF (TC.7.3), stunting / wasting / overweight / underweight
+  (TC.8.1).
+  NOT IN THIS ROUND: ARI care, ITN, health insurance, maternal mortality (no
+  such tables), national-schedule vaccination, anaemia, HIV prevalence.
+
+  CROSS-CHECK (report totals): CPR any 57.7 / modern 57.0, demand satisfied
+  modern 73.0, ANC skilled 98.6, ANC 4+ 73.5, ANC 8+ 5.0, facility 92.7, SBA
+  93.4, LBW 9.3, PNC newborn 90.3 / mother 79.8, NMR 21, DTP3 87.9, MCV1
+  89.6, basic 77.0, ORS 67.9, zinc 30.9, ORS+zinc 27.1, EBF 54.3, stunting
+  20.0, wasting 1.8, overweight 9.8, underweight 5.0.

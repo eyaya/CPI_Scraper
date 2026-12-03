@@ -1,0 +1,46 @@
+# =====================================================================
+# RWANDA MIS 2023 -- DHS PROGRAM (ICF) COPY: FALLBACK, NOT NSO-HOSTED.
+#
+# The 2023 RMIS was implemented by the Malaria and Other Parasitic Diseases
+# Division (MOPDD) of the Rwanda Biomedical Center, Ministry of Health, "in
+# collaboration with the National Institute of Statistics of Rwanda (NISR)"
+# (report, section 1: NISR supplied the sampling frame and took part in
+# training and implementation), with ICF technical assistance. The
+# recommended citation names MOPDD and ICF only. NISR's website lists no RMIS
+# report (survey pages and Wayback CDX for statistics.gov.rw checked
+# 2026-11-27), so the report is taken from the DHS Program's copy (MIS46).
+# =====================================================================
+country: Rwanda
+iso3: RWA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Malaria and Other Parasitic Diseases Division (MOPDD/RBC, Ministry of Health) in collaboration with NISR, with ICF (The DHS Program) -- copy from The DHS Program (fallback)
+publication_code: Rwanda Malaria Indicator Survey 2023 (final report, 2024)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 5
+expect_rows: 160
+
+discover:
+  method: static_url
+  url: "https://www.dhsprogram.com/pubs/pdf/MIS46/MIS46.pdf"
+  save_as: rwanda_mis_2023_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: rwanda_mis_2023
+geography: Total country
+
+notes: >
+  2023 RMIS, survey_type mis, 4 tables, all background characteristics as
+  printed (30 districts in ITN-campaign and IRS sections -> district, with the
+  two section subtotals kept as district rows; residence; 5 provinces ->
+  region; wealth quintile; age; ...). Fieldwork October - December 2023 ->
+  period 2023. Topics: ITN household ownership (3.1), children under ITN
+  (3.6), ANC skilled provider (3.9), ANC 4+ and 8+ visits (3.10); ANC for
+  the most recent live birth in the 2 years.
+  NOT IN THIS REPORT: other in-scope topics (MIS modules only).
+
+  CROSS-CHECK (report totals, NATIONAL section): ITN households 62.3,
+  children under ITN 56.8, ANC skilled 97.8, ANC 4+ 62.4, ANC 8+ 1.7.

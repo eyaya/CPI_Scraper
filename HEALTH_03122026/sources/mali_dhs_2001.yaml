@@ -1,0 +1,48 @@
+# =====================================================================
+# MALI DHS 2001 (EDSM-III) FROM INSTAT'S OWN WEBSITE.
+#
+# INSTAT's live site: /laravel-filemanager/files/shares/pub/eds3-01_pub.pdf
+# (7.7 MB, 467 pp, text layer present), the NSO's own copy of the final report
+# (the DHS Program's FR134). Implementing agencies: Cellule de Planification et
+# de Statistique du Ministère de la Santé (CPS/MS) and Direction Nationale de la
+# Statistique et de l'Informatique (DNSI, now INSTAT); ORC Macro technical
+# assistance; HIV testing with the INRSP.
+# =====================================================================
+country: Mali
+iso3: MLI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Cellule de Planification et de Statistique (CPS/MS) and Direction Nationale de la Statistique et de l'Informatique (DNSI, now INSTAT), with ORC Macro (MEASURE DHS+)
+publication_code: Enquête Démographique et de Santé au Mali 2001 (EDSM-III, final report, 2002)
+frequency: ad_hoc
+verify_ssl: true
+expect_topics: 18
+expect_rows: 450
+
+discover:
+  method: static_url
+  url: "https://www.instat-mali.org/laravel-filemanager/files/shares/pub/eds3-01_pub.pdf"
+  save_as: mali_dhs_2001_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: mali_dhs_2001
+geography: Total country
+
+notes: >
+  EDSM-III (DHS-4, French). Fieldwork January - May 2001 -> period 2001.
+  7 region rows (Kidal/Gao/Tombouctou grouped). Tables: 5.5 CPR, 8.2 ANC 4+
+  (by residence, transposed), 8.8 PNC mother (non-institutional births), 8.11
+  vaccinations, 8.13 ARI (and/or fever), 8.19 ORS, 9.2 EBF (<6 months row),
+  9.10 / 9.11 anaemia, 9.14 nutrition (NCHS), 10.1 / 10.2 / 10.3 NMR, 11.4 MMR
+  (0-6 years), 15.2 / 15.3 / 15.4 HIV (men tested 15-59).
+  NOT IN THIS ROUND: ANC skilled, SBA, facility delivery (distributions only,
+  no total column printed); LBW; ITN (any net only); demand satisfied modern;
+  zinc; newborn PNC; overweight; insurance.
+
+  CROSS-CHECK (report totals): CPR 8.1, mCPR 5.7, ANC 4+ 29.9, PNC mother
+  9.8, DTP3 39.6, MCV1 48.7, all basic 28.7, ARI care 42.8, ORS 12.0, EBF
+  25.1, anaemia children 82.8 / women 62.7, stunting 38.2, wasting 10.6,
+  underweight 33.2, NMR 10-yr 68.1, HIV women 2.0 / men (15-59) 1.3 / total
+  1.7, MMR 582.

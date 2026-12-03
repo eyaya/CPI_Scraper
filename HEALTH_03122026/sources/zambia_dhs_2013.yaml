@@ -1,0 +1,55 @@
+# =====================================================================
+# ZAMBIA DHS 2013-14 FROM THE ZAMBIA STATISTICS AGENCY'S OWN WEBSITE.
+#
+# The survey was run by the Central Statistical Office (CSO), now the Zambia
+# Statistics Agency. ZamStats hosts the full final report at
+#   /wp-content/uploads/2023/12/2013-2014-ZDHS-REPORT.pdf
+# (3.9 MB). It is the NSO's own copy; its bytes are identical to the DHS
+# Program's FR304 (same MD5).
+# =====================================================================
+country: Zambia
+iso3: ZMB
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Central Statistical Office (now Zambia Statistics Agency), Ministry of Health, TDRC, UNZA, with ICF International (The DHS Program)
+publication_code: Zambia Demographic and Health Survey 2013-14 (final report, 2014)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 25
+expect_rows: 800
+
+discover:
+  method: static_url
+  url: "https://www.zamstats.gov.zm/wp-content/uploads/2023/12/2013-2014-ZDHS-REPORT.pdf"
+  save_as: zambia_dhs_2013_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: zambia_dhs_2013
+geography: Total country
+
+notes: >
+  2013-14 ZDHS (DHS-6), 20 table specs + the ANC 4+ row and the MMR line, all
+  background characteristics as printed (residence, 10 provinces -> region,
+  wealth quintile, education, age, ...). Fieldwork August 2013 - April 2014
+  -> period 2013, reference_period 2013/14.
+  The PDF draws wide tables as rotated text on portrait pages; the module
+  reads those pages in the text's own orientation (see the parser docstring).
+  Topics: CPR any/modern married (7.3.1), demand satisfied modern (7.10), NMR
+  (8.1 by 5-yr window; 8.2 / 8.3 10-yr by background, no Total), ANC skilled
+  (9.1), ANC 4+ (9.2, by residence only), facility delivery (9.6), SBA (9.7),
+  PNC in 2 days mother/newborn (9.9, 9.11), low birth weight (10.1), DTP3 /
+  measles / all basic (10.3), ARI care sought (10.6), ORS (10.9), stunting /
+  wasting / overweight / underweight (11.1), exclusive breastfeeding (11.3,
+  by age; "0-5" row = Total), ITN household (12.1), children under ITN (12.6),
+  HIV prevalence women/men/total 15-49 (14.3 socioeconomic incl. age and
+  province, 14.4 demographic), MMR (15.3, 7-year period, with CI).
+  NOT IN THIS ROUND: anaemia (no haemoglobin testing), health insurance (no
+  "any insurance" column printed; never derived), zinc and ORS+zinc (not
+  tabulated), ANC 8+, fully vaccinated by national schedule.
+
+  CROSS-CHECK (report totals): stunting 40.1, wasting 6.0, underweight 14.8,
+  EBF 72.5, DTP3 85.8, measles 84.9, mCPR (married) 44.8, demand satisfied
+  modern 63.8, SBA 64.2, facility 67.4, ANC 4+ 55.5, LBW 9.2, ITN households
+  67.7, HIV women 15.1 / men 11.3 / total 13.3, NMR (5-yr) 24, MMR 398 [323, 474].

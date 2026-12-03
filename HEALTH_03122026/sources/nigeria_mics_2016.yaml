@@ -1,0 +1,56 @@
+# =====================================================================
+# NIGERIA MICS 2016-17 (MICS5) FROM NBS'S OWN E-LIBRARY.
+#
+# NBS's e-library (nigerianstat.gov.ng/elibrary) lists "Multiple Indicator
+# Cluster Survey - NATIONAL (2016 - 2017)"; its file is served at
+#   nigerianstat.gov.ng/download/630  ("MICS- 2016-17 National.pdf", 444 pages,
+#   born-digital Word export with a text layer)
+# (live). The NSO's own publication, not the UNICEF MICS copy. NBS also serves
+# Lagos and Kano state reports (download/631, 632; not used).
+# Implementing agency: National Bureau of Statistics (NBS), in collaboration
+# with NPHCDA and NACA; technical support from UNICEF (global MICS programme).
+# =====================================================================
+country: Nigeria
+iso3: NGA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS), with NPHCDA and NACA; UNICEF (Global MICS Programme)
+publication_code: Nigeria Multiple Indicator Cluster Survey 2016-17 (MICS5), Survey Findings Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 20
+expect_rows: 1080
+
+discover:
+  method: static_url
+  url: "https://nigerianstat.gov.ng/download/630"
+  save_as: nigeria_mics_2016_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: nigeria_mics_2016
+geography: Total country
+
+notes: >
+  MICS5, read with the shared MICS reader (parsers/mics_report.py) after a
+  light page normalisation in the module. 15 tables, all background
+  characteristics as printed: 6 geopolitical zones (-> zone), 36 states + FCT
+  (-> region; not every table prints them), residence, age, education,
+  wealth index quintile, ethnicity. Fieldwork September 2016 - January 2017
+  -> period 2016, reference_period 2016/17, survey_type mics.
+  Topics: neonatal mortality (CM.2, CM.3), underweight / stunting / wasting /
+  overweight (NU.2), EBF (NU.4), ORS / zinc / ORS+zinc (CH.7), ARI care sought
+  (CH.10), ITN households (CH.14), children under ITN (CH.18), CPR any/modern
+  (RH.5), ANC skilled (RH.7), ANC 4+ (RH.8), skilled attendance (RH.10),
+  facility delivery (RH.11), post-natal check newborn / mother (RH.13, RH.15).
+  NOT IN THIS ROUND: vaccination (no CH.2 in this report; published by the
+  NICS), demand satisfied by modern methods (RH.6: any method only), ANC 8+,
+  health insurance (not tabulated), low birth weight (adjusted estimate),
+  anaemia, HIV, maternal mortality (not measured).
+
+  CROSS-CHECK (report totals): NMR 39, underweight 31.5, stunting 43.6,
+  wasting 10.8, overweight 1.5, EBF 23.7, ORS 36.8, zinc 33.2, ORS+zinc 18.5,
+  ARI 23.7, ITN households 63.3, children under ITN 49.1, CPR any 13.4 /
+  modern 10.8, ANC skilled 65.8, ANC 4+ 49.1, SBA 43.0, facility 37.5, PNC
+  newborn 37.1 / mother 37.1.

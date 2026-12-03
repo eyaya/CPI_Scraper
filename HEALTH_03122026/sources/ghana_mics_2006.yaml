@@ -1,0 +1,57 @@
+# =====================================================================
+# GHANA MICS 2006 (MICS3) FROM UNICEF'S MICS COPY -- UNICEF MICS FALLBACK.
+#
+# No GSS-hosted copy exists: the Wayback CDX index of statsghana.gov.gh and
+# all its sub-domains (www, www2, webdeploy, census2021, ...) holds the MICS4
+# and MICS6 reports and the MICS6 snapshots, but no MICS 2006 report. The
+# report ("Monitoring the situation of children, women, and men: Multiple
+# Indicator Cluster Survey 2006", 273 pages, text layer present) is therefore
+# read from UNICEF's MICS file
+#   mics-surveys-prod.s3.amazonaws.com/MICS3/West and Central Africa/Ghana/2006/Final/Ghana 2006 MICS_English.pdf
+# via its Wayback `id_` capture (2022-01-24); the live S3 object now answers 403.
+# Implementing agency: Ghana Statistical Service (GSS), in collaboration with
+# the Ministry of Health, UNICEF Ghana and Macro International.
+# =====================================================================
+country: Ghana
+iso3: GHA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ghana Statistical Service (GSS), with MoH, UNICEF Ghana and Macro International -- copy from UNICEF MICS (fallback)
+publication_code: Ghana Multiple Indicator Cluster Survey 2006, Monitoring the situation of children, women, and men (final report)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 17
+expect_rows: 420
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20220124071357id_/https://mics-surveys-prod.s3.amazonaws.com/MICS3/West%20and%20Central%20Africa/Ghana/2006/Final/Ghana%202006%20MICS_English.pdf"
+  save_as: ghana_mics_2006_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: ghana_mics_2006
+geography: Total country
+
+notes: >
+  MICS3, read with the shared MICS reader (parsers/mics_report.py; p67 split
+  where Table CH.10 sits beside running text). 10 tables, all background
+  characteristics as printed: region (10), area / residence, education, age,
+  wealth index quintile, sex. Main fieldwork from August 2006 -> period 2006,
+  reference_period 2006, survey_type mics.
+  Topics: stunting / wasting / overweight / underweight (NU.1), exclusive
+  breastfeeding (NU.3), DTP3, MCV1, full immunisation "All" = MICS indicator
+  31 -> basic (CH.2), ORS (CH.4), care sought for suspected pneumonia (CH.6),
+  ITN households (CH.10), children under ITN (CH.11), CPR any/modern (RH.1),
+  ANC skilled (RH.2), skilled attendance and facility delivery (RH.4).
+  NOT IN THIS ROUND: neonatal mortality (MICS3 mortality is indirect, IMR and
+  U5MR only), ANC 4+, zinc, post-natal checks, demand satisfied, health
+  insurance (not tabulated), low birth weight (NU.8 is an adjusted
+  estimate), anaemia, HIV prevalence, maternal mortality (not measured).
+
+  CROSS-CHECK (report totals; summary table): underweight 17.8, stunting
+  22.4, wasting 5.4, EBF 54.4, DTP3 83.5, measles 85.4, all vaccinations
+  73.4, ORS 28.8, suspected pneumonia to an appropriate provider 33.6, ITN
+  households 18.7, children under ITN 21.8, CPR any 16.6 / modern 13.6, ANC
+  skilled 92.1, SBA 49.7, facility 48.7.

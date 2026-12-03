@@ -1,0 +1,36 @@
+# =====================================================================
+# UGANDA MIS 2009 -- DHS PROGRAM (ICF) COPY: FALLBACK, NO UBOS-HOSTED FILE.
+#
+# Neither UBOS's current site (WordPress media library, Nov 2026) nor the Internet Archive's
+# index of PDFs on ubos.org / www.ubos.org holds the 2009 UMIS report, so The DHS Program's
+# copy (MIS6) is used. If UBOS posts the file, point `url` at it.
+# Implementing agencies: Uganda Bureau of Statistics (UBOS) and the Uganda Malaria
+# Surveillance Project Molecular Laboratory, with the National Malaria Control Programme;
+# ICF Macro.
+# =====================================================================
+country: Uganda
+iso3: UGA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Uganda Bureau of Statistics (UBOS), Uganda Malaria Surveillance Project, National Malaria Control Programme, with ICF Macro -- copy from The DHS Program (fallback)
+publication_code: Uganda Malaria Indicator Survey 2009 (final report, 2010)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 4
+expect_rows: 90
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/MIS6/MIS6.pdf"
+  save_as: uganda_mis_2009_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: uganda_mis_2009
+geography: Total country
+
+notes: >
+  2009 UMIS, 4 tables: ITN households (5.1), children under ITN (5.3), ANC skilled, most recent birth in 5 years (4.1), anaemia in children (6.2: background rows for children 0-59 months; 'Total 6-59' = DHS-standard national figure). The 10 regions -> region. Fieldwork November 2009 - January 2010.
+
+  CROSS-CHECK (report totals): ITN households 46.7, children under ITN 32.8, ANC skilled 94.7, anaemia children 6-59 m 62.3 (0-59 m 61.5).

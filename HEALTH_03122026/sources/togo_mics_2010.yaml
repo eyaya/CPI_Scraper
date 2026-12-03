@@ -1,0 +1,57 @@
+# =====================================================================
+# TOGO MICS 2010 (MICS4) FROM THE NSO'S OWN FILE (Wayback `id_` capture).
+#
+# The DGSCN/INSEED site served the final report at
+#   www.inseed.tg/contenu/pdf/mics4-final-togo-dgcn-2010.pdf
+# (earlier at www.stat-togo.org/contenu/pdf/...). The Internet Archive's `id_`
+# capture of 2018-01-27 returns the NSO's original bytes (3.8 MB, 244 pages,
+# text layer present); INSEED's current site serves the identical file
+# (same MD5) at inseed.tg/download/2721/ ("MICS4-2010-Rapport-Final.pdf").
+# Not the UNICEF MICS copy.
+# Implementing agency: Direction Générale de la Statistique et de la
+# Comptabilité Nationale (DGSCN, now INSEED); UNICEF support.
+# =====================================================================
+country: Togo
+iso3: TGO
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Direction Générale de la Statistique et de la Comptabilité Nationale (DGSCN, now INSEED); UNICEF (MICS programme)
+publication_code: Enquête par grappes à indicateurs multiples (MICS4) Togo 2010, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 18
+expect_rows: 380
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20180127235104id_/http://www.inseed.tg:80/contenu/pdf/mics4-final-togo-dgcn-2010.pdf"
+  save_as: togo_mics_2010_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: togo_mics_2010
+geography: Total country
+
+notes: >
+  MICS4 (French), shared MICS reader (lang fr) after the module normalises
+  French titles and drops the vertical "MICS Togo 2010" sidebar letters.
+  12 tables, all background characteristics as printed: sexe, 6 "Région"
+  domains (Maritime sans Lomé commune, Plateaux, Centrale, Kara, Savanes, Lomé
+  commune), milieu de résidence, age, instruction, quintile du bien-être
+  économique, ... Total printed last. Period 2010, survey_type mics.
+  Topics: stunting / wasting / overweight / underweight (NU.1), EBF (NU.3),
+  DTC3, measles, all vaccinations -> basic (CH.2), zinc (CH.6), care sought
+  for suspected pneumonia (CH.7), ITN households (CH.11), children under ITN
+  (CH.12), CPR any/modern (RH.4), ANC skilled (RH.6), ANC 4+ (RH.7), SBA
+  (RH.9), facility delivery (RH.10).
+  NOT IN THIS ROUND: NMR (indirect mortality only), any-ORS (not printed),
+  ORS+zinc, ANC 8+, PNC, insurance (not tabulated), demand satisfied modern
+  (only any method), low birth weight (estimated for all births), anaemia,
+  HIV, MMR (not measured).
+
+  CROSS-CHECK (report totals): underweight 16.6, stunting 29.7, wasting 4.8,
+  EBF 62.4, DTC3 72.4, measles 68.3, all vaccinations 43.7, zinc 1.5,
+  pneumonia care 32.1, ITN households 56.7, children under ITN 57.1, CPR
+  any 15.2 / modern 13.1, ANC skilled 71.6, ANC 4+ 54.9, SBA 59.4, facility
+  66.5.

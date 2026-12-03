@@ -1,0 +1,61 @@
+# =====================================================================
+# GUINEA-BISSAU MICS 2018-19 (MICS6) FROM THE NSO'S OWN SITE.
+#
+# INE Guinea-Bissau lists every MICS report on its "Relatórios" page
+#   www.stat-guinebissau.com/Menu_principal/Pubicações/relatorios.html
+# and serves the MICS6 final report at Menu_principal/Pubicações/MICS/MICS6-2018.pdf
+# (7.6 MB, 859 pages, text layer present). Not the UNICEF copy.
+# Implementing agency: Instituto Nacional de Estatística (INE), Ministério
+# da Economia e Finanças / Direcção-Geral do Plano; Global MICS Programme,
+# UNICEF technical and financial support.
+# =====================================================================
+country: Guinea-Bissau
+iso3: GNB
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE Guiné-Bissau); UNICEF (Global MICS Programme)
+publication_code: Inquérito aos Indicadores Múltiplos (MICS6) 2018-2019, Relatório Final dos Resultados do Inquérito
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 28
+expect_rows: 1100
+
+discover:
+  method: static_url
+  url: "https://www.stat-guinebissau.com/Menu_principal/Pubica%C3%A7%C3%B5es/MICS/MICS6-2018.pdf"
+  save_as: guinea_bissau_mics_2018_final_report.pdf
+  download_timeout: 1200
+
+parser: guinea_bissau_mics_2018
+geography: Total country
+
+notes: >
+  MICS6 (Portuguese report, English number format: decimal point, comma
+  thousands), shared MICS reader (lang en) after guinea_bissau_mics_common
+  normalises the "TABELA" titles, "(*)" / "--" cells, multi-line row labels,
+  counts dropped to the next line and headings glued to a row. 23 tables, all
+  background characteristics as printed: 9 regions (region), meio de
+  residência, nível de educação, idade, etnia do chefe do agregado, quintil do
+  índice de riqueza, dificuldades funcionais, ... Fieldwork 2018-2019 ->
+  period 2018, reference_period 2018-19, survey_type mics.
+  Topics: NMR 10-year (CS.2, CS.3), CPR any/modern (TM.3.1), demand satisfied
+  modern (TM.3.3), ANC skilled / 4+ / 8+ (TM.4.1, TM.4.2), facility delivery
+  (TM.6.1), SBA (TM.6.2), low birth weight (TM.7.1), PNC newborn / mother
+  (TM.8.2, TM.8.7), DTP3 / MCV1 / basic (12-23 m) and basic / all antigens
+  (24-35 m) (TC.1.2), ORS / zinc / ORS+zinc (TC.3.3), ARI care sought (TC.5.1),
+  ITN households (TC.6.1), children under ITN (TC.6.7), EBF (TC.7.3),
+  underweight / stunting / wasting / overweight (TC.8.1), health insurance
+  women / men / children 5-17 / under 5 (EQ.2.1W, EQ.2.1M, EQ.2.2, EQ.2.3).
+  TC.5.1 prints each row label one line below its numbers (realigned).
+  NOT IN THIS ROUND: anaemia, HIV prevalence, maternal mortality (not
+  measured); the five-year NMR is printed only by period (CS.1), so the
+  10-year rates by characteristic are kept with their own population.
+
+  CROSS-CHECK (report totals): NMR (10 yr) 22, CPR any 20.6 / modern 20.2,
+  demand satisfied modern 47.5, ANC skilled 97.0, ANC 4+ 80.7, ANC 8+ 7.2,
+  facility 50.4, SBA 53.8, LBW 11.9, PNC newborn 57.0 / mother 53.3, DTP3
+  84.5, MCV1 75.5, basic 66.3 (12-23 m), basic 52.5 / all 26.3 (24-35 m), ORS
+  30.0, zinc 34.1, ORS+zinc 21.5, ARI 47.6, ITN households 96.6, children
+  under ITN 93.6, EBF 59.3, underweight 16.3, stunting 27.7, wasting 5.1,
+  overweight 2.6, insurance 1.0 / 1.8 / 0.9 / 1.0.

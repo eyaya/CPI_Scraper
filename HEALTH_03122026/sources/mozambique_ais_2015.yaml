@@ -1,0 +1,59 @@
+# =====================================================================
+# MOZAMBIQUE AIS 2015 (IMASIDA 2015) -- DHS PROGRAM (ICF) FALLBACK COPY.
+#
+# No NSO-hosted copy of the report is retrievable:
+#  * INE's Liferay portal (IDS folder 190711, HIV-SIDA folder 45099, site
+#    search for "IMASIDA") has no IMASIDA report;
+#  * the Wayback Machine's index of PDFs on ine.gov.mz (6,150 URLs, 2004-2026)
+#    has no IMASIDA file -- the old Plone IDS folder held only IDS 1997,
+#    2003 and 2011 files;
+#  * the survey was implemented by the Ministry of Health (MISAU / INS) with
+#    INE; MISAU / INS copies are not NSO copies.
+# So the DHS Program copy (AIS12, final report, February 2018) is used.
+# NOTE: this posted file has chapters 12-14 (HIV prevalence, incidence,
+# treatment) REMOVED; HIV prevalence comes from the supplemental report via
+# mozambique_ais_2015_hiv.yaml.
+# =====================================================================
+country: Mozambique
+iso3: MOZ
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ministério da Saúde (MISAU), Instituto Nacional de Estatística (INE Moçambique), with ICF -- copy from The DHS Program (fallback)
+publication_code: Inquérito de Indicadores de Imunização, Malária e HIV/SIDA em Moçambique (IMASIDA) 2015 (relatório final, 2018)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 17
+expect_rows: 450
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/AIS12/AIS12.pdf"
+  save_as: mozambique_imasida_2015_relatorio_final.pdf
+  download_timeout: 900
+
+parser: mozambique_ais_2015
+geography: Total country
+
+notes: >
+  AIS-type survey (survey_type ais) with added immunization, malaria and
+  reproductive-health modules; Portuguese report. Fieldwork June 2015 -
+  February 2016 -> period 2015, reference_period 2015/16. Província = 11
+  provinces incl. Maputo Província and Maputo Cidade -> region. Thousands
+  printed with a point, rejoined by the module.
+  Topics: CPR any/modern (7.2), demand satisfied by modern methods (7.3.1),
+  ANC skilled / ANC 4+ (8.1, 8.2), facility delivery (8.3), SBA (8.4), PNC
+  newborn within 2 days (8.5), DTP3 / measles / all basic (9.2.1), ARI care
+  sought (9.4), ORS and zinc (9.7), anaemia children 6-59 months (9.9), ITN
+  households (10.1), children under ITN (10.6). Windows: births in the 2
+  years preceding the survey.
+  NOT IN THIS REPORT: HIV prevalence (chapters removed; see
+  mozambique_ais_2015_hiv), anthropometry, breastfeeding, women's anaemia,
+  NMR, MMR, low birth weight, PNC mother, health insurance, ORS+zinc,
+  fully vaccinated (national schedule).
+
+  CROSS-CHECK (report totals; DHS API agrees for mCPR, DTP3, ORS, zinc,
+  anaemia, ITN): mCPR 25.3, CPR 27.1, demand satisfied modern 50.4, ANC
+  skilled 92.6, ANC 4+ 54.6, facility 70.3, SBA 73.0, PNC newborn 28.1, DTP3
+  81.6, measles 82.7, all basic 65.8, ARI care 56.5, ORS 45.9, zinc 30.9,
+  anaemia children 63.8, ITN households 66.0, children under ITN 47.9.

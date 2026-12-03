@@ -1,0 +1,61 @@
+# =====================================================================
+# TOGO MICS 2017 (MICS6) FROM INSEED'S OWN FILE (live site).
+#
+# INSEED serves the final report through the download manager of its site
+# (page "Rapports d'analyse", entry "Enquête par Grappes à Indicateurs
+# Multiples (MICS6) 2017 - Rapport") at
+#   https://inseed.tg/download/2726/
+# (17.5 MB, 629 pages, text layer present). No Wayback capture of this file
+# exists; the UNICEF MICS copy was not used.
+# Implementing agency: Institut National de la Statistique et des Etudes
+# Economiques et Démographiques (INSEED), Global MICS Programme, technical and
+# financial support from UNICEF.
+# =====================================================================
+country: Togo
+iso3: TGO
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et des Etudes Economiques et Démographiques (INSEED); UNICEF (Global MICS Programme)
+publication_code: Enquête par grappes à indicateurs multiples (MICS6) Togo 2017, Rapport final des résultats de l'enquête
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 27
+expect_rows: 950
+
+discover:
+  method: static_url
+  url: "https://inseed.tg/download/2726/"
+  save_as: togo_mics_2017_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: togo_mics_2017
+geography: Total country
+
+notes: >
+  MICS6 (French), read with the shared MICS reader (parsers/mics_report.py,
+  lang fr) after the module normalises French title lines. 21 table specs,
+  all background characteristics as printed: milieu de résidence, 7 "Région"
+  domains (Maritime, Plateaux, Centrale, Kara, Savanes, Lomé commune, Golfe
+  urbain), instruction, age, ethnie, indice de bien-être économique,
+  difficultés fonctionnelles, ... Period 2017, survey_type mics.
+  Topics: CPR any/modern (TM.3.1), demand satisfied modern (TM.3.3), ANC
+  skilled / 4+ / 8+ (TM.4.1, TM.4.2), facility delivery (TM.6.1), SBA (TM.6.2),
+  PNC newborn / mother (TM.8.2, TM.8.7), NMR 5-year (CS.2, CS.3), DTP3 (Penta
+  3), MCV1, basic 12-23 m, basic and all antigens 24-35 m (TC.1.2), ORS / zinc
+  / ORS+zinc (TC.3.3), ARI care sought (TC.5.1), ITN households (TC.6.1),
+  children under ITN (TC.6.7), EBF (TC.7.3), stunting / wasting / overweight
+  / underweight (TC.8.1), health insurance women / men / 5-17 / under 5
+  (EQ.2.x). Suppressed cells not emitted; parenthesised cells flagged.
+  NOT IN THIS ROUND: low birth weight (TM.7.1 prints only newborns weighed),
+  anaemia, HIV prevalence, maternal mortality (not measured).
+  Report quirks: TC.1.2 rows Ana-Ife and Autres togolais are dropped (cells
+  broken over two lines, columns not assignable).
+
+  CROSS-CHECK (report totals): CPR any 23.8 / modern 21.4, demand satisfied
+  modern 36.9, ANC skilled 77.9, ANC 4+ 54.8, ANC 8+ 3.3, facility 80.0, SBA
+  69.4, PNC newborn 80.2 / mother 80.8, NMR 27, DTP3 78.7, MCV1 73.3, basic
+  54.4 (12-23 m), ORS 13.6, zinc 10.4, ORS+zinc 5.1, ARI 39.0, ITN households
+  71.0, children under ITN 60.7, EBF 64.3, stunting 23.8, wasting 5.7,
+  underweight 15.2, insurance women 4.5 / men 5.3.

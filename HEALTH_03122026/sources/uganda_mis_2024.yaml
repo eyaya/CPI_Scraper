@@ -1,0 +1,35 @@
+# =====================================================================
+# UGANDA MIS 2024-25 FROM UBOS'S OWN FILE.
+#
+# UBOS posted the full 2024-25 UMIS report in 2026:
+#   /wp-content/uploads/publications/03_2026Uganda_Malaria_Indicator_Survey_2024-25_Report.pdf
+# Not the DHS Program copy (MIS45).
+# Implementing agencies: Uganda Bureau of Statistics (UBOS) and the National Malaria
+# Control Division (NMCD); ICF (The DHS Program).
+# =====================================================================
+country: Uganda
+iso3: UGA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Uganda Bureau of Statistics (UBOS), National Malaria Control Division, with ICF (The DHS Program)
+publication_code: Uganda Malaria Indicator Survey 2024-25 (final report, 2026)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 5
+expect_rows: 150
+
+discover:
+  method: static_url
+  url: "https://www.ubos.org/wp-content/uploads/publications/03_2026Uganda_Malaria_Indicator_Survey_2024-25_Report.pdf"
+  save_as: uganda_mis_2024_25_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: uganda_mis_2024
+geography: Total country
+
+notes: >
+  2024-25 UMIS, 4 tables: ITN households (3.1), children under ITN (3.6), ANC skilled (3.14), ANC 4+ / 8+ (3.15), most recent live birth in 2 years. The 15 subregions (+ Buganda aggregate) -> region; IRS / SMC / high-altitude districts -> special_area. Fieldwork November 2024 - January 2025. NOT IN THIS ROUND: anaemia (not tested); refugee-settlement tables (separate sample) not read.
+
+  CROSS-CHECK (report totals): ITN households 83.6, children under ITN 68.6, ANC skilled 97.3, ANC 4+ 77.8, ANC 8+ 7.3.

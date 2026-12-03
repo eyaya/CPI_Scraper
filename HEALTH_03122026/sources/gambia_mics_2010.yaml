@@ -1,0 +1,57 @@
+# =====================================================================
+# THE GAMBIA MICS 2010 (MICS4) FROM GBOS'S OWN DATA PORTAL.
+#
+# The full MICS4 final report (315 pages, text layer) is served by GBoS at
+#   gbosdata.org/downloads-file/226-the-gambia-multiple-indicator-cluster-survey-4
+# (live; also captured by the Internet Archive as
+#   gbosdata.org/downloads-file/the-gambia-multiple-indicator-cluster-survey-4-mic, 2019-09-22).
+# The NSO's own publication, not the UNICEF MICS copy.
+# Implementing agency: The Gambia Bureau of Statistics (GBoS), in collaboration
+# with the Ministry of Basic and Secondary Education, the Ministry of Health and
+# Social Welfare, the Women's Bureau, the National Nutrition Agency and other
+# national bodies; financial and technical support from UNICEF.
+# =====================================================================
+country: Gambia
+iso3: GMB
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Gambia Bureau of Statistics (GBoS), with MoBSE, MoHSW and other national bodies; UNICEF (Global MICS Programme)
+publication_code: The Gambia Multiple Indicator Cluster Survey 2010, Final Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 19
+expect_rows: 650
+
+discover:
+  method: static_url
+  url: "https://www.gbosdata.org/downloads-file/226-the-gambia-multiple-indicator-cluster-survey-4"
+  save_as: gambia_mics_2010_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: gambia_mics_2010
+geography: Total country
+
+notes: >
+  MICS4, read with the shared MICS reader (parsers/mics_report.py) after a
+  light page normalisation in the module ("(cont.)" titles, "(*)" cells,
+  "-.5" z-scores, wrapped labels). 13 tables, all background characteristics
+  as printed: the 8 Local Government Areas (-> region), area of residence,
+  age, mother's education, wealth index quintile, ethnicity of household head,
+  ... Fieldwork April - August 2010 -> period 2010, survey_type mics.
+  Topics: underweight / stunting / wasting / overweight (NU.1), exclusive
+  breastfeeding (NU.3), DTP3, MCV1, full immunisation (CH.2), ORS (CH.4), zinc
+  (CH.6), care sought for suspected pneumonia (CH.7), ITN households (CH.11),
+  children under ITN (CH.12), CPR any/modern (RH.4), ANC skilled (RH.6), ANC
+  4+ (RH.7), skilled attendance (RH.9), facility delivery (RH.10).
+  NOT IN THIS ROUND: neonatal mortality (CM.2 indirect IMR/U5MR only), demand
+  satisfied by modern methods (RH.5: any method only), post-natal checks, ANC
+  8+, ORS+zinc, health insurance (not tabulated), low birth weight (NU.11 is
+  an adjusted estimate), anaemia, HIV, maternal mortality (not measured).
+
+  CROSS-CHECK (report totals): underweight 17.4, stunting 23.4, wasting 9.5,
+  overweight 1.9, EBF 33.5, DTP3 93.2, measles 94.9, all vaccinations 87.4,
+  ORS 38.9, zinc 0.3, suspected pneumonia taken to provider 68.8, ITN
+  households 50.9, children under ITN 33.3, CPR any 13.3 / modern 8.5, ANC
+  skilled 98.1, ANC 4+ 72.0, SBA 56.6, facility 55.7.

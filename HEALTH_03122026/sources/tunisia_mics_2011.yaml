@@ -1,0 +1,56 @@
+# =====================================================================
+# TUNISIA MICS4 2011-12 FROM THE NSO'S OWN FILE (Wayback `id_` capture).
+#
+# The Institut National de la Statistique served the final report at
+#   www.ins.nat.tn/sites/default/files/publication/pdf/mics4-fr.pdf
+# (linked from its publications page; methodological note at
+# /sites/default/files/methode/pdf/notemics4francais.pdf). The Internet
+# Archive's `id_` capture of 2017-11-22 returns the original bytes (1.48 MB,
+# 210 pages, text layer present). Not the UNICEF copy.
+# Implementing agency: Ministère du Développement et de la Coopération
+# Internationale (MDCI) "avec l'Institut National de la Statistique" (report
+# p. 2); UNICEF, UNFPA and Swiss Cooperation support -> INS a named partner.
+# =====================================================================
+country: Tunisia
+iso3: TUN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS) with the Ministère du Développement et de la Coopération Internationale (MDCI); UNICEF (Global MICS Programme)
+publication_code: Suivi de la situation des enfants et des femmes - Enquête par grappes à indicateurs multiples (MICS4) Tunisie 2011-2012, Rapport final (juin 2013)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 17
+expect_rows: 400
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20171122193550id_/http://www.ins.nat.tn/sites/default/files/publication/pdf/mics4-fr.pdf"
+  save_as: tunisia_mics_2011_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: tunisia_mics_2011
+geography: Total country
+
+notes: >
+  MICS4 (French) typeset from SPSS output with vertical / broken group
+  headings, so the module rebuilds each table's rows (pairs the printed rows,
+  in order, with the transcribed row labels and checks every extracted label
+  word) before handing it to the shared MICS reader. Values below 1 printed
+  ",9" are written 0.9. 11 tables, all background characteristics as
+  printed: sexe, 6 statistical regions + the 3 Centre-Ouest governorates
+  (-> zone), milieu, âge, instruction, quintile, nombre d'enfants vivants,
+  lieu d'accouchement, nombre de visites prénatales.
+  Fieldwork 2011-2012 -> period 2011, survey_type mics.
+  Topics: underweight / stunting / wasting / overweight (NU.1), EBF (NU.3),
+  DTP3, measles, "Toutes" -> fully vaccinated (CH.2, children 18-29 months),
+  ORS (CH.4), zinc (CH.6), ARI care sought (CH.7), CPR any/modern (RH.3),
+  ANC skilled (RH.5), ANC 4+ (RH.6), SBA (RH.8), facility delivery (RH.9).
+  NOT IN THIS ROUND: NMR (indirect), demand satisfied modern (any method
+  only), ANC 8+, ORS+zinc, insurance (not tabulated), PNC within 2 days (RH.10
+  is within 6 days), LBW (estimated for all births), ITN, anaemia, HIV, MMR.
+  CROSS-CHECK (report Total rows): underweight 2.3, stunting 10.1, wasting
+  2.8, overweight 14.3, EBF 8.5, DTP3 95.9, measles 94.3, all 86.4, ORS 65.1,
+  zinc 0.0, ARI 59.5, CPR any 62.5 / modern 50.0, ANC skilled 98.1, ANC 4+
+  85.1, SBA 98.6, facility 98.5.

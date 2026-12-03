@@ -1,0 +1,42 @@
+# =====================================================================
+# MOZAMBIQUE AIS 2015 (IMASIDA 2015) HIV PREVALENCE -- SUPPLEMENTAL REPORT,
+# DHS PROGRAM (ICF) FALLBACK COPY.
+#
+# The IMASIDA 2015 final report (mozambique_ais_2015.yaml) had chapters 12-14
+# removed after antiretroviral biomarker testing; the revised HIV chapters
+# were published only in the "Relatório Suplementar Incorporando os
+# Resultados de Biomarcadores de Antiretrovirais" (MISAU, INE e ICF, 2019;
+# AIS12_SP). No copy on INE's domain (live portal or Wayback), so the DHS
+# Program copy is used. Same SURVEY label as the final report: rows
+# accumulate beside it in out/mozambique_health.csv (no topic overlap).
+# =====================================================================
+country: Mozambique
+iso3: MOZ
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ministério da Saúde (MISAU), Instituto Nacional de Estatística (INE Moçambique), with ICF -- copy from The DHS Program (fallback)
+publication_code: IMASIDA 2015 Relatório Suplementar Incorporando os Resultados de Biomarcadores de Antiretrovirais (2019)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 1
+expect_rows: 110
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/AIS12/AIS12_SP.pdf"
+  save_as: mozambique_imasida_2015_relatorio_suplementar.pdf
+  download_timeout: 900
+
+parser: mozambique_ais_2015_hiv
+geography: Total country
+
+notes: >
+  HIV prevalence among women / men / women and men age 15-49 tested, by age
+  (Quadro 2.3) and by religion, employment, residence, 11 provinces,
+  education and wealth (Quadro 2.4). The "Total 15-49" row is the national
+  figure (kept once); 50-59 and "Total 15-59" rows dropped. Fieldwork June
+  2015 - February 2016 -> period 2015, reference_period 2015/16.
+
+  CROSS-CHECK (report totals): HIV prevalence 15-49 women 15.4, men 10.1,
+  total 13.2 (15-59: 15.1 / 10.2 / 13.0, not emitted).

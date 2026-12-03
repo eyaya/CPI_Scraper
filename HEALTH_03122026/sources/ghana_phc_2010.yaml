@@ -1,0 +1,39 @@
+# =====================================================================
+# GHANA 2010 PHC -- GSS'S OWN FILES (Wayback id_ captures): National Analytical
+# Report (statsghana.gov.gh/docfiles/publications/2010_PHC_National_Analytical_
+# Report.pdf, 2013-10-15) and, as an extra, the census monograph Disability in
+# Ghana (statsghana.gov.gh/docfiles/2010phc/Mono/, 2018-02-19).
+# Implementing agency: Ghana Statistical Service (GSS).
+# =====================================================================
+country: Ghana
+iso3: GHA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: "Ghana Statistical Service (GSS)"
+publication_code: "2010 Population and Housing Census: National Analytical Report (2013); monograph Disability in Ghana (2014)"
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 1
+expect_rows: 50
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20131015162315id_/http://www.statsghana.gov.gh/docfiles/publications/2010_PHC_National_Analytical_Report.pdf"
+  save_as: ghana_phc_2010_national_analytical_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+extra_urls:
+  - url: "https://web.archive.org/web/20180219014132id_/http://www.statsghana.gov.gh:80/docfiles/2010phc/Mono/Disability%20in%20Ghana.pdf"
+    save_as: ghana_phc_2010_disability_monograph.pdf
+
+parser: ghana_phc_2010
+geography: Total country
+
+notes: >
+  Census, period 2010. Any serious disability limiting full participation in
+  life activities (all ages). Analytical Report Table 13.7: rate by age (all,
+  0-14, 15-64, 65+) for Ghana and 10 regions; monograph Table 3.1: rate by sex
+  x urban/rural. CROSS-CHECK: 3.0 (male 2.9, female 3.1; urban 2.7, rural
+  3.3).

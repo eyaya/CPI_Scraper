@@ -1,0 +1,44 @@
+# =====================================================================
+# MAURITANIA DHS 2000-01 (EDSM 2000-01) - DHS PROGRAM (ICF) COPY, FALLBACK.
+#
+# No NSO-hosted copy exists: the Internet Archive's captures of ons.mr and
+# ansade.mr (CDX search of all archived PDFs, Nov 2026) hold only the EDSM
+# 2000-01 key findings (Maur_KF.pdf) and the 2019-21 EDSM. The DHS Program's
+# FR127 is used. Implementing agency: Office National de la Statistique (ONS,
+# now ANSADE); ORC Macro technical assistance.
+# =====================================================================
+country: Mauritania
+iso3: MRT
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Office National de la Statistique (ONS, now ANSADE), with ORC Macro (MEASURE DHS+) -- copy from The DHS Program (fallback)
+publication_code: Enquête Démographique et de Santé Mauritanie 2000-2001 (EDSM 2000-01, final report, 2001)
+frequency: ad_hoc
+verify_ssl: true
+expect_topics: 16
+expect_rows: 300
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/FR127/FR127.pdf"
+  save_as: mauritania_dhs_2000_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: mauritania_dhs_2000
+geography: Total country
+
+notes: >
+  EDSM 2000-01 (DHS-4, French). Fieldwork November 2000 - April 2001 ->
+  period 2000, reference_period 2000/01. 5 survey zones -> breakdown zone.
+  Tables: 4.5 CPR (women's section), 7.1 ANC skilled, 7.2 ANC 4+ (national),
+  7.6 facility, 7.7 SBA, 7.15 vaccinations, 7.17 ARI, 7.21 ORS, 8.2 EBF (age
+  rows only), 8.5 nutrition (NCHS), 9.6 MMR (0-6 years).
+  NOT IN THIS ROUND: NMR (indirect Brass estimates of 1q0 / 5q0 only), HIV
+  and anaemia (not tested), ITN, PNC within 2 days, LBW, demand satisfied
+  modern, zinc, overweight, insurance.
+
+  CROSS-CHECK (report totals): CPR 8.0, mCPR 5.1, ANC skilled 64.6, ANC 4+
+  16.4, facility 48.5, SBA 56.9, DTP3 39.9, MCV1 62.0, basic 31.9, ARI 39.4,
+  ORS 22.6, stunting 34.5, wasting 12.8, underweight 31.8, MMR 747.

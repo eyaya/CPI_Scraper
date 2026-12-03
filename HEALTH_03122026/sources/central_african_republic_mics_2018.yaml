@@ -1,0 +1,62 @@
+# =====================================================================
+# CENTRAL AFRICAN REPUBLIC MICS 2018-19 (MICS6) FROM UNICEF'S MICS COPY --
+# UNICEF MICS FALLBACK.
+#
+# No ICASEES-hosted copy exists: the Wayback CDX index of icasees.org (all
+# PDFs, all paths) holds price bulletins, EHCVM 2021, census reports and
+# recruitment notices, but no MICS report. The final report ("MICS6-RCA
+# Enquête par grappes à indicateurs multiples 2018-2019, Rapport final des
+# résultats de l'enquête", ICASEES, January 2021, 684 pages, text layer
+# present) is therefore read from UNICEF's MICS file
+#   mics-surveys-prod.s3.amazonaws.com/MICS6/West and Central Africa/Central African Republic/2018-2019/Survey findings/French.pdf
+# via its Wayback `id_` capture (2022-10-18); the live S3 object answers 403.
+# Implementing agency: Institut Centrafricain des Statistiques et des Etudes
+# Economiques et Sociales (ICASEES), Global MICS Programme; technical support
+# from UNICEF; funding UNICEF, World Bank, UNFPA and EZINGO.
+# =====================================================================
+country: Central African Republic
+iso3: CAF
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut Centrafricain des Statistiques et des Etudes Economiques et Sociales (ICASEES); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: MICS6-RCA Enquête par grappes à indicateurs multiples 2018-2019, Rapport final des résultats de l'enquête
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 28
+expect_rows: 1300
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20221018004603id_/https://mics-surveys-prod.s3.amazonaws.com/MICS6/West%20and%20Central%20Africa/Central%20African%20Republic/2018-2019/Survey%20findings/French.pdf"
+  save_as: central_african_republic_mics_2018_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: central_african_republic_mics_2018
+geography: Total country
+
+notes: >
+  MICS6 in French, read with the shared MICS reader (parsers/mics_report.py,
+  lang="fr"). 25 tables, all background characteristics as printed: milieu de
+  résidence, 7 régions (-> region), âge, niveau d'instruction, difficultés
+  fonctionnelles, religion and ethnic group of household head, wealth
+  quintile, sex, birth order, ... Fieldwork 8 Dec 2018 - 17 Jun 2019 -> period
+  2018, reference_period 2018/19, survey_type mics.
+  Topics: CPR any/modern (TM.3.1), demand satisfied modern (TM.3.3), ANC
+  skilled / 4+ / 8+ (TM.4.1, TM.4.2), facility delivery (TM.6.1), skilled
+  attendance (TM.6.2), low birth weight among weighed births (TM.7.1), PNC
+  newborn / mother (TM.8.2, TM.8.7), neonatal mortality 5-year (CS.2, CS.3),
+  DTP3 (Penta 3), MCV1, full basic (TC.1.2.1.1, 12-23 months), basic / all
+  antigens (TC.1.2.2, 24-35 months), ORS / zinc / ORS+zinc (TC.3.3), ARI care
+  sought (TC.5.1), ITN households (TC.6.1), children under ITN (TC.6.7), EBF
+  (TC.7.3), stunting / wasting / overweight / underweight (TC.8.1), health
+  insurance women / men / children 5-17 / under 5 (EQ.2.x).
+  NOT IN THIS ROUND: anaemia, HIV prevalence, maternal mortality (not measured).
+
+  CROSS-CHECK (report totals, "Ensemble" rows): CPR any 17.8 / modern 14.4,
+  demand satisfied modern 25.9, ANC skilled 51.8, ANC 4+ 41.4, ANC 8+ 3.3,
+  facility 58.3, SBA 42.9, LBW 13.0, PNC newborn 58.6 / mother 57.4, NMR 28,
+  DTP3 35.1, MCV1 40.6, full basic 15.1, ORS 23.4, zinc 13.0, ORS+zinc 7.9,
+  ARI 34.7, ITN households 60.7, children under ITN 50.6, EBF 36.2, stunting
+  39.8, wasting 5.4, overweight 3.2, underweight 21.5, insurance women 0.7.

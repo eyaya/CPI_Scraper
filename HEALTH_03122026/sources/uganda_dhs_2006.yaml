@@ -1,0 +1,36 @@
+# =====================================================================
+# UGANDA DHS 2006 FROM THE WAYBACK MACHINE'S COPY OF UBOS'S OWN FILE.
+#
+# UBOS served the 2006 UDHS final report at
+#   ubos.org/onlinefiles/uploads/ubos/pdf documents/Uganda DHS 2006 Final  Report.pdf
+# The Internet Archive holds an `id_` capture (2013-12-06, 6.6 MB), UBOS's original
+# bytes; UBOS's current site no longer links the file. Not the DHS Program copy (FR194).
+# Implementing agencies: Uganda Bureau of Statistics (UBOS) with the Ministry of Health;
+# Macro International (MEASURE DHS) technical assistance.
+# =====================================================================
+country: Uganda
+iso3: UGA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Uganda Bureau of Statistics (UBOS), with Macro International (MEASURE DHS)
+publication_code: Uganda Demographic and Health Survey 2006 (final report, 2007)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 23
+expect_rows: 600
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20131206205752id_/http://ubos.org/onlinefiles/uploads/ubos/pdf%20documents/Uganda%20DHS%202006%20Final%20%20Report.pdf"
+  save_as: uganda_dhs_2006_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: uganda_dhs_2006
+geography: Total country
+
+notes: >
+  2006 UDHS (DHS-5), 17 tables + ANC 4+ (10.2, residence only) + MMR (17.4). The 9 regions -> region; IDP / Karamoja rows -> special_area; residence, education, wealth, age, ... Fieldwork May - October 2006. Topics: CPR any/modern (6.4), NMR (9.1-9.3), ANC skilled (10.1), ANC 4+ (10.2), facility delivery (10.6), SBA (10.8), LBW (11.1), DTP3 / measles / all basic (11.3), ARI care (11.5), ORS / zinc (11.8), stunting / wasting / underweight (12.1, WHO standards), EBF (12.3, '0-5' row = national), anaemia children / women (12.7, 12.12.1), ITN households (13.1), children under ITN (13.5), MMR 435 (CI 345-524). NOT IN THIS ROUND: PNC within 2 days (timing distribution only), newborn PNC, demand satisfied modern (any method only), overweight (no column), ORS+zinc, fully vaccinated national, HIV (not tested), insurance.
+
+  CROSS-CHECK (report totals): CPR 23.7, mCPR 17.9, ANC skilled 93.5, ANC 4+ 47.2, facility 41.1, SBA 42.1, LBW 10.9, DTP3 63.9, measles 68.1, all basic 46.2, ARI care 73.3, ORS 39.6, zinc 0.9, stunting 38.1, wasting 6.1, underweight 15.9, EBF 60.1, anaemia children 72.6 / women 49.0, ITN households 15.9, children under ITN 9.7, MMR 435.

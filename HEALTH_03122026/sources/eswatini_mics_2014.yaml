@@ -1,0 +1,52 @@
+# =====================================================================
+# ESWATINI (SWAZILAND) MICS 2014 (MICS5) FROM THE WAYBACK MACHINE'S COPY OF
+# THE CENTRAL STATISTICAL OFFICE'S OWN FILE.
+#
+# CSO served the Final Report (514 pages) at
+#   swazistats.org.sz/images/reports/Multiple%20Indicator%20Cluster%20Survey%202014.pdf
+# The Internet Archive holds an `id_` capture (2019-11-13), which returns
+# CSO's original bytes: the NSO's own publication, not the UNICEF copy.
+# Implementing agency: Central Statistical Office (CSO), Global MICS
+# Programme, technical support from UNICEF.
+# =====================================================================
+country: Eswatini
+iso3: SWZ
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Central Statistical Office (CSO) of Eswatini; UNICEF (Global MICS Programme)
+publication_code: Swaziland Multiple Indicator Cluster Survey 2014, Final Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 21
+expect_rows: 380
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20191113223505id_/http://swazistats.org.sz/images/reports/Multiple%20Indicator%20Cluster%20Survey%202014.pdf"
+  save_as: eswatini_mics_2014_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: eswatini_mics_2014
+geography: Total country
+
+notes: >
+  MICS5, read with the shared MICS reader (parsers/mics_report.py); the
+  module normalises the pages first. 14 tables, all background
+  characteristics as printed: 4 regions, area, education, age, wealth, ...
+  Fieldwork Jul-Oct 2014 -> period 2014, survey_type mics.
+  Topics: NMR 5-year (CM.2, CM.3), stunting / wasting / overweight /
+  underweight (NU.2), EBF (NU.4), DTP3 / MCV1 / full basic (CH.2), ORS /
+  zinc / ORS+zinc (CH.7), ARI care sought (CH.10), CPR any / modern (RH.5),
+  ANC skilled (RH.7), ANC 4+ (RH.8), SBA (RH.10), facility delivery (RH.11),
+  PNC newborn / mother (RH.13, RH.15).
+  NOT IN THIS ROUND: demand satisfied by modern methods (any method only),
+  ANC 8+, LBW (adjusted estimate), ITN (not tabulated), maternal mortality,
+  anaemia, HIV prevalence, health insurance.
+
+  CROSS-CHECK (report totals): NMR 20, stunting 25.5, wasting 2.0,
+  overweight 9.0, underweight 5.8, EBF 63.8, DTP3 91.6, MCV1 91.4, full
+  75.0, ORS 84.0, zinc 45.2, ORS+zinc 42.3, ARI 59.6, CPR any 66.1 / modern
+  65.5, ANC skilled 98.5, ANC 4+ 76.1, SBA 88.3, facility 87.7, PNC newborn
+  90.4 / mother 87.5.

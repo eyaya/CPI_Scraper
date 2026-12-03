@@ -1,0 +1,61 @@
+# =====================================================================
+# CAMEROON MICS5 2014 FROM UNICEF'S MICS COPY -- UNICEF MICS FALLBACK.
+#
+# No INS-hosted copy exists: the Wayback CDX index of ins-cameroun.cm (all
+# PDFs, and a search of every URL for "mics" / "grappes") holds EDS chapters,
+# ECOFIN, RGE and PETS reports but no MICS5 report, and statistics-cameroon.org
+# has no capture of it. The final report ("Enquête par grappes à indicateurs
+# multiples (MICS5), 2014, Rapport final", INS 2015, 504 pages, text layer
+# present) is therefore read from UNICEF's MICS file
+#   mics-surveys-prod.s3.amazonaws.com/MICS5/West and Central Africa/Cameroon/2014/Final/Cameroon 2014 MICS_French.pdf
+# via its Wayback `id_` capture (2019-12-09).
+# Implementing agency: Institut National de la Statistique (INS), in
+# collaboration with the Ministère de la Santé Publique (Global MICS
+# Programme); technical support UNICEF; funding UNICEF, MINSANTE, EU (PARFIP).
+# =====================================================================
+country: Cameroon
+iso3: CMR
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), with the Ministère de la Santé Publique; UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Enquête par grappes à indicateurs multiples (MICS5) Cameroun 2014, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 23
+expect_rows: 700
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20191209231935id_/https://mics-surveys-prod.s3.amazonaws.com/MICS5/West%20and%20Central%20Africa/Cameroon/2014/Final/Cameroon%202014%20MICS_French.pdf"
+  save_as: cameroon_mics_2014_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: cameroon_mics_2014
+geography: Total country
+
+notes: >
+  MICS5 in French, read with the shared MICS reader (parsers/mics_report.py,
+  lang="fr") after page preparation in the round module. All background
+  characteristics as printed: milieu de résidence (Yaoundé/Douala, autres
+  villes, rural), 12 régions d'enquête (-> region), âge, instruction, wealth
+  quintile, sex, ... Fieldwork June-August and October 2014 -> period 2014,
+  survey_type mics.
+  Topics: NMR 10-year by characteristics (CM.2, CM.3) and 5-year national
+  (CM.1 line), stunting / wasting / overweight / underweight (NU.2), EBF
+  (NU.4), DTP3, MCV1, all vaccinations of the national schedule (CH.2), ORS /
+  zinc / ORS+zinc (CH.7), ARI care sought (CH.10), ITN households (CH.14),
+  children under ITN (CH.18), CPR any/modern (RH.5), ANC skilled (RH.7), ANC
+  4+ (RH.8), SBA (RH.10), facility delivery (RH.11), PNC newborn / mother
+  (RH.13, RH.15).
+  NOT IN THIS ROUND: demand satisfied by modern methods (RH.6: any method
+  only), low birth weight (NU.1 adjusted estimate), ANC 8+, health insurance,
+  maternal mortality, anaemia, HIV prevalence (not tabulated / measured).
+
+  CROSS-CHECK (report totals): NMR 28 (5 years) / 31 (10 years), underweight
+  14.8, stunting 31.7, wasting 5.2, overweight 6.7, EBF 28.2, DTP3 81.7, MCV1
+  85.8, all vaccinations 75.3, ORS 15.8, zinc 12.0, ORS+zinc 8.2, ARI 28.1,
+  ITN households 70.9, children under ITN 54.8, CPR any 34.4 / modern 21.0,
+  ANC skilled 82.8, ANC 4+ 58.8, SBA 64.7, facility 61.3, PNC newborn 68.5 /
+  mother 65.0.

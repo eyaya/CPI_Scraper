@@ -1,0 +1,47 @@
+# =====================================================================
+# SIERRA LEONE MICS4 2010 FROM UNICEF'S MICS COPY -- UNICEF MICS FALLBACK.
+#
+# No Statistics Sierra Leone-hosted copy of the 2010 report was found. The
+# final report ("Sierra Leone Multiple Indicator Cluster Survey 2010, Final
+# Report", 253 pages, text layer present) is read from UNICEF's MICS file
+#   mics-surveys-prod.s3.amazonaws.com/MICS4/West and Central Africa/Sierra Leone/2010/Final/Sierra Leone 2010 MICS_English.pdf
+# via its Wayback `id_` capture of 2022-01-21.
+# Implementing agency: Statistics Sierra Leone (SSL) with the Ministry of
+# Health and Sanitation; UNICEF technical and financial support.
+# =====================================================================
+country: Sierra Leone
+iso3: SLE
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Statistics Sierra Leone (SSL); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Sierra Leone Multiple Indicator Cluster Survey 2010 (MICS4), Final Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 19
+expect_rows: 600
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20220121050050id_/https://mics-surveys-prod.s3.amazonaws.com/MICS4/West%20and%20Central%20Africa/Sierra%20Leone/2010/Final/Sierra%20Leone%202010%20MICS_English.pdf"
+  save_as: sierra_leone_mics_2010_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: sierra_leone_mics_2010
+geography: Total country
+
+notes: >
+  MICS4 (English). Group headings beside / between rows, Total last. Rows
+  rebuilt with parsers/_mics_rows.rebuild_vocab (each printed label must be a
+  declared label of a declared group; groups contiguous). RH.4: seven rows
+  print their "Other" cell on the line below; fixes put it back. 13 tables:
+  sex, 4 regions (-> region), 14 districts (-> district), area, age,
+  education, wealth quintile, living children, mother's age, place of
+  delivery, ANC visits. Fieldwork 2010 -> period 2010, survey_type mics.
+  CROSS-CHECK (Total rows): underweight 21.7, stunting 44.4, wasting 8.5,
+  overweight 9.6, EBF 31.6, DPT3 71.8, measles 81.8, all 46.2, ORS 72.6,
+  zinc 1.3, ARI 73.7, ITN households 35.9, children under ITN 30.3, CPR any
+  11 / modern 10, ANC skilled 93.0, ANC 4+ 74.7, SBA 62.5, facility 50.1.
+  NOT IN THIS ROUND: NMR (indirect), demand satisfied modern, ANC 8+,
+  ORS+zinc, PNC, insurance, LBW (estimate), anaemia, HIV, MMR.

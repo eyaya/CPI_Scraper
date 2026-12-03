@@ -1,0 +1,56 @@
+# =====================================================================
+# NIGERIA MICS 2011 (MICS4) FROM NBS'S OWN E-LIBRARY.
+#
+# NBS's e-library lists "Multiple Indicator Cluster Survey 4 Report"; its file
+# is served at
+#   nigerianstat.gov.ng/download/145  ("Multiple_Indicators_Cluster_Survey_4_Report.pdf",
+#   420 pages, text layer)
+# (live). The NSO's own publication, not the UNICEF MICS copy.
+# Implementing agency: National Bureau of Statistics (NBS); financial and
+# technical support from UNICEF, UNFPA and the Government of Nigeria.
+# =====================================================================
+country: Nigeria
+iso3: NGA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS); UNICEF and UNFPA (global MICS programme)
+publication_code: Nigeria Multiple Indicator Cluster Survey 2011, Main Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 19
+expect_rows: 950
+
+discover:
+  method: static_url
+  url: "https://nigerianstat.gov.ng/download/145"
+  save_as: nigeria_mics_2011_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: nigeria_mics_2011
+geography: Total country
+
+notes: >
+  MICS4, read with the shared MICS reader (parsers/mics_report.py) after a
+  light page normalisation in the module. 13 tables, all background
+  characteristics as printed: 6 geopolitical zones (-> zone), 36 states + FCT
+  (-> region; not every table prints them), area of residence, age,
+  education, wealth index quintile. Fieldwork February - March 2011 ->
+  period 2011, survey_type mics.
+  Topics: underweight / stunting / wasting / overweight (NU.1), EBF (NU.3),
+  DTP3, MCV1, all vaccinations (CH.2), ORS (CH.4), zinc (CH.6), suspected
+  pneumonia taken to an appropriate provider (CH.7), ITN households (CH.11),
+  children under ITN (CH.12), CPR any/modern (RH.4), ANC skilled (RH.6), ANC
+  4+ (RH.7), skilled attendance (RH.9), facility delivery (RH.10).
+  NOT IN THIS ROUND: neonatal mortality (CM.2 indirect IMR/U5MR only), demand
+  satisfied by modern methods (RH.5: any method only), post-natal checks, ANC
+  8+, ORS+zinc, health insurance (not tabulated), anaemia, HIV, maternal
+  mortality (not measured). CH.7's zone block prints truncated, garbled
+  labels and is not used.
+
+  CROSS-CHECK (report totals): underweight 24.2, stunting 35.8, wasting 10.2,
+  overweight 3.0, EBF 15.1, DPT3 37.0, measles 49.6, all 22.9, ORS 26.0, zinc
+  0.8, suspected pneumonia taken to provider 39.7, ITN households 40.1,
+  children under ITN 16.4, CPR any 17.5 / modern 10.5, ANC skilled 66.2, ANC 4+
+  56.6, SBA 48.7, facility 45.1.

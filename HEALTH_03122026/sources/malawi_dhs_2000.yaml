@@ -1,0 +1,59 @@
+# =====================================================================
+# MALAWI DHS 2000 -- DHS PROGRAM (ICF) COPY: FALLBACK, NOT NSO-HOSTED.
+#
+# The survey was implemented by the National Statistical Office (NSO) with
+# ORC Macro (MEASURE DHS+) technical assistance. NSO served the report on its
+# former site only as separate chapter files
+# (www.nso.malawi.net/data_on_line/demography/dhs/main_report/Chapter01.pdf
+# ... Chapter13.pdf, AppendixA-F.pdf; Wayback captures 2003-2006), never as one
+# file; nsomalawi.mw (Wayback CDX checked 2026-11-27) holds only the summary of
+# findings, and the current CMS (cms.nsomalawi.mw/api/web/publications) has no
+# 2000 MDHS item. The single-file report is therefore taken from the DHS
+# Program's copy (FR123).
+# =====================================================================
+country: Malawi
+iso3: MWI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Statistical Office (NSO), with ORC Macro (MEASURE DHS+) -- copy from The DHS Program (fallback)
+publication_code: Malawi Demographic and Health Survey 2000 (final report, 2001)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 15
+expect_rows: 380
+
+discover:
+  method: static_url
+  url: "https://www.dhsprogram.com/pubs/pdf/FR123/FR123.pdf"
+  save_as: malawi_dhs_2000_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: malawi_dhs_2000
+geography: Total country
+
+notes: >
+  2000 MDHS (DHS-4), 10 table specs + the ANC 4+ row (9.2, transposed, by
+  residence) and the MMR line (12.3), all background characteristics as
+  printed (residence, 3 regions -> region, 11 districts + "Other districts"
+  -> district, education, age, ...; no wealth quintile in this round).
+  Fieldwork July - November 2000 -> period 2000. Rotated pages are read in
+  the text's own direction and Tables 9.2 / 9.9 are clipped to their own
+  column (see the parser docstring).
+  Topics: CPR any/modern married (5.5.1), NMR (8.1 by 5-yr window; 8.2 /
+  8.3 10-yr; 8.2 Total = 10-yr national), ANC 4+ (9.2), birth weight under
+  2.5 kg as a share of ALL births incl. not weighed (9.6; own population),
+  DPT3 / measles / all vaccinations (9.8), ARI taken to a facility or
+  provider (9.9), ORS (9.13), exclusive breastfeeding by age band (<2, 2-3,
+  4-5, <4 months; 10.2, no Total), stunting / wasting / underweight (10.8),
+  MMR 1,120 for 0-6 years before the survey (12.3, no CI printed).
+  NOT IN THIS ROUND: ANC skilled provider and SBA (no skilled column; never
+  derived), facility delivery (public / private only), PNC, demand satisfied,
+  ITN (bednets / coloured bednets only), anaemia and HIV (no testing),
+  overweight, zinc, health insurance.
+
+  CROSS-CHECK (report totals): CPR 30.6, mCPR 26.1, NMR (10-yr) 45.7, ANC 4+
+  56.0, LBW (all births) 4.9, DPT3 84.2, measles 83.2, all vaccinations 70.1,
+  ARI treatment 26.7, ORS 47.9, stunting 49.0, wasting 5.5, underweight 25.4,
+  EBF under 4 months 62.7, MMR 1,120.

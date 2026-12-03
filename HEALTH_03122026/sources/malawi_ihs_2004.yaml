@@ -1,0 +1,40 @@
+# =====================================================================
+# MALAWI IHS2 2004/05 -- NSO MALAWI'S OWN FILE (Wayback id_ capture).
+#
+# NSO served the IHS-2 report at nsomalawi.mw/images/stories/data_on_line/
+# economics/ihs/IHS2/IHS2_Report.pdf; the Internet Archive capture of
+# 2022-06-08 returns NSO's original bytes (the poverty indicator retains the
+# same file). Implementing agency: National Statistical Office (NSO), with
+# technical support from the World Bank.
+# =====================================================================
+country: Malawi
+iso3: MWI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: "National Statistical Office (NSO) Malawi, with the World Bank"
+publication_code: "Integrated Household Survey 2004-2005 (IHS-2), Volume I: Household Socio-economic Characteristics"
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 4
+expect_rows: 170
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20220608181425id_/http://www.nsomalawi.mw/images/stories/data_on_line/economics/ihs/IHS2/IHS2_Report.pdf"
+  save_as: malawi_ihs_2004_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: malawi_ihs_2004
+geography: Total country
+
+notes: >
+  Household survey, read with parsers/hhs_report.py. Fieldwork March 2004 -
+  March 2005 -> period 2004, reference_period 2004/05, survey_type
+  household_survey. Table 4.1 illness/injury in the 14 days preceding the
+  survey (sex of household head, residence, per capita expenditure quintile, 3
+  regions, 30 districts incl. cities); Table 4.5 stunting / underweight /
+  wasting (-2 SD), children 6-59 months. Not available: consultation, skilled
+  birth attendance (attendant distribution only), insurance, disability.
+  CROSS-CHECK: ill 26.1, stunting 43.2, underweight 22.2, wasting 4.6.

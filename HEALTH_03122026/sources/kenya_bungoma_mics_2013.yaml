@@ -1,0 +1,54 @@
+# =====================================================================
+# KENYA (BUNGOMA COUNTY) MICS 2013-14 (MICS5) FROM UNICEF'S MICS COPY --
+# UNICEF MICS FALLBACK. COUNTY-ONLY ROUND (geography = "Bungoma County").
+#
+# No KNBS-hosted copy of the final report was found: the Wayback CDX index of
+# knbs.or.ke holds, for this county, only the 2015 County Statistical
+# Abstract and KDHS 2022 fact sheets. The report is read from UNICEF's file
+#   mics-surveys-prod.s3.amazonaws.com/MICS5/Eastern and Southern Africa/Kenya (Bungoma County)/
+#   2013-2014/Final/Kenya (Bungoma County) 2013-14 MICS_English.pdf
+# via its Wayback `id_` capture (2024-06-29).
+# Implementing agencies: Population Studies and Research Institute (PSRI), University of Nairobi, in collaboration with the Kenya National Bureau of Statistics (KNBS); UNICEF (global MICS programme).
+# =====================================================================
+country: Kenya
+iso3: KEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Population Studies and Research Institute (PSRI), University of Nairobi, in collaboration with the Kenya National Bureau of Statistics (KNBS); UNICEF (global MICS programme) -- copy from UNICEF MICS (fallback)
+publication_code: Bungoma County Multiple Indicator Cluster Survey 2013/14, Final Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 17
+expect_rows: 200
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20240629230502id_/https://mics-surveys-prod.s3.amazonaws.com/MICS5/Eastern%20and%20Southern%20Africa/Kenya%20(Bungoma%20County)/2013-2014/Final/Kenya%20(Bungoma%20County)%202013-14%20MICS_English.pdf"
+  save_as: kenya_bungoma_mics_2013_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: kenya_bungoma_mics_2013
+geography: Bungoma County
+
+notes: >
+  MICS5 county survey, read with the shared MICS reader
+  (parsers/mics_report.py). Every row carries geography "Bungoma County";
+  the total rows are county totals. 12 tables, all background
+  characteristics as printed (area, age, education, wealth, ethnicity, ...).
+  Fieldwork Nov 2013 - 2014 -> period 2013, reference_period 2013/14,
+  survey "Kenya (Bungoma) MICS 2013", survey_type mics.
+  Topics: EBF (NU.4), DTP3 / MCV1 / full basic (CH.2), ORS / zinc / ORS+zinc
+  (CH.7), ITN households (CH.13),
+  children under ITN (CH.17), CPR any / modern (RH.5), ANC skilled (RH.7),
+  ANC 4+ (RH.8), SBA (RH.10), facility delivery (RH.11), PNC newborn /
+  mother (RH.13, RH.14).
+  NOT IN THIS ROUND: NMR and anthropometry (no such tables), ARI care-seeking (no CH table), demand
+  satisfied modern (any method only), ANC 8+, LBW (adjusted estimate),
+  anaemia, HIV, MMR, health insurance.
+
+  CROSS-CHECK (report totals, Bungoma County): EBF 43.1, DTP3 88.7, MCV1
+  98.3, full 64.0, ORS 40.3, zinc 14.4, ORS+zinc 13.1, ITN hh 78.0, children
+  under ITN 62.9, CPR any 54.4 / modern 53.3, ANC skilled 91.3, ANC 4+ 50.3,
+  SBA 50.7, facility 46.3, PNC newborn 62.9 / mother 60.4.

@@ -1,0 +1,60 @@
+# =====================================================================
+# NIGERIA DHS 2018 -- DHS PROGRAM (ICF) FALLBACK COPY.
+#
+# Implemented by the National Population Commission (NPC) in collaboration
+# with the National Malaria Elimination Programme (NMEP), with ICF. The
+# National Bureau of Statistics (NBS) sat on the steering committee only; it
+# is not an implementing partner.
+#
+# No PDF on an NPC domain is retrievable:
+#  * NPC's NDHS dataset page (nationalpopulation.gov.ng/core-activities/
+#    surveys/dataset/ndhs/, Wayback 2021-03-05) links the DHS Program files
+#    (FR27, FR115, FR148, FR222, FR293) and has no 2018 file of its own;
+#  * NPC's "NDHS 2018 key findings" page (Wayback 2021-01-03) links a Google
+#    Drive zip, "2018 Nigeria DHS Final Report.zip" (drive file
+#    1Y9dm9Mhr1KjLj9asOYuXkutGIxW8wY06) -- not a file on NPC's domain, and a zip;
+#  * the Wayback index of nationalpopulation.gov.ng (6,163 URLs) and of
+#    population.gov.ng holds no 2018 NDHS PDF; NPC's current publications list
+#    carries only the 2024 NDHS.
+# So the DHS Program copy (FR359, October 2019) is used.
+# =====================================================================
+country: Nigeria
+iso3: NGA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Population Commission (NPC), with NMEP and ICF -- copy from The DHS Program (fallback)
+publication_code: Nigeria Demographic and Health Survey 2018 (final report, 2019)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 30
+expect_rows: 1500
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/FR359/FR359.pdf"
+  save_as: nigeria_dhs_2018_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: nigeria_dhs_2018
+geography: Total country
+
+notes: >
+  2018 NDHS (DHS-7), fieldwork 14 August - 29 December 2018. Six zones ->
+  zone; 36 states + FCT -> region (breakdown_label "State"). Topics: CPR
+  (7.4), demand satisfied modern (7.12.1), NMR (8.1-8.3), ANC skilled (9.1),
+  ANC 4+ by residence (9.2, transposed, custom reader), facility (9.5), SBA
+  (9.6), PNC 2 days mother / newborn (9.16, 9.18), LBW (10.1), DTP3, MCV1,
+  all basic, all age-appropriate -> fully_vaccinated_national (10.3), ARI care
+  (10.5), ORS / zinc / ORS+zinc (10.10), stunting etc. (11.1), EBF (11.3, by
+  age; 0-5 months row is the total), anaemia children / women (11.8, 11.13),
+  ITN households (12.1), children under ITN (12.7), insurance women / men
+  (3.9.1, 3.9.2, zones only), MMR 512 (CI 447-578), 7 years (14.4).
+  NOT IN THIS ROUND: HIV prevalence (no testing), ANC 8+.
+
+  CROSS-CHECK (report totals): stunting 36.8, wasting 6.8, underweight 21.8,
+  EBF 28.7, DTP3 50.1, MCV1 54.0, all basic 31.3, mCPR 12.0, demand satisfied
+  modern 33.9, SBA 43.3, facility 39.4, ANC skilled 67.0, ANC 4+ 56.8, LBW 7.3,
+  anaemia women 57.8 / children 67.9, ITN households 60.6, children under ITN
+  52.2, insurance men 3.0, MMR 512.

@@ -1,0 +1,44 @@
+# =====================================================================
+# SIERRA LEONE MIS 2016 - DHS PROGRAM (ICF) COPY: FALLBACK, NO STATS SL-HOSTED FILE.
+#
+# No copy of the 2016 SLMIS report on Statistics Sierra Leone's own domain is
+# known: the Internet Archive's CDX index of every archived PDF on statistics.sl
+# and www.statistics.sl (searched Nov 2026) holds DHS 2008 / 2013 / 2019 files
+# but no malaria indicator survey. So this descriptor uses The DHS Program's
+# copy (MIS25). If Stats SL posts the file, point `url` at it.
+# Implementing agencies: National Malaria Control Programme (NMCP), Statistics Sierra Leone
+# (SSL), College of Medicine and Allied Health Services (University of Sierra
+# Leone) and Catholic Relief Services; ICF technical assistance.
+# =====================================================================
+country: Sierra Leone
+iso3: SLE
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Malaria Control Programme (NMCP), Statistics Sierra Leone (SSL), COMAHS-University of Sierra Leone, Catholic Relief Services, with ICF -- copy from The DHS Program (fallback)
+publication_code: Sierra Leone Malaria Indicator Survey 2016 (final report)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 2
+expect_rows: 55
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/MIS25/MIS25.pdf"
+  save_as: sierra_leone_mis_2016_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: sierra_leone_mis_2016
+geography: Total country
+
+notes: >
+  2016 SLMIS, 2 tables, all background characteristics as printed:
+  residence, 4 regions (-> region), 14 districts (-> district), wealth
+  quintile, age, sex. Fieldwork 29 June - 4 August 2016 -> period 2016, reference_period 2016,
+  survey_type mis. Topics: ITN household ownership (3.1), children under an
+  ITN (3.7).
+  NOT IN THIS ROUND: anaemia (only Hb <8.0 g/dl printed); everything outside
+  the MIS questionnaire.
+
+  CROSS-CHECK (report totals): ITN households 60.3, children under ITN 44.1.

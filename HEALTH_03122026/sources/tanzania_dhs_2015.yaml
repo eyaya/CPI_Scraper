@@ -1,0 +1,60 @@
+# =====================================================================
+# TANZANIA DHS-MIS 2015-16 - DHS PROGRAM (ICF) COPY: FALLBACK.
+# NBS HOSTS THE REPORT, BUT ITS FILE HAS NO TEXT LAYER.
+#
+# NBS serves the full final report at
+#   https://www.nbs.go.tz/nbs/takwimu/dhs/Tanzania_Demographic_and_Health_and_Malaria_Indicators_Survey_2015-16_Report.pdf
+# (145 MB, live 2026-11-25; Wayback 2017-09-12). That file was rewritten by
+# "Adolix Split & Merge PDF" (Dec 2016): every glyph is a vector outline, no
+# page has a font or extractable text, so it cannot be parsed without OCR.
+# NBS's other 2015-16 files (2015-16_TDHS-MIS.pdf = Key Indicators Report,
+# Key Findings) carry national/zone summaries only; ocgs.go.tz has no copy.
+# The parser therefore reads the DHS Program copy of the same report (FR321).
+# If NBS posts a text PDF, point `url` at it (the tables are identical).
+# =====================================================================
+country: Tanzania
+iso3: TZA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS) and Office of the Chief Government Statistician (OCGS) Zanzibar, with ICF (The DHS Program) -- copy from The DHS Program (fallback)
+publication_code: Tanzania Demographic and Health Survey and Malaria Indicator Survey (TDHS-MIS) 2015-16 (final report, Dec 2016; DHS FR321)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 29
+expect_rows: 1550
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/FR321/FR321.pdf"
+  save_as: tanzania_dhs_mis_2015_16_final_report_FR321.pdf
+  download_timeout: 900
+
+parser: tanzania_dhs_2015
+geography: Total country
+
+notes: >
+  21 report tables plus the ANC 4+ row (Table 9.2, printed by residence only)
+  and the MMR line, all background characteristics as printed: residence,
+  Mainland/Zanzibar (mainland_zanzibar), 9 zones (zone), 30 regions (region:
+  25 Mainland + 5 Zanzibar; Songwe did not exist yet), wealth, education,
+  age, sex, ... Fieldwork Aug 2015 - Feb 2016 -> period 2015, reference
+  2015/16. DHS-7 windows: ANC / delivery for births in the 5 years before the
+  survey, postnatal checks for the 2 years.
+  Topics: CPR any/modern married women (7.4.2), demand satisfied by modern
+  methods (7.12.1), neonatal mortality (8.1 by 5-year window; 8.2, 8.3 by
+  background, 10-yr), ANC skilled (9.1), ANC 4+ (9.2), facility delivery (9.5),
+  skilled birth attendance (9.6), postnatal check in 2 days mother/newborn (9.8,
+  9.10), low birth weight (10.1), DTP3, MCV1, all basic, all age-appropriate
+  (10.3), ARI care sought (10.5), ORS / zinc / ORS+zinc (10.8), stunting /
+  wasting / overweight / underweight (11.1), exclusive breastfeeding 0-5 months
+  (11.3.1), anaemia children/women (11.7, 11.9), ITN household ownership
+  (12.1), children under ITN (12.8), MMR 556 (446-666) per 100,000 live births,
+  10 years before the survey (14.5).
+  NOT IN THIS ROUND: HIV prevalence (no testing), ANC 8+, health insurance
+  "any" (3.9.1/3.9.2 print types and "None" only; not derived).
+
+  CROSS-CHECK (report totals): stunting 34.4, wasting 4.5, underweight 13.7,
+  EBF 59.2, anaemia children 57.7 / women 44.8, NMR 25 (0-4 yrs), DTP3 89.0,
+  MCV1 86.0, mCPR 32.0, demand satisfied modern 52.9, SBA 63.7, facility 62.6,
+  ANC 4+ 50.7, ANC skilled 98.0, ITN households 65.6, MMR 556.

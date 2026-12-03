@@ -1,0 +1,56 @@
+# =====================================================================
+# MALAWI DHS 2015-16 FROM NSO MALAWI'S OWN FILE (Wayback `id_` capture).
+#
+# NSO served the report on its former Joomla site at
+#   www.nsomalawi.mw/images/stories/data_on_line/demography/mdhs2015_16/
+#   MDHS 2015-16 Final Report.pdf
+# (404 since the 2024 site rebuild). The Internet Archive's `id_` capture of
+# 2020-02-16 returns NSO's original bytes. The rebuilt CMS also lists the file
+# (cms.nsomalawi.mw/api/download/68/MDHS-2015-16-Final-Report.pdf), but its
+# only Wayback capture is truncated and the live CMS did not resolve on
+# 2026-11-25. Not the DHS Program copy.
+# =====================================================================
+country: Malawi
+iso3: MWI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Statistical Office (NSO), with ICF International (The DHS Program)
+publication_code: Malawi Demographic and Health Survey 2015-16 (final report, 2017)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 30
+expect_rows: 1500
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20200216111653id_/http://www.nsomalawi.mw/images/stories/data_on_line/demography/mdhs2015_16/MDHS%202015-16%20Final%20Report.pdf"
+  save_as: malawi_dhs_2015_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: malawi_dhs_2015
+geography: Total country
+
+notes: >
+  DHS-7 main tables by background characteristics (3 regions) plus the
+  Appendix A district tables (28 districts, breakdown `district`). Fieldwork
+  Oct 2015 - Feb 2016 -> period 2015, reference_period 2015/16. Topics: CPR
+  any/modern (7.3, A-7.3), demand satisfied modern (7.12.1, A-7.12.1), NMR
+  (8.1 by 5-yr window; 8.2/8.3 10-yr by background; A-8.2 districts), ANC
+  skilled (9.1, A-9.1), ANC 4+ by residence (9.2, transposed), facility
+  delivery (9.5, A-9.5), SBA (9.6, A-9.6), PNC mother/newborn in 2 days (9.9,
+  9.11 + A-), low birth weight (10.1, A-10.1), DPT3 / measles 1 / all basic /
+  all age-appropriate (10.3, A-10.3), ARI care sought (10.5), ORS / zinc /
+  ORS+zinc (10.9, A-10.9), anthropometry (11.1, A-11.1), EBF by age band
+  (11.3), anaemia children/women (11.7, 11.12 + A-), ITN households (12.1,
+  A-12.1), children under ITN (12.8, A-12.8), HIV prevalence women/men/total
+  (14.4, A-14.3), MMR 439 (CI 348-531, 15.4). Delivery/ANC denominators are the
+  5 years preceding the survey (DHS-7).
+  NOT IN THIS ROUND: health insurance (no "any insurance" column printed),
+  ANC 8+.
+
+  CROSS-CHECK (report totals): stunting 37.1, wasting 2.7, underweight 11.7,
+  mCPR 58.1, demand satisfied modern 74.6, DPT3 93.0, all basic 75.8, SBA
+  89.8, facility 91.4, ANC 4+ 50.6, anaemia children 62.6 / women 32.7, ITN
+  households 56.9, HIV women 10.8 / men 6.4 / total 8.8, MMR 439.

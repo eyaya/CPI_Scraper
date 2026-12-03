@@ -1,0 +1,47 @@
+# =====================================================================
+# ZIMBABWE MIMS 2009 (MICS3 PROGRAMME) FROM UNICEF'S MICS COPY --
+# UNICEF MICS FALLBACK.
+#
+# No ZIMSTAT-hosted copy of the 2009 report was found. The report ("Zimbabwe
+# Multiple Indicator Monitoring Survey (MIMS) 2009", 395 pages, text layer
+# present; the tables are in Appendix A) is read from UNICEF's MICS file
+#   mics-surveys-prod.s3.amazonaws.com/MICS3/Eastern and Southern Africa/Zimbabwe/2009/Final/Zimbabwe 2009 MICS_English.pdf
+# via its Wayback `id_` capture of 2022-01-24.
+# Implementing agency: Zimbabwe National Statistics Agency (ZIMSTAT,
+# formerly CSO); UNICEF technical and financial assistance.
+# =====================================================================
+country: Zimbabwe
+iso3: ZWE
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Zimbabwe National Statistics Agency (ZIMSTAT, formerly CSO); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Zimbabwe Multiple Indicator Monitoring Survey (MIMS) 2009, Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 17
+expect_rows: 430
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20220124071339id_/https://mics-surveys-prod.s3.amazonaws.com/MICS3/Eastern%20and%20Southern%20Africa/Zimbabwe/2009/Final/Zimbabwe%202009%20MICS_English.pdf"
+  save_as: zimbabwe_mics_2009_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: zimbabwe_mics_2009
+geography: Total country
+
+notes: >
+  MIMS 2009 (MICS3 programme, English). Appendix A tables, one per page;
+  space-thousands ("7 242") joined; small-sample Ns printed "21*" read as 21.
+  Rows rebuilt with parsers/_mics_rows.rebuild_vocab. 10 tables: sex, 10
+  provinces (-> region), area, age, education, wealth quintile, living
+  children. Fieldwork 2009 -> period 2009, survey_type mics.
+  Anthropometry is for children 6-59 months (A5.1), kept with that population.
+  CROSS-CHECK (Total rows): underweight 11.8, stunting 35.2, wasting 2.4,
+  overweight 3.4 (6-59 months), EBF 25.9, DPT3 66.6, measles 76.8, all 48.6,
+  ARI 42.6, ITN households 27.4, children under ITN 17.3, CPR any 64.9 /
+  modern 63.0, ANC 4+ 56.8, ANC skilled 88.4, SBA 60.2, facility 58.5.
+  NOT IN THIS ROUND: ORS (packet / pre-packaged separate), zinc, NMR, demand
+  satisfied, ANC 8+, PNC, insurance, LBW, anaemia, HIV, MMR.

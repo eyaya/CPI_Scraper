@@ -1,0 +1,35 @@
+# =====================================================================
+# GHANA GLSS 6 (2012/13) MAIN REPORT -- GSS'S OWN FILE (Wayback id_ capture of
+# 2019-07-11 of statsghana.gov.gh/gssmain/fileUpload/Living conditions/
+# GLSS6_Main Report.pdf). Implementing agency: Ghana Statistical Service.
+# =====================================================================
+country: Ghana
+iso3: GHA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: "Ghana Statistical Service (GSS)"
+publication_code: "Ghana Living Standards Survey Round 6 (GLSS 6), Main Report, 2014"
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 5
+expect_rows: 290
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20190711194659id_/http://www.statsghana.gov.gh:80/gssmain/fileUpload/Living%20conditions/GLSS6_Main%20Report.pdf"
+  save_as: ghana_glss_2012_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: ghana_glss_2012
+geography: Total country
+
+notes: >
+  Fieldwork 18 Oct 2012 - 17 Oct 2013 -> period 2012, reference_period
+  2012/13. 4.1 illness/injury and 4.3 consulted (age x locality x sex); 4.12a
+  / 4.12b any contraceptive method, all women / currently married women 15-49
+  (age x locality); 4.13 / 4.14 modern method, all women (age; locality); 4.21
+  registered or covered under a health insurance scheme (region, locality).
+  CROSS-CHECK: ill 14.3, consulted 66.2, CPR any 21.9 / married 29.5, modern
+  16.0, insurance 67.6.

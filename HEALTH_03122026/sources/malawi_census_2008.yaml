@@ -1,0 +1,34 @@
+# =====================================================================
+# MALAWI 2008 PHC, THEMATIC REPORT DISABILITY AND ELDERLY -- NSO'S OWN FILE
+# (Wayback id_ capture of 2022-01-19 of nsomalawi.mw/images/stories/
+# data_on_line/demography/census_2008/Main Report/ThematicReports/Disability
+# and Elderly.pdf). Implementing agency: National Statistical Office (NSO).
+# =====================================================================
+country: Malawi
+iso3: MWI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: "National Statistical Office (NSO) Malawi"
+publication_code: "2008 Population and Housing Census, Thematic Report: Disability and Elderly"
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 1
+expect_rows: 170
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20220119221826id_/http://www.nsomalawi.mw/images/stories/data_on_line/demography/census_2008/Main%20Report/ThematicReports/Disability%20and%20Elderly.pdf"
+  save_as: malawi_census_2008_disability.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: malawi_census_2008
+geography: Total country
+
+notes: >
+  Census, survey_type census, period 2008. Disability = any problem seeing,
+  speaking, hearing, walking/climbing or other (all ages). Tables 2.1
+  (residence, 3 regions, 28 districts + 4 cities), 2.2 (same by sex), 2.3
+  (5-year age x sex), 2.4 (5+, 5-14, 15-64, 65+ x sex). CROSS-CHECK:
+  prevalence 3.8 (male 3.8, female 3.8).

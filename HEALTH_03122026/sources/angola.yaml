@@ -1,0 +1,61 @@
+# =====================================================================
+# ANGOLA DHS 2023 (IIMS 2023-2024) FROM INE ANGOLA'S OWN WEBSITE.
+#
+# INE hosts the final report (Maio de 2025, 865 pages, 18,468,505 bytes) on
+# its publication page "Inquérito de Indicadores Múltiplos e de Saúde (IIMS),
+# Maio 2025" (ine.gov.ao/publicacoes/detalhes/NDIzNDc%3D), file
+#   ine.gov.ao/Arquivos/arquivosCarregados//Carregados/Publicacao_638818795475855073.pdf
+# NSO-hosted, not the DHS Program copy. (The Jan 2025 IIMS entry,
+# Publicacao_638487571879652908.pdf, 1.3 MB, is a summary, not used.)
+# The site is slow (a download takes about 2 minutes); the Wayback Machine was
+# offline when this descriptor was written, so no `id_` fallback is recorded.
+# =====================================================================
+country: Angola
+iso3: AGO
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE), Ministério da Saúde (MINSA), with ICF (The DHS Program)
+publication_code: Inquérito de Indicadores Múltiplos e de Saúde (IIMS) 2023-2024 (relatório final, Maio 2025)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 29
+expect_rows: 1200
+
+discover:
+  method: static_url
+  url: "https://www.ine.gov.ao/Arquivos/arquivosCarregados//Carregados/Publicacao_638818795475855073.pdf"
+  save_as: angola_dhs_2023_final_report.pdf
+  download_timeout: 900
+
+parser: angola_dhs_2023
+geography: Total country
+
+notes: >
+  DHS-8 questionnaire, Portuguese report; population strings in English,
+  breakdown labels and values as printed. Fieldwork Aug 2023 - Jan 2024 ->
+  period 2023, reference_period 2023/24. Província = the 18 provinces of the
+  survey frame -> region. Topics: CPR any/modern for currently married and
+  sexually active unmarried women (7.4.2), demand satisfied by modern methods
+  (7.14.1), NMR (8.1 by 5-year period with 95% CI; 8.2 5-year by sex and
+  residence; 8.3 10-year by province etc.), ANC skilled (9.1), ANC 4+ / 8+
+  (9.2), facility delivery (9.8), SBA (9.11), PNC within 2 days mother /
+  newborn (9.13, 9.16), DTP3 / MCV1 / fully vaccinated basic / national
+  schedule (10.4), ARI care sought (10.7), ORS / zinc / ORS+zinc (10.12),
+  stunting / wasting / overweight / underweight (11.1), EBF (11.4), anaemia in
+  children (11.12), ITN households (12.1), children under ITN (12.6), HIV
+  prevalence women / men / total (14.3 age, 14.4, 14.5), MMR 170 (CI 99-242)
+  for the 7 years preceding the survey (17.4). ANC / delivery / PNC tables print
+  NASCIDOS VIVOS / NADOS-MORTOS / NASCIDOS VIVOS E NADOS-MORTOS blocks, each its
+  own population.
+  NOT IN THIS ROUND'S REPORT: health insurance (asked, not tabulated), low
+  birth weight (10.1 prints only the share with a reported weight), anaemia in
+  women (tested, not tabulated).
+
+  CROSS-CHECK (report totals): mCPR 14.9 (married) / 27.1 (sexually active
+  unmarried), demand satisfied modern 27.4, NMR 16 (5 years), ANC skilled 77.3,
+  ANC 4+ 51.2, ANC 8+ 7.0, facility 45.8, SBA 49.8, PNC mother 14.7 / newborn
+  15.0, DTP3 41.4, MCV1 49.5, basic 29.4, ARI care 64.6, ORS 38.7, zinc 32.4,
+  stunting 39.9, wasting 5.2, underweight 21.3, EBF 32.7, anaemia children
+  62.9, ITN households 28.8, children under ITN 21.8, HIV 2.2 / 0.8 / 1.6,
+  MMR 170.

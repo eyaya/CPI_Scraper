@@ -1,0 +1,62 @@
+# =====================================================================
+# CONGO DHS 2005 (EDSC-I) - DHS PROGRAM (ICF) COPY, AS A FALLBACK.
+#
+# The survey was implemented by the Centre National de la Statistique et
+# des Études Économiques (CNSEE, Ministère du Plan; now the Institut
+# National de la Statistique, INS) with ORC Macro (MEASURE DHS).
+# No NSO-hosted copy of the FINAL report exists: the CNSEE site
+# (cnsee.org, Wayback CDX over the whole domain) only ever served the
+# March 2006 PRELIMINARY report (/Donnees/Enquete/PDF/Congo EDSC-1.pdf,
+# 36 pages, no background tables) and an activity note
+# (/INS/pdf/RapportactivEDSC 2005.pdf); the INS's current site
+# (ins-congo.cg) has no EDSC-I file. So the file below is the DHS
+# Program's FR182 (French, 2006). If an NSO copy appears, point `url` at it.
+# Latest round: congo.yaml (2011-12). The EDSC-III (2025) has only a
+# key-indicators release on ins-congo.cg (Aug 2026), no final report yet.
+# =====================================================================
+country: Congo
+iso3: COG
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Centre National de la Statistique et des Études Économiques (CNSEE, now INS), with ORC Macro (MEASURE DHS) -- copy from The DHS Program (fallback)
+publication_code: Enquête Démographique et de Santé du Congo (EDSC-I) 2005 (rapport final, 2006)
+frequency: ad_hoc
+expect_topics: 21
+expect_rows: 450
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/FR182/FR182.pdf"
+  save_as: congo_dhs_2005_final_report.pdf
+  download_timeout: 900
+
+parser: congo_dhs_2005
+geography: Total country
+
+notes: >
+  EDSC-I 2005 (DHS-5, French). Fieldwork Jul - Nov 2005 -> period 2005,
+  reference_period 2005. 16 tables + ANC 4+ and MMR lines, all background
+  characteristics as printed (Urbain / Rural; 4 regions Brazzaville,
+  Pointe-Noire, Sud, Nord -> region; education, wealth quintile, age, ...).
+  Topics: CPR any/modern (5.5), ANC trained personnel (9.1), ANC 4+ (9.2,
+  by residence only), delivery assisted by trained personnel (9.6), PNC
+  within 2 days for the most recent non-institutional birth (9.8), DTP3 /
+  measles / all basic (9.10), care sought for ARI and/or fever (9.12), ORS
+  (9.15), ITN households (10.1), children under ITN (10.2), EBF (11.2, by
+  age; <6 row = total), anaemia children / women (11.8, 11.9), stunting /
+  wasting / underweight (11.10), NMR (12.1 by 5-yr window; 12.2 / 12.3
+  10-yr), MMR 781 (13.4, 0-6 years before the survey, no CI printed).
+  "Trained personnel" in 9.1 / 9.6 includes matrones, aides-soignantes and
+  community health agents (as printed; nothing re-summed).
+  NOT IN THIS ROUND: facility delivery (9.5 prints public and private
+  sector only), demand satisfied by modern methods (8.4 total only), HIV
+  prevalence (no testing), low birth weight, overweight, zinc, ORS+zinc,
+  newborn PNC, health insurance, ANC 8+.
+
+  CROSS-CHECK (report totals): CPR 44.3, mCPR 12.7, ANC trained 88.2, ANC
+  4+ 74.7, delivery trained 86.1, PNC 2 days 24.0, DTP3 68.4, measles 66.2,
+  all basic 52.1, ARI/fever care 43.9, ORS 18.2, ITN households 8.0,
+  children under ITN 6.1, anaemia children 64.7 / women 57.0, stunting
+  26.0, wasting 6.5, underweight 14.4 (NCHS reference), NMR 33 (0-4 yrs) /
+  35 (10 yrs), MMR 781.

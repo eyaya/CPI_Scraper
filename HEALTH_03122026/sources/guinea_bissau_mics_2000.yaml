@@ -1,0 +1,43 @@
+# =====================================================================
+# GUINEA-BISSAU MICS 2000 (MICS2) FROM THE NSO'S OWN SITE - NATIONAL ONLY.
+#
+# INE Guinea-Bissau lists every MICS report on its "Relatórios" page
+#   www.stat-guinebissau.com/Menu_principal/Pubicações/relatorios.html
+# and serves the MICS2 report at Menu_principal/Pubicações/MICS/MICS-2000.pdf
+# (322 KB, 31 pages, English, text layer present). The file is the report
+# body only (narrative + "Summary of Indicators"); its standard tables are not
+# printed in it, so only national figures exist. Government of Guinea-Bissau
+# (statistics office under the Secretariat of State of Planning and Budget)
+# with UNICEF.
+# =====================================================================
+country: Guinea-Bissau
+iso3: GNB
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE Guiné-Bissau); UNICEF (MICS2)
+publication_code: Multiple Indicator Cluster Survey, Guinea-Bissau, December 2000
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 8
+expect_rows: 8
+
+discover:
+  method: static_url
+  url: "https://www.stat-guinebissau.com/Menu_principal/Pubica%C3%A7%C3%B5es/MICS/MICS-2000.pdf"
+  save_as: guinea_bissau_mics_2000_final_report.pdf
+  download_timeout: 600
+
+parser: guinea_bissau_mics_2000
+geography: Total country
+
+notes: >
+  MICS2, national figures from the report's "Summary of Indicators" (pp.
+  9-10), each matched by its printed definition (= the denominator). 8 rows:
+  MMR 349 per 100,000 live births, underweight 25, stunting 30.4, wasting
+  10.3, CPR (married women 15-49) 7.6, births attended by skilled personnel
+  62.1, EBF under 4 months 41.5, ARI care sought 64.2. Fieldwork 2000 ->
+  period 2000, survey_type mics.
+  NOT EMITTED: ANC (denominator not stated), immunisation (coverage by age
+  one only), low birth weight (summary 19.5 vs narrative 27.5, estimates),
+  bednets (high-risk areas only), ORT use, non-health indicators.

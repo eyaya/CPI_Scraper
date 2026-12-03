@@ -1,0 +1,55 @@
+# =====================================================================
+# BENIN DHS 2011-12 (EDSB-IV) FROM THE WAYBACK MACHINE'S COPY OF INSAE'S FILE.
+#
+# INSAE (now INStaD) served the final report on insae-bj.org as
+#   /enquete-demographique.html?file=files/enquetes-recensements/eds/
+#   EDS_2012_Rapport_final-11-15-2013.pdf
+# The Internet Archive holds a complete `id_` capture (2014-11-13, 573
+# pages, 5.0 MB). Later captures of the /images/docs/... path (2020-21) are
+# truncated at 1 MB - do not use them. NSO-hosted, not the ICF mirror (FR270).
+# =====================================================================
+country: Benin
+iso3: BEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et de l'Analyse Économique (INSAE, now INStaD), with ICF International (MEASURE DHS)
+publication_code: Enquête Démographique et de Santé (EDSB-IV) 2011-2012 (rapport final, 2013)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 23
+expect_rows: 800
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20141113161023id_/http://www.insae-bj.org/enquete-demographique.html?file=files/enquetes-recensements/eds/EDS_2012_Rapport_final-11-15-2013.pdf"
+  save_as: benin_dhs_2011_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: benin_dhs_2011
+geography: Total country
+
+notes: >
+  EDSB-IV, French report, DHS-6 layout; landscape tables are drawn sideways
+  on unrotated pages (re-read by the module). Fieldwork Dec 2011 - Mar 2012
+  -> period 2011, reference_period 2011/12. All background characteristics
+  as printed (Cotonou / Autres villes / Ensemble urbain / Rural; 12
+  départements -> region). Topics: CPR any/modern (7.4), demand satisfied
+  modern (7.10.1), ANC skilled (8.1), ANC 4+ by residence (8.2, transposed),
+  facility delivery (8.6), SBA (8.7), PNC 2 days mother/newborn (8.8, 8.10),
+  LBW (9.1), DTP3 / MCV1 / all basic (9.3), ARI care sought (9.5), ORS and
+  zinc (9.8), ITN households (10.1), children under ITN (10.5), EBF (11.2),
+  anaemia children / women (11.6, 11.10), NMR by 5-year period (12.1) and
+  10-year by background (12.2, 12.3), HIV prevalence women / men / both
+  15-49 and men 15-64 by age (14.3) and socio-economic characteristics incl.
+  département (14.4).
+  NOT IN THIS ROUND: child anthropometry (failed data-quality checks; no
+  table printed), maternal mortality (no sibling module), health insurance
+  (no "any" column), ORS+zinc, all age-appropriate vaccinations.
+
+  CROSS-CHECK (report totals): mCPR 7.9, CPR 12.9, demand satisfied modern
+  17.4, ANC skilled 85.8, ANC 4+ 58.2, facility 86.9, SBA 84.1, DTP3 73.7,
+  all basic 47.6, anaemia children 58.3 / women 41.4, ITN households 79.8,
+  children under ITN 69.7, NMR (0-4 years) 23, HIV women 1.4 / men 1.0 /
+  total 1.2 / men 15-64 0.9.

@@ -1,0 +1,35 @@
+# =====================================================================
+# GHANA 2021 PHC GENERAL REPORT VOL 3F (DIFFICULTY IN PERFORMING ACTIVITIES) --
+# GSS'S OWN FILE (Wayback id_ capture of 2021-12-26 of statsghana.gov.gh/
+# gssmain/fileUpload/pressrelease/). The StatsBank (PxWeb) disability table
+# holds counts only, so the report's printed percentages are used.
+# Implementing agency: Ghana Statistical Service (GSS).
+# =====================================================================
+country: Ghana
+iso3: GHA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: "Ghana Statistical Service (GSS)"
+publication_code: "Ghana 2021 Population and Housing Census, General Report Volume 3F: Difficulty in Performing Activities"
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 1
+expect_rows: 50
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20211226203822id_/https://statsghana.gov.gh/gssmain/fileUpload/pressrelease/2021%20PHC%20General%20Report%20Vol%203F_Difficulty%20in%20Performing%20Activities_final_161221.pdf"
+  save_as: ghana_phc_2021_vol3f_difficulty.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: ghana_phc_2021
+geography: Total country
+
+notes: >
+  Census, period 2021. Washington Group six domains. National percentages only
+  (regions print counts): Table 5.1 with difficulty, 5+; 5.2 with difficulty,
+  5-17; 5.5 / 5.6 most severe level a lot and cannot do at all, 5+ and 15+;
+  each by sex x locality type. CROSS-CHECK: 7.8 (5+), 3.0 (5-17), a lot 1.4 /
+  cannot 0.4 (5+), 1.8 / 0.4 (15+).

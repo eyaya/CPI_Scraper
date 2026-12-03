@@ -1,0 +1,60 @@
+# =====================================================================
+# ZAMBIA DHS 2024 FROM THE ZAMBIA STATISTICS AGENCY'S OWN WEBSITE.
+#
+# ZamStats (zamstats.gov.zm, WordPress) hosts the final report in its media
+# library: /wp-content/uploads/2025/12/ZDHS-2024.pdf (7.9 MB, 717 pages,
+# "November 2025"). An earlier upload of the same report sits at
+# /wp-content/uploads/2025/11/Zambia-Demographic-and-Health-Survey-2024.pdf;
+# the December file is used. This is the NSO's own copy, not the DHS Program
+# (ICF) mirror (FR397, a differently compressed file of the same report).
+# Found through the site's WordPress media API (/wp-json/wp/v2/media?search=DHS).
+# =====================================================================
+country: Zambia
+iso3: ZMB
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Zambia Statistics Agency (ZamStats), Ministry of Health, UTH Virology Laboratory, with ICF (The DHS Program)
+publication_code: Zambia Demographic and Health Survey 2024 (final report, November 2025)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 31
+expect_rows: 1100
+
+discover:
+  method: static_url
+  url: "https://www.zamstats.gov.zm/wp-content/uploads/2025/12/ZDHS-2024.pdf"
+  save_as: zambia_dhs_2024_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: zambia_dhs_2024
+geography: Total country
+
+notes: >
+  2024 ZDHS (DHS-8), 27 table specs + the MMR key-figure line, all background
+  characteristics as printed (residence, 10 provinces -> region, wealth
+  quintile, education, age, birth order, religion, ...). Fieldwork 2024 ->
+  period 2024, reference_period 2024.
+  Topics: CPR any/modern for currently married and sexually active unmarried
+  women (7.3.2), demand satisfied by modern methods (7.14.1), neonatal
+  mortality (8.1 with 95% CI by 5-year window; 8.2 5-yr; 8.3 10-yr by province
+  etc.), ANC skilled / 4+ / 8+ (9.1, 9.2), facility delivery (9.8), skilled
+  birth attendance (9.10), postnatal check in 2 days mother/newborn (9.12,
+  9.15), DTP3, MCV1, fully vaccinated basic/national (10.4), ARI care sought
+  (10.7), ORS / zinc / ORS+zinc (10.12), stunting / wasting / overweight /
+  underweight (11.1), exclusive breastfeeding (11.4), anaemia children/women
+  (11.12, 11.18), ITN household ownership (12.1), children under ITN (12.6),
+  health insurance women/men (3.9.1, 3.9.2), HIV prevalence women/men/total
+  15-49 (14.3 by age, 14.4.1 socioeconomic incl. province, 14.6 demographic),
+  maternal mortality ratio (19.4, 7-year period, with CI).
+  Delivery/ANC/PNC tables print LIVE BIRTHS / STILLBIRTHS / LIVE BIRTHS AND
+  STILLBIRTHS blocks, each kept as its own population. The men-only 50-59 /
+  15-59 blocks are dropped (populations are age 15-49).
+  NOT IN THIS ROUND: low birth weight (Table 10.1 has no "% < 2.5 kg" column).
+
+  CROSS-CHECK (report totals): stunting 32.1, wasting 2.5, underweight 12.1,
+  EBF 64.4, DTP3 88.0, MCV1 88.2, mCPR (married) 52.5, demand satisfied modern
+  73.9, SBA 93.9, facility 93.0, anaemia women 41.1 / children 62.2, ITN
+  households 77.5, insurance women 9.3 / men 10.4, HIV women 11.1 / men 5.9 /
+  total 8.7, NMR 17 [14, 21], MMR 187 [119, 255].

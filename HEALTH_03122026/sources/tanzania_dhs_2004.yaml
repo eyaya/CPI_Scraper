@@ -1,0 +1,37 @@
+# =====================================================================
+# TANZANIA DHS 2004-05 FROM OCGS ZANZIBAR'S COPY (CO-IMPLEMENTING STATISTICS OFFICE).
+#
+# OCGS Zanzibar served the full report at ocgs.go.tz/php/ReportOCGS/2004-05%20TDHS.pdf;
+# the Internet Archive holds an `id_` capture (2018-11-26). NBS's own site holds the report
+# only as separate chapter files (nbs.go.tz/DHS/Chapter*.pdf, 2006), so the single-file OCGS
+# copy is used. Not the DHS Program copy (FR173).
+# Fieldwork Oct 2004 - Feb 2005: by the house convention SURVEY "Tanzania DHS 2004".
+# Implementing agencies: National Bureau of Statistics (NBS) with OCGS Zanzibar and the
+# Ministry of Health; ORC Macro (MEASURE DHS+).
+# =====================================================================
+country: Tanzania
+iso3: TZA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS), Office of the Chief Government Statistician (OCGS) Zanzibar, with ORC Macro (MEASURE DHS+)
+publication_code: Tanzania Demographic and Health Survey 2004-05 (final report, 2005)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 18
+expect_rows: 850
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20181126071254id_/http://www.ocgs.go.tz:80/php/ReportOCGS/2004-05%20TDHS.pdf"
+  save_as: tanzania_dhs_2004_05_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: tanzania_dhs_2004
+geography: Total country
+
+notes: >
+  2004-05 TDHS (DHS-4), 12 tables + ANC 4+ (9.2, by Mainland urban / rural / total, Zanzibar, Total) + MMR (14.3). Residence, Mainland/Zanzibar, 7 zones, 26 regions (21 Mainland + 5 Zanzibar) -> region, education, wealth, age, ... Topics: CPR any/modern (5.5), NMR (8.1-8.3), ANC 4+ (9.2), PNC 0-2 days for the mother, last non-institutional birth (9.8), DTP3 / measles / all basic (9.13), ORS (9.19), ITN households (10.1), children under ITN (10.2), EBF (11.2, '<6' row = national), anaemia children / women (11.9, 11.10), stunting / wasting / underweight (11.11, NCHS reference), MMR 578 (CI 466-690). NOT IN THIS ROUND: ANC skilled, SBA, facility delivery (distributions only), LBW (share of all births), demand satisfied modern, ARI care (ARI and/or fever), zinc, HIV (not tested), overweight.
+
+  CROSS-CHECK (report totals): CPR 26.4, mCPR 20.0, ANC 4+ 61.5, PNC mother 13.4, DTP3 85.9, all basic 71.1, ORS 53.9, EBF 41.3, stunting 37.7, wasting 3.0, underweight 21.8, anaemia children 71.8 / women 48.4, ITN households 22.6, children under ITN 16.0, MMR 578.

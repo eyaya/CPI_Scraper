@@ -1,0 +1,43 @@
+# =====================================================================
+# BOTSWANA 2022 POPULATION AND HOUSING CENSUS, ANALYTICAL REPORT VOLUME 3 --
+# NSO'S OWN FILE (Wayback `id_` capture).
+#
+# Statistics Botswana served Volume 3 (Gender, Disability, Nuptiality, Migration
+# and Urbanization) under www.statsbots.org.bw/sites/default/files/. The `id_`
+# capture of 2025-05-14 returns the original bytes (7.7 MB, 254 pages, text
+# layer present).
+# Implementing agency: Statistics Botswana.
+# =====================================================================
+country: Botswana
+iso3: BWA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Statistics Botswana
+publication_code: Botswana Population and Housing Census 2022, Analytical Report Volume 3 (Gender, Disability, Nuptiality, Migration and Urbanization)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 1
+expect_rows: 45
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20250514233947id_/https://www.statsbots.org.bw/sites/default/files/Botswana%20Population%20%26%20Housing%20Census%202022-Analytical%20Report%20Volume%203%2C%20Gender%2C%20Disability%2C%20Nuptiality%2C%20Migration%20and%20%20Urbanization.pdf"
+  save_as: botswana_phc_2022_analytical_report_vol3.pdf
+  download_timeout: 900
+
+parser: botswana_census_2022
+geography: Total country
+
+notes: >
+  Disability prevalence (Washington Group short set, persons 5+, a lot of
+  difficulty or cannot do at all in any of six domains): Table 1 by district
+  (27 districts / towns as printed, incl. Delta) and national; Table 2 by sex,
+  place of residence (Town / Urban Village / Rural) and 5-year age group.
+  Value = the WITH-disability percent, base_n = row total. The national figure
+  printed in both tables (2.7) is emitted once (Table 1); the module asserts
+  the two agree. Census 2022 -> period 2022, survey_type census.
+  NOT IN THIS ROUND: domain-by-degree distributions and child (CFM)
+  disability tables (different quantities).
+
+  CROSS-CHECK (report totals): national 2.7; male 2.3, female 3.0.

@@ -1,0 +1,60 @@
+# =====================================================================
+# EQUATORIAL GUINEA DHS 2011 (EDSGE-I) FROM INEGE'S OWN DOMAIN (Wayback `id_`).
+#
+# INEGE served the final report at inege.gq/publicaciones/DHS%202011.pdf; the
+# Internet Archive's `id_` capture of 2017-03-16 returns the original bytes
+# (3,151,539 bytes, 464 pages, text layer present; the ICF-typeset FR271
+# edition). inege.gq's current Joomla download area carries no DHS file (only
+# the 2015 census preliminary results are captured there). DHS Program copy
+# (FR271) not used.
+# Implementing agencies: Ministerio de Sanidad y Bienestar Social and
+# Ministerio de Economía, Planificación e Inversiones Públicas (then home of
+# the Dirección General de Estadística, now INEGE; data entry and processing
+# were done there), with ICF International.
+# =====================================================================
+country: Equatorial_Guinea
+iso3: GNQ
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ministerio de Sanidad y Bienestar Social and Ministerio de Economía, Planificación e Inversiones Públicas (Dirección General de Estadística, now INEGE), with ICF International
+publication_code: Encuesta Demográfica y de Salud (EDSGE-I) 2011 (informe final, Noviembre 2012; FR271)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 28
+expect_rows: 620
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20170316094315id_/http://inege.gq/publicaciones/DHS%202011.pdf"
+  save_as: equatorial_guinea_dhs_2011_final_report.pdf
+  download_timeout: 900
+
+parser: equatorial_guinea_dhs_2011
+geography: Total country
+
+notes: >
+  First Spanish-language report: Spanish is read INSIDE the module (Cuadro
+  titles, point-thousands, decimal commas, "-" cells, lone footnote marks,
+  Spanish headings); the shared engine is unchanged. Fieldwork late Jul -
+  mid Nov 2011 -> period 2011. Region = Insular / Continental (provinces not
+  tabulated). Topics: CPR any/modern (7.4), demand satisfied modern (7.8.1),
+  NMR 5-year periods (8.1) and 10-year by background (8.2, 8.3), ANC skilled
+  (9.1), ANC 4+ by residence (9.2), facility delivery (9.5), SBA (9.6), PNC
+  mother / newborn 2 days (9.7, 9.9), LBW (10.1), Penta3 / measles / basic
+  (10.3), ARI care (10.5), ORS / zinc (10.8), stunting / wasting /
+  overweight / underweight (11.1), EBF (11.3), anaemia children / women
+  (11.7, 11.10.1), ITN households / children (12.1, 12.4), HIV women / men /
+  total 15-49 (14.4, 14.3 by age), MMR 0-9 years (15.4).
+  NOT IN THIS ROUND'S REPORT: insurance as a figure (3.8.x prints types +
+  "Ninguno" only; not derived), ORS+zinc, national-schedule full
+  vaccination, ANC 8+. Table 7.8.1 prints urban/rural bases 1.971 / 198
+  (sic); kept as printed.
+
+  CROSS-CHECK (report totals): CPR 12.6 / modern 9.6, demand satisfied modern
+  20.6, NMR 33 (0-4 years), ANC skilled 91.3, ANC 4+ 66.9, facility 67.3, SBA
+  68.3, PNC mother 44.2 / newborn 6.0, LBW 11.7, Penta3 42.1, measles 44.4,
+  basic 26.5, ARI 54.3, ORS 40.4, zinc 0.2, stunting 26.2, wasting 3.1,
+  overweight 9.7, underweight 5.6, EBF 7.4, anaemia children 67.1 / women
+  48.7, ITN households 37.9, children under ITN 23.0, HIV 8.3 women / 3.7
+  men / 6.2 total, MMR 308.

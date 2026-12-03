@@ -1,0 +1,40 @@
+# =====================================================================
+# NIGER MIS 2021 (EIPN 2021) FROM INS'S OWN WEBSITE.
+#
+# INS's live site: stat-niger.org/wp-content/uploads/rapport_enquete/
+# Niger_MIS_2021_Enquête_EIPNI.pdf (7.3 MB, 168 pp), byte-identical to the
+# DHS Program's MIS39. Implementing agencies: Institut National de la
+# Statistique (INS) with the PNLP (Ministère de la Santé Publique); ICF
+# technical assistance. The INS's ENAFEME 2021 (a DHS-style fertility and
+# child-mortality survey) is built separately: niger_enafeme_2021.yaml.
+# =====================================================================
+country: Niger
+iso3: NER
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), with PNLP and ICF (The DHS Program)
+publication_code: Enquête sur les Indicateurs du Paludisme au Niger 2021 (EIPN 2021, final report, 2023)
+frequency: ad_hoc
+verify_ssl: true
+expect_topics: 4
+expect_rows: 80
+
+discover:
+  method: static_url
+  url: "https://www.stat-niger.org/wp-content/uploads/rapport_enquete/Niger_MIS_2021_Enqu%C3%AAte_EIPNI.pdf"
+  save_as: niger_mis_2021_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: niger_mis_2021
+geography: Total country
+
+notes: >
+  EIPN 2021 (French), survey_type mis. Fieldwork August - October 2021
+  -> period 2021. 8 regions. Topics: ITN households (3.1), children under ITN
+  (3.6), ANC trained provider (3.9), ANC 8+ (3.10).
+  NOT IN THIS ROUND: ANC 4+ (only 4-7 and 8+ printed), anaemia (Hb < 8).
+
+  CROSS-CHECK (report totals): ITN households 96.0, children under ITN 85.7,
+  ANC trained provider 93.8, ANC 8+ 0.2.

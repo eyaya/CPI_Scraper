@@ -1,0 +1,70 @@
+# =====================================================================
+# LIBERIA DHS 2007 (FIELDWORK 2006-07) FROM THE WAYBACK MACHINE'S COPY OF
+# LISGIS'S OWN FILE.
+#
+# LISGIS lists its survey reports under lisgis.gov.lr/admin_area/surveys/pdf/.
+# The full 2007 LDHS report was uploaded there as
+#   2024062518243082007 LDHS FR201.pdf
+# (FR201 is the DHS Program's report number; this is LISGIS's upload; an older
+# upload 202205066752167ldhs2007.pdf is also archived.) The Internet Archive
+# holds an `id_` capture (2024-07-10, 2.6 MB), which returns LISGIS's original
+# bytes: the NSO's own publication, not the DHS Program (ICF) mirror.
+# Named liberia_dhs_2006 by the house rule (first fieldwork year, Dec 2006),
+# as tanzania_dhs_2009 is for the 2010 TDHS.
+# Implementing agencies: Liberia Institute of Statistics and Geo-Information
+# Services (LISGIS), with the Ministry of Health and Social Welfare and the
+# National AIDS and STI Control Program; Macro International (MEASURE DHS)
+# technical assistance.
+# =====================================================================
+country: Liberia
+iso3: LBR
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Liberia Institute of Statistics and Geo-Information Services (LISGIS), with Ministry of Health and Social Welfare, National AIDS and STI Control Program and Macro International (MEASURE DHS)
+publication_code: Liberia Demographic and Health Survey 2007 (final report, 2008)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 21
+expect_rows: 650
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20240710032553id_/https://lisgis.gov.lr/admin_area/surveys/pdf/2024062518243082007%20LDHS%20FR201.pdf"
+  save_as: liberia_dhs_2007_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: liberia_dhs_2006
+geography: Total country
+
+notes: >
+  2007 LDHS (DHS-5), 15 tables plus Table 9.2's "4+" row and the Table 17.3
+  MMR line, all background characteristics as printed: residence, 6
+  statistical regions (Monrovia, North Western, South Central, South Eastern
+  A/B, North Central; groups of counties -> zone; no county rows in this
+  round's tables), education, wealth quintile, age, sex, birth order, ...
+  Fieldwork December 2006 - April 2007 -> period 2006, reference_period
+  2006/07 (survey "Liberia DHS 2006", the 2007 LDHS). Topics: CPR any/modern
+  (5.5), neonatal mortality (8.1 by 5-year window; 8.2/8.3 10-year),
+  prenatal care from a skilled provider (9.1), 4+ prenatal visits by
+  residence (9.2), facility delivery (9.5), skilled birth attendance (9.6),
+  low birth weight (10.1), DTP3, MCV1, all basic (10.3), ARI care sought
+  (10.4), ORS / zinc (10.7), stunting / wasting / overweight / underweight
+  (11.1), exclusive breastfeeding by age (11.3, youngest children under 3;
+  0-5 months row = national figure), HIV prevalence by age (14.3: "HIV-1 or
+  HIV-2" as "... tested for HIV", HIV-1 as "... tested for HIV (HIV-1
+  positive)"), HIV-1 prevalence by socioeconomic (14.4) and demographic
+  characteristics (14.5), MMR for the 7 years before the survey (17.3,
+  sisterhood method, no CI printed). "*" / "na" cells not emitted;
+  parenthesised cells flagged.
+  NOT IN THIS ROUND: ITN household ownership / children under ITN (12.1
+  prints any mosquito net only; no children's net-use table), anaemia (no
+  testing), PNC within 2 days (no such column; no newborn table), demand
+  satisfied by modern methods (7.3 prints any method only), health insurance
+  (no table), ORS+zinc, ANC 8+, fully vaccinated by national schedule.
+
+  CROSS-CHECK (report totals): CPR 11.4, mCPR 10.3, ANC skilled 79.3, ANC 4+
+  66.0, facility 36.9, SBA 46.3, LBW 11.6, DTP3 50.3, MCV1 63.0, basic 39.0,
+  ARI care 62.2, stunting 39.4, wasting 7.5, underweight 19.2, HIV-1 15-49
+  1.5 (HIV-1 or HIV-2 1.6), MMR 994, NMR (0-4 yrs) 32.

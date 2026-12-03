@@ -1,0 +1,49 @@
+# =====================================================================
+# ZIMBABWE DHS 2015 FROM ZIMSTAT'S OWN FILE (Wayback `id_` capture).
+#
+# ZIMSTAT served the report on its former Drupal site at
+#   www.zimstat.co.zw/sites/default/files/img/publications/Health/ZDHS_2015.pdf
+# (the 2021 WordPress copy .../publications/Social/Health/ZDHS2015.pdf is a
+# 1 MB extract). The Internet Archive's `id_` capture of 2019-04-12 returns
+# ZIMSTAT's original bytes (10.9 MB, 575 pages). Not the DHS Program copy.
+# Implemented by ZIMSTAT with the Ministry of Health and Child Care; ICF
+# International provided technical assistance (The DHS Program).
+# =====================================================================
+country: Zimbabwe
+iso3: ZWE
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Zimbabwe National Statistics Agency (ZIMSTAT), with ICF International (The DHS Program)
+publication_code: Zimbabwe Demographic and Health Survey 2015 (final report, 2016)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 29
+expect_rows: 900
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20190412035856id_/http://www.zimstat.co.zw/sites/default/files/img/publications/Health/ZDHS_2015.pdf"
+  save_as: zimbabwe_dhs_2015_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: zimbabwe_dhs_2015
+geography: Total country
+
+notes: >
+  2015 ZDHS (DHS-7), 21 table specs + ANC 4+ by residence (9.2, transposed)
+  and the MMR line (17.4); 10 provinces -> region. Fieldwork Jul - Dec 2015 ->
+  period 2015. Topics: CPR any/modern (7.4), demand satisfied modern (7.9.1),
+  NMR (8.1 by 5-yr period; 8.2/8.3 10-yr), ANC skilled (9.1), ANC 4+ (9.2),
+  facility delivery (9.5), SBA (9.6), PNC mother / newborn in 2 days (9.8,
+  9.10), LBW (10.1), DTP3, measles, all basic, all age-appropriate (10.3),
+  ARI care (10.5), ORS / zinc / ORS+zinc (10.9), anthropometry (11.1), EBF by
+  age band (11.3), anaemia children / women (11.7, 11.11.1), ITN households /
+  children (12.1, 12.7), HIV women/men/total 15-49 (14.6), MMR 651 (473, 829).
+  NOT IN THIS ROUND: health insurance (no "any insurance" column), ANC 8+.
+
+  CROSS-CHECK (report totals): stunting 26.8, wasting 3.2, mCPR 65.8, CPR
+  66.8, demand satisfied modern 85.2, SBA 78.1, facility 77.0, ANC 4+ 75.7,
+  DTP3 83.4, all basic 76.0, anaemia women 26.8, ITN households 47.9, HIV
+  women 16.7 / men 10.5 / total 13.8, MMR 651.

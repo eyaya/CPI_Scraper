@@ -1,0 +1,57 @@
+# =====================================================================
+# BENIN DHS 2006 (EDSB-III) FROM THE WAYBACK MACHINE'S COPY OF INSAE'S FILE.
+#
+# Implemented by the Institut National de la Statistique et de l'Analyse
+# Économique (INSAE, now INStaD), with the Programme National de Lutte contre
+# le Sida (HIV testing) and Macro International (MEASURE DHS).
+# INSAE served the final report on its former domain insae-bj.org as
+#   /2012/jupiter/metho/Enquêtes/EDS/EDSB3/RapportEDS3.pdf
+# (URL-encoded below as Enqu%eates). The Internet Archive holds a complete
+# `id_` capture (2011-11-13; 4.1 MB, 512 pages, text layer present).
+# NSO-hosted, not the ICF mirror (FR197).
+# =====================================================================
+country: Benin
+iso3: BEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et de l'Analyse Économique (INSAE, now INStaD), with the Programme National de Lutte contre le Sida and Macro International (MEASURE DHS)
+publication_code: Enquête Démographique et de Santé (EDSB-III), Bénin 2006 (rapport final, 2007)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 24
+expect_rows: 900
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20111113161822id_/http://www.insae-bj.org/2012/jupiter/metho/Enqu%eates/EDS/EDSB3/RapportEDS3.pdf"
+  save_as: benin_dhs_2006_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: benin_dhs_2006
+geography: Total country
+
+notes: >
+  EDSB-III, French report, DHS-5 layout; sideways landscape tables re-read
+  by the module (as for 2011-12). Fieldwork August - November 2006 ->
+  period 2006, reference_period 2006. 12 départements -> region (Littoral =
+  Cotonou); residence Cotonou / Autres Villes / Ensemble urbain / Rural.
+  Topics: CPR any/modern (5.5), ANC health personnel (8.1), ANC 4+ by
+  residence (8.2, transposed), facility delivery (8.5), SBA (8.6), LBW
+  (9.1), DTP3 / measles / all basic (9.3), ARI (9.5), ORS (9.9), ITN
+  households (10.1), children under ITN (10.2), stunting / wasting /
+  overweight / underweight (12.1), EBF (12.3), anaemia children / women
+  (12.8, 12.12.1), NMR by 5-year period (13.1) and 10-year by background
+  (13.3, 13.4), MMR 397 for 0-6 years before the survey (14.4), HIV women /
+  men / both 15-49 and men 15-64 by age (16.3) and socio-economic
+  characteristics incl. département (16.4).
+  NOT IN THIS ROUND: demand satisfied modern (7.3 any-method only), PNC
+  within 2 days (no summary column in 8.7), zinc, health insurance.
+
+  CROSS-CHECK (report totals): CPR 17.0, mCPR 6.1, ANC 88.0, ANC 4+ 60.5,
+  facility 78.1, SBA 77.7, LBW 12.5, DTP3 67.0, measles 61.1, all basic
+  47.1, ARI 35.7, ORS 23.3, ITN households 24.5, children under ITN 20.1,
+  stunting 43.1, wasting 8.4, overweight 9.0, underweight 18.4, EBF 43.1,
+  anaemia children 78.1 / women 61.3, NMR (10 years) 38, NMR 0-4 years 32,
+  MMR 397, HIV women 1.5 / men 0.8 / total 1.2 / men 15-64 0.8.

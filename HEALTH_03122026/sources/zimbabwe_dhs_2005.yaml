@@ -1,0 +1,48 @@
+# =====================================================================
+# ZIMBABWE DHS 2005-06 FROM ZIMSTAT'S OWN FILE (Wayback `id_` capture).
+#
+# The report of ZIMSTAT (then the Central Statistical Office, CSO) as served at
+#   www.zimstat.co.zw/dmdocuments/Census/ZDHSOLD/ZDHS2006.pdf
+# The Internet Archive's `id_` capture of 2015-04-02 returns the original
+# bytes (4.2 MB, 467 pages). Not the DHS Program copy. Implemented by the CSO
+# (Aug 2005 - Mar 2006); Macro International provided technical assistance.
+# =====================================================================
+country: Zimbabwe
+iso3: ZWE
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Central Statistical Office (CSO, now ZIMSTAT), with Macro International (MEASURE DHS)
+publication_code: Zimbabwe Demographic and Health Survey 2005-06 (final report, 2007)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 18
+expect_rows: 600
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20150402092621id_/http://www.zimstat.co.zw/dmdocuments/Census/ZDHSOLD/ZDHS2006.pdf"
+  save_as: zimbabwe_dhs_2005_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: zimbabwe_dhs_2005
+geography: Total country
+
+notes: >
+  2005-06 ZDHS (DHS-5), 16 table specs + ANC 4+ by residence (9.2, transposed)
+  and the MMR line (15.4, 10-year period); 10 provinces -> region. Period
+  2005, reference 2005/06. Women's populations written as printed ("currently
+  married women", "women who had a live birth"). Topics: CPR any/modern
+  (5.7.1), NMR (8.1 by 5-yr period; 8.3/8.4 10-yr), ANC 4+ (9.2), LBW (10.1),
+  DPT3, measles, all basic (10.3), ARI care (10.5), ORS (10.8), stunting /
+  wasting / underweight (11.12), EBF by age band (11.2), anaemia children /
+  women (11.7, 11.8), ITN households / children (12.1, 12.2), HIV
+  women/men/total 15-49 (14.4), MMR 555.
+  NOT IN THIS ROUND (not printed; nothing derived): ANC from a skilled
+  provider, facility delivery, SBA, PNC in 2 days, demand satisfied by modern
+  methods, overweight, zinc, fully vaccinated (national), health insurance.
+
+  CROSS-CHECK (report totals): CPR 60.2, mCPR 58.4, ANC 4+ 71.1, stunting
+  29.4, underweight 16.6, DPT3 62.0, all basic 52.6, anaemia children 58.3 /
+  women 37.8, HIV women 21.1 / men 14.5 / total 18.1, MMR 555.

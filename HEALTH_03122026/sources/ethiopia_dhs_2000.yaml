@@ -1,0 +1,54 @@
+# =====================================================================
+# ETHIOPIA DHS 2000 FROM ESS'S OWN FILE (WAYBACK id_ CAPTURE).
+#
+# ESS's media library holds the full 2000 EDHS report at
+#   ess.gov.et/wp-content/uploads/2026/07/dhs_survey_report_2000.pdf
+# (ess.gov.et does not resolve from this machine; the 2026-07-16 `id_`
+# capture returns ESS's original bytes, 299 pages, complete). CSA's older
+# statsethiopia.gov.et copy (/wp-content/uploads/2019/06/Ethiopia-
+# Demographic-Health-Survey-Report-2000.pdf) is also archived. Not the DHS
+# Program copy.
+# Implemented by the Central Statistical Authority (CSA, now ESS) under the
+# aegis of the Ministry of Health, with ORC Macro.
+# =====================================================================
+country: Ethiopia
+iso3: ETH
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Central Statistical Authority (CSA, now Ethiopian Statistical Service), with ORC Macro (MEASURE DHS+)
+publication_code: Ethiopia Demographic and Health Survey 2000 (final report, 2001)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 15
+expect_rows: 350
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20260716202722id_/https://ess.gov.et/wp-content/uploads/2026/07/dhs_survey_report_2000.pdf"
+  save_as: ethiopia_dhs_2000_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: ethiopia_dhs_2000
+geography: Total country
+
+notes: >
+  2000 EDHS (DHS-4), fieldwork Feb - May 2000 -> period 2000. 11 regions ->
+  region. Tables: CPR any/modern (5.6.1), NMR (8.1 5-yr; 8.2/8.3 10-yr;
+  maternity-care and birth-size rows dropped as 5-yr rates), ANC from a
+  health professional (10.1), ANC 4+ national (10.2), facility delivery
+  (10.6), delivery by a health professional (10.7), DTP3 / measles / all
+  basic (10.14), ARI care sought (10.17, base not printed), ORS (10.23), EBF
+  < 6 months, living children under 3 (11.2), stunting / wasting /
+  underweight on the NCHS/CDC/WHO reference (11.11), MMR 871, 0-6 years
+  before the survey (9.2, no interval printed).
+  NOT IN THIS ROUND: demand satisfied by modern methods (any-method only),
+  PNC within 2 days (only for non-facility births), low birth weight (no
+  birth-weight table), ITN (Table 2.8 prints any bednet and % impregnated
+  among net owners), zinc, fully vaccinated (national), anaemia and HIV (no
+  testing), health insurance, overweight.
+
+  CROSS-CHECK (report totals): CPR 8.1 / mCPR 6.3, ANC 26.7, ANC 4+ 10.4,
+  facility 5.0, SBA 5.6, DTP3 20.7, measles 26.6, all basic 14.3, NMR 10-yr
+  58.1, stunting 51.5, wasting 10.5, underweight 47.2, MMR 871.

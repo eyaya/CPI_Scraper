@@ -1,0 +1,59 @@
+# =====================================================================
+# MALAWI MICS 2019-20 (MICS6) FROM THE NATIONAL STATISTICAL OFFICE'S OWN SITE.
+#
+# NSO serves the Survey Findings Report from its content server:
+#   https://cms.nsomalawi.mw/api/download/78/Malawi_Multiple_Indicator_Cluster_Survey_MICS_2019-20.pdf
+# (linked from nsomalawi.mw/publications/health/multiple-indicator-cluster-survey-2019-20;
+# the file name in the URL is cosmetic, the id selects the file). The older
+# NSO path .../demography/mics/mics6_2019_20/Malawi_Multiple_Indicator_Cluster_Survey_MICS_2019-20.pdf
+# is gone (404). This is the NSO's own publication, not the UNICEF MICS copy.
+# Implementing agency: National Statistical Office (NSO) of Malawi, Global
+# MICS Programme, technical support from UNICEF.
+# =====================================================================
+country: Malawi
+iso3: MWI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Statistical Office (NSO) of Malawi; UNICEF (Global MICS Programme)
+publication_code: Malawi Multiple Indicator Cluster Survey 2019-20, Survey Findings Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 26
+expect_rows: 880
+
+discover:
+  method: static_url
+  url: "https://cms.nsomalawi.mw/api/download/78/Malawi_Multiple_Indicator_Cluster_Survey_MICS_2019-20.pdf"
+  save_as: malawi_mics_2019_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: malawi_mics_2019
+geography: Total country
+
+notes: >
+  MICS6, read with the shared MICS reader (parsers/mics_report.py); the
+  module normalises the pages first ("(Continued)" titles, "(*)" cells,
+  footnote letters on headings). 19 tables, all background characteristics
+  as printed: area (residence), 3 regions, education, age, wealth index
+  quintile, ethnicity, functional difficulties, ... Fieldwork 2019-20 ->
+  period 2019, reference_period 2019/20, survey_type mics.
+  Topics: CPR any/modern (TM.3.1), demand satisfied modern (TM.3.3), ANC
+  skilled / 4+ / 8+ (TM.4.1, TM.4.2), facility delivery (TM.6.1), SBA
+  (TM.6.2), crude low birth weight (TM.7.1), PNC newborn / mother (TM.8.2,
+  TM.8.7), NMR 5-year (CS.2, CS.3), DTP3 / MCV1 / basic (TC.1.2, 12-23
+  months), ORS / zinc / ORS+zinc (TC.3.3), ARI care sought (TC.5.1), ITN
+  households (TC.6.1), children under ITN (TC.6.7), EBF (TC.7.3), stunting /
+  wasting / overweight / underweight (TC.8.1).
+  NOT IN THIS ROUND: anaemia, HIV prevalence, maternal mortality (not
+  measured); full national schedule (TC.1.2 24-35 months part prints labels
+  out of step with the figures); health insurance (EQ.2.x: suppressed-cell
+  spans and figures printed off their row; ~1% insured).
+
+  CROSS-CHECK (report totals): CPR any 65.6 / modern 64.7, demand satisfied
+  modern 79.9, ANC skilled 96.8, ANC 4+ 50.5, ANC 8+ 1.0, facility 96.7, SBA
+  96.4, LBW 13.9, PNC newborn 88.4 / mother 83.7, NMR 26, DTP3 90.3, MCV1
+  87.9, basic 72.6, ORS 51.4, zinc 29.2, ORS+zinc 22.0, ARI 70.4, ITN hh
+  74.1, children under ITN 67.9, EBF 64.1, stunting 35.5, wasting 2.6,
+  overweight 4.4, underweight 12.8.

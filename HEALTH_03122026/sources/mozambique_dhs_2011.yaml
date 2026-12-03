@@ -1,0 +1,61 @@
+# =====================================================================
+# MOZAMBIQUE DHS 2011 (IDS 2011) FROM THE WAYBACK MACHINE'S COPY OF INE'S
+# OWN FILE.
+#
+# INE's former Plone site served the final report at
+#   www.ine.gov.mz/operacoes-estatisticas/inqueritos/inquerito-demografico-e-de-saude/ids-2011.pdf
+# (430 pages; PDF title "Moçambique Inquérito Demográfico e de Saúde 2011
+# [FR266]"). The Internet Archive holds it as an `id_` capture (2015-04-09),
+# which returns INE's original bytes: the NSO's own publication, not the DHS
+# Program mirror. The current Liferay portal no longer carries the 2011
+# report (its IDS folder 190711 has only the 2022-23 files). The same Plone
+# folder also held ids-resultados-2011.pdf (67-page results presentation)
+# and the 38-page preliminary report -- not used.
+# =====================================================================
+country: Mozambique
+iso3: MOZ
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE Moçambique), Ministério da Saúde (MISAU), with ICF International (MEASURE DHS)
+publication_code: Moçambique Inquérito Demográfico e de Saúde (IDS) 2011 (relatório final, 2013)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 25
+expect_rows: 700
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20150409192505id_/http://www.ine.gov.mz/operacoes-estatisticas/inqueritos/inquerito-demografico-e-de-saude/ids-2011.pdf"
+  save_as: mozambique_ids_2011_relatorio_final.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: mozambique_dhs_2011
+geography: Total country
+
+notes: >
+  DHS-6 questionnaire, Portuguese report; population strings in English,
+  breakdown labels and values as printed. Fieldwork June-November 2011 ->
+  period 2011, reference_period 2011. Província = 11 provinces incl. Maputo
+  Província and Maputo Cidade -> region. Thousands are printed with a point
+  ("13.745") and rejoined by the module; Quadro 7.4 is rotated text.
+  Topics: health insurance women/men (3.8.1, 3.8.2), CPR any/modern (7.4),
+  demand satisfied by modern methods (7.9), NMR by 5-year period (8.1) and
+  10-year NMR by background characteristics (8.2, 8.3; no total row
+  printed), ANC skilled (9.1), ANC 4+ (9.2, transposed: urban / rural /
+  total), facility delivery (9.5), SBA (9.6), low birth weight (10.1), DTP3 /
+  measles / all basic vaccinations (10.3), ARI care sought (10.5), ORS (10.8),
+  stunting / wasting / overweight / underweight (11.1), EBF (11.3, by age;
+  0-5 row = national), anaemia children / women (11.7, 11.11), ITN households
+  (12.1), children under ITN (12.5), MMR (8.8, no CI printed). Windows: births
+  in the 5 years preceding the survey.
+  NOT IN THIS ROUND: HIV prevalence (no HIV testing), postnatal checks (no
+  PNC table), ANC 8+, zinc / ORS+zinc, fully vaccinated (national schedule).
+
+  CROSS-CHECK (report totals): mCPR 11.3, CPR 11.6, demand satisfied modern
+  28.3, NMR 30 (0-4 years), ANC skilled 90.6, ANC 4+ 50.6, facility 54.8, SBA
+  54.3, LBW 14.1, DTP3 76.2, measles 81.5, all basic 64.1, ORS 55.0, stunting
+  42.6, wasting 5.9, EBF 42.8, anaemia children 68.7 / women 54.0, ITN
+  households 51.4, children under ITN 35.7, insurance women 2.7 / men 2.7,
+  MMR 408.

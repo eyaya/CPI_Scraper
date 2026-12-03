@@ -1,0 +1,52 @@
+# =====================================================================
+# MALAWI MICS 2006 (MICS3) FROM THE WAYBACK MACHINE'S COPY OF THE NATIONAL
+# STATISTICAL OFFICE'S OWN FILE.
+#
+# NSO served the Final Report (395 pages) at
+#   www.nsomalawi.mw/images/stories/data_on_line/demography/mics/MICS3_Malawi_FinalReport_2006_eng.pdf
+# The Internet Archive holds an `id_` capture (2023-03-05), which returns
+# NSO's original bytes: the NSO's own publication, not the UNICEF MICS copy.
+# Implementing agency: National Statistical Office (NSO) of Malawi, in
+# collaboration with UNICEF (third round of the global MICS programme).
+# =====================================================================
+country: Malawi
+iso3: MWI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Statistical Office (NSO) of Malawi; UNICEF (MICS3)
+publication_code: Malawi Multiple Indicator Cluster Survey 2006, Final Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 19
+expect_rows: 840
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20230305070226id_/http://www.nsomalawi.mw/images/stories/data_on_line/demography/mics/MICS3_Malawi_FinalReport_2006_eng.pdf"
+  save_as: malawi_mics_2006_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: malawi_mics_2006
+geography: Total country
+
+notes: >
+  MICS3, read with the shared MICS reader (parsers/mics_report.py); the
+  module joins the "Table 6.1a" id line with its title line. Each topic is a
+  pair of tables: "a" by geography (Total, urban/rural, 3 regions, 26
+  districts) and "b" by other characteristics (sex, age, education,
+  wealth, ...). Fieldwork Jul-Nov 2006 -> period 2006, survey_type mics.
+  Topics: NMR 5-year (5.2a/b) and 10-year by district (5.3), underweight /
+  stunting / wasting / overweight (6.1), EBF (6.4), DTP3 (Penta3) / MCV1 /
+  all basic (7.2), ORS (7.4), ARI (suspected pneumonia) care (7.6), ITN
+  households (7.11), children under ITN (7.12), CPR any / modern (9.1), ANC
+  skilled (9.3), SBA and facility delivery (9.7), MMR (13.3a, national).
+  NOT IN THIS ROUND: zinc, ORS+zinc, demand satisfied, ANC 4+/8+, PNC,
+  health insurance (not tabulated); LBW (all-births estimate); anaemia, HIV.
+
+  CROSS-CHECK (report totals): NMR 33 (5-year) / 37 (10-year), underweight
+  20.5, stunting 46.0, wasting 3.5, overweight 6.1, EBF 56.7, DTP3 86.4, MCV1
+  84.4, all 70.4, ORS 51.4, ARI 51.8, ITN hh 37.8, children under ITN 24.7,
+  CPR any 41.0 / modern 38.4, ANC skilled 91.9, SBA 53.6, facility 53.8, MMR
+  807.

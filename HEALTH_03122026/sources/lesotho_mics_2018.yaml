@@ -1,0 +1,56 @@
+# =====================================================================
+# LESOTHO MICS 2018 (MICS6) FROM UNICEF'S MICS COPY -- UNICEF MICS FALLBACK.
+#
+# The Bureau of Statistics published the report at
+#   www.bos.gov.ls/New Folder/Copy of Demography/2018_Lesotho_Multiple_Indicator_Cluster_Survey_Report.pdf
+# but that path now answers 404 and the Wayback CDX index of bos.gov.ls holds
+# only a 301 redirect for it (no capture of the file). The report is therefore
+# read from UNICEF's MICS file
+#   mics-surveys-prod.s3.amazonaws.com/MICS6/Eastern and Southern Africa/Lesotho/2018/
+#   Survey findings/Lesotho 2018 MICS Survey Findings Report_English.pdf
+# via its Wayback `id_` capture (2021-04-20).
+# Implementing agency: Bureau of Statistics (BoS), Global MICS Programme,
+# technical support from UNICEF.
+# =====================================================================
+country: Lesotho
+iso3: LSO
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Bureau of Statistics (BoS) of Lesotho; UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Lesotho Multiple Indicator Cluster Survey 2018, Survey Findings Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 23
+expect_rows: 560
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20210420084323id_/https://mics-surveys-prod.s3.amazonaws.com/MICS6/Eastern%20and%20Southern%20Africa/Lesotho/2018/Survey%20findings/Lesotho%202018%20MICS%20Survey%20Findings%20Report_English.pdf"
+  save_as: lesotho_mics_2018_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: lesotho_mics_2018
+geography: Total country
+
+notes: >
+  MICS6, read with the shared MICS reader (parsers/mics_report.py); the
+  module normalises the pages first. 16 tables, all background
+  characteristics as printed: area, 4 ecological zones (zone), education,
+  age, wealth, functional difficulties, ... (the health tables print no
+  district breakdown). Fieldwork Apr-Sep 2018 -> period 2018, survey_type mics.
+  Topics: CPR any / modern (TM.3.1), demand satisfied modern (TM.3.2), ANC
+  skilled / 4+ / 8+ (TM.4.1, TM.4.2), facility delivery (TM.6.1), SBA
+  (TM.6.2), crude LBW (TM.7.1), PNC newborn / mother (TM.8.2, TM.8.7), NMR
+  5-year (CS.2, CS.3), DTP3 / MCV1 / basic (TC.1.2), ORS / zinc / ORS+zinc
+  (TC.3.3), EBF (TC.5.3), stunting / wasting / overweight / underweight
+  (TC.6.1).
+  NOT IN THIS ROUND: ARI care, ITN, health insurance, maternal mortality (no
+  such tables), national-schedule vaccination, anaemia, HIV prevalence.
+
+  CROSS-CHECK (report totals): CPR any 64.9 / modern 64.6, demand satisfied
+  modern 79.8, ANC skilled 91.3, ANC 4+ 76.6, ANC 8+ 13.6, facility 89.4, SBA
+  86.6, LBW 11.9, PNC newborn 82.3 / mother 84.0, NMR 41.5, DTP3 85.6, MCV1
+  89.9, basic 68.9, ORS 39.7, zinc 17.4, ORS+zinc 15.0, EBF 59.0, stunting
+  34.5, wasting 2.1, overweight 6.6, underweight 10.5.

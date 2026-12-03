@@ -1,0 +1,56 @@
+# =====================================================================
+# ZIMBABWE MICS 2014 (MICS5) FROM THE WAYBACK MACHINE'S COPY OF ZIMSTAT'S
+# OWN FILE.
+#
+# ZIMSTAT served the Final Report (580 pages) at
+#   www.zimstat.co.zw/dmdocuments/Health/MICS2014/MICS_REPORT_Final_2014.pdf
+# (later also at .../sites/default/files/img/MICS_REPORT_2014.pdf). The
+# Internet Archive holds an `id_` capture (2015-09-09), which returns
+# ZIMSTAT's original bytes: the NSO's own publication, not the UNICEF copy.
+# Implementing agency: Zimbabwe National Statistics Agency (ZIMSTAT), Global
+# MICS Programme, technical support from UNICEF.
+# =====================================================================
+country: Zimbabwe
+iso3: ZWE
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Zimbabwe National Statistics Agency (ZIMSTAT); UNICEF (Global MICS Programme)
+publication_code: Zimbabwe Multiple Indicator Cluster Survey 2014, Final Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 24
+expect_rows: 540
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20150909224237id_/http://www.zimstat.co.zw/dmdocuments/Health/MICS2014/MICS_REPORT_Final_2014.pdf"
+  save_as: zimbabwe_mics_2014_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: zimbabwe_mics_2014
+geography: Total country
+
+notes: >
+  MICS5, read with the shared MICS reader (parsers/mics_report.py); the
+  module joins space-separated thousands, rejoins province labels printed
+  below their figures and normalises the pages first. 16 tables, all
+  background characteristics as printed: 10 provinces (region), area,
+  education, age, wealth, ... Fieldwork Feb-Apr 2014 -> period 2014,
+  survey_type mics.
+  Topics: NMR 5-year (CM.2, CM.3), stunting / wasting / overweight /
+  underweight (NU.2), EBF (NU.4), DTP3 (Penta3) / MCV1 / full basic (CH.2),
+  ORS / zinc / ORS+zinc (CH.7), ARI care sought (CH.10), ITN households
+  (CH.14), children under ITN (CH.18), CPR any / modern (RH.5), ANC skilled
+  (RH.7), ANC 4+ (RH.8), SBA (RH.10), facility delivery (RH.11), PNC newborn
+  / mother (RH.13, RH.15), MMR (RH.20A, national).
+  NOT IN THIS ROUND: demand satisfied by modern methods (any method only),
+  ANC 8+, LBW (adjusted estimate), national-schedule vaccination, anaemia,
+  HIV prevalence, health insurance.
+
+  CROSS-CHECK (report totals): NMR 29, stunting 27.6, wasting 3.3,
+  overweight 3.6, underweight 11.2, EBF 41.0, DTP3 87.3, MCV1 87.6, full
+  80.3, ORS 43.4, zinc 17.0, ORS+zinc 13.8, ARI 58.6, ITN hh 40.4, children
+  under ITN 26.8, CPR any 67.0 / modern 66.5, ANC skilled 93.7, ANC 4+ 70.1,
+  SBA 80.0, facility 79.6, PNC newborn 85.0 / mother 77.3, MMR 614.

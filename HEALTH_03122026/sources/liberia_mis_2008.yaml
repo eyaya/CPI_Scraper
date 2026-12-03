@@ -1,0 +1,48 @@
+# =====================================================================
+# LIBERIA MIS 2009 (FIELDWORK 2008-09) FROM THE WAYBACK MACHINE'S COPY OF
+# LISGIS'S OWN FILE.
+#
+# LISGIS uploaded the full 2009 LMIS report as
+#   lisgis.gov.lr/admin_area/surveys/pdf/2024062562077572009 MIS4.pdf
+# The Internet Archive holds an `id_` capture (2024-07-10, 1.1 MB), which
+# returns LISGIS's original bytes: the NSO's own publication, not the DHS
+# Program (ICF) mirror. Named liberia_mis_2008 by the house rule (first
+# fieldwork year: data collection began 15 December 2008).
+# Implementing agencies: National Malaria Control Program (NMCP) of the Ministry of Health
+# and Social Welfare in collaboration with LISGIS; ICF Macro technical
+# assistance.
+# =====================================================================
+country: Liberia
+iso3: LBR
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Malaria Control Program (NMCP, MOHSW), Liberia Institute of Statistics and Geo-Information Services (LISGIS), with ICF Macro (MEASURE DHS)
+publication_code: Liberia Malaria Indicator Survey 2009 (final report, 2009)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 5
+expect_rows: 110
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20240710032541id_/https://lisgis.gov.lr/admin_area/surveys/pdf/2024062562077572009%20MIS4.pdf"
+  save_as: liberia_mis_2009_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: liberia_mis_2008
+geography: Total country
+
+notes: >
+  2009 LMIS, 7 tables, all background characteristics as printed:
+  residence, 6 statistical regions (-> zone), education, wealth quintile, age,
+  sex. Fieldwork December 2008 - March 2009 -> period 2008, reference_period
+  2008/09 (survey "Liberia MIS 2008"), survey_type mis. Topics: prenatal care
+  from a skilled provider (3.8), neonatal mortality (3.9 by 5-year window;
+  3.10 / 3.11 10-year), ITN household ownership (4.8), children under an ITN
+  (4.11), anaemia in children 6-59 months (4.18, Hb <11 g/dl).
+  NOT IN THIS ROUND: everything outside the MIS questionnaire.
+
+  CROSS-CHECK (report totals): ANC skilled 95.3, ITN households 47.2,
+  children under ITN 26.4, anaemia children 62.7, NMR (0-4 yrs) 38.

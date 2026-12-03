@@ -1,0 +1,54 @@
+# =====================================================================
+# KENYA (TURKANA COUNTY) MICS 2013-14 (MICS5) FROM UNICEF'S MICS COPY --
+# UNICEF MICS FALLBACK. COUNTY-ONLY ROUND (geography = "Turkana County").
+#
+# No KNBS-hosted copy of the final report was found: the Wayback CDX index of
+# knbs.or.ke holds, for this county, only the 2015 County Statistical
+# Abstract and KDHS 2022 fact sheets. The report is read from UNICEF's file
+#   mics-surveys-prod.s3.amazonaws.com/MICS5/Eastern and Southern Africa/Kenya (Turkana County)/
+#   2013-2014/Final/Kenya (Turkana County) 2013-14 MICS_English.pdf
+# via its Wayback `id_` capture (2022-01-22).
+# Implementing agencies: Population Studies and Research Institute (PSRI), University of Nairobi, in collaboration with the Kenya National Bureau of Statistics (KNBS); UNICEF (global MICS programme).
+# =====================================================================
+country: Kenya
+iso3: KEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Population Studies and Research Institute (PSRI), University of Nairobi, in collaboration with the Kenya National Bureau of Statistics (KNBS); UNICEF (global MICS programme) -- copy from UNICEF MICS (fallback)
+publication_code: Turkana County Multiple Indicator Cluster Survey 2013/14, Final Report
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 18
+expect_rows: 200
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20220122032236id_/https://mics-surveys-prod.s3.amazonaws.com/MICS5/Eastern%20and%20Southern%20Africa/Kenya%20(Turkana%20County)/2013-2014/Final/Kenya%20(Turkana%20County)%202013-14%20MICS_English.pdf"
+  save_as: kenya_turkana_mics_2013_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: kenya_turkana_mics_2013
+geography: Turkana County
+
+notes: >
+  MICS5 county survey, read with the shared MICS reader
+  (parsers/mics_report.py). Every row carries geography "Turkana County";
+  the total rows are county totals. 13 tables, all background
+  characteristics as printed (area, age, education, wealth, ethnicity, ...).
+  Fieldwork Nov 2013 - 2014 -> period 2013, reference_period 2013/14,
+  survey "Kenya (Turkana) MICS 2013", survey_type mics.
+  Topics: EBF (NU.4), DTP3 / MCV1 / full basic (CH.2), ORS / zinc / ORS+zinc
+  (CH.7), ARI care sought (CH.10, total only), ITN households (CH.14),
+  children under ITN (CH.18), CPR any / modern (RH.5), ANC skilled (RH.7),
+  ANC 4+ (RH.8), SBA (RH.10), facility delivery (RH.11), PNC newborn /
+  mother (RH.13, RH.14).
+  NOT IN THIS ROUND: NMR and anthropometry (no such tables), demand
+  satisfied modern (any method only), ANC 8+, LBW (adjusted estimate),
+  anaemia, HIV, MMR, health insurance.
+
+  CROSS-CHECK (report totals, Turkana County): EBF 68.5, DTP3 93.5, MCV1
+  92.5, full 78.8, ORS 52.4, zinc 50.2, ORS+zinc 27.3, ARI 77.8, ITN hh 36.6,
+  children under ITN 24.7, CPR any 14.1 / modern 13.3, ANC skilled 93.6, ANC
+  4+ 44.0, SBA 35.1, facility 34.8, PNC newborn 37.1 / mother 37.1.

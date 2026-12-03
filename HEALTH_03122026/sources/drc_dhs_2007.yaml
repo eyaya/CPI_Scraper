@@ -1,0 +1,60 @@
+# =====================================================================
+# DR CONGO DHS 2007 (EDS-RDC I) - DHS PROGRAM (ICF) COPY, AS A FALLBACK.
+#
+# Implemented by the Ministère du Plan with the Ministère de la Santé and
+# Macro International; the Institut National de la Statistique (INS, an
+# agency of the Ministry of Plan) hosted the project and did the data
+# processing (report, p. ii: "l'Institut National de la Statistique (INS)
+# qui a abrité le projet et a assuré le traitement informatique des
+# données"), so the statistics office was an implementing partner.
+# No INS-hosted copy was found: Wayback CDX of ins-rdc.org and ins.cd
+# (all years, PDFs) holds only the 2013-14 report and its summary. So the
+# file below is the DHS Program's FR208 (French, August 2008). If the INS
+# posts the 2007 report, point `url` at it. Latest round: drc.yaml.
+# =====================================================================
+country: DR_Congo
+iso3: COD
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ministère du Plan with the Institut National de la Statistique (INS) and the Ministère de la Santé, with Macro International (MEASURE DHS) -- copy from The DHS Program (fallback)
+publication_code: Enquête Démographique et de Santé, République Démocratique du Congo 2007 (EDS-RDC I, rapport final, 2008)
+frequency: ad_hoc
+expect_topics: 25
+expect_rows: 780
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/FR208/FR208.pdf"
+  save_as: drc_dhs_2007_final_report.pdf
+  download_timeout: 900
+
+parser: drc_dhs_2007
+geography: Total country
+
+notes: >
+  EDS-RDC I 2007 (DHS-5, French). Fieldwork Jan - Aug 2007 -> period 2007,
+  reference_period 2007. 24 table specs + ANC 4+ and MMR lines, all
+  background characteristics as printed (Urbain / Rural; 11 provinces ->
+  region; HIV tables by 4 "Région EDS" groups -> zone; education, wealth,
+  age, ...). Topics: CPR any/modern (5.5), ANC trained personnel (8.1), ANC
+  4+ (8.2, by residence only), facility delivery (8.5), delivery by trained
+  personnel (8.6), PNC within 2 days for the most recent non-institutional
+  birth (8.7), LBW (9.1), DTP3 / measles / all basic (9.3), ARI care (9.4),
+  ORS (9.8), ITN households (10.1), children under ITN (10.2), stunting /
+  wasting / overweight / underweight (11.1), EBF (11.4, by age; 0-5 row =
+  total), anaemia children / women (11.8, 11.12.1), NMR (12.1 by 5-yr
+  window incl. 0-9; 12.2 / 12.3 10-yr, no national row there), MMR 549
+  (13.4, 0-4 years before the survey), HIV prevalence women / men / both
+  15-49 and men 15-59 (15.3, 15.4, 15.5). "Trained personnel" = doctor,
+  nurse, midwife, accoucheuse (as printed).
+  NOT IN THIS ROUND: demand satisfied by modern methods (7.3 total only),
+  zinc, ORS+zinc, newborn PNC, ANC 8+, national-schedule vaccination, health
+  insurance.
+
+  CROSS-CHECK (report totals): CPR 20.6, mCPR 5.8, ANC trained 85.3, ANC 4+
+  46.7, facility 70.1, delivery trained 74.0, PNC 2 days 7.9, LBW 7.7, DTP3
+  45.0, measles 62.9, all basic 30.6, ARI care 41.9, ORS 30.8, ITN
+  households 9.2, children under ITN 5.8, stunting 45.5, wasting 10.0,
+  underweight 25.1, anaemia children 71.4 / women 52.9, HIV women 1.6 / men
+  0.9 / total 1.3 / men 15-59 0.9, NMR 42 (0-4 yrs), MMR 549.

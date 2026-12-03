@@ -1,0 +1,66 @@
+# =====================================================================
+# GHANA DHS 2003 - DHS PROGRAM (ICF) COPY: FALLBACK, NO GSS-HOSTED FILE.
+#
+# No copy of the 2003 GDHS final report on GSS's own domains is known: the
+# Internet Archive's CDX index of every archived PDF on statsghana.gov.gh and
+# www2.statsghana.gov.gh (searched Nov 2026) holds only the 2014 and 2022 GDHS
+# reports, KIRs and fact sheets and the 2016 / 2019 Ghana MIS reports, and
+# GSS's current catalogue links no file. So this descriptor uses The DHS
+# Program's copy of the same report (FR152, the GSS / NMIMR / ORC Macro
+# publication). If GSS posts the file, point `url` at it.
+# Implementing agencies: Ghana Statistical Service (GSS), with the Noguchi
+# Memorial Institute for Medical Research (HIV / haemoglobin testing) and the
+# Ghana Health Service; ORC Macro (MEASURE DHS+) technical assistance.
+# =====================================================================
+country: Ghana
+iso3: GHA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ghana Statistical Service (GSS), Noguchi Memorial Institute for Medical Research (NMIMR), with ORC Macro (MEASURE DHS+) -- copy from The DHS Program (fallback)
+publication_code: Ghana Demographic and Health Survey 2003 (final report, 2004)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 19
+expect_rows: 650
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/FR152/FR152.pdf"
+  save_as: ghana_dhs_2003_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: ghana_dhs_2003
+geography: Total country
+
+notes: >
+  2003 GDHS (DHS-4), 17 tables plus Table 9.2's "4+" row, all background
+  characteristics as printed (residence, 10 regions, wealth quintile,
+  education, age, birth order, ...). Fieldwork July - October 2003 -> period
+  2003, reference_period 2003. Topics: CPR any/modern (5.4), neonatal
+  mortality (8.1 by 5-year window; 8.3/8.4 10-year), ANC 4+ by residence
+  (9.2), postnatal check within 2 days for the mother, most recent
+  NON-INSTITUTIONAL birth in 5 years (9.8), DTP3, MCV1, all basic (9.11), ARI
+  care sought (9.13), ORS (9.18), exclusive breastfeeding (10.2; "<6" months
+  row = national figure, youngest children under 3), anaemia children/women
+  (10.10, 10.11), stunting / wasting / underweight (10.13, NCHS/CDC/WHO
+  reference, not the 2006 WHO standard), ITN household ownership (11.1),
+  children under ITN (11.2), HIV prevalence women/men/total by age (13.3),
+  background (13.4, incl. region) and socio-demographic characteristics
+  (13.5). Men's 50-54 / 55-59 / "Total age 15-59" rows kept as population
+  "Men age 15-59 tested for HIV". "*" / "na" cells not emitted;
+  parenthesised cells flagged.
+  NOT IN THIS ROUND: ANC from a skilled provider, skilled birth attendance,
+  facility delivery (9.1 / 9.5 / 9.6 print distributions only, no skilled /
+  facility column), low birth weight (9.7 prints it as a share of all
+  births, most not weighed), maternal mortality ratio (no chapter), demand
+  satisfied by modern methods (7.3 prints any method only), overweight (no
+  > +2 SD column), zinc / ORS+zinc, PNC for newborns, health insurance, ANC
+  8+, fully vaccinated by national schedule.
+
+  CROSS-CHECK (report totals): CPR 25.2, mCPR 18.7, ANC 4+ 69.4, PNC mother
+  (non-institutional) 25.1, DTP3 79.5, MCV1 83.2, all basic 69.4, ARI care
+  44.0, ORS 38.6, EBF (<6 m) 53.4, anaemia children 76.1 / women 44.7,
+  stunting 29.9, wasting 7.1, underweight 22.1, ITN households 3.2, children
+  under ITN 3.5, HIV 15-49 2.2 (women 2.7, men 1.5), NMR (0-4 yrs) 43.

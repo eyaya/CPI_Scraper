@@ -1,0 +1,47 @@
+# =====================================================================
+# COTE D'IVOIRE MICS3 2006 FROM UNICEF'S MICS COPY -- UNICEF MICS FALLBACK.
+#
+# No INS-hosted copy of the 2006 report is reachable (anstat.ci, INS's
+# successor, sits behind a Cloudflare challenge; ins.ci no longer serves it).
+# The final report ("Enquête à Indicateurs Multiples de la Côte d'Ivoire
+# (MICS 2006), Rapport final", 204 pages, text layer present) is read from
+# UNICEF's MICS file
+#   mics-surveys-prod.s3.amazonaws.com/MICS3/West and Central Africa/Côte d'Ivoire/2006/Final/Cote d'Ivoire 2006 MICS_French.pdf
+# via its Wayback `id_` capture of 2022-01-19.
+# Implementing agency: Institut National de la Statistique (INS, now
+# ANStat); UNICEF technical and financial assistance.
+# =====================================================================
+country: Cote_dIvoire
+iso3: CIV
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS, now ANStat); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Enquête à Indicateurs Multiples de la Côte d'Ivoire (MICS3) 2006, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 16
+expect_rows: 400
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20220119030610id_/https://mics-surveys-prod.s3.amazonaws.com/MICS3/West%20and%20Central%20Africa/C%C3%B4te%20d'Ivoire/2006/Final/Cote%20d'Ivoire%202006%20MICS_French.pdf"
+  save_as: cote_divoire_mics_2006_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: cote_divoire_mics_2006
+geography: Total country
+
+notes: >
+  MICS3 (French). Headings on their own lines, "Ensemble" last. Rows rebuilt
+  with parsers/_mics_rows.rebuild_vocab. 9 tables: sexe, 11 régions (->
+  region), milieu, âge, instruction, quintile. Fieldwork 2006 -> period 2006,
+  survey_type mics. CH.2, CH.6 and CH.11 print no "number of" column for the
+  figure's own population -> base_n empty.
+  CROSS-CHECK (Ensemble rows): underweight 20.2, stunting 34.0, wasting 6.9,
+  overweight 5.1, EBF 4.3, DTP3 78.9, measles 82.8, all 75.1, ARI 35.1, ITN
+  households 10.3, children under ITN 3.0, CPR any 12.9 / modern 8.0, ANC
+  skilled 84.8, SBA 56.8, facility 53.8.
+  NOT IN THIS ROUND: ORS (packet / pre-packaged separate), zinc, ANC 4+, NMR,
+  demand satisfied, PNC, insurance, LBW, anaemia, HIV, MMR.

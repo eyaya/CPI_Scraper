@@ -1,0 +1,60 @@
+# =====================================================================
+# GHANA DHS 2008 - DHS PROGRAM (ICF) COPY: FALLBACK, NO GSS-HOSTED FILE.
+#
+# No copy of the 2008 GDHS final report on GSS's own domain is known: the
+# Internet Archive's CDX index of statsghana.gov.gh / www2.statsghana.gov.gh
+# (all of /docfiles/*, /gssmain/fileUpload/*, and every URL containing "DHS";
+# searched Nov 2026) holds only the 2014 and 2022 GDHS reports, KIRs and fact
+# sheets, and GSS's current catalogue links no file. So this descriptor uses
+# The DHS Program's copy of the same report (FR221, the GSS/GHS/ICF Macro
+# publication). If GSS posts the file, point `url` at it.
+# The 2003 GDHS (FR152) has no GSS-hosted copy either; it is added separately as ghana_dhs_2003.yaml (DHS Program fallback).
+# =====================================================================
+country: Ghana
+iso3: GHA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ghana Statistical Service (GSS), Ghana Health Service (GHS), with ICF Macro (MEASURE DHS) -- copy from The DHS Program (fallback)
+publication_code: Ghana Demographic and Health Survey 2008 (final report, 2009)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 22
+expect_rows: 600
+
+discover:
+  method: static_url
+  url: "https://www.dhsprogram.com/pubs/pdf/FR221/FR221%5B13Aug2012%5D.pdf"
+  save_as: ghana_dhs_2008_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: ghana_dhs_2008
+geography: Total country
+
+notes: >
+  2008 GDHS (DHS-5), 17 tables, all background characteristics as printed
+  (residence, 10 regions, wealth quintile, education, age, birth order, ...).
+  Fieldwork early Sep - late Nov 2008 -> period 2008, reference_period 2008.
+  Wide tables are rotated text; the module reads pages in the text's own
+  orientation (see the parser docstring).
+  Topics: CPR any/modern (5.5), neonatal mortality (8.1 by 5-year window;
+  8.2/8.3 10-year), ANC skilled (9.1) and 4+ visits (9.2, by residence
+  only), facility delivery (9.5), SBA (9.6) - births / most recent birth in
+  5 years; low birth weight (10.1), DTP3, MCV1, all basic (10.3), ORS / zinc
+  (10.8, no regional rows printed), stunting / wasting / overweight /
+  underweight (11.1, WHO 2006 standards), exclusive breastfeeding 0-5 months
+  (11.3), anaemia children/women (11.7, 11.11), ITN household ownership
+  (12.1), children under ITN (12.2). Suppressed (*) cells not emitted;
+  parenthesised cells flagged.
+  NOT IN THIS ROUND: HIV prevalence (no HIV testing in 2008), maternal
+  mortality ratio, postnatal checks within 2 days (9.7 has no such column;
+  no newborn table), ARI care sought, ORS+zinc, ANC 8+, fully vaccinated
+  (national schedule), demand satisfied by modern methods (7.3 prints any
+  method only), health insurance any-coverage (3.8.x print scheme types).
+
+  CROSS-CHECK (report totals): CPR 23.5, mCPR 16.6, ANC skilled 95.4, ANC 4+
+  78.2, facility 57.1, SBA 58.7, LBW 10.0, DTP3 88.8, MCV1 90.2, basic 79.0,
+  ORS 44.5, zinc 1.8, stunting 28.0, wasting 8.5, underweight 13.9, EBF 62.8,
+  anaemia children 77.9 / women 58.7, ITN households 41.7, children under
+  ITN 38.7, NMR 0-4 yrs 30.

@@ -1,0 +1,47 @@
+# =====================================================================
+# ETHIOPIA MINI DHS 2019 -- DHS PROGRAM (ICF) FALLBACK COPY.
+#
+# The 2019 EMDHS was implemented by the Ethiopian Public Health Institute
+# (EPHI) in partnership with the Central Statistical Agency (CSA, now ESS) and
+# the Federal Ministry of Health, with ICF (The DHS Program). CSA is a named
+# implementing partner, so the round is in scope. No copy is held on CSA/ESS
+# sites (no capture on statsethiopia.gov.et or ess.gov.et); the report is
+# published by EPHI and The DHS Program, so the DHS Program copy (FR363) is
+# used.
+# =====================================================================
+country: Ethiopia
+iso3: ETH
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ethiopian Public Health Institute (EPHI) with the Central Statistical Agency (CSA) and the Federal Ministry of Health, and ICF -- copy from The DHS Program (fallback)
+publication_code: Ethiopia Mini Demographic and Health Survey 2019 (final report, 2021)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 16
+expect_rows: 500
+
+discover:
+  method: static_url
+  url: "https://www.dhsprogram.com/pubs/pdf/FR363/FR363.pdf"
+  save_as: ethiopia_mdhs_2019_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: ethiopia_mdhs_2019
+geography: Total country
+
+notes: >
+  2019 EMDHS, data collection Mar - Jun 2019 -> period 2019. 11 regions ->
+  region. Tables: CPR any/modern (5.4), NMR (6.1 5-yr windows; 6.2 5-yr;
+  6.3 10-yr), ANC skilled (7.1), ANC 4+ by residence (7.2), facility
+  delivery (7.5), SBA (7.6), PNC mother / newborn 2 days (7.8, 7.10), DTP3 /
+  MCV1 / all basic / all age-appropriate (8.2), stunting / wasting /
+  overweight / underweight (9.1), EBF < 6 months (9.3).
+  NOT IN THIS ROUND (not in the mini questionnaire): demand satisfied
+  modern, ARI, diarrhoea treatment, low birth weight, anaemia, ITN, HIV,
+  MMR, health insurance.
+
+  CROSS-CHECK (report totals): CPR 41.4 / mCPR 40.5, NMR 33, ANC skilled
+  73.6, ANC 4+ 43.0, facility 47.5, SBA 49.8, DTP3 61.1, basic 44.1,
+  stunting 36.8, wasting 7.0, underweight 21.3.

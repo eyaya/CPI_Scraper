@@ -1,0 +1,49 @@
+# =====================================================================
+# KENYA DHS 2008-09 FROM KNBS'S OWN FILE.
+#
+# KNBS re-uploaded the full 2008-09 KDHS report in 2024 (found through the
+# site's WordPress media search; no page links it in the publication lists):
+#   /wp-content/uploads/2024/05/2008-Kenya-Demographic-and-Health-Survey-KDHS-2008.pdf
+# Not the DHS Program copy.
+# =====================================================================
+country: Kenya
+iso3: KEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Kenya National Bureau of Statistics (KNBS), with ICF Macro (MEASURE DHS)
+publication_code: Kenya Demographic and Health Survey 2008-09 (final report, 2010)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 20
+expect_rows: 650
+
+discover:
+  method: static_url
+  url: "https://www.knbs.or.ke/wp-content/uploads/2024/05/2008-Kenya-Demographic-and-Health-Survey-KDHS-2008.pdf"
+  save_as: kenya_dhs_2008_09_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: kenya_dhs_2008
+geography: Total country
+
+notes: >
+  2008-09 KDHS (DHS-5), 18 tables. Only the 8 provinces are printed
+  (pre-2010 constitution) -> breakdown region. Fieldwork 13 Nov 2008 - Feb
+  2009 -> period 2008, reference_period 2008/09. Topics: neonatal mortality
+  (8.1 5-yr windows; 8.2/8.3 10-yr), ANC skilled (9.1), facility delivery
+  (9.6), SBA (9.8), low birth weight (10.1), DTP3, measles, all basic (10.3),
+  ARI care sought (10.4), ORS / zinc (10.7), stunting / wasting / overweight /
+  underweight (11.1), exclusive breastfeeding by age <6 months (11.4), ITN
+  household ownership (12.1), children under ITN (12.2), HIV prevalence
+  women / men / total 15-49 (14.3 by age, 14.5 by socioeconomic
+  characteristics), MMR 488 (CI 333-643), 10 years before the survey (17.3).
+  NOT IN THIS ROUND: CPR (table printed rotated/transposed), demand satisfied
+  by modern methods (only any-method printed), ANC 4+ (by residence only, in
+  body text), PNC within 2 days (no such column), ORS+zinc, newborn PNC,
+  fully vaccinated (national), ANC 8+, health insurance, anaemia.
+
+  CROSS-CHECK (report totals): stunting 35.3, wasting 6.7, underweight 16.1,
+  DTP3 86.4, measles 85.0, all basic 77.4, ANC skilled 91.5, facility 42.6,
+  SBA 43.8, ITN households 55.7, HIV women 8.0 / men 4.3 / total 6.3, MMR 488.

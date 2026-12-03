@@ -1,0 +1,50 @@
+# =====================================================================
+# BURKINA FASO MICS 2006 (MICS3) FROM INSD'S OWN FILE (Wayback `id_` capture).
+#
+# INSD served the final report at
+#   www.insd.bf/contenu/enquetes_recensements/enquete_mics/MICS3_BF_RAPPORT_FINAL.pdf
+# The Internet Archive's `id_` capture of 2021-08-24 returns INSD's original
+# bytes (1.6 MB, 253 pages, text layer present). Not the UNICEF MICS copy.
+# Implementing agency: Institut National de la Statistique et de la
+# Démographie (INSD); UNICEF financial and technical support.
+# =====================================================================
+country: Burkina Faso
+iso3: BFA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et de la Démographie (INSD); UNICEF (MICS programme)
+publication_code: Enquête par grappes à indicateurs multiples (MICS3) Burkina Faso 2006, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 16
+expect_rows: 250
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20210824023050id_/http://www.insd.bf/contenu/enquetes_recensements/enquete_mics/MICS3_BF_RAPPORT_FINAL.pdf"
+  save_as: burkina_faso_mics_2006_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: burkina_faso_mics_2006
+geography: Total country
+
+notes: >
+  MICS3 (French), shared MICS reader (lang fr) after the module normalises
+  French titles and turns "x" (suppressed) cells into "*". 9 tables;
+  breakdowns as printed: sexe, milieu de résidence, age, instruction,
+  quintiles de bien-être économique (the report has NO regional rows). Total
+  printed last. Period 2006, survey_type mics.
+  Topics: stunting / wasting / overweight / underweight (NU.1), EBF (NU.3),
+  DTC3, measles, all vaccinations -> basic (CH.2), care sought for suspected
+  pneumonia (CH6), ITN households (CH.10), children under ITN (CH.11), CPR
+  any/modern (RH.1), ANC skilled (RH3), SBA and facility delivery (RH.5).
+  NOT IN THIS ROUND: NMR (indirect mortality only), any-ORS (not printed),
+  zinc, ANC 4+, PNC, insurance (not tabulated), demand satisfied (any method
+  only), low birth weight (estimated for all births), anaemia, HIV, MMR.
+
+  CROSS-CHECK (report totals): underweight 37.4, stunting 34.6, wasting 23.1,
+  EBF 6.8, DTC3 78.5, measles 75.3, all vaccinations 66.8, pneumonia care
+  38.5, ITN households 23.3, children under ITN 9.6, CPR any 17.4 / modern
+  13.3, ANC skilled 85.0, SBA 53.5, facility 50.5.

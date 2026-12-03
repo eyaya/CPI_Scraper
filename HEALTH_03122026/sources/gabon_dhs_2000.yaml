@@ -1,0 +1,58 @@
+# =====================================================================
+# GABON DHS 2000-01 (EDSG-I) - DHS PROGRAM (ICF) COPY, AS A FALLBACK.
+#
+# Implemented by the Direction Générale de la Statistique et des Études
+# Économiques (DGSEE, Ministère de la Planification; now INSTAT Gabon), with
+# FNUAP and ORC Macro (MEASURE DHS+).
+# No copy on an NSO domain was found: the Wayback captures of stat-gabon.org
+# (the DGSEE/DGS site; CDX over the whole domain, all PDFs) hold yearbooks,
+# national accounts and bulletins only, and instatgabon.org (current NSO site,
+# CDX over the whole domain) lists only the EDSG-III 2019-21 round. So the
+# file is the DHS Program's FR122 (French, 385 pages, text layer present).
+# Later rounds: gabon_dhs_2012.yaml, gabon.yaml (2019-21).
+# =====================================================================
+country: Gabon
+iso3: GAB
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Direction Générale de la Statistique et des Études Économiques (DGSEE, now INSTAT Gabon), with FNUAP and ORC Macro (MEASURE DHS+) -- copy from The DHS Program (fallback)
+publication_code: Enquête Démographique et de Santé, Gabon 2000 (EDSG-I, rapport final, 2001)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 17
+expect_rows: 320
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/FR122/FR122.pdf"
+  save_as: gabon_dhs_2000_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: gabon_dhs_2000
+geography: Total country
+
+notes: >
+  ICF FALLBACK (no NSO copy, see header). EDSG-I, French report, DHS-4
+  layout. Fieldwork July 2000 - January 2001 -> period 2000,
+  reference_period 2000/01. Five survey regions (Libreville/Port-Gentil,
+  Nord, Est, Ouest, Sud) -> region; residence Libreville/Port-Gentil /
+  Autres villes / Ensemble urbain / Rural. Topics: CPR any/modern of
+  currently married women (4.6, transposed, read directly), ANC from
+  trained personnel (8.1; includes trained matrones, as printed), ANC 4+
+  national (8.2), delivery assisted by trained personnel (8.7), LBW among
+  all births (8.10), DTP3 / measles / all basic (8.15), ARI care sought
+  (8.16), ORS packets (8.20), EBF by age band (9.2, no 0-5 month total),
+  stunting / wasting / underweight of children of interviewed women
+  (9.5), NMR by 5-year period (10.1) and 10-year by background (10.2,
+  10.3), MMR 519 for 0-6 years before the survey (11.4).
+  NOT IN THIS ROUND: facility delivery (no summary column in 8.6), demand
+  satisfied by modern methods (7.5 prints any-method only), PNC within 2
+  days (8.11 covers non-facility births only), HIV, anaemia, ITN, health
+  insurance, overweight, zinc.
+
+  CROSS-CHECK (report totals): CPR 32.7, mCPR 11.8, ANC trained 95.1, ANC
+  4+ 63.3, assisted delivery 87.3, LBW 11.8, DTP3 37.6, measles 54.8, all
+  basic 16.8, ARI care 47.7, ORS 24.8, stunting 20.6, wasting 2.7,
+  underweight 11.9, NMR (10 years) 31.8, NMR 0-4 years 30.1, MMR 519.

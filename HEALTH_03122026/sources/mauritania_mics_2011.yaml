@@ -1,0 +1,57 @@
+# =====================================================================
+# MAURITANIA MICS4 2011 FROM UNICEF'S MICS COPY -- UNICEF MICS FALLBACK.
+#
+# No ONS/ANSADE-hosted copy of the 2011 report was found (ONS's site served
+# the MICS5 2015 report, which mauritania_mics_2015.yaml reads; ansade.mr
+# carries MICS5 only). The final report ("Suivi de la situation des femmes et
+# des enfants - Enquête par grappes à indicateurs multiples 2011, Rapport
+# final, avril 2014", 325 pages, text layer present) is read from UNICEF's
+# MICS file
+#   mics-surveys-prod.s3.amazonaws.com/MICS4/West and Central Africa/Mauritania/2011/Final/Mauritania 2011 MICS_French.pdf
+# via its Wayback `id_` capture of 2022-01-19.
+# Implementing agency: Office National de la Statistique (ONS, now ANSADE);
+# UNICEF technical and financial support.
+# =====================================================================
+country: Mauritania
+iso3: MRT
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Office National de la Statistique (ONS, now ANSADE); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Suivi de la situation des femmes et des enfants - Enquête par grappes à indicateurs multiples (MICS4) 2011, Rapport final (avril 2014)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 17
+expect_rows: 500
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20220119162041id_/https://mics-surveys-prod.s3.amazonaws.com/MICS4/West%20and%20Central%20Africa/Mauritania/2011/Final/Mauritania%202011%20MICS_French.pdf"
+  save_as: mauritania_mics_2011_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: mauritania_mics_2011
+geography: Total country
+
+notes: >
+  MICS4 (French). Upper-case group headings, TOTAL last, vertical chapter
+  sidebar tokens glued to some rows (stripped), wrapped labels. Rows rebuilt
+  with parsers/_mics_rows.py (printed rows paired in order with declared
+  labels, every label word checked). 11 tables, all background
+  characteristics as printed: sexe, milieu, 13 wilayas (-> region), zone de
+  transmission (-> malaria_zone), âge, instruction, quintile, langue du chef
+  de ménage, nombre d'enfants vivants, lieu d'accouchement, visites
+  prénatales. Fieldwork 2011 -> period 2011, survey_type mics.
+  Topics: underweight / stunting / wasting / overweight (NU.1), EBF (NU.3),
+  Penta 3, measles, "Toutes" -> fully vaccinated (CH.2), ARI care sought
+  (CH.7), ITN households (CH.11), children under ITN (CH.12), CPR any/modern
+  (RH.4), ANC skilled (RH.6), ANC 4+ (RH.7), SBA (RH.9), facility delivery
+  (RH.10).
+  NOT IN THIS ROUND: NMR (indirect), demand satisfied modern, ANC 8+, ORS
+  (packet / pre-packaged separate), zinc, PNC 2 days, insurance, LBW
+  (estimate), anaemia, HIV, MMR.
+  CROSS-CHECK (TOTAL rows): underweight 24.4, stunting 29.7, wasting 13.9,
+  overweight 3.2, EBF 26.9, Penta3 60.2, measles 71.3, all 38.4, ARI 43.0,
+  ITN households 45.7, children under ITN 18.7, CPR any 11.4 / modern 10.0,
+  ANC skilled 84.2, ANC 4+ 48.4, SBA 65.1, facility 64.5.

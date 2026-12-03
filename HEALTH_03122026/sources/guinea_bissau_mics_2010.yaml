@@ -1,0 +1,54 @@
+# =====================================================================
+# GUINEA-BISSAU MICS 2010 (MICS4) FROM THE NSO'S OWN SITE.
+#
+# INE Guinea-Bissau lists every MICS report on its "Relatórios" page
+#   www.stat-guinebissau.com/Menu_principal/Pubicações/relatorios.html
+# and serves the MICS4 final report at Menu_principal/Pubicações/MICS/MICS4-2010.pdf
+# (7.5 MB, 311 pages, text layer present except the NU.1 picture). Not the
+# UNICEF copy. Implementing agency: Instituto Nacional de Estatística (INE);
+# Global MICS Programme, UNICEF technical and financial support.
+# =====================================================================
+country: Guinea-Bissau
+iso3: GNB
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE Guiné-Bissau); UNICEF (Global MICS Programme)
+publication_code: Inquérito aos Indicadores Múltiplos (MICS4) Guiné-Bissau 2010, Relatório Final
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 15
+expect_rows: 380
+
+discover:
+  method: static_url
+  url: "https://www.stat-guinebissau.com/Menu_principal/Pubica%C3%A7%C3%B5es/MICS/MICS4-2010.pdf"
+  save_as: guinea_bissau_mics_2010_final_report.pdf
+  download_timeout: 1200
+
+parser: guinea_bissau_mics_2010
+geography: Total country
+
+notes: >
+  MICS4 (Portuguese, mixed decimal commas and points), shared MICS reader
+  (lang pt) after guinea_bissau_mics_common normalises the "QUADRO" titles
+  and multi-line headings; ",5" is 0.5 and a "." cell is no case. 12 tables,
+  all background characteristics as printed: 4 provinces (province), 9
+  regions (region), meio, sexo, idade, nível de instrução, quintis de
+  bem-estar económico. Fieldwork 2010 -> period 2010, survey_type mics.
+  Topics: NMR 5-year by province and residence (CM.2, two decimals), EBF
+  (NU.3, children living with their mother), DPT3 / measles / all vaccines =
+  basic (CH.2), ORS (CH.4), care sought for suspected pneumonia (CH.7), ITN
+  households (CH.11), children under ITN (CH.12), CPR any/modern (RH.4), ANC
+  skilled / 4+ (RH.6, RH.7), SBA (RH.9), facility delivery (RH.10).
+  Line repairs (FIXES, documented in the module): CM.2 running text blanked;
+  CH.2 page number stripped from the last row; CH.12 first row re-joined to
+  its label.
+  NOT IN THIS ROUND: nutritional status (NU.1 is a picture without text),
+  low birth weight (MICS estimate), zinc, demand satisfied modern, ANC 8+,
+  postnatal care, health insurance, anaemia, HIV.
+
+  CROSS-CHECK (report totals): NMR 44.56, EBF 38.3, DPT3 81.0, measles 69.2,
+  all vaccines 61.2, ORS 18.7, suspected pneumonia care 52.1, ITN households
+  53.3, children under ITN 35.5, CPR any 14.2 / modern 10.3, ANC skilled
+  92.6, ANC 4+ 67.6, SBA 43.0, facility 41.4.

@@ -1,0 +1,45 @@
+# =====================================================================
+# GUINEA DHS 2005 (EDSG-III) FROM INS'S OWN WEBSITE.
+#
+# INS's live site: stat-guinee.org/images/Documents/Publications/INS/
+# rapports_enquetes/INS_EDS 2005.pdf (4.3 MB, 457 pp, text layer present),
+# byte-identical to the DHS Program's FR162. Implementing agency: Direction
+# Nationale de la Statistique (DNS, now INS); ORC Macro technical assistance.
+# =====================================================================
+country: Guinea
+iso3: GIN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Direction Nationale de la Statistique (DNS, now Institut National de la Statistique), with ORC Macro (MEASURE DHS)
+publication_code: Enquête Démographique et de Santé, Guinée 2005 (EDSG-III, final report, 2006)
+frequency: ad_hoc
+verify_ssl: true
+expect_topics: 22
+expect_rows: 650
+
+discover:
+  method: static_url
+  url: "https://www.stat-guinee.org/images/Documents/Publications/INS/rapports_enquetes/INS_EDS%202005.pdf"
+  save_as: guinea_dhs_2005_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: guinea_dhs_2005
+geography: Total country
+
+notes: >
+  EDSG-III (DHS-5, French). Fieldwork February - June 2005 -> period
+  2005. 8 administrative regions (region) + 5 natural regions
+  (natural_region). Tables: 5.5 CPR, 8.1 ANC skilled, 8.2 ANC 4+, 8.6 SBA,
+  8.7 PNC mother (non-institutional), 9.3 vaccinations, 9.4 ARI (and/or
+  fever), 9.8 ORS, 10.2 EBF, 10.8 / 10.9 anaemia, 10.10 nutrition, 11.1 / 11.2
+  ITN, 12.1-12.3 NMR, 13.4 MMR (0-9 years), 16.3 / 16.4 HIV.
+  NOT IN THIS ROUND: facility delivery (no total column), LBW, demand
+  satisfied modern, zinc, newborn PNC, overweight, insurance.
+
+  CROSS-CHECK (report totals): CPR 9.1, mCPR 5.7, ANC skilled 82.1, ANC 4+
+  48.8, SBA 38.0, PNC mother 12.7, DTP3 51.1, MCV1 50.2, basic 37.2, ARI
+  34.5, ORS 33.1, EBF 27.0, anaemia children 75.9 / women 53.3, stunting
+  34.8, wasting 9.4, underweight 25.8, ITN hh 0.5, children ITN 0.3, HIV 1.9
+  / 0.9 / 1.5, MMR 980.

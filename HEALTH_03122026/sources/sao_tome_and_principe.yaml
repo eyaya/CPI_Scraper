@@ -1,0 +1,53 @@
+# =====================================================================
+# SAO TOME AND PRINCIPE DHS 2008 (IDS STP 2008-2009) FROM INE STP'S OWN WEBSITE.
+#
+# INE São Tomé e Príncipe hosts the full Portuguese final report (Julho de 2010,
+# 435 pages) in its document library (phocadownload), live at the URL below
+# (also held by Wayback, capture 20180712065431, and earlier at
+# ine.st/Documentacao/Inqueritos/IDS/IDS2009.pdf, capture 20140905173557).
+# NSO-hosted, not the DHS Program's FR241 copy. This is the country's only
+# DHS-type survey; later rounds are MICS (2014, 2019), out of scope.
+# =====================================================================
+country: Sao_Tome_and_Principe
+iso3: STP
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE São Tomé e Príncipe) and Ministério da Saúde, with ICF Macro (MEASURE DHS)
+publication_code: Inquérito Demográfico e Sanitário (IDS STP 2008-2009) (relatório final, 2010)
+frequency: ad_hoc
+expect_topics: 24
+expect_rows: 650
+
+discover:
+  method: static_url
+  url: "https://www.ine.st/phocadownload/userupload/Documentos/Inqu%C3%A9ritos/Inqu%C3%A9rito%20Demogr%C3%A1fico%20Sanit%C3%A1rio-IDS/Inqu%C3%A9rito%20Demogr%C3%A1fico%20Sanit%C3%A1rio-IDS%202009.pdf"
+  save_as: sao_tome_and_principe_dhs_2008_final_report.pdf
+  download_timeout: 600
+
+parser: sao_tome_and_principe_dhs_2008
+geography: Total country
+
+notes: >
+  DHS-5, Portuguese report. Fieldwork Sep 2008 - Mar 2009 -> period 2008,
+  reference_period 2008/09. Região = the report's 4 regions (Região Centro,
+  Sul, Norte, Região do Príncipe) -> region. Topics: CPR any/modern (5.5),
+  ANC skilled (8.1), ANC 4+ by residence (8.2, transposed), facility delivery
+  (8.5), SBA (8.6), low birth weight (9.1), DTP3 / MCV1 / all basic (9.3), ARI
+  care sought (9.5), ORS (9.8), ITN households (10.1), children under ITN
+  (10.2), stunting/wasting/overweight/underweight (11.1), EBF by age (11.3;
+  0-5 = national), anaemia children/women (11.7, 11.11.1), NMR (12.1 by
+  5-year period; 12.2 / 12.3 10-year by background), MMR (13.4, direct
+  sisterhood estimate for 0-9 years before the survey), HIV prevalence
+  women/men/total (15.3 by age, 15.4, 15.5). Births-based tables use the
+  5-year window.
+  NOT IN THIS ROUND'S REPORT: health insurance "any" (3.8.1/3.8.2 have no
+  such column), PNC within 2 days (8.7 has no such column; newborn PNC not
+  asked), demand satisfied by modern methods (7.3.1: any method only), zinc /
+  ORS+zinc, national-schedule full vaccination, ANC 8+.
+
+  CROSS-CHECK (report totals): CPR 38.4 / modern 33.7, ANC skilled 97.9, ANC
+  4+ 72.4, facility 78.8, SBA 81.7, LBW 8.5, DTP3 87.4, MCV1 84.0, basic
+  76.6, ITN households 60.8, children under ITN 56.0, stunting 29.3, wasting
+  10.5, EBF 51.4, anaemia children 62.2 / women 43.1, NMR 18 (0-4 years), MMR
+  158, HIV 1.3 women / 1.7 men / 1.5 total.

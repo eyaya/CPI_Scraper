@@ -1,0 +1,54 @@
+# =====================================================================
+# GUINEA MICS 2016 (MICS5) FROM INS'S OWN FILE (live site).
+#
+# INS serves the final report from its "Rapports d'enquêtes" page at
+#   www.stat-guinee.org/images/Documents/Publications/INS/rapports_enquetes/Rapport_MICS_2016.pdf
+# (8.7 MB, 541 pages, text layer present). Not the UNICEF MICS copy.
+# Implementing agency: Institut National de la Statistique (INS); Global
+# MICS Programme, UNICEF technical support.
+# =====================================================================
+country: Guinea
+iso3: GIN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS); UNICEF (Global MICS Programme)
+publication_code: Enquête par grappes à indicateurs multiples (MICS) Guinée 2016, Rapport final (INS, 2017)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 24
+expect_rows: 700
+
+discover:
+  method: static_url
+  url: "https://www.stat-guinee.org/images/Documents/Publications/INS/rapports_enquetes/Rapport_MICS_2016.pdf"
+  save_as: guinea_mics_2016_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 1200
+
+parser: guinea_mics_2016
+geography: Total country
+
+notes: >
+  MICS5 (French), shared MICS reader (lang fr) after the module normalises
+  French titles (incl. "(suite):" continuation pages) and MICS5 typography
+  (age labels above their figures, stray "100.0" on headings). 16 tables +
+  the RH.20 MMR line, all background characteristics as printed: 8
+  administrative regions (region), région naturelle, milieu de résidence,
+  instruction, age, quintile de bien-être économique, ... Fieldwork 3 Aug -
+  15 Nov 2016 -> period 2016, survey_type mics.
+  Topics: NMR 5-year (CM.2, CM.3), stunting / wasting / overweight /
+  underweight (NU.2), EBF (NU.4), Penta 3, measles, all basic (CH.2), ORS /
+  zinc / ORS+zinc (CH.7), ARI care sought (CH.10), ITN households (CH.14),
+  children under ITN (CH.18), CPR any/modern (RH.5), ANC skilled / 4+ (RH.7,
+  RH.8), SBA (RH.10), facility delivery (RH.11), PNC newborn / mother (RH.13,
+  RH.15), MMR 550 (RH.20, 7 years, sisterhood, no CI).
+  NOT IN THIS ROUND: low birth weight (estimated for all births), demand
+  satisfied modern (any method only), ANC 8+, insurance (not tabulated),
+  anaemia, HIV (not measured).
+
+  CROSS-CHECK (report totals): NMR 20, underweight 18.3, stunting 32.4,
+  wasting 8.1, EBF 35.2, Penta3 39.6, measles 42.9, all basic 26.3, ORS 34.3,
+  zinc 27.5, ORS+zinc 16.3, ARI 29.6, ITN households 83.8, children under ITN
+  67.9, CPR any 8.7 / modern 7.8, ANC skilled 84.3, ANC 4+ 50.6, SBA 62.7,
+  facility 57.2, PNC newborn 63.5 / mother 57.4, MMR 550.

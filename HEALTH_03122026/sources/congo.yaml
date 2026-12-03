@@ -1,0 +1,64 @@
+# =====================================================================
+# CONGO DHS 2011-12 (EDSC-II) FROM THE CNSEE'S OWN FILE (WAYBACK).
+#
+# The survey was run by the Centre National de la Statistique et des Études
+# Économiques (CNSEE), which became the Institut National de la Statistique
+# (INS) in 2019. The CNSEE published the full report on its own site:
+#   http://www.cnsee.org/pdf/EDSC2012.pdf
+# held by the Internet Archive as an `id_` capture (2013-11-13; 3.46 MB,
+# 454 pp; every capture 2013-2017 has the same digest). NSO-hosted copy, not
+# the ICF mirror. CAUTION: it is the FR267 file but DAMAGED on pages 158-171
+# (Tables 9.4-9.13 - delivery, assistance at delivery, postnatal care - carry
+# other pages' text or none), so those tables are not read. The DHS Program
+# copy (dhsprogram.com/pubs/pdf/FR267/FR267.pdf) prints them intact; the
+# parser reads it unchanged if the user prefers completeness over provenance
+# (then also re-add specs 9.6, 9.7, 9.8, 9.10 in congo_dhs_2011.py). The INS's current site (ins-congo.cg, publications API)
+# lists only the EDSC-III 2025 key-indicators report, not the 2011-12 report.
+# =====================================================================
+country: Congo
+iso3: COG
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Centre National de la Statistique et des Études Économiques (CNSEE, now INS), with the Ministère de la Santé et de la Population and ICF International
+publication_code: Enquête Démographique et de Santé du Congo (EDSC-II) 2011-2012 (final report, 2013)
+frequency: ad_hoc
+expect_topics: 20
+expect_rows: 600
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20131113142918id_/http://www.cnsee.org/pdf/EDSC2012.pdf"
+  save_as: congo_dhs_2011_12_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: congo_dhs_2011
+geography: Total country
+
+notes: >
+  EDSC-II 2011-2012 (DHS-6, French), 16 tables + ANC 4+ and MMR lines,
+  all background characteristics as printed (residence, the 12 départements
+  -> region, education, wealth quintile, ...). Fieldwork Sep 2011 - Feb 2012
+  -> period 2011, reference_period 2011/12.
+  Topics: CPR any/modern (7.4), demand satisfied modern (7.8, currently
+  married block), NMR (13.1 by 5-yr window; 13.2 / 13.3 10-yr), ANC skilled
+  (9.1), ANC 4+ (9.2, by residence only), low birth weight (10.1),
+  DTP3 / measles / all basic (10.3), ARI care sought (10.5), ORS (10.8),
+  stunting / wasting / overweight / underweight (11.1), EBF (11.3, by age;
+  0-5 row = total), anaemia children/women (11.6, 11.10), ITN household and
+  children under ITN (12.1, 12.4; the round's ITN is the long-lasting net,
+  MIILDA, as printed), MMR (14.3, 7 years, 426, no CI printed).
+  NOT READ (damaged pages in the CNSEE file): facility delivery (9.6), SBA
+  (9.7), PNC within 2 days mother/newborn (9.8, 9.10).
+  NOT IN THIS ROUND: HIV prevalence (no HIV testing in EDSC-II; HIV was
+  measured by the separate 2009 ESISC), zinc / ORS+zinc, ANC 8+, fully
+  vaccinated per national schedule, health insurance (3.8.x print each type
+  and "Aucune" only; 100 - "Aucune" would be derived).
+
+  CROSS-CHECK (report totals): CPR 44.7, mCPR 20.0, demand satisfied modern
+  31.8, ANC skilled 92.6, ANC 4+ 78.9, DTP3 71.9,
+  measles 74.9, stunting 24.4, wasting 5.9, underweight 11.6, EBF 20.5,
+  anaemia women 54.2 / children 66.7, MIILDA households 26.6, children under
+  MIILDA 26.3, NMR 22 (0-4 yrs), MMR 426. (The DHS API's recomputed ITN
+  figures, 33.1 / 31.5, use a wider ITN definition than the printed tables.)

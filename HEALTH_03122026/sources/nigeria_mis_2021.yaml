@@ -1,0 +1,44 @@
+# =====================================================================
+# NIGERIA MIS 2021 -- DHS PROGRAM (ICF) FALLBACK COPY.
+#
+# Implemented by the National Malaria Elimination Programme (NMEP) of the
+# Federal Ministry of Health in collaboration with the National Population
+# Commission (NPC), with ICF (The DHS Program). NPC (federal statistical
+# agency) is an implementing partner, so the survey counts under the MIS
+# rule; the National Bureau of Statistics is not named.
+#
+# No copy on an NPC domain was found (Wayback indexes of
+# nationalpopulation.gov.ng hold no NMIS PDF; NPC's current publications list
+# carries only the 2024 NDHS). So the DHS Program copy (MIS41) is used.
+# =====================================================================
+country: Nigeria
+iso3: NGA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Malaria Elimination Programme (NMEP), National Population Commission (NPC), with ICF -- copy from The DHS Program (fallback)
+publication_code: Nigeria Malaria Indicator Survey 2021 (final report, 2022)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 2
+expect_rows: 100
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/MIS41/MIS41.pdf"
+  save_as: nigeria_mis_2021_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: nigeria_mis_2021
+geography: Total country
+
+notes: >
+  2021 NMIS, fieldwork 12 October - 4 December 2021; survey "Nigeria MIS
+  2021", survey_type mis. National tables: six zones -> zone; state tables:
+  36 states + FCT -> region, breakdown_label "State" (their Total rows dropped
+  as duplicates). Topics: ITN households (3.1.1, 3.1.2), children under ITN
+  (3.6.1, 3.6.2). NOT IN THIS ROUND: anaemia prevalence (only Hb < 8.0 g/dl
+  is printed, Tables 4.7.1/4.7.2).
+
+  CROSS-CHECK (report totals): ITN households 56.0, children under ITN 41.2.

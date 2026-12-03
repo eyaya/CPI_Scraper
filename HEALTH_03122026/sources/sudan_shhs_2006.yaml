@@ -1,0 +1,62 @@
+# =====================================================================
+# SUDAN HOUSEHOLD HEALTH SURVEY 2006 (SHHS, MICS3/PAPFAM methodology) -
+# UNICEF MICS FALLBACK (no CBS copy survives).
+#
+# The Wayback CDX index of cbs.gov.sd (and of fmoh.gov.sd) holds no SHHS
+# report, and cbs.gov.sd no longer resolves. UNICEF's MICS site served the
+# national report (December 2007, 297 pages, text layer) at
+#   www.childinfo.org/files/MICS3_Sudan_2006_FinalReport_En.pdf
+# and the Internet Archive's `id_` capture of 2011-10-15 returns its bytes.
+# Implementing agencies: Federal Ministry of Health and Central Bureau of
+# Statistics (CBS) for the Government of National Unity, with the MoH and
+# the SSCCSE for the Government of Southern Sudan; UNICEF, PAPFAM and others.
+# =====================================================================
+country: Sudan
+iso3: SDN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Federal Ministry of Health and Central Bureau of Statistics (CBS); MoH-GoSS and SSCCSE; UNICEF MICS copy (fallback)
+publication_code: Sudan Household Health Survey (SHHS) 2006, National Report (December 2007)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 17
+expect_rows: 650
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20111015015503id_/http://www.childinfo.org/files/MICS3_Sudan_2006_FinalReport_En.pdf"
+  save_as: sudan_shhs_2006_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: sudan_shhs_2006
+geography: Total country
+
+notes: >
+  PRE-SECESSION GEOGRAPHY: the survey covers all 25 states of Sudan as it was
+  in 2006, INCLUDING the ten southern states (now South Sudan); the national
+  "SUDAN" figure is the pre-2011 country and the state rows include Jonglei,
+  Upper Nile, Unity, Warap, NBG, WBG, Lakes and the Equatorias, as printed.
+  Not comparable with the 2014 national figure without restricting to the
+  15 northern states.
+  Read with the shared MICS reader; tables carry chapter numbers and print the
+  national row mid-table (moved to the top by the module). 10 tables, all
+  background characteristics as printed: state (region), sex, age, mother's
+  education, wealth, ... survey_type mics, period 2006.
+  Topics: NMR 5-year (5.1), underweight / stunting / wasting / overweight
+  (6.1), EBF (printed "Table 5.2"), DPT3 / measles / all basic (7.2), ORS
+  packet (7.4), care sought for suspected pneumonia (7.6), ITN households
+  (7.9), CPR any / modern (10.1), ANC from health personnel (10.4), SBA and
+  facility delivery (10.7).
+  PRINTED AS-IS: 10.1 / 10.4 / 10.7 label the 40-44 band "40-49 years"
+  (age_group corrected). NOT IN THIS ROUND: ITN use by children (7.10 subtitle
+  says ITN, columns say any bednet - ambiguous), MMR (10.15 is a
+  pregnancy-related ratio: deaths during pregnancy or within 42 days),
+  zinc, ORS+zinc, ANC 4+/8+, PNC, demand satisfied, LBW, anaemia, HIV,
+  health insurance.
+
+  CROSS-CHECK (report totals): NMR 41, underweight 31.0, stunting 32.5,
+  wasting 14.8, overweight 3.6, EBF 33.7, DPT3 54.8, measles 66.4, all 41.4,
+  ORS 31.3, pneumonia care 90.1, ITN households 18.4, CPR any 7.6 / modern
+  5.7, ANC health personnel 63.7, SBA 49.2, facility 19.4.

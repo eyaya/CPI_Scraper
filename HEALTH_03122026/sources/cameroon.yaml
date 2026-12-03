@@ -1,0 +1,57 @@
+# =====================================================================
+# CAMEROON DHS 2018 (EDSC-V) FROM THE INS'S OWN WEBSITE.
+#
+# The Institut National de la Statistique hosts the full French final report
+# (739 pages, Février 2020) on its WordPress site:
+#   /wp-content/uploads/2025/06/Enquete-Demographique-de-Sante-EDS5.pdf
+# (found through the open media REST endpoint,
+#  /wp-json/wp/v2/media?search=EDS). The NSO's own copy, not the DHS
+# Program's FR360.
+# =====================================================================
+country: Cameroon
+iso3: CMR
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), Ministère de la Santé Publique, with ICF (The DHS Program)
+publication_code: Enquête Démographique et de Santé du Cameroun 2018 (EDSC-V, rapport final, 2020)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 31
+expect_rows: 1000
+
+discover:
+  method: static_url
+  url: "https://ins-cameroun.cm/wp-content/uploads/2025/06/Enquete-Demographique-de-Sante-EDS5.pdf"
+  save_as: cameroon_dhs_2018_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: cameroon_dhs_2018
+geography: Total country
+
+notes: >
+  DHS-7 report in French; population strings in English, breakdown labels and
+  values as printed. Fieldwork 16 June 2018 - 19 January 2019 -> period 2018,
+  reference_period 2018/19. Région = 12 values (10 regions with Yaoundé and
+  Douala shown apart from Centre / Littoral); Sud-Ouest only partly covered
+  (security) and mostly urban. Milieu de résidence = Yaoundé/Douala, Autre
+  urbain, Ensemble urbain, Rural (overlapping). Topics: health insurance
+  women/men (3.9.1, 3.9.2), CPR any/modern for currently married and sexually
+  active unmarried women (7.4), demand satisfied modern (7.9.1), NMR (8.1 by
+  5-yr period, 8.2 5-yr, 8.3 10-yr by background), ANC skilled (9.1), ANC 4+
+  by residence (9.2, transposed), facility delivery (9.5), SBA (9.6), PNC
+  mother/newborn in 2 days (9.9, 9.11), low birth weight (10.1), DTC3 /
+  measles / all basic / all age-appropriate (10.3), ARI care sought (10.5),
+  ORS / zinc / ORS+zinc (10.10), anthropometry (11.1), EBF 0-5 months (11.3),
+  anaemia children/women (11.8, 11.12), ITN households (12.1), children under
+  ITN (12.7), HIV prevalence women/men/total (14.3 by age, 14.4, 14.5), MMR 406
+  (IC 309-504, 16.5). Landscape tables are typeset as rotated text and are
+  re-read by the module. NOT IN THIS ROUND: ANC 8+ (not tabulated).
+
+  CROSS-CHECK (report totals): mCPR 15.4, CPR 19.3, demand satisfied modern
+  36.4, NMR 28, ANC skilled 87.0, ANC 4+ 64.9, facility 67.0, SBA 69.0, PNC
+  mother 58.9, LBW 7.2, DTC3 71.5, all basic 52.2, stunting 28.9, wasting 4.3,
+  underweight 11.0, EBF 39.7, anaemia children 57.4 / women 39.7, ITN
+  households 73.4, children under ITN 59.8, insurance women 2.5 / men 4.7, HIV
+  women 3.4 / men 1.9 / total 2.7, MMR 406.

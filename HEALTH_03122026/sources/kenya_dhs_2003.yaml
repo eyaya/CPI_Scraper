@@ -1,0 +1,36 @@
+# =====================================================================
+# KENYA DHS 2003 FROM KNBS'S OWN FILE.
+#
+# KNBS re-uploaded the full 2003 KDHS report in 2023 (WordPress media library):
+#   /wp-content/uploads/2023/09/Kenya-Demographic-Health-Survey-2003-Full-Report.pdf
+# (the same report was at knbs.or.ke/downloads/pdf/KDHS2003FulReport.pdf, Wayback 2010).
+# Not the DHS Program copy.
+# Implementing agencies: Central Bureau of Statistics (CBS, now KNBS) with the Ministry
+# of Health and KEMRI; ORC Macro (MEASURE DHS+) technical assistance.
+# =====================================================================
+country: Kenya
+iso3: KEN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Central Bureau of Statistics (CBS, now KNBS), Ministry of Health, KEMRI, with ORC Macro (MEASURE DHS+)
+publication_code: Kenya Demographic and Health Survey 2003 (final report, 2004)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 17
+expect_rows: 550
+
+discover:
+  method: static_url
+  url: "https://www.knbs.or.ke/wp-content/uploads/2023/09/Kenya-Demographic-Health-Survey-2003-Full-Report.pdf"
+  save_as: kenya_dhs_2003_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: kenya_dhs_2003
+geography: Total country
+
+notes: >
+  2003 KDHS (DHS-4), 13 tables + ANC 4+ (Table 9.3, residence only) + MMR (14.3). The 8 provinces -> region; residence, education, wealth, age, ... Fieldwork April - September 2003 -> period 2003. Topics: CPR any/modern (5.5), NMR (8.1 by 5-year window; 8.2/8.3 10-year), ANC 4+ (9.3), PNC within 2 days for the mother, most recent non-institutional birth (9.9), DTP3 / measles / all basic (9.12), ORS (9.17), EBF (10.2, '<6' row = national), stunting / wasting / underweight (10.7, NCHS reference), ITN households (11.1), children under ITN (11.2), HIV prevalence women / men / total 15-49 (13.3-13.5), MMR 414 (CI 328-501, 10 years). NOT IN THIS ROUND: ANC skilled, SBA, facility delivery (distributions only, no summary column), LBW (share of all births), demand satisfied modern (any method only), ARI care (ARI and/or fever only), zinc, anaemia (not tested), overweight, newborn PNC, insurance.
+
+  CROSS-CHECK (report totals): CPR 39.3, mCPR 31.5, ANC 4+ 52.3, PNC mother 10.0, DTP3 72.2, measles 72.5, all basic 56.8, ORS 29.2, EBF 12.7, stunting 30.3, wasting 5.6, underweight 19.9, ITN households 5.9, children under ITN 4.6, HIV women 8.7 / men 4.6 / total 6.7, MMR 414.

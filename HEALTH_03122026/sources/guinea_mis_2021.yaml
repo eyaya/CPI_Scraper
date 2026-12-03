@@ -1,0 +1,39 @@
+# =====================================================================
+# GUINEA MIS 2021 (EIPAG-2021) FROM INS'S OWN WEBSITE.
+#
+# INS's live site: stat-guinee.org/images/Documents/Publications/INS/
+# rapports_enquetes/Rapport_final_EIPAG_2021.pdf (7.7 MB, 175 pp),
+# byte-identical to the DHS Program's MIS37. Implementing agencies: Institut
+# National de la Statistique (INS) with the PNLP and the Laboratoire National
+# de Référence; ICF technical assistance.
+# =====================================================================
+country: Guinea
+iso3: GIN
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), with PNLP and ICF (The DHS Program)
+publication_code: Enquête sur les Indicateurs du Paludisme en Guinée 2021 (EIPAG-2021, final report, 2022)
+frequency: ad_hoc
+verify_ssl: true
+expect_topics: 4
+expect_rows: 90
+
+discover:
+  method: static_url
+  url: "https://www.stat-guinee.org/images/Documents/Publications/INS/rapports_enquetes/Rapport_final_EIPAG_2021.pdf"
+  save_as: guinea_mis_2021_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: guinea_mis_2021
+geography: Total country
+
+notes: >
+  EIPAG-2021 (French), survey_type mis. Fieldwork June - September
+  2021 -> period 2021. 8 regions. Topics: ITN households (3.1), children
+  under ITN (3.6), ANC trained provider (3.10), ANC 4+ (3.11).
+  NOT IN THIS ROUND: anaemia (Hb < 8 only), ANC 8+ (not tabulated).
+
+  CROSS-CHECK (report totals): ITN households 63.3, children under ITN 38.2,
+  ANC trained provider 86.0, ANC 4+ 58.3.

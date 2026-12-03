@@ -1,0 +1,36 @@
+# =====================================================================
+# MALAWI IHS4 2016/17 -- NSO MALAWI'S OWN FILE (Wayback id_ capture).
+#
+# nsomalawi.mw/images/stories/data_on_line/economics/ihs/IHS4/IHS4 REPORT.pdf,
+# captured 2020-06-06. Implementing agency: National Statistical Office (NSO),
+# with World Bank (LSMS-ISA) technical support.
+# =====================================================================
+country: Malawi
+iso3: MWI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: "National Statistical Office (NSO) Malawi, with the World Bank (LSMS-ISA)"
+publication_code: "Fourth Integrated Household Survey (IHS4) 2016-2017, Household Socio-economic Characteristics Report"
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 2
+expect_rows: 80
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20200606212852id_/http://www.nsomalawi.mw/images/stories/data_on_line/economics/ihs/IHS4/IHS4%20REPORT.pdf"
+  save_as: malawi_ihs_2016_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: malawi_ihs_2016
+geography: Total country
+
+notes: >
+  Fieldwork April 2016 - April 2017 -> period 2016, reference_period 2016/17.
+  Table 4.1 illness/injury in the 14 days preceding the survey; 4.5 delivery
+  in hospital (health facility), child born in the last 24 months. Residence,
+  region, sex, education, 32 districts. Not available: consultation total,
+  skilled attendance total (attendant distribution only), anthropometry,
+  insurance, disability. CROSS-CHECK: ill 25.6, facility 95.3.

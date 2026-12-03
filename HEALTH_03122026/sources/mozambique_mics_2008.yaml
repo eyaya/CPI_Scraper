@@ -1,0 +1,52 @@
+# =====================================================================
+# MOZAMBIQUE MICS3 2008 FROM UNICEF'S MICS COPY -- UNICEF MICS FALLBACK.
+#
+# INE's portal (ine.gov.mz) no longer carries the MICS 2008 report. The final
+# report ("Moçambique - Inquérito de Indicadores Múltiplos 2008", Portuguese,
+# 244 pages, text layer present) is read from UNICEF's MICS file
+#   mics-surveys-prod.s3.amazonaws.com/MICS3/Eastern and Southern Africa/Mozambique/2008/Final/Mozambique 2008 MICS_Portuguese.pdf
+# via its Wayback `id_` capture of 2020-12-10.
+# Implementing agency: Instituto Nacional de Estatística (INE); UNICEF
+# technical and financial support.
+# =====================================================================
+country: Mozambique
+iso3: MOZ
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE Moçambique); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Moçambique - Inquérito de Indicadores Múltiplos 2008 (MICS3), Relatório final
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 15
+expect_rows: 400
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20201210122344id_/https://mics-surveys-prod.s3.amazonaws.com/MICS3/Eastern%20and%20Southern%20Africa/Mozambique/2008/Final/Mozambique%202008%20MICS_Portuguese.pdf"
+  save_as: mozambique_mics_2008_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: mozambique_mics_2008
+geography: Total country
+
+notes: >
+  MICS3 (Portuguese). Total printed first; headings and labels sometimes
+  wrapped; point-thousands ("11.419" = 11419). Rows rebuilt with
+  parsers/_mics_rows.py (printed rows paired in order with declared labels,
+  every label word checked). 8 tables, all background characteristics as
+  printed: área de residência, 11 províncias (-> region), sexo, idade,
+  educação, número de filhos vivos, quintil de riqueza.
+  Fieldwork 2008 -> period 2008, survey_type mics.
+  Topics: underweight / stunting / wasting / overweight (5.1), EBF (5.3a),
+  DPT3, measles, "Todas" -> fully vaccinated (6.2), ARI care sought (6.6),
+  ITN households with children under 5 (6.10b), children under ITN (6.11),
+  CPR any/modern (8.1), SBA and institutional delivery (8.3).
+  NOT IN THIS ROUND: ANC skilled (8.2a prints ANC from any provider), ANC 4+,
+  ORS (packet and pre-packaged separate), zinc, LBW (estimate), NMR
+  (indirect), PNC, insurance, anaemia, HIV, MMR.
+  CROSS-CHECK (Total rows): underweight 18.3, stunting 43.7, wasting 4.2,
+  overweight 3.6, EBF 36.8, DPT3 74.1, measles 74.1, all 60.3, ARI 65.4,
+  ITN households 30.7, children under ITN 22.8, CPR any 16.2 / modern 12.2,
+  SBA 55.3, institutional 58.0.

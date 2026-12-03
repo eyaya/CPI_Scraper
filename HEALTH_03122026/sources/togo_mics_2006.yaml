@@ -1,0 +1,57 @@
+# =====================================================================
+# TOGO MICS 2006 (MICS3) FROM UNICEF'S MICS COPY -- UNICEF MICS FALLBACK.
+#
+# The NSO's own copy (www.inseed.tg/contenu/pdf/rapport-final-tg-mics-3-2006.pdf,
+# Wayback 2019-07-28; served live as inseed.tg/download/2739/,
+# "MICS3-2006-Rapport-final.pdf", same MD5) is an abridged 234-page edition:
+# its "TABLEAUX" divider is followed directly by the CP/HA tables, and the
+# whole table annex for HH/CM/NU/CH/EN/RH (printed pp. 83-200) is missing,
+# so no in-scope table can be read from it. The complete report (304 pages,
+# text layer present) is read from UNICEF's file
+#   mics-surveys-prod.s3.amazonaws.com/MICS3/West and Central Africa/Togo/2006/Final/Togo 2006 MICS_French.pdf
+# via its Wayback `id_` capture (2022-01-24); the live S3 object answers 403.
+# Implementing agency: Direction Générale de la Statistique et de la
+# Comptabilité Nationale (DGSCN, now INSEED); UNICEF support.
+# =====================================================================
+country: Togo
+iso3: TGO
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Direction Générale de la Statistique et de la Comptabilité Nationale (DGSCN, now INSEED); UNICEF -- copy from UNICEF MICS (fallback)
+publication_code: Enquête par grappes à indicateurs multiples (MICS3) Togo 2006, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 16
+expect_rows: 450
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20220124071327id_/https://mics-surveys-prod.s3.amazonaws.com/MICS3/West%20and%20Central%20Africa/Togo/2006/Final/Togo%202006%20MICS_French.pdf"
+  save_as: togo_mics_2006_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: togo_mics_2006
+geography: Total country
+
+notes: >
+  MICS3 (French), shared MICS reader (lang fr) after the module normalises
+  French titles. 9 tables, all background characteristics as printed: sexe,
+  6 "Région" domains (Lomé commune, Maritime sans Lomé commune, Plateaux,
+  Centrale, Kara, Savanes), milieu de résidence, age, niveau d'éducation,
+  indice de richesse (quintiles), ethnie du chef de ménage. Total printed
+  last. Period 2006, survey_type mics.
+  Topics: stunting / wasting / overweight / underweight (NU.1), EBF (NU.3),
+  DTC3, measles, all eight doses -> basic (CH.2, 12-23 months), care sought
+  for suspected pneumonia (CH.6), ITN households (CH.10), children under ITN
+  (CH.11), CPR any/modern (RH.1), ANC skilled (RH.3), SBA and facility
+  delivery (RH.5).
+  NOT IN THIS ROUND: NMR (indirect mortality only), any-ORS (not printed),
+  zinc, ANC 4+, PNC, demand satisfied, insurance (not tabulated), low birth
+  weight (estimated for all births), anaemia, HIV, MMR (not measured).
+
+  CROSS-CHECK (report totals): underweight 26.0, stunting 23.7, wasting 14.3,
+  EBF 28.4, DTC3 65.0, measles 63.1, all vaccinations 49.2, pneumonia care
+  22.7, ITN households 40.2, children under ITN 38.4, CPR any 16.8 / modern
+  11.1, ANC skilled 84.1, SBA 62.0, facility 62.9.

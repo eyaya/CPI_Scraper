@@ -1,0 +1,58 @@
+# =====================================================================
+# CHAD DHS 2014-15 (EDS-MICS 2014-2015) FROM INSEED'S OWN FILE (Wayback `id_`).
+#
+# INSEED served the full French final report (655 pages, Mai 2016) on its
+# former Joomla site as jdownloads item 49
+#   www.inseed.td/index.php/component/jdownloads/send/3-documentation-tchad/
+#   49-enquete-demographique-et-de-sante-et-a-indicateurs-multiples-au-tchad-eds-mics
+# The Internet Archive's `id_` capture of 2020-06-08 returns INSEED's bytes.
+# The current INSEED site (inseed.ssn-tchad.td, /api/publications) lists only
+# the MICS 2010 and the ODD/MICS brochure, not this report. Not the DHS
+# Program copy (FR317).
+# =====================================================================
+country: Chad
+iso3: TCD
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique, des Études Économiques et Démographiques (INSEED), Ministère de la Santé Publique, with ICF International (The DHS Program) and UNICEF (MICS)
+publication_code: Enquête Démographique et de Santé et à Indicateurs Multiples au Tchad (EDS-MICS) 2014-2015 (rapport final, 2016)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 26
+expect_rows: 1000
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20200608142834id_/https://www.inseed.td/index.php/component/jdownloads/send/3-documentation-tchad/49-enquete-demographique-et-de-sante-et-a-indicateurs-multiples-au-tchad-eds-mics"
+  save_as: chad_dhs_2014_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: chad_dhs_2014
+geography: Total country
+
+notes: >
+  DHS-6 combined with MICS, French report; population strings in English,
+  breakdown labels and values as printed. Fieldwork 23 October 2014 - 9 April
+  2015 -> period 2014, reference_period 2014/15. Région = 21 values (Borkou +
+  Tibesti and Ennedi Est + Ennedi Ouest reported together; N'Djaména is one of
+  them). Résidence = N'Djaména, Autres villes, Ensemble urbain, Rural
+  (overlapping). Topics: CPR any/modern (7.4.1), demand satisfied modern
+  (7.8.1), ANC skilled (8.1), ANC 4+ by residence (8.2, transposed), facility
+  delivery (8.5), SBA (8.6), PNC mother / newborn in 2 days (8.7, 8.9), low
+  birth weight (9.1), DTCoq3 / measles / all basic (9.3), ARI care sought
+  (9.5), ORS / zinc (9.8), anthropometry (10.1), EBF 0-5 months (10.3), ITN
+  households (11.1), children under ITN (11.6), NMR (12.1 by 5-yr period;
+  12.2 / 12.3 10-yr by background, no national row), HIV prevalence
+  women/men/total (15.3 by age, 15.4, 15.5), MMR 860 (13.3; 95% interval
+  728-993 as stated in the text). Figures printed "(<0.1)" are not emitted.
+  NOT IN THIS ROUND: anaemia (not tested), health insurance (no "any
+  insurance" column), ORS+zinc (no combined column), all age-appropriate
+  vaccinations, ANC 8+.
+
+  CROSS-CHECK (report totals): mCPR 5.0, CPR 5.7, demand satisfied modern
+  17.6, ANC skilled 63.7, ANC 4+ 31.0, facility 21.7, SBA 24.3, PNC mother
+  16.0 / newborn 4.5, LBW 7.2, DTCoq3 33.2, measles 56.9, all basic 25.3, ORS
+  20.4, stunting 39.9, wasting 13.0, underweight 28.8, EBF 0.3, ITN households
+  77.3, children under ITN 36.4, HIV women 1.8 / men 1.3 / total 1.6, MMR 860.

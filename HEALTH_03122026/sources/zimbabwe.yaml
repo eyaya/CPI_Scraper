@@ -1,0 +1,58 @@
+# =====================================================================
+# ZIMBABWE DHS 2023-24 FROM ZIMSTAT'S OWN WEBSITE.
+#
+# ZIMSTAT (zimstat.co.zw, WordPress) serves the final report at
+# /wp-content/uploads/demography/zdhs/zhds2023_24_report.pdf (6.5 MB, 615
+# pages). The Wayback capture of that file (2025-06-17) is truncated at exactly
+# 5 MiB, so the live NSO URL is used. This is the NSO's own copy, not the DHS
+# Program (ICF) mirror. Implemented by the Zimbabwe National Statistics Agency
+# (ZIMSTAT); ICF provided technical assistance through The DHS Program.
+#
+# Earlier rounds, all from ZIMSTAT's own (former) paths via Wayback id_:
+#   zimbabwe_dhs_2015.yaml  .../sites/default/files/img/publications/Health/ZDHS_2015.pdf
+#   zimbabwe_dhs_2010.yaml  .../dmdocuments/Census/ZDHS2011/ZDHS2011.pdf
+#   zimbabwe_dhs_2005.yaml  .../dmdocuments/Census/ZDHSOLD/ZDHS2006.pdf
+# =====================================================================
+country: Zimbabwe
+iso3: ZWE
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Zimbabwe National Statistics Agency (ZIMSTAT), with ICF (The DHS Program)
+publication_code: Zimbabwe Demographic and Health Survey 2023-24 (final report)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 31
+expect_rows: 1000
+
+discover:
+  method: static_url
+  url: "https://zimstat.co.zw/wp-content/uploads/demography/zdhs/zhds2023_24_report.pdf"
+  save_as: zimbabwe_dhs_2023_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: zimbabwe_dhs_2023
+geography: Total country
+
+notes: >
+  2023-24 ZDHS (DHS-8), 22 table specs + Table 8.1 (5-year NMR by period, with
+  CI) and the Table 19.4 MMR line; all background characteristics as printed
+  (residence, 10 provinces -> region, malaria programmatic zones, wealth,
+  education, age, birth order, religion, ...). Period 2023, reference 2023/24.
+  Continuation pages carry no "Continued" title in this report: the parser
+  joins them to the titled page. Topics: health insurance women/men (3.9.1,
+  3.9.2), CPR any/modern for currently married and sexually active unmarried
+  women (7.4), demand satisfied by modern methods (7.14.1), NMR (8.1, 8.2 5-yr,
+  8.3 10-yr), ANC skilled / 4+ / 8+ (9.1, 9.2), facility delivery (9.7), SBA
+  (9.9), PNC mother / newborn in 2 days (9.11, 9.14), LBW (10.1), DTP3, MCV1,
+  fully vaccinated basic / national (10.3), ARI care (10.5), ORS / zinc /
+  ORS+zinc (10.9), anthropometry (11.1), EBF (11.4), anaemia children / women
+  (11.12, 11.17.1), ITN households / children (12.1, 12.6), MMR 212 [126, 297]
+  (19.4). LIVE BIRTHS / STILLBIRTHS / both blocks kept as populations.
+  NOT IN THIS ROUND: HIV prevalence (no HIV testing in the 2023-24 ZDHS).
+
+  CROSS-CHECK (report totals): mCPR 68.7, CPR 70.1, demand satisfied modern
+  87.4, NMR 37 (5-yr), stunting 27.0, wasting 1.5, DTP3 81.9, MCV1 84.5, SBA
+  84.6, facility 83.6, EBF 42.4, anaemia women 41.8, ITN households 38.5,
+  health insurance women 8.3 / men 6.4, MMR 212.

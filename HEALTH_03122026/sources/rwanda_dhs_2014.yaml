@@ -1,0 +1,53 @@
+# =====================================================================
+# RWANDA DHS 2014-15 (RDHS-V) FROM NISR'S OWN SITE.
+#
+# NISR's file documents/2025-01/Demographic%20and%20Health%20Survey%2020142015%20-%20Final%20report.pdf
+# (5.4 MB, 639 pages), downloaded directly from statistics.gov.rw. Wayback
+# capture also exists (20250510181344). NSO-hosted, not the ICF mirror.
+# =====================================================================
+country: Rwanda
+iso3: RWA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Institute of Statistics of Rwanda (NISR), with the Ministry of Health and ICF International (The DHS Program)
+publication_code: Rwanda Demographic and Health Survey 2014-15 (final report, 2015)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 28
+expect_rows: 730
+
+discover:
+  method: static_url
+  url: "https://statistics.gov.rw/sites/default/files/documents/2025-01/Demographic%20and%20Health%20Survey%2020142015%20-%20Final%20report.pdf"
+  save_as: rwanda_dhs_2014_final_report.pdf
+  download_timeout: 600
+
+parser: rwanda_dhs_2014
+geography: Total country
+
+notes: >
+  2014-15 RDHS (fieldwork 9 Nov 2014 - 8 Apr 2015 -> period 2014,
+  reference_period 2014/15). 25 DHS-6 tables, all background characteristics
+  as printed (residence, 5 provinces -> region, education, wealth, ...).
+  Topics: insurance women 15-49 / men 15-49 and 15-59 (2.15), CPR any/modern
+  (7.4, a rotated page), demand satisfied modern (7.12.1), NMR (8.1 5-yr
+  windows; 8.2, 8.3 10-yr), ANC skilled (9.1), ANC 4+ by residence (9.2),
+  facility delivery (9.5), SBA (9.6), PNC 2 days mother/newborn (9.7, 9.9), LBW
+  (10.1), DTP3 (pentavalent 3) / measles / all basic (10.3), ARI care sought
+  from a health facility or provider (10.5), ORS (10.8), stunting / wasting /
+  overweight / underweight (11.1), EBF by age (11.3; 0-5 months = national),
+  anaemia children/women (11.7, 11.11), ITN households (12.1), children under
+  ITN (12.5), HIV prevalence women / men / total by socioeconomic
+  characteristics (14.5) and by age (14.4, 2014-15 columns), MMR 210 for the 5
+  years preceding (16.4, no CI printed). Births-based tables use the 5-year
+  window.
+  NOT IN THIS ROUND'S REPORT: ANC 8+, zinc / ORS+zinc (only "other, incl.
+  zinc"), fully vaccinated by national schedule. District tables for these
+  topics are printed transposed and are not taken.
+
+  CROSS-CHECK (report totals): stunting 37.9, wasting 2.2, underweight 9.3,
+  EBF 87.3, NMR 20 (0-4 yrs), mCPR 47.5, demand satisfied modern 65.8, ANC
+  skilled 99.0, ANC 4+ 43.9, SBA 90.7, facility 90.7, DTP3 98.1, measles 95.2,
+  all basic 92.6, anaemia children 36.5 / women 19.2, ITN households 80.6,
+  children under ITN 67.7, HIV women 3.6 / men 2.2 / total 3.0, MMR 210.

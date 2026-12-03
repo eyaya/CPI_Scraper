@@ -1,0 +1,59 @@
+# =====================================================================
+# TOGO DHS 2013-14 (EDST-III) FROM INSEED'S OWN FILE (Wayback `id_` capture).
+#
+# INSEED served the final report at
+#   www.inseed.tg/contenu/pdf/pb/pb-rap-final-edst3-tg-2013.pdf
+# (same file earlier at www.stat-togo.org/contenu/pdf/pb/...). The Internet
+# Archive's `id_` capture of 2018-01-27 returns INSEED's original bytes (7.3 MB,
+# 528 pages). INSEED's current WordPress site lists the same report in its media
+# library (/wp-content/uploads/dlm_uploads/2021/05/pb-rap-final-edst3-tg-2013.pdf)
+# but its Download Manager answers direct requests with 404. Not the DHS Program
+# (ICF) copy (FR301).
+# =====================================================================
+country: Togo
+iso3: TGO
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et des Etudes Economiques et Démographiques (INSEED, then DGSCN), Ministère de la Santé, with ICF International (The DHS Program)
+publication_code: Troisième Enquête Démographique et de Santé au Togo 2013-2014 (EDST-III, final report, 2015)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 28
+expect_rows: 800
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20180127151208id_/http://www.inseed.tg:80/contenu/pdf/pb/pb-rap-final-edst3-tg-2013.pdf"
+  save_as: togo_dhs_2013_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: togo_dhs_2013
+geography: Total country
+
+notes: >
+  EDST-III (DHS-6, French). Fieldwork 10 Nov 2013 - 15 Apr 2014 -> period 2013,
+  reference_period 2013/14. Every table by background characteristics as
+  printed (residence, 6 regions -> region: Grande Agglomération de Lomé,
+  Maritime (Sans Agglomération de Lomé), Plateaux, Centrale, Kara, Savanes;
+  education, wealth quintile, age, birth order, ...); labels in French.
+  Topics: CPR any/modern (7.4), demand satisfied modern (7.8), NMR (12.1 by
+  5-yr window; 12.2/12.3 10-yr by background), ANC skilled (8.1), ANC 4+ by
+  residence (8.2, transposed), facility delivery (8.5), SBA (8.6), PNC
+  mother/newborn in 2 days (8.7, 8.9), low birth weight (9.1), DTC3 / measles
+  / all basic (9.3), ARI care sought (9.5), ORS and zinc (9.8), stunting /
+  wasting / overweight / underweight (10.1), exclusive breastfeeding by age
+  band (10.3), anaemia children/women (10.7, 10.11.1), ITN households (11.1),
+  children under ITN (11.5), HIV prevalence women/men/total 15-49 (15.3 by age,
+  15.4 socio-economic incl. region, 15.5 demographic), MMR 401 (CI 290-512,
+  13.4). Delivery/ANC denominators are the 5 years preceding the survey.
+  NOT IN THIS ROUND: health insurance (no "any insurance" column), ORS+zinc,
+  fully vaccinated (national schedule), ANC 8+.
+
+  CROSS-CHECK (report totals): stunting 27.5, wasting 6.5, underweight 16.0,
+  CPR any 19.9 / modern 17.3, demand satisfied modern 32.3, ANC skilled 72.7,
+  ANC 4+ 57.2, facility 72.5, SBA 59.3, LBW 9.5, DTC3 82.8, measles 74.3, all
+  basic 61.5, ITN households 65.4, children under ITN 42.8, anaemia children
+  70.1 / women 48.1, HIV women 3.1 / men 1.7 / total 2.5, NMR (0-4 yrs) 27,
+  MMR 401.

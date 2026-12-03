@@ -1,0 +1,65 @@
+# =====================================================================
+# SIERRA LEONE DHS 2019 FROM THE WAYBACK MACHINE'S COPY OF STATS SL'S OWN FILE.
+#
+# Statistics Sierra Leone served the full SLDHS 2019 report at
+#   statistics.sl/images/StatisticsSL/Documents/2019SLDHS/SIERRA_LEONE_2019_DHS_REPORT.pdf
+# The Internet Archive holds an `id_` capture of it (2021-08-17, 17.3 MB),
+# which returns Stats SL's original bytes: the NSO's own publication, not the
+# DHS Program (ICF) mirror. (An earlier capture under /Documents/DHS2018/ with
+# the same filename is a 0.8 MB stub, not the report.)
+#
+# Earlier round, also archived from Stats SL's own path, for a later descriptor:
+#   2013 SLDHS final report
+#   .../images/StatisticsSL/Documents/Publications/2013/demographic_and_health_survey_2013_final-report_2.pdf
+#   (2021-08-18)
+# =====================================================================
+country: Sierra Leone
+iso3: SLE
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Statistics Sierra Leone (Stats SL), with ICF (The DHS Program)
+publication_code: Sierra Leone Demographic and Health Survey 2019 (final report, 2020)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 31
+expect_rows: 1400
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20210817045556id_/http://www.statistics.sl/images/StatisticsSL/Documents/2019SLDHS/SIERRA_LEONE_2019_DHS_REPORT.pdf"
+  save_as: sierra_leone_dhs_2019_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: sierra_leone_dhs_2019
+geography: Total country
+
+notes: >
+  26 DHS-7 tables (plus Table 9.2's "4+" row and the Table 14.4 MMR line), all
+  background characteristics as printed: residence, 5 provinces (-> region),
+  16 districts (-> district), education, wealth quintile, age, sex, birth
+  order, ... Fieldwork 15 May - 31 Aug 2019 -> period 2019, reference_period
+  2019. Topics: health insurance women/men (3.9.1, 3.9.2), CPR any/modern for
+  currently married and sexually active unmarried women (7.4), demand
+  satisfied by modern methods (7.12.1), neonatal mortality (8.1 by 5-year
+  window, 8.2 by background, 8.3 10-yr by additional characteristics), ANC
+  skilled provider (9.1), ANC 4+ by residence (9.2), facility delivery (9.5),
+  skilled birth attendance (9.6), PNC in 2 days mother/newborn (9.9, 9.11),
+  low birth weight (10.1), DTP3, MCV1, fully vaccinated basic / age-appropriate
+  (10.3), ARI care sought (10.5), ORS / zinc / ORS+zinc (10.10), stunting /
+  wasting / overweight / underweight (11.1), exclusive breastfeeding by age
+  (11.3; the 0-5 months row is the national figure), anaemia children/women
+  (11.8, 11.12), HIV prevalence women/men/total by age with 95% CI (13.3) and
+  by socioeconomic characteristics incl. province and district (13.4), MMR
+  for the 7 years before the survey with CI (14.4), ITN household ownership
+  (18.1), children under ITN (18.7). Men's "Total 15-59" rows kept as
+  population "Men age 15-59". "<0.1" HIV cells and "*" cells not emitted;
+  parenthesised cells flagged.
+  NOT IN THIS ROUND: anc_8plus_visits (no 8+ category in DHS-7).
+
+  CROSS-CHECK (report totals): stunting 29.5, wasting 5.4, underweight 13.6,
+  EBF (0-5 m) 54.1, anaemia children 67.8 / women 46.5, NMR (0-4 yrs) 31,
+  DTP3 78.1, MCV1 74.7, mCPR (married) 20.9, demand satisfied modern 45.4,
+  SBA 86.9, facility 83.4, ANC 4+ 78.8, HIV 15-49 1.7 [1.4, 2.0] (women 2.2,
+  men 1.1), MMR 717 [562, 873], ITN households 67.9.

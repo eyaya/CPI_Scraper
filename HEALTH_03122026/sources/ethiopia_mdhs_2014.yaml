@@ -1,0 +1,46 @@
+# =====================================================================
+# ETHIOPIA MINI DHS 2014 FROM CSA'S OWN FILE (WAYBACK id_ CAPTURE).
+#
+# CSA posted the 2014 EMDHS report on statsethiopia.gov.et:
+#   /wp-content/uploads/2019/06/Ethiopia-Demographic-Health-Survey-Report-2014.pdf
+# held by the Internet Archive (2019-07-28 `id_` capture, 112 pages,
+# complete). The survey is not in the DHS Program catalogue (no ICF role).
+# Implemented by the Central Statistical Agency (CSA, now ESS) under the
+# aegis of the Ministry of Health; technical assistance from experts hired
+# by the World Bank.
+# =====================================================================
+country: Ethiopia
+iso3: ETH
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Central Statistical Agency (CSA, now Ethiopian Statistical Service)
+publication_code: Ethiopia Mini Demographic and Health Survey 2014 (report, August 2014)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 11
+expect_rows: 300
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20190728194903id_/http://www.statsethiopia.gov.et:80/wp-content/uploads/2019/06/Ethiopia-Demographic-Health-Survey-Report-2014.pdf"
+  save_as: ethiopia_mdhs_2014_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: ethiopia_mdhs_2014
+geography: Total country
+
+notes: >
+  2014 EMDHS (reduced DHS questionnaire), fieldwork 10 Jan - end Apr 2014 ->
+  period 2014. 11 regions -> region; PSNP household status -> psnp. Tables:
+  CPR any/modern (5.3), ANC skilled (6.1), ANC 4+ by residence (6.2),
+  facility delivery (6.6), SBA (6.7), PNC mother 2 days (6.9), stunting /
+  wasting / overweight / underweight, WHO 2006 standards (7.1).
+  NOT IN THIS ROUND (not collected): demand satisfied modern, NMR,
+  vaccination, ARI, diarrhoea, low birth weight, breastfeeding, anaemia, ITN,
+  HIV, MMR, health insurance, newborn PNC.
+
+  CROSS-CHECK (report totals): CPR 42.0 / mCPR 40.4, ANC skilled 41.2, ANC
+  4+ 32.1, facility 16.4, SBA 15.5, PNC mother 13.2, stunting 40.4, wasting
+  8.7, underweight 25.2.

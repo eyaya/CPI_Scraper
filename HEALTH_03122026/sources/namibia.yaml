@@ -1,0 +1,63 @@
+# =====================================================================
+# NAMIBIA DHS 2013 -- DHS PROGRAM (ICF) FALLBACK COPY.
+#
+# No copy hosted by the Namibia Statistics Agency could be found: the live
+# nsa.org.na is a script-rendered portal (its WordPress media API is not
+# exposed), and the Wayback Machine's PDF captures of nsa.org.na and of the
+# old www.nsa.org.na/files/downloads/ folder hold labour-force, census and
+# agriculture reports but no NDHS report. So the DHS Program copy (FR298) is
+# used. Its title page names the Ministry of Health and Social Services and
+# the Namibia Statistics Agency as publishers.
+# Implementing agencies: Ministry of Health and Social Services (MoHSS) in
+# collaboration with the Namibia Statistics Agency (NSA) and the National
+# Institute of Pathology (NIP); ICF International technical assistance.
+# =====================================================================
+country: Namibia
+iso3: NAM
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ministry of Health and Social Services (MoHSS) and Namibia Statistics Agency (NSA), with ICF International -- copy from The DHS Program (fallback)
+publication_code: Namibia Demographic and Health Survey 2013 (final report, 2014)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 26
+expect_rows: 900
+
+discover:
+  method: static_url
+  url: "https://dhsprogram.com/pubs/pdf/FR298/FR298.pdf"
+  save_as: namibia_dhs_2013_final_report.pdf
+  download_timeout: 900
+
+parser: namibia_dhs_2013
+geography: Total country
+
+notes: >
+  2013 NDHS (DHS-6). Fieldwork May-September 2013 -> period 2013,
+  reference_period 2013. The 13 regions -> region. Wide tables are rotated
+  text on portrait pages; the module reads them in reading order.
+  Topics: CPR any/modern for currently married women by age (7.2.1) and for
+  all women by background characteristics (7.2.2), demand satisfied by
+  modern methods for all women by background (7.8) and for currently married
+  women (national row of 7.8), NMR by 5-year period (8.1) and 10-year NMR by
+  background characteristics (8.2, 8.3; no total row), MMR 385 (CI 259-511,
+  10 years, 9.3), ANC skilled (10.1), ANC 4+ (10.2, by residence), facility
+  delivery (10.5), SBA (10.7), PNC within 2 days for mothers (10.8) and
+  newborns (10.10), low birth weight (11.1), DTP3 / measles / all basic
+  (11.3), ORS (11.8), stunting / wasting / overweight / underweight (12.1),
+  EBF (12.3, by age; 0-5 row = national), anaemia children / women (12.7,
+  12.11.1), ITN households (13.1), children under ITN (13.6), HIV prevalence
+  women / men / total 15-49 (15.2 by age, 15.3.1 by socioeconomic
+  characteristics).
+  NOT IN THIS ROUND: ARI care sought (prevalence only), health insurance (by
+  type only, no "any" column), zinc / ORS+zinc, ANC 8+, national-schedule
+  vaccination.
+
+  CROSS-CHECK (report totals): CPR married 56.1 / mCPR married 55.3 / mCPR
+  all women 49.7, demand satisfied modern all women 80.4 / married 75.0, ANC
+  skilled 96.6, ANC 4+ 62.5, facility 87.4, SBA 88.2, PNC mother 68.8 /
+  newborn 19.7, LBW 13.0, DTP3 83.5, measles 89.5, all basic 68.4, ORS 71.6,
+  stunting 23.8, wasting 6.2, underweight 13.4, EBF 48.5, anaemia children
+  47.5 / women 20.7, ITN households 24.4, children under ITN 5.6, HIV women
+  16.9 / men 10.9 / total 14.0, MMR 385.

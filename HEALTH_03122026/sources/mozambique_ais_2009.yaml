@@ -1,0 +1,46 @@
+# =====================================================================
+# MOZAMBIQUE AIS 2009 (INSIDA) -- DHS PROGRAM (ICF) COPY: FALLBACK, NOT NSO-HOSTED.
+#
+# INSIDA 2009 was conducted by the Instituto Nacional de Saúde (INS) of the
+# Ministério da Saúde (MISAU) in collaboration with the Instituto Nacional de
+# Estatística (INE), a named implementing agency and co-author ("INS, INE e ICF
+# Macro"); ICF Macro gave technical assistance. No copy exists on INE's domain
+# (Wayback CDX for ine.gov.mz holds no INSIDA file; the Liferay portal lists
+# none) and MISAU / INS hosts are not the NSO, so the report is taken from the
+# DHS Program's copy (AIS8).
+# =====================================================================
+country: Mozambique
+iso3: MOZ
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Saúde (INS/MISAU), Instituto Nacional de Estatística (INE Moçambique), with ICF Macro -- copy from The DHS Program (fallback)
+publication_code: Inquérito Nacional de Prevalência, Riscos Comportamentais e Informação sobre o HIV e SIDA em Moçambique (INSIDA) 2009 (relatório final, 2010)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 1
+expect_rows: 160
+
+discover:
+  method: static_url
+  url: "https://www.dhsprogram.com/pubs/pdf/AIS8/AIS8.pdf"
+  save_as: mozambique_insida_2009_relatorio_final.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: mozambique_ais_2009
+geography: Total country
+
+notes: >
+  INSIDA 2009 (AIS), survey label "Mozambique AIS 2009", survey_type ais.
+  Fieldwork June - September 2009 -> period 2009. Topic: HIV prevalence among
+  women, men and both sexes age 15-49 (Quadro 11.3 "TOTAL 15-49" section,
+  Quadro 11.4), by residence, 11 provinces -> region, Região (Norte / Centro /
+  Sul with urban / rural sub-rows -> zone), education, wealth quintile,
+  religion, occupation, marital status, union type, travel. The 50-64 section
+  (INSIDA tested adults to age 64) is not emitted.
+  NOT IN THIS REPORT: any other in-scope topic (children's net use is printed
+  for any net only; no household ITN, maternal / child health, nutrition,
+  anaemia, family planning or mortality module).
+
+  CROSS-CHECK (report totals): HIV women 13.1, men 9.2, total 11.5 (15-49).

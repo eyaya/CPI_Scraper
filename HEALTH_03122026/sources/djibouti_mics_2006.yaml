@@ -1,0 +1,57 @@
+# =====================================================================
+# DJIBOUTI EDIM 2006 (ENQUETE DJIBOUTIENNE A INDICATEURS MULTIPLES, MICS3) --
+# IPUMS-MICS COPY: FALLBACK.
+#
+# No copy survives on a Djiboutian government site (the Ministry of Health and
+# DISED/INSTAD sites carry no EDIM report), so the final report (December
+# 2007, 210 pages, text layer present) is read from the IPUMS-MICS document
+# archive (mics.ipums.org), which republishes the UNICEF MICS3 report files.
+# Implementing agencies: Ministère de la Santé, "avec la collaboration de la
+# Direction de la Statistique" -- the preface credits the Direction de la
+# Statistique et des Etudes Démographiques (DISED, now INSTAD) with the
+# technical side of the survey; PAPFAM (League of Arab States) technical
+# supervision; AFD, UNICEF, UNFPA, WHO, UNDP funding.
+# =====================================================================
+country: Djibouti
+iso3: DJI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ministère de la Santé with the Direction de la Statistique et des Etudes Démographiques (DISED, now INSTAD); PAPFAM -- copy from the IPUMS-MICS archive (fallback)
+publication_code: EDIM - Enquête Djiboutienne à Indicateurs Multiples 2006, Rapport final (décembre 2007)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 15
+expect_rows: 150
+
+discover:
+  method: static_url
+  url: "https://mics.ipums.org/mics/resources/enum_materials_pdf/report_dj2006a_fre.pdf"
+  save_as: djibouti_edim_2006_final_report.pdf
+  download_timeout: 600
+
+parser: djibouti_mics_2006
+geography: Total country
+
+notes: >
+  EDIM 2006 (MICS3 adaptation, French). Tables read from word-box lines (the
+  MICS3 "Tableau C.III.1 :" numbering is not read by mics_report):
+  nutrition C.III.1 (underweight / stunting / wasting / overweight by sex,
+  district, milieu, child age, mother's education), EBF 0-5 months C.III.3,
+  low birth weight C.III.6, ORS packet C.IV.2, children under a treated net
+  C.IV.4, contraception any / modern D.III.1, ANC from skilled personnel
+  D.IV.2, skilled attendance and delivery in a health facility D.IV.3, and
+  national DPT3 / measles / all basic vaccines (any time before the survey,
+  C.IV.1). District = Djibouti vs Autres districts (breakdown district).
+  Fieldwork 2006 -> period 2006, survey_type mics. "*" suppressed;
+  parenthesised figures flagged.
+  NOT IN THIS ROUND: ARI care seeking (C.IV.3 is antibiotic treatment of
+  suspected pneumonia), zinc, ANC 4+, PNC, NMR (C.II.1 prints IMR / U5MR only),
+  MMR, anaemia, HIV prevalence.
+  OTHER DJIBOUTI ROUNDS: EDSF/PAPFAM 2002 (DISED) and EDAM-IS 2012 (DISED) -- no
+  report file found online (World Bank catalog lists metadata only).
+
+  CROSS-CHECK (report totals): underweight 28.9, stunting 32.6, wasting 20.7,
+  overweight 10.2, EBF 1.3, LBW 10.2, ORS 49.1, ITN children 1.3, CPR 17.8 /
+  modern 17.1, ANC skilled 92.3, SBA 92.9, facility 87.4, DPT3 61.2, measles
+  73.5, all vaccines 39.0.

@@ -1,0 +1,59 @@
+# =====================================================================
+# TANZANIA DHS 2010 (2010 TDHS) FROM NBS'S OWN FILE.
+#
+# NBS serves the full final report at /nbs/takwimu/references/2010TDHS.pdf
+# (5.1 MB, live 2026-11-25; Wayback captures 2012-2014 at the same and the
+# older /takwimu/references/ path). OCGS Zanzibar holds the same report at
+# ocgs.go.tz/php/ReportOCGS/2010%20TDHS.pdf (Wayback 2018). NSO-hosted: not
+# the DHS Program (ICF) mirror (FR243).
+#
+# Fieldwork 19 Dec 2009 - 23 May 2010. By the house convention (first
+# fieldwork year) the survey is "Tanzania DHS 2009", period 2009.
+# =====================================================================
+country: Tanzania
+iso3: TZA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS), with ICF Macro (MEASURE DHS)
+publication_code: Tanzania Demographic and Health Survey 2010 (final report, April 2011)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 23
+expect_rows: 1100
+
+discover:
+  method: static_url
+  url: "https://www.nbs.go.tz/nbs/takwimu/references/2010TDHS.pdf"
+  save_as: tanzania_dhs_2010_final_report.pdf
+  download_timeout: 600
+
+parser: tanzania_dhs_2009
+geography: Total country
+
+notes: >
+  16 report tables plus the ANC 4+ row (Table 9.2, printed by residence only)
+  and the MMR line, all background characteristics as printed: residence,
+  Mainland/Zanzibar (mainland_zanzibar), 7 Mainland zones + Zanzibar (zone),
+  26 regions (region: 21 Mainland + 5 Zanzibar, pre-2012 boundaries), wealth,
+  education, age, sex, ... DHS-6 windows: ANC / delivery for births in the 5
+  years before the survey.
+  Topics: CPR any/modern married women (5.3), neonatal mortality (8.1 by
+  5-year window; 8.3, 8.4 by background, 10-yr), ANC skilled (9.1), ANC 4+
+  (9.2), facility delivery (9.5), skilled birth attendance (9.6), low birth
+  weight (10.1), DTP3, MCV1, all basic (10.3), ORS / zinc (10.7), stunting /
+  wasting / overweight / underweight (11.1), exclusive breastfeeding 0-5 months
+  (11.3), anaemia children/women (11.7, 11.12), ITN household ownership (12.1),
+  children under ITN (12.3), MMR 454 per 100,000 live births, 10 years before
+  the survey (15.3, no CI printed).
+  NOT IN THIS ROUND: HIV prevalence (no testing), ANC 8+, postnatal check
+  within 2 days (mother: timing distribution only, not summed; newborn: not
+  tabulated), demand satisfied by modern methods (only by any method), fully
+  vaccinated national schedule, ARI care seeking, ORS+zinc, health insurance.
+  Table 10.7 omits its Mainland and Zanzibar rows, so its unparented
+  Urban/Rural rows under Mainland/Zanzibar are dropped.
+
+  CROSS-CHECK (report totals): stunting 42.0, wasting 4.8, underweight 15.8,
+  EBF 49.8, anaemia children 58.6 / women 40.1, NMR 26 (0-4 yrs), DTP3 88.0,
+  MCV1 84.5, mCPR 27.4, SBA 50.6, facility 50.2, ANC 4+ 42.8, ANC skilled
+  95.9, LBW 6.9, ITN households 63.8, MMR 454.

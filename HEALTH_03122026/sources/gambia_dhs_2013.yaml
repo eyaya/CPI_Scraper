@@ -1,0 +1,64 @@
+# =====================================================================
+# THE GAMBIA DHS 2013 FROM THE WAYBACK MACHINE'S COPY OF GBOS'S OWN FILE.
+#
+# GBoS served the full 2013 GDHS report at
+#   gbos.gov.gm/uploads/survey/Gambia-Demographic-and-Health-Survey-2013.pdf
+# The Internet Archive holds an `id_` capture (2019-12-11, 3.1 MB), which
+# returns GBoS's original bytes: the NSO's own publication, not the DHS
+# Program (ICF) mirror (FR289). The same report is also listed on gbosdata.org
+# (/downloads-file/demographic-and-health-survey-dhs-2013-1).
+# Implementing agencies: Gambia Bureau of Statistics (GBoS), with the Ministry
+# of Health and Social Welfare; ICF International (MEASURE DHS) technical
+# assistance.
+# =====================================================================
+country: Gambia
+iso3: GMB
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Gambia Bureau of Statistics (GBoS), with Ministry of Health and Social Welfare and ICF International (MEASURE DHS)
+publication_code: The Gambia Demographic and Health Survey 2013 (final report, 2014)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 27
+expect_rows: 800
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20191211093631id_/http://www.gbos.gov.gm/uploads/survey/Gambia-Demographic-and-Health-Survey-2013.pdf"
+  save_as: gambia_dhs_2013_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: gambia_dhs_2013
+geography: Total country
+
+notes: >
+  2013 GDHS (DHS-6), 22 tables plus Table 9.2's "4+" row and the Table 17.3
+  MMR line, all background characteristics as printed: residence, 8 Local
+  Government Areas (-> region), education, wealth quintile, age, sex, birth
+  order, ... Fieldwork February - April 2013 -> period 2013, reference_period
+  2013. Topics: CPR any/modern (7.4), demand satisfied by modern methods
+  (7.10), neonatal mortality (8.1 by 5-year window; 8.2/8.3 10-year), ANC
+  skilled provider (9.1), ANC 4+ by residence (9.2), facility delivery (9.5),
+  skilled birth attendance (9.6), PNC in 2 days for the mother (9.7) and for
+  the newborn among last non-institutional births (9.9), low birth weight
+  (10.1), DTP3, MCV1, all basic (10.3), ARI care sought (10.5), ORS (10.8),
+  stunting / wasting / overweight / underweight (11.1), exclusive
+  breastfeeding by age (11.3; 0-5 months row = national figure), anaemia
+  children/women (11.7, 11.11), ITN household ownership (12.1), children
+  under ITN (12.6), HIV prevalence women/men/total by age (14.3),
+  socioeconomic (14.4, incl. LGA) and demographic characteristics (14.5),
+  MMR for the 7 years before the survey with CI (17.3). Men's "Total 15-59"
+  HIV row kept as population "Men age 15-59 tested for HIV". "*" / "na"
+  cells not emitted; parenthesised cells flagged.
+  NOT IN THIS ROUND: health insurance any-coverage (3.8.x print scheme types
+  and "None" only), zinc and ORS+zinc (no zinc column in 10.8), ANC 8+,
+  fully vaccinated by national schedule (basic only), PNC for all newborns
+  (only non-institutional births tabulated).
+
+  CROSS-CHECK (report totals): mCPR 8.1, demand satisfied modern 23.8, ANC
+  skilled 86.2, ANC 4+ 77.6, facility 62.6, SBA 57.2, PNC mother 75.6, DTP3
+  87.7, basic 76.0, stunting 24.5, wasting 11.5, underweight 16.2, anaemia
+  children 72.8 / women 60.3, ITN households 68.9, HIV 15-49 1.9 (women 2.1,
+  men 1.7), MMR 433 [299, 567], NMR (0-4 yrs) 22.

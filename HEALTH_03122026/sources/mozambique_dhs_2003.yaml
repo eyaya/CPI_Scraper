@@ -1,0 +1,63 @@
+# =====================================================================
+# MOZAMBIQUE DHS 2003 (IDS 2003) FROM THE WAYBACK MACHINE'S COPY OF INE'S
+# OWN FILE.
+#
+# INE's former Plone site served the final report at
+#   www.ine.gov.mz/operacoes-estatisticas/inqueritos/inquerito-demografico-e-de-saude/ids-2003.pdf
+# (374 pages; PDF title "Moçambique Inquérito Demográfico e de Saúde 2003
+# (Portuguese) [FR161]"). The Internet Archive holds it as an `id_` capture
+# (2015-04-09), which returns INE's original bytes: the NSO's own
+# publication, not the DHS Program mirror. (An older INE path,
+# inqueritos_dir/ids/ids2003.pdf, captured 2004, is a 45-page results
+# presentation, not the report.)
+# Implementing agencies (title page): Instituto Nacional de Estatística and
+# Ministério da Saúde, with MEASURE DHS+/ORC Macro (technical assistance).
+# =====================================================================
+country: Mozambique
+iso3: MOZ
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE Moçambique), Ministério da Saúde (MISAU), with ORC Macro (MEASURE DHS+)
+publication_code: Moçambique Inquérito Demográfico e de Saúde (IDS) 2003 (relatório final, 2005)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 16
+expect_rows: 450
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20150409192403id_/http://www.ine.gov.mz/operacoes-estatisticas/inqueritos/inquerito-demografico-e-de-saude/ids-2003.pdf"
+  save_as: mozambique_ids_2003_relatorio_final.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 900
+
+parser: mozambique_dhs_2003
+geography: Total country
+
+notes: >
+  DHS-4 questionnaire, Portuguese report; population strings in English,
+  breakdown labels and values as printed. Fieldwork August-December 2003 ->
+  period 2003, reference_period 2003. Província = 10 provinces + Maputo
+  Cidade -> region. Thousands are printed with a point ("6.199") and
+  rejoined by the module.
+  Topics: CPR any/modern (5.5), NMR by 5-year period (8.1) and 10-year NMR
+  by background characteristics with total (8.2), MMR 408 (CI 327-492, 10
+  years, chapter text above 8.10), ANC 4+ (9.2.2 by province, 9.2.1 by
+  residence), PNC within 2 days for the most recent non-institutional birth
+  (9.8), low birth weight as a share of ALL births in 5 years (9.7), DTP3 /
+  measles / all basic vaccinations (9.11), care sought for ARI and/or fever
+  (9.13), ORS (9.20), EBF (10.2, <6 months by residence + age rows),
+  stunting / wasting / underweight (10.10 demographic, 10.11 socio-economic;
+  NCHS/CDC/WHO reference).
+  NOT IN THIS ROUND: ANC skilled, SBA and facility delivery (tables print
+  only distributions by provider/place, no skilled/facility total column),
+  demand satisfied by modern methods (any method only), ITN measures (nets
+  asked of women only; any net), HIV prevalence and anaemia (no testing),
+  overweight, zinc, newborn PNC, ANC 8+, health insurance, national-schedule
+  vaccination.
+
+  CROSS-CHECK (report totals): CPR 16.5, mCPR 11.7, NMR 37 (0-4 years) / 48
+  (10 years), ANC 4+ 53.1, PNC 2 days 12.1, LBW 6.0, DTP3 71.6, measles
+  76.7, all basic 63.3, ARI/fever care 51.4, ORS 48.5, stunting 41.0,
+  wasting 4.0, underweight 23.7, EBF 30.0, MMR 408.

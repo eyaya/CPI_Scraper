@@ -1,0 +1,35 @@
+# =====================================================================
+# MALAWI 2018 PHC, THEMATIC DISABILITY REPORT -- NSO'S OWN FILE (Wayback
+# id_ capture of 2021-06-29 of nsomalawi.mw/images/stories/data_on_line/
+# demography/census_2018/Thematic_Reports/Disability Report.pdf).
+# Implementing agency: National Statistical Office (NSO). The NSO's Series G
+# Excel tables (Tier 2) print counts only, so no rate is taken from them.
+# =====================================================================
+country: Malawi
+iso3: MWI
+indicator: Health
+tier: 3
+source_type: pdf
+agency: "National Statistical Office (NSO) Malawi"
+publication_code: "2018 Malawi Population and Housing Census, Disability Report"
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 1
+expect_rows: 34
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20210629013434id_/http://www.nsomalawi.mw/images/stories/data_on_line/demography/census_2018/Thematic_Reports/Disability%20Report.pdf"
+  save_as: malawi_census_2018_disability.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: malawi_census_2018
+geography: Total country
+
+notes: >
+  Census, period 2018. Persons 5+ with any difficulty (seeing, hearing,
+  walking/climbing, speaking, intellectual, self-care, other). Table 3.1 by
+  sex for Malawi, urban/rural, 3 regions and urban/rural within each region
+  (geography = region). District and age rates are printed only as figures.
+  CROSS-CHECK: 10.4 (male 9.7, female 11.0).

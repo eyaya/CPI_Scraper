@@ -1,0 +1,60 @@
+# =====================================================================
+# GHANA DHS 2022 FROM THE WAYBACK MACHINE'S COPY OF GSS'S OWN FILE.
+#
+# GSS rebuilt statsghana.gov.gh on Next.js. Its catalogue at
+# /publications/survey-reports lists {"id":"BD28","title":"Ghana Demographic
+# and Health Survey 2022, Main Report","year":2024,...} with "fileUrl":"#", as
+# it does for every entry (same state as the MPI and poverty reports). The file
+# GSS served at /gssmain/fileUpload/pressrelease/Ghana%20DHS%202022%20FINAL.pdf
+# is held by the Internet Archive as an `id_` capture (2024-04-06, 16.7 MB),
+# which returns GSS's original bytes: the NSO's own publication, not the DHS
+# Program (ICF) mirror. If GSS attaches the file again, point `url` at it.
+#
+# Earlier rounds also archived from GSS's own path, for later descriptors:
+#   2014 GDHS report  .../pressrelease/2014%20GDHS%20%20Report.pdf (2019-07-11)
+#   2022 GDHS Key Indicators Report .../2022%20GDHS%20KIR%205th%20June%2023.pdf
+# =====================================================================
+country: Ghana
+iso3: GHA
+indicator: Health
+tier: 3
+source_type: pdf
+agency: Ghana Statistical Service (GSS), with ICF (The DHS Program)
+publication_code: Ghana Demographic and Health Survey 2022 (final report, 2024)
+frequency: ad_hoc
+verify_ssl: false
+expect_topics: 30
+expect_rows: 1100
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20240406203526id_/https://statsghana.gov.gh/gssmain/fileUpload/pressrelease/Ghana%20DHS%202022%20FINAL.pdf"
+  save_as: ghana_dhs_2022_final_report.pdf
+  impersonate: ["chrome124", "safari17_0"]
+  download_timeout: 600
+
+parser: ghana_dhs
+geography: Total country
+
+notes: >
+  23 DHS-8 tables, all background characteristics as printed (residence, 16
+  regions, wealth quintile, education, age, sex, birth order, ...). Fieldwork
+  17 Oct 2022 - 14 Jan 2023 -> period 2022, reference_period 2022/23.
+  Topics: CPR any/modern (7.4), demand satisfied by modern methods (7.15.1),
+  neonatal mortality (8.1 with 95% CI by 5-year window; 8.2 by background, 5-yr;
+  8.3 by additional characteristics, 10-yr), ANC skilled / 4+ / 8+ (9.1, 9.2),
+  facility delivery (9.7), skilled birth attendance (9.9), postnatal check in
+  2 days mother/newborn (9.11, 9.14), low birth weight (10.1), DTP3, MCV1,
+  fully vaccinated basic/national (10.4), ARI care sought (10.6), ORS / zinc /
+  ORS+zinc (10.11), stunting / wasting / overweight / underweight (11.1),
+  exclusive breastfeeding (11.4), anaemia children/women (11.12, 11.17), ITN
+  household ownership (12.1), children under ITN (12.6), health insurance
+  women/men (14.1.1, 14.1.2). Delivery and ANC tables print LIVE BIRTHS /
+  STILLBIRTHS / LIVE BIRTHS AND STILLBIRTHS blocks: each kept as its own
+  population. Suppressed cells (*) not emitted; parenthesised cells flagged.
+  NOT IN THIS ROUND: maternal mortality ratio, HIV prevalence (no testing).
+
+  CROSS-CHECK (report totals): stunting 17.4, wasting 6.0, underweight 12.3,
+  EBF 52.6, anaemia children 48.9 / women 41.1, NMR 17 [14, 21], DTP3 89.0,
+  MCV1 87.0, mCPR 27.8, demand satisfied modern 46.5, SBA 87.6, facility 86.2,
+  NHIS/insurance women 90.1 / men 73.4, ITN households 66.7.
