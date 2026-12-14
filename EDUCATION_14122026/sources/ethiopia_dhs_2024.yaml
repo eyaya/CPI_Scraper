@@ -1,0 +1,30 @@
+# =====================================================================
+# ETHIOPIA DHS 2024 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Ethiopia/); provenance in
+# indicators/health/sources/ethiopia.yaml. Read in place, nothing downloaded.
+# =====================================================================
+country: Ethiopia
+iso3: ETH
+indicator: Education
+survey: Ethiopia DHS 2024
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Ethiopian Statistical Service (ESS), with ICF (The DHS Program) -- copy from The DHS Program (fallback)
+publication_code: Ethiopia Demographic and Health Survey 2024-25 (final report, 2026)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf"
+  path: indicators/health/source_data/Ethiopia/ethiopia_dhs_2024_25_final_report.pdf
+
+parser: ethiopia_dhs_2024_edu
+geography: Total country
+
+notes: >
+  Ethiopia DHS 2024-25 final report (ESS, with ICF) -> education rows. Parser docstring (ethiopia_dhs_2024_edu.py) lists every table, the PDF quirks
+  handled and what is NOT in this round. Printed national totals checked
+  (CHECKS): 12.

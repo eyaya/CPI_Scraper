@@ -1,0 +1,28 @@
+# =====================================================================
+# BENIN DHS 2001 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Benin/). Provenance as in
+# indicators/health/sources/benin_dhs_2001.yaml; read in place, nothing downloaded.
+# =====================================================================
+country: Benin
+iso3: BEN
+indicator: Education
+survey: Benin DHS 2001
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et de l'Analyse Économique (INSAE, now INStaD), with ORC Macro (MEASURE DHS+)
+publication_code: Enquête Démographique et de Santé, Bénin 2001 (EDSB-II, rapport final, 2002)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20111113161709id_/http://www.insae-bj.org/2012/jupiter/metho/Enqu%eates/EDS/EDSB2/Rapport%20EDSB-2.pdf"
+  path: indicators/health/source_data/Benin/benin_dhs_2001_final_report.pdf
+
+parser: benin_dhs_2001_edu
+geography: Total country
+
+notes: >
+  DHS-4 education tables (French), both sexes as sections of one table, every background characteristic as printed: household-population attainment age 6+ by sex + median years with don't-know/missing (2.6), NAR/GAR by sex for the de jure population, primary (6-11) and secondary (12-18), with ONE gender parity index per level defined on the GAR, printed to one decimal (2.7), attainment + median years of women 15-49 / men 15-64 (3.2), literacy of women 15-49 / men 15-64 (3.4); 'Ensemble Atlantique' kept as printed (aggregate of Atlantique and Littoral). CROSS-CHECK (report totals): NAR primary 53.5, GAR primary 79.3, NAR secondary 15.4, GAR secondary 23.4, GPI primary 0.7, no education 40.1 (male hh) / 63.1 (female hh) / 64.1 (women) / 39.9 (men 15-64), median years 1.2 (male hh) / 2.3 (men), literate 24.9 (women) / 47.9 (men 15-64). NOT IN THIS ROUND: organised learning, out-of-school, completion, learning outcomes.

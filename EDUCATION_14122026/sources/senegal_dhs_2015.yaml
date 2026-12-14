@@ -1,0 +1,30 @@
+# =====================================================================
+# SENEGAL DHS 2015 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Senegal/). Provenance as in
+# indicators/health/sources/senegal_dhs_2015.yaml; read in place, nothing downloaded or copied.
+# =====================================================================
+country: Senegal
+iso3: SEN
+indicator: Education
+survey: Senegal DHS 2015
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Agence Nationale de la Statistique et de la Démographie (ANSD), Ministère de la Santé et de l'Action Sociale, with ICF (The DHS Program)"
+publication_code: "Enquête Démographique et de Santé Continue (EDS-Continue) 2015 (rapport, 2016)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.ansd.sn/sites/default/files/2022-11/Rapport%20EDS%20Continue%202015_1.pdf"
+  path: indicators/health/source_data/Senegal/senegal_dhs_2015_final_report.pdf
+
+parser: senegal_dhs_2015_edu
+geography: Total country
+
+notes: >
+  Senegal continuous DHS 2015 (EDS-Continue, ANSD with ICF) -> education rows. Table-by-table scope, withheld rows and NOT IN THIS ROUND are documented
+  in indicators/education/parsers/senegal_dhs_2015_edu.py. CROSS-CHECK (report totals):
+  net_attendance_ratio primary (De facto household population of primary school age (6-11 years)) = 50.7; gross_attendance_ratio primary (De facto household population of primary school age (6-11 years)) = 73.8; net_attendance_ratio secondary (De facto household population of secondary school age (12-18 years)) = 28.9; gross_attendance_ratio secondary (De facto household population of secondary school age (12-18 years)) = 69.2; attainment all female No education (Women age 15-49) = 50.9; attainment all male No education (Men age 15-49) = 36.9; median_years_schooling all male (Men age 15-49) = 4.2; median_years_schooling all male (Men age 15-59) = 4.0; literacy_rate all female (Women age 15-49) = 42.1; literacy_rate all male (Men age 15-49) = 58.3; literacy_rate all male (Men age 15-59) = 56.6.

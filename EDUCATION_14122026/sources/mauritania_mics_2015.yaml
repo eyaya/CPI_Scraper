@@ -1,0 +1,28 @@
+# =====================================================================
+# MAURITANIA MICS 2015 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Mauritania/). Provenance as in
+# indicators/health/sources/mauritania_mics_2015.yaml; read in place, nothing downloaded or copied.
+# =====================================================================
+country: Mauritania
+iso3: MRT
+indicator: Education
+survey: Mauritania MICS 2015
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Office National de la Statistique (ONS, now ANSADE); UNICEF (Global MICS Programme)
+publication_code: Enquête par grappes à indicateurs multiples (MICS5) Mauritanie 2015, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20180218235640id_/http://www.ons.mr:80/images/mics/MICS5_rapport.pdf"
+  path: indicators/health/source_data/Mauritania/mauritania_mics_2015_final_report.pdf
+
+parser: mauritania_mics_2015_edu
+geography: Total country
+
+notes: >
+  MICS5 (French) education tables, every background characteristic as printed: youth literacy women/men 15-24 (ED.1/ED.1M), primary adjusted NAR and out-of-school by sex + total (ED.4; the total block printed on the next page is read as 'ED.4T'), secondary adjusted NAR, % attending primary, out-of-school by sex (ED.5), primary completion, transition and effective transition rates (ED.7), GPIs of adjusted NARs (ED.8). The chapter sidebar text interleaved with rows is removed; ED.4's three middle columns (garbled header) are not emitted. CROSS-CHECK (report totals): literate 52.4 (young women) / 67.8 (young men), ANAR primary 49.7 (m) / 53.5 (f) / 51.6, out-of-school primary 28.9, ANAR secondary 28.0, out-of-school secondary 33.8, completion 52.4, GPI 1.08 / 0.90. NOT IN THIS ROUND: ED.2 readiness, ED.3 net intake, ED.6 survival to last grade, ED.9 OOS parity.

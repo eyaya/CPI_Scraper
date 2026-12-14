@@ -1,0 +1,35 @@
+# =====================================================================
+# SEYCHELLES -- NBS STATISTICAL ABSTRACT 2021 EDITION (PDF) -- PER-SCHOOL ENROLMENT TABLES, 2020 --
+# NSO'S OWN FILE (www.nbs.gov.sc refuses scripted clients: the copy retained on
+# 2026-12-12 is read through the fallback).
+# =====================================================================
+country: Seychelles
+iso3: SYC
+indicator: Education
+survey: Seychelles Education Statistics (NBS Statistical Abstract)
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS), Seychelles
+publication_code: "Statistical Abstract 2021 edition"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.nbs.gov.sc/downloads/1163-statistical-abstract-2021-edition/download"
+  save_as: seychelles_statistical_abstract_1163_2020.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.nbs.gov.sc/downloads/1163-statistical-abstract-2021-edition/download"
+    save_as: seychelles_statistical_abstract_1163_2020.pdf
+
+parser: seychelles_abstract_sex_2020_edu
+geography: Total country
+
+notes: >
+  Male and female enrolment in creches, primary and secondary schools, 2020 (Grand Total rows of the per-school tables; male + female = printed total; grade totals checked). Emitted only where the edition's level total equals the 2024 edition's figure for 2020 (the both-sexes series). Withheld: none. Source line: Education Management Information System (Ministry of Education); published by the NSO.

@@ -1,0 +1,31 @@
+# =====================================================================
+# RWANDA INTERIM DHS 2007-08 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Rwanda/); provenance
+# in indicators/health/sources/rwanda_dhs_2007.yaml. Read in place, nothing downloaded.
+# =====================================================================
+country: Rwanda
+iso3: RWA
+indicator: Education
+survey: Rwanda DHS 2007
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Ministry of Health (MOH) and National Institute of Statistics of Rwanda (NISR), with Macro International (MEASURE DHS)
+publication_code: Rwanda Interim Demographic and Health Survey 2007-08 (final report, 2009)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://statistics.gov.rw/sites/default/files/documents/2025-01/Rwanda%20Interim%20Demographic%20and%20Health%20Survey%20Report%20%282007-08%29.pdf"
+  path: indicators/health/source_data/Rwanda/rwanda_dhs_2007_final_report.pdf
+
+parser: rwanda_dhs_2007_edu
+geography: Total country
+
+notes: >
+  Rwanda Interim DHS 2007-08 -> education rows (respondents' attainment only;
+  the interim report prints no household attainment, attendance or literacy
+  tables). Parser docstring (rwanda_dhs_2007_edu.py) has details. Printed
+  national totals checked (CHECKS): 7.

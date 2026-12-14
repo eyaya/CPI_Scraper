@@ -1,0 +1,38 @@
+# =====================================================================
+# CONGO DHS 2011 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Congo/), read in place through
+# shared_copy: nothing downloaded or copied. Provenance as in
+# indicators/health/sources/congo.yaml.
+# =====================================================================
+country: Congo
+iso3: COG
+indicator: Education
+survey: Congo DHS 2011
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Centre National de la Statistique et des Études Économiques (CNSEE, now INS), with the Ministère de la Santé et de la Population and ICF International
+publication_code: Enquête Démographique et de Santé du Congo (EDSC-II) 2011-2012 (final report, 2013)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20131113142918id_/http://www.cnsee.org/pdf/EDSC2012.pdf"
+  path: indicators/health/source_data/Congo/congo_dhs_2011_12_final_report.pdf
+
+parser: congo_dhs_2011_edu
+geography: Total country
+
+notes: >
+  8 DHS-6 French education tables, every background characteristic as printed
+  (12 departements): household attainment age 6+ by sex (2.9.1/2.9.2, median
+  years), NAR/GAR by sex with GPIs for primary (6-11) and secondary (12-18)
+  (2.10), attainment and literacy of women and men 15-49 (3.2.x, 3.3.x; men's
+  15-59 rows kept as 'Men age 15-59'). The PDF's damaged pages (158-171) are
+  health chapters, not these tables. CROSS-CHECK (report totals): NAR primary
+  91.7, GAR primary 122.9, NAR secondary 56.5, GAR secondary 78.1, median years
+  5.5 (female hh) / 6.5 (male hh), literate 82.2 (women) / 92.1 (men 15-49). NOT
+  IN THIS ROUND: organised learning, out-of-school and completion rates (not
+  tabulated).

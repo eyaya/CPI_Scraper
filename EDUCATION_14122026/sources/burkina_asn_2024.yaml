@@ -1,0 +1,35 @@
+# =====================================================================
+# BURKINA FASO -- Annuaire statistique national 2024, chapitre Education et Formation
+# 
+# =====================================================================
+country: Burkina Faso
+iso3: BFA
+indicator: Education
+survey: "Burkina Faso Education Statistics (INSD Annuaire statistique)"
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut national de la statistique et de la démographie (INSD)"
+publication_code: "Annuaire statistique national 2024, chapitre Education et Formation"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.insd.bf/sites/default/files/2026-01/Annuaire%20statistique%20national%202024%20VF-31-12-2025.pdf"
+  save_as: burkina_annuaire_statistique_2024.pdf
+  download_timeout: 600
+
+# fall back to the copy retained on 2026-12-11 if the host refuses scripted clients
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.insd.bf/sites/default/files/2026-01/Annuaire%20statistique%20national%202024%20VF-31-12-2025.pdf"
+    save_as: burkina_annuaire_statistique_2024.pdf
+
+parser: burkina_asn_2024_edu
+geography: Total country
+
+notes: >
+  INSD yearbook (listed at insd.bf/fr/statistiques/autres-statitiques/annuaires-statitiques-nationales). Admin indicators 2014/15-2023/24 republished from the education ministries' yearbooks (DGESS/MEBAPLN, MESRSI): GER pre-primary / primary / post-primary+secondary, primary & post-primary GER, secondary GER, primary & post-primary completion by sex and region, primary PTR, CP2/CE2/CM1 promotion-repetition-dropout. Literacy 15+ of INSD surveys EBCVM 2003, EA-QUIBB 2005/2007, EICVM 2009, EMC 2014, EHCVM 2018/2021 (one round each). Newest edition, read in full. CROSS-CHECK: primary GER 2023/24 78.2; completion 2015/16 58.2; literacy 2021 42.0. Regional 'Burkina Faso' rows checked against the national sexyear tables.

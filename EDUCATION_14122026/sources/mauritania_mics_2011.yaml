@@ -1,0 +1,28 @@
+# =====================================================================
+# MAURITANIA MICS 2011 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Mauritania/). Provenance as in
+# indicators/health/sources/mauritania_mics_2011.yaml; read in place, nothing downloaded.
+# =====================================================================
+country: Mauritania
+iso3: MRT
+indicator: Education
+survey: Mauritania MICS 2011
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Office National de la Statistique (ONS, now ANSADE); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Suivi de la situation des femmes et des enfants - Enquête par grappes à indicateurs multiples (MICS4) 2011, Rapport final (avril 2014)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20220119162041id_/https://mics-surveys-prod.s3.amazonaws.com/MICS4/West%20and%20Central%20Africa/Mauritania/2011/Final/Mauritania%202011%20MICS_French.pdf"
+  path: indicators/health/source_data/Mauritania/mauritania_mics_2011_final_report.pdf
+
+parser: mauritania_mics_2011_edu
+geography: Total country
+
+notes: >
+  MICS4 education tables (French, Total last), rows rebuilt in printed order against declared labels (health _mics_rows.rebuild) after the chapter sidebar tokens are stripped; every background characteristic as printed, Masculin/Féminin/Total blocks read as sex: % literate of young women 15-24 (ED.1); adjusted NAR primary 6-11 (ED.4); adjusted NAR secondary 12-17 and % attending primary (ED.5); survival rate to the last primary grade (ED.6); MICS4 primary 'completion rate' filed as gross_intake_ratio_last_grade and the simple transition rate to secondary (ED.7); GPIs of the adjusted NARs (ED.8). Report from UNICEF's MICS copy (labelled fallback, as for the health round). CROSS-CHECK (report totals): literate 57.4 (women 15-24); adjusted NAR 61.0 primary / 23.7 secondary; attending primary 32.9 (secondary age); survival 78.1; completion (GIR) 76.4; transition 66.6; GPI 1.05 / 0.84. NOT IN THIS ROUND: ED.2 school readiness, ED.3 net intake (no schema topic); out-of-school (not printed).

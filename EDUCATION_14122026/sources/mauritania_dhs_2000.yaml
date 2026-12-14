@@ -1,0 +1,28 @@
+# =====================================================================
+# MAURITANIA DHS 2000 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Mauritania/). Provenance as in
+# indicators/health/sources/mauritania_dhs_2000.yaml; read in place, nothing downloaded.
+# =====================================================================
+country: Mauritania
+iso3: MRT
+indicator: Education
+survey: Mauritania DHS 2000
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Office National de la Statistique (ONS, now ANSADE), with ORC Macro (MEASURE DHS+) -- copy from The DHS Program (fallback)
+publication_code: Enquête Démographique et de Santé Mauritanie 2000-2001 (EDSM 2000-01, final report, 2001)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://dhsprogram.com/pubs/pdf/FR127/FR127.pdf"
+  path: indicators/health/source_data/Mauritania/mauritania_dhs_2000_final_report.pdf
+
+parser: mauritania_dhs_2000_edu
+geography: Total country
+
+notes: >
+  DHS-4 education tables (French) with Mauritania's own category set (Koranic only, Mahadra-based primary / secondary 1st and 2nd cycle), rendered one-to-one in English in category, every background characteristic as printed: household-population attainment age 6+ by sex (2.4.1/2.4.2), attainment of women 15-49 and men 15-59 side by side (2.11; women's 50-59 cells print NA and are not emitted), literacy of women 15-49 / men 15-59 (2.13; no % literate is printed and none is derived). CROSS-CHECK (report totals): no education 32.9 (female hh) / 23.8 (male hh) / 30.5 (women) / 21.2 (men), Koranic only 23.4 (male hh), higher 5.5 (men), secondary or higher 14.9 (women, literacy table), cannot read 34.9 (men). NOT IN THIS ROUND: 2.5 attendance by age group x sex x residence (not a NAR/GAR), 2.12 reasons for leaving school, median years (not printed).

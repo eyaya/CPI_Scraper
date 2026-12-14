@@ -1,0 +1,27 @@
+# =====================================================================
+# DJIBOUTI -- Annuaire Statistique Edition 2025, chapitre 2.5 Education
+# read in place from indicators/trade/source_data/Djibouti/Annuaire_Statistique_2025.pdf (retained by another indicator)
+# =====================================================================
+country: Djibouti
+iso3: DJI
+indicator: Education
+survey: "Djibouti Education Statistics (INSTAD Annuaire Statistique)"
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique de Djibouti (INSTAD, ex-DISED)"
+publication_code: "Annuaire Statistique Edition 2025, chapitre 2.5 Education"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://instad.dj/ (Annuaire Statistique 2025; file retained by the trade indicator)"
+  path: indicators/trade/source_data/Djibouti/Annuaire_Statistique_2025.pdf
+
+parser: djibouti_annuaire_2025_edu
+geography: Total country
+
+notes: >
+  Enrolment (total public+private and public) in primary, middle, general secondary 2018-19 to 2022-23 and technical education + vocational training 2019-20 to 2022-23. Source line MENFOP/DP yearbook; published by the NSO. CROSS-CHECK: primary 2022-23 73,213; public primary 2018-19 56,427.

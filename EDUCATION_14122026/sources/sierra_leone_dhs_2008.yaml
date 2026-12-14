@@ -1,0 +1,41 @@
+# =====================================================================
+# SIERRA LEONE DHS 2008 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Sierra_Leone/;
+# Stats SL's own copy via Wayback, as in
+# indicators/health/sources/sierra_leone_dhs_2008.yaml). Read in place.
+# =====================================================================
+country: Sierra Leone
+iso3: SLE
+indicator: Education
+survey: Sierra Leone DHS 2008
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Statistics Sierra Leone (SSL), with Ministry of Health and Sanitation and Macro International (MEASURE DHS)
+publication_code: Sierra Leone Demographic and Health Survey 2008 (final report, 2009)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20201116112120id_/https://www.statistics.sl/images/StatisticsSL/Documents/sierra_leone_demographic_and_health_survey_report_2008.pdf"
+  path: indicators/health/source_data/Sierra_Leone/sierra_leone_dhs_2008_final_report.pdf
+
+parser: sierra_leone_dhs_2008_edu
+geography: Total country
+
+notes: >
+  7 DHS-5 education tables, every background characteristic as printed
+  (residence, 4 regions, wealth): household attainment age 6+ by sex
+  (2.5.1/2.5.2, 7 categories incl. don't know/missing + median years), NAR/GAR
+  by sex with GPIs, primary 6-11 and secondary 12-17 (2.6), attainment and
+  literacy of women and men 15-49 with the men's 50-59 extension under "Men age
+  15-59" (3.2.x, 3.3.x). Pages via the health round's orientation-aware reader.
+  CROSS-CHECK (report totals): NAR primary 61.7, GAR primary 92.6, NAR
+  secondary 27.9, GAR secondary 47.1, GPI GAR secondary 0.67, no education 58.0
+  (female hh) / 65.9 (women) / 48.4 (men 15-49) / 50.1 (men 15-59), median
+  years 1.2 (men 15-49), literate 26.2 (women) / 45.0 (men 15-49) / 43.5 (men
+  15-59).
+  NOT IN THIS ROUND: Table 2.4 (attendance by orphanhood); repetition/drop-out
+  (narrative only); organised learning, out-of-school, completion.

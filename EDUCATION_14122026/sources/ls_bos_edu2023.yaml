@@ -1,0 +1,44 @@
+# =====================================================================
+# LESOTHO -- BUREAU OF STATISTICS, 2023 EDUCATION STATISTICS REPORT
+# (December 2024) -- NSO'S OWN FILE (live, ZIP holding the PDF).
+# www.bos.gov.ls/publications.htm (Demography division)
+# =====================================================================
+country: Lesotho
+iso3: LSO
+indicator: Education
+survey: Lesotho Education Statistics (BOS)
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Bureau of Statistics (BOS), Lesotho
+publication_code: 2023 Education Statistics Report
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.bos.gov.ls/Bos_Reports/Copy%20of%20Demography/2023_Education_Report.zip"
+  save_as: lesotho_bos_education_report_2023.zip
+  inner_suffix: .pdf
+  download_timeout: 300
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.bos.gov.ls/Bos_Reports/Copy%20of%20Demography/2023_Education_Report.zip"
+    save_as: lesotho_bos_education_report_2023.zip
+    inner_suffix: .pdf
+
+parser: ls_bos_edu2023_edu
+geography: Total country
+
+notes: >
+  Trend tables: ECCD GER by sex 2016-2023 and reception-class enrolment
+  2010-2023; primary GER/NER by sex, GPI, PTR 2011-2023 and enrolment
+  2013-2023; transition grade 7->8 (2011-2022) and 10->11 (2012-2022) by sex;
+  secondary GER/NER by sex, GPI, PTR 2011-2023; lower/upper secondary GER/NER
+  2020-2023. Figures originate in the Ministry of Education school census;
+  published by the NSO. WITHHELD: 2020 secondary GER (total below both
+  sexes) and 2023 secondary NER (Tables 4.6 and 4.7 disagree).
+  CROSS-CHECK: primary GER 2011 113; primary enrolment 2023 311,814.

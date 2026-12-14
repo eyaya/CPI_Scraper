@@ -1,0 +1,27 @@
+# =====================================================================
+# RWANDA -- EICV7 Poverty Profile, statistical tables (workbook)
+# read in place from indicators/poverty/source_data/Rwanda/EICV7_Tables_Rwanda_Poverty_Profile.xlsx (retained by another indicator)
+# =====================================================================
+country: Rwanda
+iso3: RWA
+indicator: Education
+survey: "Rwanda EICV7 2023/24"
+survey_type: household_survey
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "National Institute of Statistics of Rwanda (NISR)"
+publication_code: "EICV7 Poverty Profile, statistical tables (workbook)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://statistics.gov.rw/sites/default/files/documents/2025-05/EICV7_Tables_Rwanda_Poverty_Profile.xlsx"
+  path: indicators/poverty/source_data/Rwanda/EICV7_Tables_Rwanda_Poverty_Profile.xlsx
+
+parser: rwanda_eicv7_edu
+geography: Total country
+
+notes: >
+  Table 4.1 literacy 15-24 and primary / secondary net attendance for EICV5 2016/17 and EICV7 2023/24 (own rounds) by province, urban/rural and consumption quintile; Table 6.4 EICV7 totals: gross primary / secondary rate, primary promotion rate, computer literacy 15-24, ever attended school 6+. CROSS-CHECK: EICV7 primary NAR 92.8 (= Table 6.4), EICV5 87.6.

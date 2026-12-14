@@ -1,0 +1,36 @@
+# =====================================================================
+# BURUNDI MICS 2005 -- EDUCATION TABLES, from the report the health indicator
+# already retains, read in place through shared_copy: nothing downloaded or
+# copied. Provenance as in indicators/health/sources/burundi_mics_2005.yaml.
+# =====================================================================
+country: Burundi
+iso3: BDI
+indicator: Education
+survey: Burundi MICS 2005
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut de Statistiques et d'Études Économiques du Burundi (ISTEEBU, now INSBU);
+  UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Enquête Nationale d'Évaluation des Conditions de vie de l'Enfant et de la
+  Femme au Burundi - 2005 (MICS3), Rapport définitif
+frequency: ad_hoc
+verify_ssl: false
+discover:
+  method: shared_copy
+  url: https://web.archive.org/web/20220124071345id_/https://mics-surveys-prod.s3.amazonaws.com/MICS3/Eastern%20and%20Southern%20Africa/Burundi/2005/Final/Burundi%202005%20MICS_French.pdf
+  path: indicators/health/source_data/Burundi/burundi_mics_2005_final_report.pdf
+parser: burundi_mics_2005_edu
+geography: Total country
+notes: '5 MICS3 French education tables, rows rebuilt against the printed labels as in the
+  health module (5 regions): pre-school attendance at 36-59 months and of first-graders (ED.1),
+  net primary attendance 7-12 by sex (ED.3), net primary completion (MICS3 definition; the
+  report''s text gives 7.2 where the table prints 3.5 -- table kept) and transition (ED.6),
+  GPIs of the NAR (ED.7), literacy of women 15-24 (ED.8). WITHHELD, corrupt in the PDF: ED.4
+  (Est/Sud labels swapped, wealth rows repeat the region rows) and ED.5 (wealth rows repeat
+  sex/region rows, Total shifted). UNICEF MICS copy (fallback), as in health. CROSS-CHECK
+  (printed national totals): early_learning_participation pre_primary = 4.7; early_learning_participation
+  pre_primary = 1.7; net_attendance_ratio primary = 70.8; net_attendance_ratio primary female
+  = 69.5; completion_rate primary = 3.5; transition_rate secondary = 13.6; gender_parity_index
+  primary = 0.96; gender_parity_index secondary = 0.78; literacy_rate all female = 53.1.'

@@ -1,0 +1,35 @@
+# =====================================================================
+# SEYCHELLES -- NBS STATISTICAL ABSTRACT 2007 (PUBLISHED 2008) -- EDUCATION CHAPTER -- NSO'S OWN FILE (live;
+# www.nbs.gov.sc answers scripted clients with 403, so the copy retained on
+# 2026-12-12 is read through the fallback).
+# =====================================================================
+country: Seychelles
+iso3: SYC
+indicator: Education
+survey: Seychelles Education Statistics (NBS Statistical Abstract)
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS), Seychelles
+publication_code: "Statistical Abstract 2007 (published 2008)"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.nbs.gov.sc/downloads/57-abstract-2007/download"
+  save_as: seychelles_statistical_abstract_2007.pdf
+  download_timeout: 300
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.nbs.gov.sc/downloads/57-abstract-2007/download"
+    save_as: seychelles_statistical_abstract_2007.pdf
+
+parser: seychelles_abstract_2007_edu
+geography: Total country
+
+notes: >
+  Table 90 school enrolment by level 2004-2008: creche, primary, special education, secondary S1-S5, post-secondary non-tertiary (own population). Levels sum to the printed TOTAL each year. Source line: Education Planning Division, Ministry of Education; published by the NSO. CROSS-CHECK: primary 2004 9,504; secondary 2008 7,542.

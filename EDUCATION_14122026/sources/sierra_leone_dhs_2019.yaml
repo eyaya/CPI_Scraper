@@ -1,0 +1,40 @@
+# =====================================================================
+# SIERRA LEONE DHS 2019 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Sierra_Leone/; Stats
+# SL's own file via Wayback -- see indicators/health/sources/sierra_leone.yaml).
+# Read in place, nothing downloaded or copied.
+# =====================================================================
+country: Sierra Leone
+iso3: SLE
+indicator: Education
+survey: Sierra Leone DHS 2019
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Statistics Sierra Leone (Stats SL), with ICF (The DHS Program)
+publication_code: Sierra Leone Demographic and Health Survey 2019 (final report, 2020)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20210817045556id_/http://www.statistics.sl/images/StatisticsSL/Documents/2019SLDHS/SIERRA_LEONE_2019_DHS_REPORT.pdf"
+  path: indicators/health/source_data/Sierra_Leone/sierra_leone_dhs_2019_final_report.pdf
+
+parser: sierra_leone_dhs_2019_edu
+geography: Total country
+
+notes: >
+  8 DHS-7 education tables, every background characteristic as printed (5
+  provinces as region, 16 districts): household attainment age 6+ by sex
+  (2.12.1/2.12.2, distribution + median years), NAR/GAR by sex with GPIs for
+  primary (6-11) and secondary (12-17) (2.13), attainment and literacy of women
+  and men 15-49 (3.2.x, 3.3.x; men's 15-59 extension rows kept under population
+  "Men age 15-59").
+  CROSS-CHECK (report totals): NAR primary 86.8, GAR primary 128.0, NAR
+  secondary 45.1, GAR secondary 72.4, GPI NAR primary 1.04, median years 1.2
+  (female hh pop) / 2.8 (male), no education 45.5 (women) / 29.2 (men), literate
+  42.8 (women) / 62.2 (men 15-49) / 58.9 (men 15-59).
+  NOT IN THIS ROUND: organised learning participation (not tabulated), out-of-
+  school, completion and learning-outcome rates.

@@ -1,0 +1,43 @@
+# =====================================================================
+# ZIMBABWE 2022 POPULATION AND HOUSING CENSUS -- GENDER THEMATIC REPORT
+# (ZIMSTAT, December 2024) -- NSO'S OWN FILE (live).
+# The 2022 PHC preliminary education report (phc2022/2022_PHC_Education_
+# Report.pdf) now 404s on zimstat.co.zw and its Wayback capture is truncated
+# at 1 MiB; this thematic report's education chapter is read instead.
+# =====================================================================
+country: Zimbabwe
+iso3: ZWE
+indicator: Education
+survey: Zimbabwe PHC 2022
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Zimbabwe National Statistics Agency (ZIMSTAT)
+publication_code: 2022 Population and Housing Census - Gender Thematic Report (December 2024)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://zimstat.co.zw/wp-content/uploads/Census/Zimbabwe_2022_PHC_Gender_thematic_FINAL_DRAFT_Jan_25.pdf"
+  save_as: zimbabwe_phc_2022_gender_thematic_report.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://zimstat.co.zw/wp-content/uploads/Census/Zimbabwe_2022_PHC_Gender_thematic_FINAL_DRAFT_Jan_25.pdf"
+    save_as: zimbabwe_phc_2022_gender_thematic_report.pdf
+
+parser: zw_phc2022_gender_edu
+geography: Total country
+
+notes: >
+  Chapter 4: GAR/NAR primary and lower secondary by sex for 2012 and 2022
+  (Table 4.8; 2012 goes to round "Zimbabwe PHC 2012"); literacy rate 15+ by
+  age, residence and sex (4.9); highest level completed, women / men 20+, by
+  age and urban/rural/total (4.10/4.11); completion of lower secondary or
+  higher (4.13). Sex-specific figures only (no both-sexes value printed).
+  CROSS-CHECK: female primary GAR 2012 103; male lower-secondary NAR 2022
+  61.5; attainment rows sum to 100.

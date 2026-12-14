@@ -1,0 +1,43 @@
+# =====================================================================
+# THE GAMBIA MICS 2018 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Gambia/; GBoS's own
+# file -- see indicators/health/sources/gambia_mics_2018.yaml). Read in place.
+# =====================================================================
+country: Gambia
+iso3: GMB
+indicator: Education
+survey: Gambia MICS 2018
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Gambia Bureau of Statistics (GBoS); UNICEF (Global MICS Programme)
+publication_code: The Gambia Multiple Indicator Cluster Survey 2018, Survey Findings Report
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.gbosdata.org/downloads-file/227-the-mics-6-survey-findings-report"
+  path: indicators/health/source_data/Gambia/gambia_mics_2018_final_report.pdf
+
+parser: gambia_mics_2018_edu
+geography: Total country
+
+notes: >
+  11 MICS6 education tables, every background characteristic as printed (8
+  LGAs as region); official ages primary 7-12, lower secondary 13-15, upper
+  secondary 16-18: literacy distribution + % literate, women / men 15-49
+  (SR.6.1W/M); ECE 36-59 months (LN.1.1); organised learning / adjusted NAR one
+  year before the entry age of 7 (LN.1.2; the N header prints the template's
+  "age 5"); adjusted NAR and out-of-school by sex (LN.2.3/2.4/2.6); gross intake,
+  completion (15-17 / 18-20 / 21-23) and transition (LN.2.7); GPIs (LN.2.8);
+  foundational reading / numeracy 7-14 (LN.4.1/4.2). In LN.4.x labels centred
+  around their numbers are rejoined and three counts the extraction moved off
+  their rows are put back (each checked against the sum of its parts).
+  CROSS-CHECK (report totals): literate 48.1 (women) / 63.4 (men); ECE 23.8;
+  adjusted NAR one year before entry 74.6; ANAR 78.1 / 44.2 / 30.7; OOS 18.4 /
+  26.2 / 40.5; GIR primary 65.8; completion 65.5 / 45.8 / 29.2; transition 96.7;
+  GPI primary 1.06 / lower sec 1.30; foundational reading 12.4, numeracy 8.6.
+  NOT IN THIS ROUND: school readiness, primary entry, age for grade, support for
+  learning, component tasks, the wealth/area parity ratios under LN.2.8.

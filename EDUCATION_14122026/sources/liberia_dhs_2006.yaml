@@ -1,0 +1,40 @@
+# =====================================================================
+# LIBERIA DHS 2006-07 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Liberia/). LISGIS's
+# own file via its Wayback `id_` capture (see
+# indicators/health/sources/liberia_dhs_2006.yaml); read in place.
+# =====================================================================
+country: Liberia
+iso3: LBR
+indicator: Education
+survey: Liberia DHS 2006
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Liberia Institute of Statistics and Geo-Information Services (LISGIS), with Ministry of Health and Social Welfare, National AIDS and STI Control Program and Macro International (MEASURE DHS)
+publication_code: Liberia Demographic and Health Survey 2007 (final report, 2008)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20240710032553id_/https://lisgis.gov.lr/admin_area/surveys/pdf/2024062518243082007%20LDHS%20FR201.pdf"
+  path: indicators/health/source_data/Liberia/liberia_dhs_2007_final_report.pdf
+
+parser: liberia_dhs_2006_edu
+geography: Total country
+
+notes: >
+  DHS-5 education tables, read with the health module's page reader, every
+  background characteristic as printed (regions as zone): household
+  attainment age 6+ by sex (2.4.1/2.4.2, 5 categories topped by "secondary or
+  higher" + don't know/missing + median years), NAR/GAR by sex with GPIs for
+  primary (6-11) and secondary (12-17) (2.5), attainment and literacy of women
+  and men 15-49 (3.2.x, 3.3.x). Fieldwork Dec 2006 - Apr 2007 -> period 2006.
+  CROSS-CHECK (report totals): NAR primary 40.0, GAR primary 82.7, NAR
+  secondary 19.6, GAR secondary 45.5, GPI NAR primary 0.93; median years 0.0 /
+  1.7 (female / male hh pop), 5.8 (men); no education 55.8 / 39.2 (female /
+  male hh pop), 42.4 (women), 17.6 (men); literate 40.8 (women) / 70.3 (men).
+  NOT IN THIS ROUND: organised learning, out-of-school and completion rates
+  (not tabulated).

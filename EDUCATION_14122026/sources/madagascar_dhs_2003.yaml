@@ -1,0 +1,35 @@
+# =====================================================================
+# MADAGASCAR DHS 2003 -- EDUCATION TABLES, from the report the health indicator
+# already retains, read in place through shared_copy: nothing downloaded or
+# copied. Provenance as in indicators/health/sources/madagascar_dhs_2003.yaml.
+# =====================================================================
+country: Madagascar
+iso3: MDG
+indicator: Education
+survey: Madagascar DHS 2003
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INSTAT), with ORC Macro (MEASURE DHS)
+publication_code: Enquête Démographique et de Santé de Madagascar (EDSMD-III) 2003-2004 (rapport
+  final, 2005)
+frequency: ad_hoc
+verify_ssl: false
+discover:
+  method: shared_copy
+  url: https://www.instat.mg/documents/upload/main/INSTAT_EDSMD-III_2003-2004_28-02-2005.pdf
+  path: indicators/health/source_data/Madagascar/madagascar_dhs_2003_final_report.pdf
+parser: madagascar_dhs_2003_edu
+geography: Total country
+notes: '8 French education tables, every background characteristic as printed (residence Capitale/Autres
+  villes/Ensemble urbain/Rural, 6 provinces): household attainment age 6+ by sex (2.5.1/2.5.2,
+  median years), NAR/GAR by sex, de jure, primary (6-10) and secondary (11-17), with one GPI
+  of the GAR printed multiplied by 100 and kept as printed (2.6), attainment and literacy
+  of women 15-49 and men 15-59 (3.2.x, 3.3.x). NOT IN THIS ROUND: organised learning, out-of-school
+  and completion rates (not tabulated). CROSS-CHECK (printed national totals): net_attendance_ratio
+  primary = 75.0; gross_attendance_ratio primary = 117.1; net_attendance_ratio secondary =
+  18.4; gross_attendance_ratio secondary = 24.6; median_years_schooling all female = 2.0;
+  median_years_schooling all male = 2.1; attainment all female Sans instruction = 21.9; median_years_schooling
+  all female = 3.5; median_years_schooling all male = 3.7; literacy_rate all female = 71.0;
+  literacy_rate all male = 75.2.'

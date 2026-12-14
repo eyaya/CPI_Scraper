@@ -1,0 +1,28 @@
+# =====================================================================
+# BENIN MICS 2021 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Benin/). Provenance as in
+# indicators/health/sources/benin_mics_2021.yaml; read in place, nothing downloaded or copied.
+# =====================================================================
+country: Benin
+iso3: BEN
+indicator: Education
+survey: Benin MICS 2021
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et de la Démographie (INStaD); UNICEF (Global MICS Programme)
+publication_code: Enquête par Grappes à Indicateurs Multiples, Bénin, 2021-2022, Rapport des résultats de l'enquête (MICS6, INStaD 2023)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20240729232626id_/https://instad.bj/images/docs/insae-statistiques/enquetes-recensements/MICS/Benin%20MICS%202021-2022%20SFR%2020231222_ECDI&Malaria%20Adjusted.pdf"
+  path: indicators/health/source_data/Benin/benin_mics_2021_final_report.pdf
+
+parser: benin_mics_2021_edu
+geography: Total country
+
+notes: >
+  MICS6 (French) education tables, every background characteristic as printed, Garçons/Filles/Total blocks read as sex: % literate women/men 15-49 (SR.6.1W/M), ECE attendance 36-59 months (LN.1.1), organised learning / adjusted NAR at age 5 (LN.1.2), adjusted NAR + out-of-school for primary 6-11, lower secondary 12-15, upper secondary 16-18 (LN.2.3/2.4/2.6), gross intake to last grade, completion (14-16, 18-20, 21-23) and transition rates (LN.2.7), GPIs of adjusted NARs (LN.2.8), foundational reading (French) and numeracy 7-14 + their GPIs (LN.4.1/4.2). CROSS-CHECK (report totals): literate 32.5 (women) / 51.9 (men), ECE 12.7, organised learning 59.9, ANAR 75.3 / 36.7 / 18.5, out-of-school 24.5 / 39.5 / 60.8, GIR primary 62.6, completion 51.9 / 25.4 / 12.5, GPI primary 0.94, reading 14.2, numeracy 17.0. NOT IN THIS ROUND: LN.2.1 readiness, LN.2.2 entry, LN.2.5 age for grade, LN.3.x parental involvement (no schema topic).

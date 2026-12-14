@@ -1,0 +1,30 @@
+# =====================================================================
+# MALI DHS 2006 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Mali/). Provenance as in
+# indicators/health/sources/mali_dhs_2006.yaml; read in place, nothing downloaded or copied.
+# =====================================================================
+country: Mali
+iso3: MLI
+indicator: Education
+survey: Mali DHS 2006
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Cellule de Planification et de Statistique (CPS/MS) and Direction Nationale de la Statistique et de l'Informatique (DNSI, now INSTAT), with Macro International (MEASURE DHS)"
+publication_code: "Enquête Démographique et de Santé du Mali 2006 (EDSM-IV, final report, 2007)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.instat-mali.org/laravel-filemanager/files/shares/pub/eds4-06_pub.pdf"
+  path: indicators/health/source_data/Mali/mali_dhs_2006_final_report.pdf
+
+parser: mali_dhs_2006_edu
+geography: Total country
+
+notes: >
+  Mali DHS 2006 (EDSM-IV, CPS/MS and DNSI with Macro International) -> education rows. Table-by-table scope, withheld rows and NOT IN THIS ROUND are documented
+  in indicators/education/parsers/mali_dhs_2006_edu.py. CROSS-CHECK (report totals):
+  net_attendance_ratio primary (De jure household population of primary school age (7-12 years)) = 42.8; gross_attendance_ratio primary (De jure household population of primary school age (7-12 years)) = 59.7; net_attendance_ratio secondary (De jure household population of secondary school age (13-18 years)) = 19.7; gross_attendance_ratio secondary (De jure household population of secondary school age (13-18 years)) = 28.0; attainment all female No education (De facto female household population age 6 and over) = 73.4; attainment all male No education (De facto male household population age 6 and over) = 63.9; attainment all female No education (Women age 15-49) = 78.2; attainment all male No education (Men age 15-59) = 60.2; literacy_rate all female (Women age 15-49) = 17.0; literacy_rate all male (Men age 15-59) = 37.2.

@@ -1,0 +1,42 @@
+# =====================================================================
+# MOZAMBIQUE IDS 2003 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Mozambique/), a
+# Wayback capture of INE Moçambique's own file (see
+# indicators/health/sources/mozambique_dhs_2003.yaml); read in place.
+# =====================================================================
+country: Mozambique
+iso3: MOZ
+indicator: Education
+survey: Mozambique DHS 2003
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE Moçambique), Ministério da Saúde (MISAU), with ORC Macro (MEASURE DHS+)
+publication_code: Moçambique Inquérito Demográfico e de Saúde (IDS) 2003 (relatório final, 2005)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20150409192403id_/http://www.ine.gov.mz/operacoes-estatisticas/inqueritos/inquerito-demografico-e-de-saude/ids-2003.pdf"
+  path: indicators/health/source_data/Mozambique/mozambique_ids_2003_relatorio_final.pdf
+
+parser: mozambique_dhs_2003_edu
+geography: Total country
+
+notes: >
+  6 DHS-4 education tables (Portuguese), every background characteristic as
+  printed (age, residence, 11 provinces, wealth quintile, sex): household
+  attainment age 6+ by sex with median years (2.6.1/2.6.2), NAR/GAR primary
+  6-12 and secondary 13-17 by sex + one GAR-based GPI (2.7, per its note),
+  REPETITION and DROPOUT rates of household members 5-24 by grade 1-7 of
+  primary (2.8), attainment + median years (3.2) and literacy (3.3) of women
+  15-49 and men 15-64.
+  CROSS-CHECK (report totals): no education 44.4 (female hh pop), NAR 59.7 /
+  7.6, GAR 94.9 / 18.1 (girls, secondary), GPI primary 0.8, repetition grade 1
+  25.7 / grade 7 21.0, no education 41.1 women / 17.3 men, median years 1.0 /
+  3.5, literate 37.5 women / 67.0 men.
+  Typography: 2.8's "[ 1.6" (25-49 cases per its note) carries the caution
+  flag; "Quintil de ri queza" heading repaired; no figure changed.
+  NOT IN THIS ROUND: Quadro 2.9.2 (orphanhood attendance).

@@ -1,0 +1,28 @@
+# =====================================================================
+# GUINEA DHS 2012 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Guinea/). Provenance as in
+# indicators/health/sources/guinea_dhs_2012.yaml; read in place, nothing downloaded.
+# =====================================================================
+country: Guinea
+iso3: GIN
+indicator: Education
+survey: Guinea DHS 2012
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), with ICF International (MEASURE DHS)
+publication_code: Enquête Démographique et de Santé et à Indicateurs Multiples (EDS-MICS) 2012 (final report, 2013)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.stat-guinee.org/images/Documents/Publications/INS/rapports_enquetes/INS_Enquete%20EDS-MICS%202012.pdf"
+  path: indicators/health/source_data/Guinea/guinea_dhs_2012_final_report.pdf
+
+parser: guinea_dhs_2012_edu
+geography: Total country
+
+notes: >
+  DHS-6 education tables (French), every background characteristic as printed: household-population attainment age 6+ by sex + median years (2.9.1/2.9.2), NAR/GAR by sex with GPIs for primary (6-11) and secondary (12-18) (2.10), attainment + median years and literacy of women and men 15-49 (+ men 15-59) (3.2.x, 3.3.x). Literacy's fifth (residual) category is not emitted: the header lists no-card / blind / missing but each row prints a single value, so its category cannot be read. CROSS-CHECK (report totals): NAR primary 48.5, GAR primary 77.5, NAR secondary 21.2, GAR secondary 34.1, no education 65.1 (female hh) / 47.4 (male hh) / 67.0 (women) / 40.2 (men), median years 0.1 (male hh) / 3.5 (men 15-59), literate 23.7 (women) / 54.4 (men 15-49) / 51.8 (men 15-59). NOT IN THIS ROUND: organised learning, out-of-school, completion, learning outcomes.

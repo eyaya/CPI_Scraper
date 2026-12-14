@@ -1,0 +1,37 @@
+# =====================================================================
+# CHAD MICS 2010 -- EDUCATION TABLES, from the report the health indicator
+# already retains, read in place through shared_copy: nothing downloaded or
+# copied. Provenance as in indicators/health/sources/chad_mics_2010.yaml.
+# =====================================================================
+country: Chad
+iso3: TCD
+indicator: Education
+survey: Chad MICS 2010
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique, des Études Économiques et Démographiques (INSEED);
+  UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Enquête par grappes à indicateurs multiples (MICS4) Tchad 2010, Rapport
+  final (mai 2011)
+frequency: ad_hoc
+verify_ssl: false
+discover:
+  method: shared_copy
+  url: https://web.archive.org/web/20220510033108id_/https://mics-surveys-prod.s3.amazonaws.com/MICS4/West%20and%20Central%20Africa/Chad/2010/Final/Chad%202010%20MICS_French.pdf
+  path: indicators/health/source_data/Chad/chad_mics_2010_final_report.pdf
+parser: chad_mics_2010_edu
+geography: Total country
+notes: '7 MICS4 French education tables, read directly by the shared MICS reader (22 regions,
+  residence, education, wealth, religion): literacy of women 15-24 (ED.1), first-graders who
+  attended pre-school (ED.2), adjusted NAR primary 6-11 and secondary 12-17 by sex (ED.4,
+  ED.5), survival to the last primary grade (ED.6), the MICS4 completion rate filed as gross
+  intake ratio to the last grade and the transition rate (ED.7), and the GPIs of the adjusted
+  NAR (ED.8). NOT READ: ED.3 net intake, ED.9 orphan ratio (not schema topics). UNICEF MICS
+  copy (fallback), as in health. CROSS-CHECK (printed national totals): literacy_rate all
+  female = 22.4; early_learning_participation pre_primary = 2.5; adjusted_net_attendance_rate
+  primary = 51.8; adjusted_net_attendance_rate primary female = 48.3; adjusted_net_attendance_rate
+  secondary = 16.7; survival_rate primary = 89.3; gross_intake_ratio_last_grade primary =
+  45.9; transition_rate secondary = 32.6; gender_parity_index primary = 0.87; gender_parity_index
+  secondary = 0.55.'

@@ -1,0 +1,34 @@
+# =====================================================================
+# TUNISIA RGPH 2014 -- VOLUME 4 "CARACTERISTIQUES D'EDUCATION DE LA
+# POPULATION" (INS) -- NSO'S OWN FILE (live). 85 pages, tables in a text layer.
+# =====================================================================
+country: Tunisia
+iso3: TUN
+indicator: Education
+survey: Tunisia RGPH 2014
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), Tunisia
+publication_code: "RGPH 2014, Volume 4 : Caracteristiques d'education de la population"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.ins.tn/sites/default/files-ftp1/files/publication/pdf/RGPH%202014-V4.pdf"
+  save_as: tunisia_rgph_2014_volume4_education.pdf
+  download_timeout: 300
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.ins.tn/sites/default/files-ftp1/files/publication/pdf/RGPH%202014-V4.pdf"
+    save_as: tunisia_rgph_2014_volume4_education.pdf
+
+parser: tunisia_rgph_2014_edu
+geography: Total country
+
+notes: >
+  Census 2014 (and the trend tables' 2004 column, round "Tunisia RGPH 2004"): illiteracy rate 10+ by sex, milieu (communal / non communal), age and governorate; level of instruction 10+ (%) by sex and milieu, % at higher level by governorate; population 3+ attending by cycle (%); school enrolment rates 3-5, 6-14, 19-24 by sex and milieu, 19-24 by governorate. Percentages and rates only -- counts are printed in thousands and are not rescaled. Repeats across tables checked equal and emitted once. CROSS-CHECK: illiteracy 19.3 (2004: 22.9); higher level 12.1; 6-14 enrolment 95.9 (2004: 95.1); 19-24 enrolment 40.9.

@@ -1,0 +1,41 @@
+# =====================================================================
+# LIBERIA -- EDUCATION STATISTICS REPORT 2021-2022 (Ministry of Education
+# Annual School Census) AS PUBLISHED BY LISGIS on its open-data API
+# (dataset moe-asc-education-observations; publisher LISGIS).
+# =====================================================================
+country: Liberia
+iso3: LBR
+indicator: Education
+survey: Liberia Education Statistics (MoE Annual School Census, LISGIS)
+survey_type: admin
+data_owner: nso
+tier: 1
+source_type: json
+agency: Liberia Institute of Statistics and Geo-Information Services (LISGIS); originator Ministry of Education
+publication_code: "Liberia Education Statistics Report 2021-2022, Annual School Census (LISGIS API)"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.lisgis.gov.lr/api/datasets/moe-asc-education-observations"
+  save_as: liberia_moe_asc_2021_22_lisgis.json
+  download_timeout: 300
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.lisgis.gov.lr/api/datasets/moe-asc-education-observations"
+    save_as: liberia_moe_asc_2021_22_lisgis.json
+
+parser: liberia_asc_2021_edu
+geography: Total country
+
+notes: >
+  National: 2021-22 enrolment by level and sex, GER by sex (recomputes from
+  enrolment / school-age population), NER, student-teacher and student-
+  qualified-teacher ratios, GPI; enrolment trend by level 2015-16, 2019-20,
+  2020-21. Ministry data published by the NSO (data_owner nso). WITHHELD: the
+  workbook's self-contradictory "students" by-sex cells for 2021-22 and the
+  LISGIS "Sectoral education indicators 2014-2024" series (repeated years,
+  female above total) -- see parser docstring.

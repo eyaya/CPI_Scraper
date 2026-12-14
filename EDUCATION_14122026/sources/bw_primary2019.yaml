@@ -1,0 +1,40 @@
+# =====================================================================
+# BOTSWANA -- PRIMARY SCHOOL STATS BRIEF 2019 (Statistics Botswana) -- NSO'S
+# OWN FILE via its Wayback `id_` capture of 2026-07-14 (statsbots.org.bw
+# answers scripted clients with HTTP 406).
+# =====================================================================
+country: Botswana
+iso3: BWA
+indicator: Education
+survey: Botswana Education Statistics (Statistics Botswana)
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Statistics Botswana
+publication_code: Primary School Stats Brief 2019
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20260714081124id_/https://www.statsbots.org.bw/sites/default/files/publications/Primary%20School%20Stats%20Brief%202019.pdf"
+  save_as: botswana_primary_stats_brief_2019.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.statsbots.org.bw/sites/default/files/publications/Primary%20School%20Stats%20Brief%202019.pdf"
+    save_as: botswana_primary_stats_brief_2019.pdf
+
+parser: bw_primary2019_edu
+geography: Total country
+
+notes: >
+  Primary GER/NER 2015-2019 (Table 2.9; 2010-2014 already read from the 2014
+  report, which the brief revises slightly; 2016 not available); primary
+  enrolment by sex 2017-2019 (Table 2.6; 2015 withheld -- Tables 2.6 and 2.16
+  print different totals); pupil-teacher and pupil-trained teacher ratios
+  2014-2019 (Table 2.16). CROSS-CHECK: NER 6-12 2019 94.9; enrolment 2019
+  371,616.

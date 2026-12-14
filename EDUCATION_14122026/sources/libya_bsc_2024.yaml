@@ -1,0 +1,35 @@
+# =====================================================================
+# LIBYA -- Statistical Book 2024 (bilingual), education chapter -- NSO'S OWN FILE (live).
+# =====================================================================
+country: Libya
+iso3: LBY
+indicator: Education
+survey: Libya Education Statistics (BSC Statistical Book)
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Bureau of Statistics and Census (BSC), Libya
+publication_code: "Statistical Book 2024 (bilingual), education chapter"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://bsc.ly/wp-content/uploads/2026/05/%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A-2024.pdf"
+  save_as: libya_bsc_statistical_book_2024.pdf
+  download_timeout: 600
+
+# fall back to the copy retained on 2026-12-11 if the host refuses scripted clients
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://bsc.ly/wp-content/uploads/2026/05/%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A-2024.pdf"
+    save_as: libya_bsc_statistical_book_2024.pdf
+
+parser: libya_bsc_2024_edu
+geography: Total country
+
+notes: >
+  Academic year 2023-2024: general-education enrolment by stage and sex (kindergarten, basic first / second part, secondary, religious, adult, total); basic and secondary enrolment by region (6) and sex; public-university enrolment total. Source lines: Ministry of Education / Ministry of Higher Education; published by the NSO. CROSS-CHECK: female + male = total on every row, regions sum to totals; general education total 1,887,466; universities 404,970. The 2023 Statistical Book prints the same academic year and is not read.
+  ADDED 2026-12-12: the stage table's printed "Class density" (pupils_per_class) for each stage and the total (26).

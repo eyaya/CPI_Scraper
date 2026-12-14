@@ -1,0 +1,28 @@
+# =====================================================================
+# CÔTE D'IVOIRE DHS 2021 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Cote_dIvoire/). Provenance as in
+# indicators/health/sources/cote_divoire.yaml; read in place, nothing downloaded or copied.
+# =====================================================================
+country: Cote_dIvoire
+iso3: CIV
+indicator: Education
+survey: Côte d'Ivoire DHS 2021
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS, now Agence Nationale de la Statistique - ANStat), with ICF (The DHS Program)
+publication_code: Enquête Démographique et de Santé de Côte d'Ivoire 2021 (EDS-CI 2021, final report, 2023)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20260523101623id_/https://www.anstat.ci/assets/projet/EDS2021.pdf"
+  path: indicators/health/source_data/Cote_dIvoire/cote_divoire_dhs_2021_final_report.pdf
+
+parser: cote_divoire_dhs_2021_edu
+geography: Total country
+
+notes: >
+  DHS-8 education tables (French), every background characteristic as printed: household-population attainment age 6+ and age 6-24 by sex + median years (2.9.1-2.9.4), NAR/GAR by sex with GPIs for primary (6-11) and secondary (12-18) (2.10, tabulated WITHOUT ABIDJAN: its Ensemble excludes Abidjan and the population says so), attainment and literacy of women and men 15-49 (+ men 15-59) (3.2.x, 3.3.x). CROSS-CHECK (report totals): NAR primary 69.2, GAR primary 92.8, NAR secondary 46.3, GAR secondary 70.5 (all excluding Abidjan), median years 1.2 (female hh pop 6+) / 3.3 (male) / 2.7 (female 6-24), no education 49.3 (women) / 33.9 (men), literate 44.6 (women) / 64.6 (men 15-49) / 62.8 (men 15-59). NOT IN THIS ROUND: organised learning (no table), out-of-school, completion, learning outcomes (not tabulated by DHS-8).

@@ -1,0 +1,40 @@
+# =====================================================================
+# LIBERIA DHS 2019-20 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Liberia/; LISGIS's own file via
+# Wayback -- see indicators/health/sources/liberia.yaml). Read in place.
+# =====================================================================
+country: Liberia
+iso3: LBR
+indicator: Education
+survey: Liberia DHS 2019
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Liberia Institute of Statistics and Geo-Information Services (LISGIS), with Ministry of Health and ICF (The DHS Program)
+publication_code: Liberia Demographic and Health Survey 2019-20 (final report, 2021)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20240710032545id_/https://lisgis.gov.lr/admin_area/surveys/pdf/2024062540683822019-20%20FR362.pdf"
+  path: indicators/health/source_data/Liberia/liberia_dhs_2019_20_final_report.pdf
+
+parser: liberia_dhs_2019_edu
+geography: Total country
+
+notes: >
+  8 DHS-7 education tables with Liberia's own school levels (elementary, junior
+  high, senior high, higher), every background characteristic as printed (15
+  counties as region, 5 statistical regions as zone; residence incl. Greater
+  Monrovia / Other urban): household attainment age 6+ by sex (2.12.1/2.12.2,
+  9-category distribution + median years), NAR/GAR by sex with GPIs for primary
+  (6-11) and secondary (12-17) (2.13), attainment and literacy of women and men
+  15-49 (3.2.x, 3.3.x; men's 15-59 extension rows under "Men age 15-59").
+  CROSS-CHECK (report totals): NAR primary 43.3, GAR primary 90.9, NAR secondary
+  25.5, GAR secondary 51.6, GPI NAR primary 1.10, median years 1.0 (female hh
+  pop) / 3.5 (male), no education 30.7 (women) / 13.0 (men), literate 52.0
+  (women) / 75.0 (men 15-49) / 74.3 (men 15-59).
+  NOT IN THIS ROUND: organised learning participation (not tabulated), out-of-
+  school, completion and learning-outcome rates.

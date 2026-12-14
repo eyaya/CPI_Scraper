@@ -1,0 +1,37 @@
+# =====================================================================
+# BOTSWANA PHC 2022 -- EDUCATION (Analytical Report Volume 3), from the report
+# the health indicator already retains (indicators/health/source_data/
+# Botswana/): Statistics Botswana's own file via its Wayback `id_` capture.
+# Read in place.
+# =====================================================================
+country: Botswana
+iso3: BWA
+indicator: Education
+survey: Botswana PHC 2022
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Statistics Botswana
+publication_code: Population and Housing Census 2022, Analytical Report Volume 3 (Gender, Disability, Nuptiality, Migration, and Urbanization), May 2025
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "http://web.archive.org/web/20250514233947id_/https://www.statsbots.org.bw/sites/default/files/Botswana%20Population%20%26%20Housing%20Census%202022-Analytical%20Report%20Volume%203%2C%20Gender%2C%20Disability%2C%20Nuptiality%2C%20Migration%20and%20%20Urbanization.pdf"
+  path: indicators/health/source_data/Botswana/botswana_phc_2022_analytical_report_vol3.pdf
+
+parser: botswana_census_2022_edu
+geography: Total country
+
+notes: >
+  Table 2: percentage of the population aged 2 and over by school attendance
+  status (still at school, completed, discontinued, never attended), total /
+  male / female, with the gender parity index (female % / male %). National
+  only.
+  CROSS-CHECK (report): still at school 29.1, completed (female) 54.1, never
+  attended (male) 12.8, GPI completed 1.05.
+  NOT IN THIS ROUND: Tables 5/6/6A (disability status within attendance
+  categories), Appendix Table 2 (attainment by cohort, broken digit grouping),
+  Table A.3 (education MPI indicators).

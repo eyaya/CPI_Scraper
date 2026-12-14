@@ -1,0 +1,35 @@
+# =====================================================================
+# GUINEA-BISSAU MICS2 2000 -- EDUCATION (national summary only), from the
+# report the health indicator already retains (indicators/health/source_data/
+# Guinea_Bissau/), INE Guinea-Bissau's own copy on stat-guinebissau.com (see
+# indicators/health/sources/guinea_bissau_mics_2000.yaml); read in place.
+# =====================================================================
+country: Guinea-Bissau
+iso3: GNB
+indicator: Education
+survey: Guinea-Bissau MICS 2000
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE Guiné-Bissau); UNICEF (MICS2)
+publication_code: Multiple Indicator Cluster Survey (MICS2) Guinea-Bissau 2000, Report
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.stat-guinebissau.com/Menu_principal/Pubica%C3%A7%C3%B5es/MICS/MICS-2000.pdf"
+  path: indicators/health/source_data/Guinea_Bissau/guinea_bissau_mics_2000_final_report.pdf
+
+parser: guinea_bissau_mics_2000_edu
+geography: Total country
+
+notes: >
+  The PDF prints only the narrative and the "Summary of Indicators"; the
+  standard tables are absent, so only NATIONAL figures exist. 5 rows: survival
+  to grade 4 (51.3) and grade 5 (43.2), net primary attendance (41.1), literacy
+  of the population 15+ (36.6), preschool attendance 36-59 months (6.5).
+  NOT EMITTED: "Brut primary school attendance rate" 72.0 -- its printed
+  definition repeats the NET rate's verbatim, so the row contradicts itself.
+  Sex/region splits appear only in the narrative and are not read.

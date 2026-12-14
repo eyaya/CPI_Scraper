@@ -1,0 +1,30 @@
+# =====================================================================
+# SENEGAL DHS 2012 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Senegal/). Provenance as in
+# indicators/health/sources/senegal_dhs_2012.yaml; read in place, nothing downloaded or copied.
+# =====================================================================
+country: Senegal
+iso3: SEN
+indicator: Education
+survey: Senegal DHS 2012
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Agence Nationale de la Statistique et de la Démographie (ANSD), Ministère de la Santé et de l'Action Sociale, with ICF International (MEASURE DHS)"
+publication_code: "Enquête Démographique et de Santé Continue (EDS-Continue) 2012-2013, Rapport final 1ère année (2013)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.ansd.sn/sites/default/files/2022-11/EDS-continue_2012-2013_0.pdf"
+  path: indicators/health/source_data/Senegal/senegal_dhs_2012_report.pdf
+
+parser: senegal_dhs_2012_edu
+geography: Total country
+
+notes: >
+  Senegal continuous DHS 2012-13 (EDS-Continue year 1, ANSD with ICF) -> education rows. Table-by-table scope, withheld rows and NOT IN THIS ROUND are documented
+  in indicators/education/parsers/senegal_dhs_2012_edu.py. CROSS-CHECK (report totals):
+  net_attendance_ratio primary (De facto household population of primary school age (6-11 years)) = 51.1; gross_attendance_ratio primary (De facto household population of primary school age (6-11 years)) = 78.3; net_attendance_ratio secondary (De facto household population of secondary school age (12-16 years)) = 24.5; gross_attendance_ratio secondary (De facto household population of secondary school age (12-16 years)) = 64.8; net_attendance_ratio primary female (De facto household population of primary school age (6-11 years)) = 51.8; gross_attendance_ratio secondary male (De facto household population of secondary school age (12-16 years)) = 66.9.

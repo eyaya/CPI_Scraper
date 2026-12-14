@@ -1,0 +1,28 @@
+# =====================================================================
+# BENIN DHS 2006 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Benin/). Provenance as in
+# indicators/health/sources/benin_dhs_2006.yaml; read in place, nothing downloaded.
+# =====================================================================
+country: Benin
+iso3: BEN
+indicator: Education
+survey: Benin DHS 2006
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et de l'Analyse Économique (INSAE, now INStaD), with the Programme National de Lutte contre le Sida and Macro International (MEASURE DHS)
+publication_code: Enquête Démographique et de Santé (EDSB-III), Bénin 2006 (rapport final, 2007)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20111113161822id_/http://www.insae-bj.org/2012/jupiter/metho/Enqu%eates/EDS/EDSB3/RapportEDS3.pdf"
+  path: indicators/health/source_data/Benin/benin_dhs_2006_final_report.pdf
+
+parser: benin_dhs_2006_edu
+geography: Total country
+
+notes: >
+  DHS-5 education tables (French), every background characteristic as printed: household-population attainment age 6+ by sex + median years (2.3.1/2.3.2; no don't-know column), NAR/GAR by sex with GPIs for primary (6-11) and secondary (12-18) (2.4), attainment (no median) and literacy of women and men 15-49; the men's tables extend to 15-64 (population 'Men age 15-64') (3.2.x, 3.4.x). CROSS-CHECK (report totals): NAR primary 64.3, GAR primary 88.2, NAR secondary 33.9, GAR secondary 46.8, no education 58.3 (female hh) / 37.1 (male hh) / 63.7 (women) / 33.0 (men 15-49) / 36.1 (men 15-64), median years 1.8 (male hh), literate 27.9 (women) / 57.1 (men 15-49) / 54.6 (men 15-64). NOT IN THIS ROUND: organised learning, out-of-school, completion, learning outcomes.

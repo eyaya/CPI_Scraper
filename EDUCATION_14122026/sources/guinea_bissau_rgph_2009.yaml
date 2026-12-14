@@ -1,0 +1,40 @@
+# =====================================================================
+# GUINEA-BISSAU RGPH 2009 -- "CARACTERÍSTICAS SÓCIO-CULTURAIS" thematic report
+# -- NSO'S OWN FILE (live), INE Guiné-Bissau census page
+#   www.stat-guinebissau.com/Menu_principal/IV_RGPH/RGPH.html
+# =====================================================================
+country: Guinea-Bissau
+iso3: GNB
+indicator: Education
+survey: Guinea-Bissau RGPH 2009
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE) Guiné-Bissau
+publication_code: "RGPH 2009 - Características sócio-culturais"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.stat-guinebissau.com/Menu_principal/IV_RGPH/rgph1/caracteristicas_socio_cultural.pdf"
+  save_as: guinea_bissau_rgph_2009_caracteristicas_socio_culturais.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.stat-guinebissau.com/Menu_principal/IV_RGPH/rgph1/caracteristicas_socio_cultural.pdf"
+    save_as: guinea_bissau_rgph_2009_caracteristicas_socio_culturais.pdf
+
+parser: guinea_bissau_rgph_2009_edu
+geography: Total country
+
+notes: >
+  Guinean-nationality population 6+: school attendance status, national
+  (Quadro 10) and urban / rural (Quadro 12); level of instruction of those who
+  attend or attended school, total (Quadro 13) and by sex (Quadro 14). Counts
+  and shares; categories checked to sum to each printed total. Ethnic-group
+  rows not read. Regional RGPH 2009 reports (8 regions + SAB) exist on the
+  same page and could add a region cut.

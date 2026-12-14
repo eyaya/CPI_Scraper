@@ -1,0 +1,30 @@
+# =====================================================================
+# ZIMBABWE MICS 2009 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Zimbabwe/); provenance in
+# indicators/health/sources/zimbabwe_mics_2009.yaml. Read in place, nothing downloaded.
+# =====================================================================
+country: Zimbabwe
+iso3: ZWE
+indicator: Education
+survey: Zimbabwe MICS 2009
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Zimbabwe National Statistics Agency (ZIMSTAT, formerly CSO); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Zimbabwe Multiple Indicator Monitoring Survey (MIMS) 2009, Report
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20220124071339id_/https://mics-surveys-prod.s3.amazonaws.com/MICS3/Eastern%20and%20Southern%20Africa/Zimbabwe/2009/Final/Zimbabwe%202009%20MICS_English.pdf"
+  path: indicators/health/source_data/Zimbabwe/zimbabwe_mics_2009_final_report.pdf
+
+parser: zimbabwe_mics_2009_edu
+geography: Total country
+
+notes: >
+  Zimbabwe MIMS 2009 report (ZIMSTAT, MICS3-programme round) -> education rows. Parser docstring (zimbabwe_mics_2009_edu.py) lists every table, the PDF
+  quirks handled and what is NOT in this round. Printed national totals
+  checked: see CHECKS in the module.

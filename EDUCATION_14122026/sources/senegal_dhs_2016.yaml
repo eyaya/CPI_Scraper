@@ -1,0 +1,30 @@
+# =====================================================================
+# SENEGAL DHS 2016 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Senegal/). Provenance as in
+# indicators/health/sources/senegal_dhs_2016.yaml; read in place, nothing downloaded or copied.
+# =====================================================================
+country: Senegal
+iso3: SEN
+indicator: Education
+survey: Senegal DHS 2016
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Agence Nationale de la Statistique et de la Démographie (ANSD), Ministère de la Santé et de l'Action Sociale, with ICF (The DHS Program)"
+publication_code: "Enquête Démographique et de Santé Continue (EDS-Continue) 2016 (rapport, 2017)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.ansd.sn/sites/default/files/2022-11/EDS-C%202016_0.pdf"
+  path: indicators/health/source_data/Senegal/senegal_dhs_2016_final_report.pdf
+
+parser: senegal_dhs_2016_edu
+geography: Total country
+
+notes: >
+  Senegal continuous DHS 2016 (EDS-Continue, ANSD with ICF) -> education rows. Table-by-table scope, withheld rows and NOT IN THIS ROUND are documented
+  in indicators/education/parsers/senegal_dhs_2016_edu.py. CROSS-CHECK (report totals):
+  net_attendance_ratio primary (De facto household population of primary school age (6-11 years)) = 49.8; gross_attendance_ratio primary (De facto household population of primary school age (6-11 years)) = 74.8; net_attendance_ratio secondary (De facto household population of secondary school age (12-18 years)) = 26.1; gross_attendance_ratio secondary (De facto household population of secondary school age (12-18 years)) = 66.9; attainment all female No education (Women age 15-49) = 48.6; median_years_schooling all female (Women age 15-49) = 1.2; literacy_rate all female (Women age 15-49) = 44.9; literacy_rate all male (Men age 15-49) = 61.7; literacy_rate all male (Men age 15-59) = 59.5; early_learning_participation pre_primary (Children age 3-5) = 33.9.

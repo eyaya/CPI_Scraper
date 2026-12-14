@@ -1,0 +1,35 @@
+# =====================================================================
+# GUINEA -- Annuaire statistique 2021, chapitre 6 Education
+# 
+# =====================================================================
+country: Guinea
+iso3: GIN
+indicator: Education
+survey: "Guinea Education Statistics (INS Annuaire statistique)"
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INS) Guinée"
+publication_code: "Annuaire statistique 2021, chapitre 6 Education"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.stat-guinee.org/images/Documents/Publications/INS/annuelles/annuaire/Annuaire_Statistique_2021_vf.pdf"
+  save_as: guinea_ins_annuaire_statistique_2021.pdf
+  download_timeout: 600
+
+# fall back to the copy retained on 2026-12-11 if the host refuses scripted clients
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.stat-guinee.org/images/Documents/Publications/INS/annuelles/annuaire/Annuaire_Statistique_2021_vf.pdf"
+    save_as: guinea_ins_annuaire_statistique_2021.pdf
+
+parser: guinea_ins_as2021_edu
+geography: Total country
+
+notes: >
+  Primary GER, NER and gross completion ratio by region (8 + Guinee) and sex, years 2015-2021 as printed (source line BSD/MEPU-A, republished by INS). Literacy 15+ by sex and urban/rural and by region compiled from INS surveys and the census: QUIBB 2002, EIBEP 2002-03, ELEP 2007, ELEP 2012, RGPH 2014, EHCVM 2018-19 (one round each; pre-2000 columns not read). WITHHELD: NER above 100 (Conakry 2017-2021, Kindia boys 2020-2021) and sex triplets with the total outside the girls/boys range. CROSS-CHECK: GER 2021 100.2; literacy RGPH 2014 32.0, EHCVM women 27.7.

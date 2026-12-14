@@ -1,0 +1,30 @@
+# =====================================================================
+# ZAMBIA DHS 2001-02 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Zambia/); provenance in
+# indicators/health/sources/zambia_dhs_2001.yaml. Read in place, nothing downloaded.
+# =====================================================================
+country: Zambia
+iso3: ZMB
+indicator: Education
+survey: Zambia DHS 2001
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Central Statistical Office (now Zambia Statistics Agency), Central Board of Health, with ORC Macro (MEASURE DHS+)
+publication_code: Zambia Demographic and Health Survey 2001-2002 (final report, 2003)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.zamstats.gov.zm/wp-content/uploads/2023/12/2001-02-ZDHS-Report.pdf"
+  path: indicators/health/source_data/Zambia/zambia_dhs_2001_final_report.pdf
+
+parser: zambia_dhs_2001_edu
+geography: Total country
+
+notes: >
+  Zambia DHS 2001-02 final report -> education rows. Parser docstring
+  (zambia_dhs_2001_edu.py) lists every table and what is NOT in this round.
+  Printed national totals checked (CHECKS): 12.

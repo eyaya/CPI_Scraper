@@ -1,0 +1,34 @@
+# =====================================================================
+# ALGERIA -- ONS ANNUAIRE STATISTIQUE, CHAPITRE VII EDUCATION (2010/11-2014/15
+# chapter, running head "n° 32") -- NSO'S OWN FILE (live, ons.dz article 2272).
+# =====================================================================
+country: Algeria
+iso3: DZA
+indicator: Education
+survey: Algeria Education Statistics (ONS)
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Office National des Statistiques (ONS)
+publication_code: "Annuaire Statistique de l'Algerie, Chapitre VII Education (2010/11-2014/15)"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.ons.dz/IMG/pdf/Education-2.pdf"
+  save_as: algeria_ons_annuaire_education_2010_2015.pdf
+  download_timeout: 300
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.ons.dz/IMG/pdf/Education-2.pdf"
+    save_as: algeria_ons_annuaire_education_2010_2015.pdf
+
+parser: algeria_ons_yearbook_1415_edu
+geography: Total country
+
+notes: >
+  Tableau 2 enrolment by level (primary, middle, secondary, higher-education graduation) for the school year 2010/11 ONLY -- the one year the series files (2000-2010) and the 2011/12-2015/16 chapter leave out; identical in the n. 30 and n. 31 chapters. Levels sum to the printed Total. CROSS-CHECK: primary 2010/11 3,345,885; higher education 1,077,945.

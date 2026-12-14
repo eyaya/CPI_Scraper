@@ -1,0 +1,39 @@
+# =====================================================================
+# LESOTHO DHS 2004 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Lesotho/): BOS's own file via
+# its Wayback `id_` capture. BOS a named implementing partner. Read in place.
+# =====================================================================
+country: Lesotho
+iso3: LSO
+indicator: Education
+survey: Lesotho DHS 2004
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Ministry of Health and Social Welfare (MOHSW) and Bureau of Statistics (BOS), with ORC Macro (MEASURE DHS)
+publication_code: Lesotho Demographic and Health Survey 2004 (final report, 2005)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20091113142148id_/http://www.bos.gov.ls/New%20Folder/Copy%20of%20Demography/Lesotho%20DHS%202004.pdf"
+  path: indicators/health/source_data/Lesotho/lesotho_dhs_2004_final_report.pdf
+
+parser: lesotho_dhs_2004_edu
+geography: Total country
+
+notes: >
+  8 DHS-4 education tables, every background characteristic as printed (ten
+  districts as region, ecological zones as zone): household attainment age 6+
+  by sex (2.3.1/2.3.2), current school attendance age 6-24 by age and sex
+  (2.4, Total-residence columns only), NAR/GAR by sex with the GAR gender parity
+  index for primary (6-12) and secondary (13-17) (2.5), attainment and literacy
+  of women 15-49 and men 15-59 (3.2.x, 3.3.x).
+  CROSS-CHECK (report totals): median years 4.8 (female hh pop) / 2.8 (male),
+  NAR primary 84.6, GAR primary 127.9, NAR secondary 20.7, GAR secondary 36.3,
+  GPI secondary 1.32, no education 2.0 (women) / 17.1 (men), median years men
+  5.0, literate 94.9 (women) / 75.2 (men).
+  NOT IN THIS ROUND: Table 2.4's urban / rural columns (would need a second
+  breakdown on age rows); out-of-school, completion, learning outcomes.

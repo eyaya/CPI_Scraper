@@ -1,0 +1,41 @@
+# =====================================================================
+# CABO VERDE IDSR-III 2018 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Cabo_Verde/), INE
+# Cabo Verde's own file (see indicators/health/sources/cabo_verde.yaml for the
+# provenance); read in place, nothing downloaded or copied.
+# =====================================================================
+country: Cabo_Verde
+iso3: CPV
+indicator: Education
+survey: Cabo Verde DHS 2018
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE) and Ministério da Saúde e da Segurança Social, with Utica International
+publication_code: III Inquérito Demográfico e de Saúde Reprodutiva (IDSR-III) 2018 (relatório final, 2020)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://bdmi.ine.cv/site_deploy_api/Uploads/20250401_162246_5dacda91-fad7-4825-8cb1-00598b3d243e.pdf"
+  path: indicators/health/source_data/Cabo_Verde/cabo_verde_dhs_2018_final_report.pdf
+
+parser: cabo_verde_dhs_2018_edu
+geography: Total country
+
+notes: >
+  4 education tables (Portuguese, non-ICF layout), every background
+  characteristic as printed (age, residence, 10 study domains, wealth quintile):
+  household-population attainment age 6+ by sex (2.12.1/2.12.2: 6 levels + Não
+  sabe/sem dados + median years) and attainment of women / men 15-49 (3.2.1/3.2.2;
+  men's 15-59 extension rows kept under population "Men age 15-59").
+  CROSS-CHECK (report totals): no schooling 13.3 (female hh pop) / 4.8 (male),
+  higher 11.3 (female hh pop), median years 5.7 / 6.0, no schooling 1.4 (women)
+  / 0.6 (men 15-49) / 1.3 (men 15-59), higher 19.8 (women), secondary
+  incomplete 40.5 (men).
+  NOT EMITTED: the 3.2.x years column, labelled "Número médio" (a mean, not the
+  median the schema holds); Tabela 2.11 (attendance by orphanhood).
+  NOT IN THIS ROUND: attendance ratios, literacy (only in the sampling-error
+  appendix), out-of-school and completion rates.

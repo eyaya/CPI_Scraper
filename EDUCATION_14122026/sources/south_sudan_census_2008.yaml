@@ -1,0 +1,27 @@
+# =====================================================================
+# SOUTH_SUDAN -- Southern Sudan Census Tables, 5th Sudan Population and Housing Census 2008, chapter 4 Education
+# read in place from indicators/labour/source_data/South_Sudan/South_Sudan_Census_Tables_2008.pdf (retained by another indicator)
+# =====================================================================
+country: South_Sudan
+iso3: SSD
+indicator: Education
+survey: "South Sudan Census 2008"
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Southern Sudan Centre for Census, Statistics and Evaluation (SSCCSE), now NBS South Sudan"
+publication_code: "Southern Sudan Census Tables, 5th Sudan Population and Housing Census 2008, chapter 4 Education"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://nbs.gov.ss/assets/images/South%20Sudan%20Census%20Tables.pdf"
+  path: indicators/labour/source_data/South_Sudan/South_Sudan_Census_Tables_2008.pdf
+
+parser: south_sudan_census_2008_edu
+geography: Total country
+
+notes: >
+  Literacy rate 6+, 10+, 15+, 15-24 (Table 4-1) and gross / net attendance ratios primary 6-13 and secondary 14-16 (Tables 4-2, 4-3) by urban/rural, state, sex, age group (literacy) and household head's education. CROSS-CHECK: literacy 15+ 26.8; primary GAR 52.5; secondary NAR 3.2.

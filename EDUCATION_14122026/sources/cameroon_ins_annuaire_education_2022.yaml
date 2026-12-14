@@ -1,0 +1,41 @@
+# =====================================================================
+# CAMEROON -- INS, ANNUAIRE STATISTIQUE DU SECTEUR DE L'EDUCATION ET DE LA
+# FORMATION 2021/2022 (VF 13.11.2023) -- NSO'S OWN FILE (live).
+# ins-cameroun.cm/statistique/annuaire-statistique-sectoriel-2021-2022-de-leducation-et-de-la-formation/
+# =====================================================================
+country: Cameroon
+iso3: CMR
+indicator: Education
+survey: Cameroon Education Statistics (INS sector yearbook)
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), Cameroun
+publication_code: Annuaire statistique du secteur de l'education et de la formation 2021/2022
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://ins-cameroun.cm/wp-content/uploads/2025/06/Annuaire-Sectoriel-de-lEducation-et-Formation-CMR-2022-VF-13.11.2023.pdf"
+  save_as: cameroon_ins_annuaire_education_formation_2022.pdf
+  download_timeout: 900
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://ins-cameroun.cm/wp-content/uploads/2025/06/Annuaire-Sectoriel-de-lEducation-et-Formation-CMR-2022-VF-13.11.2023.pdf"
+    save_as: cameroon_ins_annuaire_education_formation_2022.pdf
+
+parser: cameroon_ins_annuaire_education_2022_edu
+geography: Total country
+
+notes: >
+  Section IV.4 evolution of key indicators, 2016-17 to 2021-22, national:
+  pre-school / primary / 1st-cycle secondary gross enrolment rates and parity
+  indices, completion proxies (access to the last grade), transition rates,
+  repetition proportions (primary, 1st cycle, ESTP), primary pupil-teacher
+  ratio. Source SIGE, published by the NSO.
+  CROSS-CHECK: TBS primary 2016-17 115,5%; TBS 12-15 2021-22 52,08%.
+  NOT READ: regional 2021/22 tables (single year, already region-level DHS).

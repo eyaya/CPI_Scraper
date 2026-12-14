@@ -1,0 +1,73 @@
+country: Ghana
+iso3: GHA
+indicator: Education
+tier: 1
+source_type: api
+agency: Ghana Statistical Service (GSS) — StatsBank (PxWeb)
+publication_code: PHC 2021
+frequency: annual
+verify_ssl: false
+
+# --- API (PxWeb / JSON-stat2), multi-table ---
+# Four PHC 2021 education tables: highest level of education attained (3+),
+# school-attendance status (3+), currently attending school by level (3+), and
+# literacy status (6+). Ghana + 16 regions, all-localities total, both sexes +
+# male + female, all ages (and, where present, all education levels). Districts,
+# rural/urban and the age breakdown are deferred. NOTE: the all-localities label
+# is capitalised differently across tables ("All locality types" vs "All Locality
+# Types"); each table's exact label is used here and the parser matches locality
+# case-insensitively.
+api:
+  tables:
+    - table_url: "https://statsbank.statsghana.gov.gh/api/v1/en/PHC 2021 StatsBank/Education and Literacy/high_level_table.px"
+      topic: attainment
+      save_as: ghana_attainment.json
+      dimensions:
+        Highestleveledu: ["*"]
+        Locality: ["All locality types"]
+        Geographic_Area: &regions ["Ghana", "Western", "Central", "Greater Accra",
+          "Volta", "Eastern", "Ashanti", "Western North", "Ahafo", "Bono",
+          "Bono East", "Oti", "Northern", "Savannah", "North East", "Upper East",
+          "Upper West"]
+        Sex: ["*"]
+        Age: ["All ages"]
+    - table_url: "https://statsbank.statsghana.gov.gh/api/v1/en/PHC 2021 StatsBank/Education and Literacy/sch_attend_stat_table.px"
+      topic: school_attendance
+      save_as: ghana_school_attendance.json
+      dimensions:
+        Schoolattendancestatus: ["*"]
+        Locality: ["All locality types"]
+        Geographic_Area: *regions
+        Sex: ["*"]
+        Age: ["All ages"]
+    - table_url: "https://statsbank.statsghana.gov.gh/api/v1/en/PHC 2021 StatsBank/Education and Literacy/currently_attend_table.px"
+      topic: current_attendance
+      save_as: ghana_current_attendance.json
+      dimensions:
+        Ecucation_type: ["*"]
+        Locality: ["All Locality Types"]
+        Geographic_Area: *regions
+        Sex: ["*"]
+        Age: ["All ages"]
+    - table_url: "https://statsbank.statsghana.gov.gh/api/v1/en/PHC 2021 StatsBank/Education and Literacy/literacystatus_table_v2.px"
+      topic: literacy_status
+      save_as: ghana_literacy_status.json
+      dimensions:
+        Literacy_status: ["*"]
+        Education: ["Total"]
+        Locality: ["All Locality Types"]
+        Geographic_Area: *regions
+        Sex: ["*"]
+        Age: ["All ages"]
+
+parser: ghana_pxweb_education
+geography: Total country
+
+notes: >
+  Ghana GSS StatsBank PHC 2021 education & literacy. Four topics in one tidy file:
+  attainment (highest level of education of the 3+ population), school_attendance
+  (never / attending now / attended in the past), current_attendance (level
+  currently attending), and literacy_status (literate / not literate, 6+). Counts
+  of persons; GSS's "Total" rows and both-sexes totals emitted as published. Same
+  StatsBank backend as Ghana GDP / Population / labour. Deferred: districts,
+  rural/urban, age breakdown, language-of-literacy and currently-attending detail.

@@ -1,0 +1,43 @@
+# =====================================================================
+# SIERRA LEONE MICS 2010 (MICS4) -- EDUCATION TABLES, from the report the
+# health indicator already retains (indicators/health/source_data/Sierra_Leone/;
+# UNICEF's MICS copy, labelled as the fallback in
+# indicators/health/sources/sierra_leone_mics_2010.yaml). Read in place.
+# =====================================================================
+country: Sierra Leone
+iso3: SLE
+indicator: Education
+survey: Sierra Leone MICS 2010
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Statistics Sierra Leone (SSL); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Sierra Leone Multiple Indicator Cluster Survey 2010 (MICS4), Final Report
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20220121050050id_/https://mics-surveys-prod.s3.amazonaws.com/MICS4/West%20and%20Central%20Africa/Sierra%20Leone/2010/Final/Sierra%20Leone%202010%20MICS_English.pdf"
+  path: indicators/health/source_data/Sierra_Leone/sierra_leone_mics_2010_final_report.pdf
+
+parser: sierra_leone_mics_2010_edu
+geography: Total country
+
+notes: >
+  6 MICS4 education tables, every background characteristic as printed (4
+  regions, 14 districts), rows rebuilt with the health indicator's row matcher
+  against declared labels: literacy of young women 15-24 (ED.1), primary (6-11)
+  adjusted NAR by sex (ED.4; the "Missing" sex column not emitted), secondary
+  (12-17) adjusted NAR and % attending primary by sex (ED.5), survival to
+  grade 6 (ED.6), completion (MICS4 definition, 116.6) and transition (ED.7),
+  gender parity of the adjusted NARs (ED.8). "." cells and "(*)" read as
+  suppressed.
+  CROSS-CHECK (report totals): literate 48.3, adjusted NAR primary 74.3 (girls
+  75.6), adjusted NAR secondary 36.6, secondary-age attending primary 36.7,
+  survival 92.5, completion 116.6, transition 25.0, GPI 1.04 (primary) / 0.83
+  (secondary).
+  ROW REPAIRS: "Mother not in household" rejoined in ED.4 and ED.8; ED.8's
+  primary cells for it (".0 .0 .") read as suppressed, as ED.4 prints them.
+  NOT IN THIS ROUND: ED.2 school readiness, ED.3 primary entry.

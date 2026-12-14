@@ -1,0 +1,33 @@
+# =====================================================================
+# TUNISIA -- INS statistiques: 1er cycle de l'enseignement de base -- NSO'S OWN PAGE (live HTML table).
+# =====================================================================
+country: Tunisia
+iso3: TUN
+indicator: Education
+survey: Tunisia Education Statistics (INS)
+survey_type: admin
+data_owner: nso
+tier: 2
+source_type: html
+agency: Institut National de la Statistique (INS), Tunisia
+publication_code: "INS statistiques: 1er cycle de l'enseignement de base"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.ins.tn/statistiques/81"
+  save_as: tunisia_ins_statistiques_81.html
+  download_timeout: 120
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.ins.tn/statistiques/81"
+    save_as: tunisia_ins_statistiques_81.html
+
+parser: tunisia_ins_basic1_edu
+geography: Total country
+
+notes: >
+  Pupils enrolled in basic education first cycle (grades 1-6), male and female, 2015-2023 (no both-sexes total printed; none summed). Source line: Ministere de l'education; published by the NSO. CROSS-CHECK: male 2015 558,154; female 2023 579,432. Teachers (no ratio printed, none derived), exam results and infrastructure not read.

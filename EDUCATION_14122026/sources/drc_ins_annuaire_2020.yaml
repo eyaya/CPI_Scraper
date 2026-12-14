@@ -1,0 +1,45 @@
+# =====================================================================
+# DR CONGO -- INS, ANNUAIRE STATISTIQUE RDC 2020 (9th edition), education
+# chapter -- NSO'S OWN FILE via Wayback `id_` (2021-09-30); ins.cd does not
+# resolve (DNS) on 2026-12-12.
+# Emits two rounds: "DR Congo QUIBB 2016" (INS household survey indicators as
+# tabulated in the yearbook) and "DR Congo Education Statistics (INS
+# Annuaire)" (higher-education enrolment, source MESU).
+# =====================================================================
+country: DR_Congo
+iso3: COD
+indicator: Education
+survey: DR Congo QUIBB 2016
+survey_type: household_survey
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), RDC
+publication_code: Annuaire statistique RDC 2020
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20210930082801id_/http://www.ins.cd/wp-content/uploads/2021/09/ANNUAIRE-STAT.-2020_RDC.pdf"
+  save_as: drc_ins_annuaire_statistique_2020.pdf
+  download_timeout: 1200
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "http://web.archive.org/web/20210930082801id_/http://www.ins.cd/wp-content/uploads/2021/09/ANNUAIRE-STAT.-2020_RDC.pdf"
+    save_as: drc_ins_annuaire_statistique_2020.pdf
+
+parser: drc_ins_annuaire_2020_edu
+geography: Total country
+
+notes: >
+  EQUIBB 2016 (Tableaux 110, 126, 171): primary / secondary enrolment,
+  completion, survival, transition, repetition, parity and literacy by
+  residence and sex. WITHHELD (self-contradictory): primary NER / GER by
+  residence (urban/rural totals outside their own boys/girls values) and the
+  secondary GER (national below both urban and rural). Higher-education
+  students by sex 2014/15 (T131) and 2016 (T133), M + F = total checked.
+  CROSS-CHECK: primary NER 78,00; adult literacy women 53,20; higher-ed 2016
+  462 604.

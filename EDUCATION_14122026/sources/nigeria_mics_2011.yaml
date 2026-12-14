@@ -1,0 +1,44 @@
+# =====================================================================
+# NIGERIA MICS 2011 (MICS4) -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Nigeria/; NBS's own
+# file, as in indicators/health/sources/nigeria_mics_2011.yaml). Read in place.
+# =====================================================================
+country: Nigeria
+iso3: NGA
+indicator: Education
+survey: Nigeria MICS 2011
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS); UNICEF and UNFPA (global MICS programme)
+publication_code: Nigeria Multiple Indicator Cluster Survey 2011, Main Report
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://nigerianstat.gov.ng/download/145"
+  path: indicators/health/source_data/Nigeria/nigeria_mics_2011_final_report.pdf
+
+parser: nigeria_mics_2011_edu
+geography: Total country
+
+notes: >
+  6 MICS4 education tables, every background characteristic as printed (36
+  states + FCT, six zones): literacy of young women 15-24 (ED.1), primary (6-11)
+  adjusted NAR by sex (ED.4), secondary (12-17) adjusted NAR and % attending
+  primary by sex (ED.5), survival to grade 6 (ED.6), completion (MICS4
+  definition) and transition (ED.7), gender parity of the adjusted NARs (ED.8).
+  Pages via the health round's reader; reprinted rows kept once after checking
+  they agree.
+  CROSS-CHECK (report totals): literate 65.6, adjusted NAR primary 70.1 (boys
+  72.0), adjusted NAR secondary 54.2, secondary-age attending primary 20.8,
+  survival 96.5, completion 73.4, transition 70.6, GPI 0.94 (primary) / 1.00
+  (secondary).
+  ROW REPAIRS: ED.6's "Wealth index quintile" heading is broken over two lines
+  around an unlabelled row of 100.0s -- the heading is rejoined and the
+  unlabelled row not emitted (read as is, it filed the quintiles under mother's
+  education). "Mother not in household" is withheld from ED.5 and ED.8 because
+  the two printings contradict each other.
+  NOT IN THIS ROUND: ED.2 school readiness, ED.3 net intake (no schema topic).

@@ -1,0 +1,30 @@
+# =====================================================================
+# ETHIOPIA DHS 2000 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Ethiopia/); provenance in
+# indicators/health/sources/ethiopia_dhs_2000.yaml. Read in place, nothing downloaded.
+# =====================================================================
+country: Ethiopia
+iso3: ETH
+indicator: Education
+survey: Ethiopia DHS 2000
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Central Statistical Authority (CSA, now Ethiopian Statistical Service), with ORC Macro (MEASURE DHS+)"
+publication_code: "Ethiopia Demographic and Health Survey 2000 (final report, 2001)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20260716202722id_/https://ess.gov.et/wp-content/uploads/2026/07/dhs_survey_report_2000.pdf"
+  path: indicators/health/source_data/Ethiopia/ethiopia_dhs_2000_final_report.pdf
+
+parser: ethiopia_dhs_2000_edu
+geography: Total country
+
+notes: >
+  Ethiopia DHS 2000 final report (CSA, with ORC Macro) -> education rows. Parser docstring (ethiopia_dhs_2000_edu.py) lists every table, the PDF quirks
+  handled and what is NOT in this round. Printed national totals checked
+  (CHECKS): 10.

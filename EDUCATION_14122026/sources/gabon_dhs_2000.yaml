@@ -1,0 +1,33 @@
+# =====================================================================
+# GABON DHS 2000 -- EDUCATION TABLES, from the report the health indicator
+# already retains, read in place through shared_copy: nothing downloaded or
+# copied. Provenance as in indicators/health/sources/gabon_dhs_2000.yaml.
+# =====================================================================
+country: Gabon
+iso3: GAB
+indicator: Education
+survey: Gabon DHS 2000
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Direction Générale de la Statistique et des Études Économiques (DGSEE, now INSTAT
+  Gabon), with FNUAP and ORC Macro (MEASURE DHS+) -- copy from The DHS Program (fallback)
+publication_code: Enquête Démographique et de Santé, Gabon 2000 (EDSG-I, rapport final, 2001)
+frequency: ad_hoc
+verify_ssl: false
+discover:
+  method: shared_copy
+  url: https://dhsprogram.com/pubs/pdf/FR122/FR122.pdf
+  path: indicators/health/source_data/Gabon/gabon_dhs_2000_final_report.pdf
+parser: gabon_dhs_2000_edu
+geography: Total country
+notes: '3 French education tables, background characteristics as printed (age, residence incl.
+  Libreville/Port-Gentil, regions): highest level attained by the household population age
+  6+ by sex (2.4.1/2.4.2, 5 levels + ND, no median printed) and by women 15-49 / men 15-59
+  side by side (2.11). NOT READ: 2.5 and 2.12 (attendance by age band / by attainment in the
+  columns, no NAR/GAR); 2.13 literacy, printed rotated and transposed, cannot be put back
+  into rows. DHS Program copy (fallback), as in health. CROSS-CHECK (printed national totals):
+  attainment all female Aucun = 17.2; attainment all male Aucun = 12.0; attainment all female
+  Secondaire 1er cycle = 42.4; attainment all female Aucun = 5.7; attainment all male Supérieur
+  = 10.3; attainment all male Aucun = 7.9.'

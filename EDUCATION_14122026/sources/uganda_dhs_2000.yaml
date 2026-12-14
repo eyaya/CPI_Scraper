@@ -1,0 +1,30 @@
+# =====================================================================
+# UGANDA DHS 2000-01 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Uganda/); provenance in
+# indicators/health/sources/uganda_dhs_2000.yaml. Read in place, nothing downloaded.
+# =====================================================================
+country: Uganda
+iso3: UGA
+indicator: Education
+survey: Uganda DHS 2000-01
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Uganda Bureau of Statistics (UBOS), with ORC Macro (MEASURE DHS+)"
+publication_code: "Uganda Demographic and Health Survey 2000-2001 (final report, 2001)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.ubos.org/wp-content/uploads/publications/03_2018Uganda_DHS_2000-01_Final_Report.pdf"
+  path: indicators/health/source_data/Uganda/uganda_dhs_2000_01_final_report.pdf
+
+parser: uganda_dhs_2000_edu
+geography: Total country
+
+notes: >
+  Uganda DHS 2000-2001 final report (UBOS, with ORC Macro) -> education rows. Parser docstring (uganda_dhs_2000_edu.py) lists every table, the PDF quirks
+  handled and what is NOT in this round. Printed national totals checked
+  (CHECKS): 10.

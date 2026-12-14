@@ -1,0 +1,34 @@
+# =====================================================================
+# NIGERIA -- National Literacy Survey, 2010 -- NSO'S OWN FILE (live), NBS e-library
+# (nigerianstat.gov.ng/elibrary/read/43).
+# =====================================================================
+country: Nigeria
+iso3: NGA
+indicator: Education
+survey: "Nigeria National Literacy Survey 2010"
+survey_type: household_survey
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS)
+publication_code: "National Literacy Survey, 2010"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://nigerianstat.gov.ng/download/43"
+  save_as: nigeria_national_literacy_survey_2010.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://nigerianstat.gov.ng/download/43"
+    save_as: nigeria_national_literacy_survey_2010.pdf
+
+parser: nigeria_nls_2010_edu
+geography: Total country
+
+notes: >
+  NBS with NMEC. Children 6-14 never attended (count and %) and drop-out rate by sex and residence (Tables 3.2-3.3); youth and adult literacy in English and in any language by sex, residence (3.4-3.7) and state (3.8-3.9). The narrative's urban/rural adult rates disagree with Table 3.7; the tables are read. CROSS-CHECK: adult literacy any language 71.6; youth English female 71.4; drop-out 3.2.

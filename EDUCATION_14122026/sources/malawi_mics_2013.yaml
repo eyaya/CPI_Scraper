@@ -1,0 +1,30 @@
+# =====================================================================
+# MALAWI MICS 2013 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Malawi/); provenance in
+# indicators/health/sources/malawi_mics_2013.yaml. Read in place, nothing downloaded.
+# =====================================================================
+country: Malawi
+iso3: MWI
+indicator: Education
+survey: Malawi MICS 2013
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Statistical Office (NSO) of Malawi; UNICEF (global MICS programme)
+publication_code: Malawi MDG Endline Survey 2014 (MICS5), Main Report
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20161224143046id_/http://www.nsomalawi.mw/images/stories/data_on_line/demography/MDG%20Endline/MES%202014%20Report.pdf"
+  path: indicators/health/source_data/Malawi/malawi_mics_2013_final_report.pdf
+
+parser: malawi_mics_2013_edu
+geography: Total country
+
+notes: >
+  Malawi MICS 2013-14 (MDG Endline Survey 2014, NSO) -> education rows. Parser docstring (malawi_mics_2013_edu.py) lists every table, the PDF
+  quirks handled and what is NOT in this round. Printed national totals
+  checked: see CHECKS in the module.

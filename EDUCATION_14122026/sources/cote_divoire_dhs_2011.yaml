@@ -1,0 +1,28 @@
+# =====================================================================
+# CÔTE D'IVOIRE DHS 2011 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Cote_dIvoire/). Provenance as in
+# indicators/health/sources/cote_divoire_dhs_2011.yaml; read in place, nothing downloaded.
+# =====================================================================
+country: Cote_dIvoire
+iso3: CIV
+indicator: Education
+survey: Côte d'Ivoire DHS 2011
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), Ministère de la Santé et de la Lutte contre le Sida (MSLS), with ICF International (The DHS Program)
+publication_code: Enquête Démographique et de Santé et à Indicateurs Multiples 2011-2012 (EDS-MICS 2011-2012, final report, 2013)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20151113144009id_/http://www.ins.ci/EDS%20&%20MICS/EDS-MICS2011-2012_Rapport_Final.pdf"
+  path: indicators/health/source_data/Cote_dIvoire/cote_divoire_dhs_2011_final_report.pdf
+
+parser: cote_divoire_dhs_2011_edu
+geography: Total country
+
+notes: >
+  DHS-6 education tables (French), every background characteristic as printed: household-population attainment age 6+ by sex + median years (2.9.1/2.9.2), NAR/GAR by sex with GPIs for primary (6-11) and secondary (12-17) (2.10), attainment + median years and literacy of women and men 15-49 (+ men 15-59) (3.2.x, 3.3.x); literacy's combined residual column (no card / blind / missing) kept as one category as printed. CROSS-CHECK (report totals): NAR primary 68.1, GAR primary 95.2, NAR secondary 28.8, GAR secondary 47.0, no education 51.0 (female hh) / 36.2 (male hh) / 53.2 (women) / 34.3 (men), median years 2.1 (male hh) / 4.8 (men 15-59), literate 37.7 (women) / 60.8 (men 15-49) / 59.3 (men 15-59). NOT IN THIS ROUND: organised learning, out-of-school, completion, learning outcomes.

@@ -1,0 +1,30 @@
+# =====================================================================
+# RWANDA DHS 2014-15 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Rwanda/); provenance in
+# indicators/health/sources/rwanda_dhs_2014.yaml. Read in place, nothing downloaded.
+# =====================================================================
+country: Rwanda
+iso3: RWA
+indicator: Education
+survey: Rwanda DHS 2014
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Institute of Statistics of Rwanda (NISR), with the Ministry of Health and ICF International (The DHS Program)
+publication_code: Rwanda Demographic and Health Survey 2014-15 (final report, 2015)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://statistics.gov.rw/sites/default/files/documents/2025-01/Demographic%20and%20Health%20Survey%2020142015%20-%20Final%20report.pdf"
+  path: indicators/health/source_data/Rwanda/rwanda_dhs_2014_final_report.pdf
+
+parser: rwanda_dhs_2014_edu
+geography: Total country
+
+notes: >
+  Rwanda DHS 2014-15 final report -> education rows. Parser docstring
+  (rwanda_dhs_2014_edu.py) lists every table and what is NOT in this round.
+  Printed national totals checked (CHECKS): 13.

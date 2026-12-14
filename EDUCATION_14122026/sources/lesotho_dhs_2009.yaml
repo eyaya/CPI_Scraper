@@ -1,0 +1,42 @@
+# =====================================================================
+# LESOTHO DHS 2009 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Lesotho/). The DHS Program's
+# copy (FR241) is the labelled fallback, as for health. BOS a named partner of
+# the Ministry of Health and Social Welfare. Read in place.
+# =====================================================================
+country: Lesotho
+iso3: LSO
+indicator: Education
+survey: Lesotho DHS 2009
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Ministry of Health and Social Welfare (MOHSW), with the support of the Bureau of Statistics (BOS), and ICF Macro -- copy from The DHS Program (fallback)
+publication_code: Lesotho Demographic and Health Survey 2009 (final report, 2010)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://dhsprogram.com/pubs/pdf/FR241/FR241.pdf"
+  path: indicators/health/source_data/Lesotho/lesotho_dhs_2009_final_report.pdf
+
+parser: lesotho_dhs_2009_edu
+geography: Total country
+
+notes: >
+  8 DHS-5 education tables, every background characteristic as printed (ten
+  districts as region, ecological zones as zone): school attendance of children
+  10-14 by survivorship of parents (2.4: orphans vs both parents alive),
+  household-population attainment age 6+ by sex (2.5.1/2.5.2: 7 categories +
+  median years), NAR/GAR by sex with GPIs for primary (6-12) and secondary
+  (13-17) school (2.6), attainment and literacy of women and men 15-49 (3.2.x,
+  3.3.x; men's 15-59 extension rows kept under population "Men age 15-59").
+  CROSS-CHECK (report totals): attending school 92.8 (orphans) / 94.5 (both
+  parents alive), NAR primary 94.3, GAR primary 169.9, NAR secondary 34.3, GAR
+  secondary 46.7, median years 5.6 (female hh pop) / 3.4 (male), no education 1.2
+  (women) / 11.2 (men 15-49) / 12.9 (men 15-59), literate 96.9 (women) / 80.9
+  (men 15-49) / 79.8 (men 15-59).
+  NOT IN THIS ROUND: the orphan/non-orphan attendance ratio (not a schema
+  topic); out-of-school, completion and learning outcomes (not tabulated).

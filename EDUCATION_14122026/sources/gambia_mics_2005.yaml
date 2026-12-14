@@ -1,0 +1,41 @@
+# =====================================================================
+# GAMBIA MICS 2005/06 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Gambia/). GBoS's own
+# file (see indicators/health/sources/gambia_mics_2005.yaml); read in place,
+# nothing downloaded or copied.
+# =====================================================================
+country: Gambia
+iso3: GMB
+indicator: Education
+survey: Gambia MICS 2005
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Gambia Bureau of Statistics (GBoS), with DoSBSE, DoSHSW, NaNA and other national bodies; UNICEF and World Bank
+publication_code: The Gambia Multiple Indicator Cluster Survey 2005/2006 Report
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.gbosdata.org/downloads-file/225-the-gambia-multiple-indicator-cluster-survey-3"
+  path: indicators/health/source_data/Gambia/gambia_mics_2005_final_report.pdf
+
+parser: gambia_mics_2005_edu
+geography: Total country
+
+notes: >
+  MICS3 education tables (Total row printed last), read with the health
+  module's page normaliser, every background characteristic as printed (8
+  LGAs as region): ECE attendance 36-59 months (ED.1), primary (7-12) NAR by
+  sex -- "attending primary or secondary", filed as adjusted NAR (ED.3),
+  secondary (13-18) NAR by sex (ED.4), survival to grade 5 (ED.5), the MICS3
+  "primary completion rate" filed as a gross intake ratio to the last grade and
+  the transition rate (ED.6), NAR gender parity indices (ED.7), literacy of
+  young women 15-24 (ED.8). Fieldwork 2005-06 -> period 2005.
+  CROSS-CHECK (report totals): ECE 19.7; ANAR primary 61.0 (boys 60.0); NAR
+  secondary 36.5; survival to grade 5 96.6; intake 73.6; transition 56.2; GPI
+  1.03 / 0.87; literate 43.1 (young women).
+  NOT IN THIS ROUND: ED.1 readiness columns, ED.2 entry, CD.1/CD.3 (not schema
+  topics).

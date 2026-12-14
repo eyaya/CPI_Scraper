@@ -1,0 +1,28 @@
+# =====================================================================
+# GUINEA MICS 2016 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Guinea/). Provenance as in
+# indicators/health/sources/guinea_mics_2016.yaml; read in place, nothing downloaded or copied.
+# =====================================================================
+country: Guinea
+iso3: GIN
+indicator: Education
+survey: Guinea MICS 2016
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS); UNICEF (Global MICS Programme)
+publication_code: Enquête par grappes à indicateurs multiples (MICS) Guinée 2016, Rapport final (INS, 2017)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.stat-guinee.org/images/Documents/Publications/INS/rapports_enquetes/Rapport_MICS_2016.pdf"
+  path: indicators/health/source_data/Guinea/guinea_mics_2016_final_report.pdf
+
+parser: guinea_mics_2016_edu
+geography: Total country
+
+notes: >
+  MICS5 (French) education tables, every background characteristic as printed (administrative and natural regions), Masculin/Féminin/Total blocks read as sex: youth literacy women 15-24 (ED.1), primary (6-11) adjusted NAR, % not attending, % pre-primary, out-of-school (ED.4), secondary (12-18) adjusted NAR, % attending primary, out-of-school (ED.5), adjusted NAR and out-of-school for collège age 12-15 (ED.5C) and lycée age 16-18 (ED.5L; no national row printed), primary completion, transition and effective transition (ED.7), GPIs of adjusted NARs (ED.8), gross attendance ratios primary/secondary by sex + GPIs (ED.10). CROSS-CHECK (report totals): literate 39.0 (young women), ANAR primary 60.3 (63.0 boys), out-of-school primary 39.7, ANAR secondary 29.3, out-of-school secondary 45.0, completion 61.1, GPI 0.91 / 0.74, GAR 90.4 / 42.3. NOT IN THIS ROUND: ED.2 readiness, ED.3 entry, ED.6 survival, ED.9 OOS parity.

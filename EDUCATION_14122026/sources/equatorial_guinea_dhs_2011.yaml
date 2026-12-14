@@ -1,0 +1,41 @@
+# =====================================================================
+# EQUATORIAL GUINEA EDSGE-I 2011 -- EDUCATION TABLES, from the report the
+# health indicator already retains (indicators/health/source_data/
+# Equatorial_Guinea/), the copy served from INEGE's own domain via its Wayback
+# `id_` capture (see indicators/health/sources/equatorial_guinea_dhs_2011.yaml
+# for the provenance and why the survey qualifies); read in place.
+# =====================================================================
+country: Equatorial_Guinea
+iso3: GNQ
+indicator: Education
+survey: Equatorial Guinea DHS 2011
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Ministerio de Sanidad y Bienestar Social and Ministerio de Economía, Planificación e Inversiones Públicas (Dirección General de Estadística, now INEGE), with ICF International
+publication_code: Encuesta Demográfica y de Salud (EDSGE-I) 2011 (informe final, Noviembre 2012; FR271)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20170316094315id_/http://inege.gq/publicaciones/DHS%202011.pdf"
+  path: indicators/health/source_data/Equatorial_Guinea/equatorial_guinea_dhs_2011_final_report.pdf
+
+parser: equatorial_guinea_dhs_2011_edu
+geography: Total country
+
+notes: >
+  7 DHS-6 education tables (Spanish), every background characteristic as
+  printed (age, residence, region Insular/Continental, wealth quintile):
+  household-population attainment age 6+ by sex (2.11.1/2.11.2: 6 levels + No
+  sabe + median years), net/gross attendance ratios by sex with GPIs for primary
+  (6-11) and secondary (12-16) (2.12), attainment and literacy of women and men
+  15-49 (3.2.x, 3.3.x; the men's 15-59 total kept under "Men age 15-59").
+  CROSS-CHECK (report totals): NAR primary 86.6, GAR primary 136.8, NAR secondary
+  43.6 (female 45.9), GAR secondary 72.9, median years 3.6 (female hh pop) / 7.0
+  (women 15-49) / 8.6 (men 15-59), no education 21.2 (female hh pop) / 7.8
+  (women) / 3.8 (men), literate 87.7 (women) / 95.0 (men 15-49) / 94.9 (men 15-59).
+  NOT IN THIS ROUND: organised-learning participation, out-of-school and
+  completion rates (not tabulated in DHS-6).

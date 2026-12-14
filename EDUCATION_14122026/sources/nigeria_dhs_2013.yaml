@@ -1,0 +1,41 @@
+# =====================================================================
+# NIGERIA DHS 2013 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Nigeria/; NPC's own copy via
+# Wayback, as in indicators/health/sources/nigeria_dhs_2013.yaml). Read in
+# place. NPC is the source of record for Nigeria's DHS rounds (user decision
+# 2026-11-27).
+# =====================================================================
+country: Nigeria
+iso3: NGA
+indicator: Education
+survey: Nigeria DHS 2013
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Population Commission (NPC), with ICF International (MEASURE DHS)
+publication_code: Nigeria Demographic and Health Survey 2013 (final report, 2014)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20160212180052id_/http://www.population.gov.ng/images/ndhs_data/ndhs_2013/2013_ndhs_final_report.pdf"
+  path: indicators/health/source_data/Nigeria/nigeria_dhs_2013_final_report.pdf
+
+parser: nigeria_dhs_2013_edu
+geography: Total country
+
+notes: >
+  8 DHS-6 education tables, every background characteristic as printed (zones
+  and the 36 states + FCT): household attainment age 6+ by sex (2.11.1/2.11.2,
+  7-category distribution incl. don't know/missing + median years), NAR/GAR by
+  sex with GPIs for primary 6-12 (2.12.1) and secondary 13-18 (2.12.2),
+  attainment and literacy of women and men 15-49 (3.2.x, 3.3.x; 15-24 aggregate
+  age row kept as printed).
+  CROSS-CHECK (report totals): NAR primary 59.1, GAR primary 87.0, GPI NAR
+  primary 0.92, median years 1.7 (female hh pop), no education 40.4 (female hh
+  pop) / 37.8 (women) / 21.2 (men), median years 5.6 (women) / 9.1 (men),
+  literate 53.1 (women) / 75.2 (men).
+  NOT IN THIS ROUND: organised learning, out-of-school, completion, learning
+  outcomes (not tabulated); no men's 15-59 extension.

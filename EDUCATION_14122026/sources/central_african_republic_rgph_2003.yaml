@@ -1,0 +1,34 @@
+# =====================================================================
+# CENTRAL AFRICAN REPUBLIC -- RGPH 2003 "RCA 2003 en chiffres" (Bureau Central
+# du Recensement, now ICASEES) -- NSO'S OWN FILE. ICASEES distributes it inside
+# a zip in its NADA catalogue (study 40, download 244, with questionnaires and
+# manuals); the PDF was extracted on 2026-12-12 and is read in place.
+# =====================================================================
+country: Central_African_Republic
+iso3: CAF
+indicator: Education
+survey: Central African Republic RGPH 2003
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Bureau Central du Recensement (now ICASEES)
+publication_code: RGPH 2003 - RCA 2003 en chiffres
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://icasees.org/nada/index.php/catalog/40/download/244"
+  path: indicators/education/source_data/Central_African_Republic/central_african_republic_rgph_2003_en_chiffres.pdf
+
+parser: central_african_republic_rgph_2003_edu
+geography: Total country
+
+notes: >
+  Section 2.7: illiteracy 10+ (national / urban / rural), level of instruction
+  10+, primary GER (national / urban / rural), primary NER (national / urban /
+  rural / 17 prefectures), secondary GER, secondary NER (national / 17
+  prefectures), by sex. The thematic report "RGPH03 Education.pdf" (download
+  240) prints no titled tables and is not read. CROSS-CHECK: illiteracy 57,3;
+  primary NER 40,7; secondary GER 21,0.

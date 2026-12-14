@@ -1,0 +1,28 @@
+# =====================================================================
+# NIGER DHS 2006 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Niger/). Provenance as in
+# indicators/health/sources/niger_dhs_2006.yaml; read in place, nothing downloaded.
+# =====================================================================
+country: Niger
+iso3: NER
+indicator: Education
+survey: Niger DHS 2006
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), with Macro International (MEASURE DHS) and UNICEF (MICS)
+publication_code: Enquête Démographique et de Santé et à Indicateurs Multiples du Niger 2006 (EDSN-MICS III, final report, 2007)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.stat-niger.org/wp-content/uploads/2020/06/EDS8MICS2006.pdf"
+  path: indicators/health/source_data/Niger/niger_dhs_2006_final_report.pdf
+
+parser: niger_dhs_2006_edu
+geography: Total country
+
+notes: >
+  DHS-5 education tables (French), every background characteristic as printed: household-population attainment age 6+ by sex (2.4.1/2.4.2; no don't-know column, no median), NAR/GAR by sex for the de jure population, primary (7-12) and secondary (13-19), with ONE gender parity index per level defined on the GAR (2.5), attainment (DHS-5 four categories) of women 15-49 / men 15-59 (3.3.x), literacy of women 15-49 / men 15-59 (3.4.x). CROSS-CHECK (report totals): NAR primary 36.9, GAR primary 46.6, NAR secondary 10.8, GAR secondary 13.8, GPI primary 0.66, no education 80.1 (female hh) / 68.0 (male hh) / 83.5 (women) / 68.5 (men 15-59), literate 11.6 (women) / 27.8 (men 15-59). NOT IN THIS ROUND: median years (not printed), organised learning, out-of-school, completion, learning outcomes.

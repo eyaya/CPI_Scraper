@@ -1,0 +1,36 @@
+# =====================================================================
+# DR CONGO DHS 2013 -- EDUCATION TABLES, from the report the health indicator
+# already retains, read in place through shared_copy: nothing downloaded or
+# copied. Provenance as in indicators/health/sources/drc_dhs_2013.yaml.
+# =====================================================================
+country: DR_Congo
+iso3: COD
+indicator: Education
+survey: DR Congo DHS 2013
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Ministère du Plan (MPSMRM) and Ministère de la Santé Publique, with the INS and ICF
+  International
+publication_code: Enquête Démographique et de Santé en RDC 2013-2014 (EDS-RDC II, final report,
+  2014)
+frequency: ad_hoc
+verify_ssl: false
+discover:
+  method: shared_copy
+  url: https://web.archive.org/web/20150821015132id_/http://www.ins-rdc.org/sites/default/files/eds%202013_2014.pdf
+  path: indicators/health/source_data/DR_Congo/drc_dhs_2013_14_final_report.pdf
+parser: drc_dhs_2013_edu
+geography: Total country
+notes: '8 DHS-6 French education tables, every background characteristic as printed (11 provinces):
+  household attainment age 6+ by sex (2.9.1/2.9.2, median years), NAR/GAR by sex with GPIs
+  for primary (6-11) and secondary (12-18) (2.10), attainment and literacy of women and men
+  15-49 (3.2.x, 3.3.x; men''s 15-59 rows kept as ''Men age 15-59''). NOT IN THIS ROUND: organised
+  learning, out-of-school and completion rates (not tabulated). CROSS-CHECK (printed national
+  totals): net_attendance_ratio primary = 80.4; gross_attendance_ratio primary = 118.3; net_attendance_ratio
+  secondary = 42.9; gross_attendance_ratio secondary = 57.9; median_years_schooling all female
+  = 3.1; median_years_schooling all male = 5.1; attainment all female Sans instruction = 15.4;
+  median_years_schooling all female = 5.6; median_years_schooling all male = 8.3; median_years_schooling
+  all male = 8.3; literacy_rate all female = 63.8; literacy_rate all male = 88.1; literacy_rate
+  all male = 88.0.'

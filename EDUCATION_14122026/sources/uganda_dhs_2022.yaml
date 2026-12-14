@@ -1,0 +1,30 @@
+# =====================================================================
+# UGANDA DHS 2022 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Uganda/); provenance in
+# indicators/health/sources/uganda.yaml. Read in place, nothing downloaded.
+# =====================================================================
+country: Uganda
+iso3: UGA
+indicator: Education
+survey: Uganda DHS 2022
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Uganda Bureau of Statistics (UBOS)
+publication_code: Uganda Demographic and Health Survey 2022 (UDHS-7, final report, 2024)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.ubos.org/wp-content/uploads/publications/UDHS-2022-Report.pdf"
+  path: indicators/health/source_data/Uganda/uganda_dhs_2022_final_report.pdf
+
+parser: uganda_dhs_2022_edu
+geography: Total country
+
+notes: >
+  Uganda DHS 2022 (UDHS-7) final report (UBOS) -> education rows. Parser docstring (uganda_dhs_2022_edu.py) lists every table, the PDF quirks
+  handled and what is NOT in this round. Printed national totals checked
+  (CHECKS): 11.

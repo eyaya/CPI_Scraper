@@ -1,0 +1,40 @@
+# =====================================================================
+# DR CONGO DHS 2023 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/DR_Congo/), read in place through
+# shared_copy: nothing downloaded or copied. Provenance as in
+# indicators/health/sources/drc.yaml.
+# =====================================================================
+country: DR_Congo
+iso3: COD
+indicator: Education
+survey: DR Congo DHS 2023
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS) and École de Santé Publique de Kinshasa, with ICF (The DHS Program) -- copy from The DHS Program (fallback)
+publication_code: Enquête Démographique et de Santé III (EDS-RDC III) 2023-2024 (final report, 2025)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://dhsprogram.com/pubs/pdf/FR393/FR393.pdf"
+  path: indicators/health/source_data/DR_Congo/drc_dhs_2023_24_final_report.pdf
+
+parser: drc_dhs_2023_edu
+geography: Total country
+
+notes: >
+  10 DHS-8 French education tables, every background characteristic as printed
+  (26 provinces): household attainment age 6+ by sex (2.9.1/2.9.2), attainment
+  and literacy of women and men 15-49 (3.2.x, 3.3.x; men's 15-59 rows kept as
+  'Men age 15-59'), NAR/GAR by sex with GPIs for primary (6-11) and secondary
+  (12-18) (20.3), organised-learning participation at age 5 with adjusted NAR
+  (20.4.1) and the attendance distribution at ages 3-5 (20.4.2; its 'TNF ajuste'
+  header sits over the 100.0 Total, so no rate is emitted). Report read from the
+  DHS Program copy FR393 (fallback, as in health). CROSS-CHECK (report totals):
+  NAR primary 83.0, GAR primary 117.7, NAR secondary 52.8, GAR secondary 66.2,
+  adjusted NAR age 5 54.0, median years 4.5 (female hh) / 9.4 (men 15-49),
+  literate 59.1 (women) / 85.8 (men 15-49). NOT IN THIS ROUND: out-of-school and
+  completion rates (not tabulated).

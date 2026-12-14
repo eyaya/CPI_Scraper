@@ -1,0 +1,36 @@
+# =====================================================================
+# CABO VERDE -- IMC 2024, "Estatísticas das famílias e condições de vida"
+# (Principais Quadros workbook) -- NSO'S OWN FILE (live), INE Cabo Verde
+# publication API (theme 21, dissemination type 10).
+# =====================================================================
+country: Cabo_Verde
+iso3: CPV
+indicator: Education
+survey: Cabo Verde IMC 2024
+survey_type: household_survey
+data_owner: nso
+tier: 2
+source_type: excel
+agency: Instituto Nacional de Estatística (INE) Cabo Verde
+publication_code: "IMC 2024 - Estatísticas das famílias e condições de vida"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://bdmi.ine.cv/site_deploy_api/Uploads/20251125_115249_eadbe61d-269a-4674-88f5-4a7c11d10b32.xls"
+  save_as: cabo_verde_imc_2024_condicoes_vida.xls
+  download_timeout: 300
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://bdmi.ine.cv/site_deploy_api/Uploads/20251125_115249_eadbe61d-269a-4674-88f5-4a7c11d10b32.xls"
+    save_as: cabo_verde_imc_2024_condicoes_vida.xls
+
+parser: cabo_verde_imc_2024_edu
+geography: Total country
+
+notes: >
+  Tabela 9: literacy rate 15+ and youth 15-24 by sex, Cabo Verde / Urbano /
+  Rural / 22 concelhos, values as displayed (one decimal).

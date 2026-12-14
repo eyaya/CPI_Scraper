@@ -1,0 +1,34 @@
+# =====================================================================
+# RWANDA -- Rwanda Statistical Year Book 2024, chapter 4 Education
+# NSO's own file
+# =====================================================================
+country: Rwanda
+iso3: RWA
+indicator: Education
+survey: "Rwanda Education Statistics (NISR Statistical Yearbook)"
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "National Institute of Statistics of Rwanda (NISR)"
+publication_code: "Rwanda Statistical Year Book 2024, chapter 4 Education"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://statistics.gov.rw/sites/default/files/documents/2025-02/Statistical_Year_Book_2024.pdf"
+  save_as: rwanda_statistical_yearbook_2024.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://statistics.gov.rw/sites/default/files/documents/2025-02/Statistical_Year_Book_2024.pdf"
+    save_as: rwanda_statistical_yearbook_2024.pdf
+
+parser: rwanda_yearbook_2024_edu
+geography: Total country
+
+notes: >
+  Only what the 2025 edition does not print: GER/NER under the old age ranges (primary 7-12, secondary 13-18, 2017-2022/23; HE 19-23, 2016/17-2022/23), flow rates 2016/17, P6 exam 2017. New-range columns verified equal to the 2025 edition. CROSS-CHECK: primary GER 2017 139.1; primary repetition 2016/17 16.4.

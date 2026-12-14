@@ -1,0 +1,35 @@
+# =====================================================================
+# SEYCHELLES -- NBS STATISTICAL ABSTRACT 2022 (PDF) -- PER-SCHOOL ENROLMENT TABLES, 2022 --
+# NSO'S OWN FILE (www.nbs.gov.sc refuses scripted clients: the copy retained on
+# 2026-12-12 is read through the fallback).
+# =====================================================================
+country: Seychelles
+iso3: SYC
+indicator: Education
+survey: Seychelles Education Statistics (NBS Statistical Abstract)
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS), Seychelles
+publication_code: "Statistical Abstract 2022"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.nbs.gov.sc/downloads/1604-statistical-abstract-2022/download"
+  save_as: seychelles_statistical_abstract_1604_2022.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.nbs.gov.sc/downloads/1604-statistical-abstract-2022/download"
+    save_as: seychelles_statistical_abstract_1604_2022.pdf
+
+parser: seychelles_abstract_sex_2022_edu
+geography: Total country
+
+notes: >
+  Male and female enrolment in creches, primary and secondary schools, 2022 (Grand Total rows of the per-school tables; male + female = printed total; grade totals checked). Emitted only where the edition's level total equals the 2024 edition's figure for 2022 (the both-sexes series). Withheld: primary (edition total 9,520 vs latest 9,538); secondary (edition total 7,617 vs latest 7,622). Source line: Education Management Information System (Ministry of Education); published by the NSO.

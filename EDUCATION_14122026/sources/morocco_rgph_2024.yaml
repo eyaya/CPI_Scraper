@@ -1,0 +1,37 @@
+# =====================================================================
+# MOROCCO RGPH 2024 -- "CARACTERISTIQUES DEMOGRAPHIQUES ET SOCIO-ECONOMIQUES
+# DE LA POPULATION", RAPPORT NATIONAL (HCP, 2026) -- NSO'S OWN FILE (live).
+# hcp.ma/file/249781 ; 2.96 MB, 208 pages, text layer present.
+# =====================================================================
+country: Morocco
+iso3: MAR
+indicator: Education
+survey: Morocco RGPH 2024
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Haut-Commissariat au Plan (HCP)
+publication_code: RGPH 2024 - Caracteristiques demographiques et socio-economiques de la population, Rapport National (2026)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.hcp.ma/file/249781/"
+  save_as: morocco_rgph_2024_rapport_national.pdf
+  download_timeout: 600
+
+parser: morocco_rgph_2024_edu
+geography: Total country
+
+notes: >
+  Chapter III education tables, national and urban / rural, by sex: pre-school
+  rate 4-5 (T17, 2024), enrolment rates 6-11 / 12-14 (T18-19), school life
+  expectancy (T20), education level 25+ (T21), mean years of schooling 25+
+  (T22; 2014 excludes pre-school), illiteracy 10+ by residence and by age
+  (T23-24), highest diploma in general education and vocational training,
+  10+ and 25+ (T27-30). Both censuses are printed side by side: each column
+  goes to its own round (Morocco RGPH 2014 / Morocco RGPH 2024).
+  CROSS-CHECK (report): illiteracy 24.8 (2024) / 32.2 (2014); pre-school 62.7;
+  mean years 6.3; school life expectancy 14.3.

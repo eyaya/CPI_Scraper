@@ -1,0 +1,30 @@
+# =====================================================================
+# SENEGAL DHS 2010 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Senegal/). Provenance as in
+# indicators/health/sources/senegal_dhs_2010.yaml; read in place, nothing downloaded or copied.
+# =====================================================================
+country: Senegal
+iso3: SEN
+indicator: Education
+survey: Senegal DHS 2010
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Agence Nationale de la Statistique et de la Démographie (ANSD), with ICF Macro (MEASURE DHS)"
+publication_code: "Enquête Démographique et de Santé à Indicateurs Multiples (EDS-MICS) 2010-2011 (rapport final, 2012)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.ansd.sn/sites/default/files/2022-11/EDS-MICS_2010-11_Rapport_final_0.pdf"
+  path: indicators/health/source_data/Senegal/senegal_dhs_2010_final_report.pdf
+
+parser: senegal_dhs_2010_edu
+geography: Total country
+
+notes: >
+  Senegal DHS-MICS 2010-11 (EDS-MICS, ANSD with ICF) -> education rows. Table-by-table scope, withheld rows and NOT IN THIS ROUND are documented
+  in indicators/education/parsers/senegal_dhs_2010_edu.py. CROSS-CHECK (report totals):
+  net_attendance_ratio primary (De facto household population of primary school age (6-11 years)) = 54.2; gross_attendance_ratio primary (De facto household population of primary school age (6-11 years)) = 76.5; net_attendance_ratio lower_secondary (De facto household population of lower secondary school age (12-16 years)) = 28.4; gross_attendance_ratio lower_secondary (De facto household population of lower secondary school age (12-16 years)) = 60.4; attainment all female No education (Women age 15-49) = 57.9; attainment all male No education (Men age 15-49) = 36.9; median_years_schooling all male (Men age 15-49) = 4.0; median_years_schooling all male (Men age 15-59) = 3.6; literacy_rate all female (Women age 15-49) = 37.8; literacy_rate all male (Men age 15-49) = 60.0; literacy_rate all male (Men age 15-59) = 58.7; early_learning_participation pre_primary (Children age 3-5) = 21.6.

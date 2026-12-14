@@ -1,0 +1,27 @@
+# =====================================================================
+# KENYA -- Statistical Abstract 2018, chapter 15 Education
+# read in place from indicators/gdp/source_data/Kenya/KNBS_Statistical_Abstract_2018.pdf (retained by another indicator)
+# =====================================================================
+country: Kenya
+iso3: KEN
+indicator: Education
+survey: "Kenya Education Statistics (KNBS Statistical Abstract)"
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Kenya National Bureau of Statistics (KNBS)"
+publication_code: "Statistical Abstract 2018, chapter 15 Education"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.knbs.or.ke/wp-content/uploads/2023/09/2018-Statistical-Abstract.pdf"
+  path: indicators/gdp/source_data/Kenya/KNBS_Statistical_Abstract_2018.pdf
+
+parser: kenya_abstract_2018_edu
+geography: Total country
+
+notes: >
+  Primary, secondary, teacher-trainee and TIVET enrolment 2009-2017; primary enrolment by county 2011-2015 and secondary by county 2012-2015 (both tables omit Uasin Gishu); secondary by sex 2013-2015; public / private university enrolment 2011/12-2017/18. Withheld as self-contradictory: primary 2016-2017 and secondary 2016-2017 (different totals in Tables 15.16 / 15.18 / 15.19 / 15.20). CROSS-CHECK: primary 2009 8,986,400; 2015 10,090,759.

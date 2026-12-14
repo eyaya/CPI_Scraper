@@ -1,0 +1,40 @@
+# =====================================================================
+# MALAWI -- 2022 MALAWI STATISTICAL YEARBOOK (National Statistical Office),
+# chapter 4 Education -- NSO'S OWN FILE via its Wayback `id_` capture of
+# 2023-03-05 (nsomalawi.mw redirects / cms.nsomalawi.mw answers 502).
+# =====================================================================
+country: Malawi
+iso3: MWI
+indicator: Education
+survey: Malawi Education Statistics (NSO Statistical Yearbook)
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Statistical Office (NSO), Malawi
+publication_code: 2022 Malawi Statistical Yearbook
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20230305070226id_/http://www.nsomalawi.mw/images/stories/data_on_line/general/yearbook/2022_Malawi_Statistical_Yearbook.pdf"
+  save_as: malawi_statistical_yearbook_2022.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "http://www.nsomalawi.mw/images/stories/data_on_line/general/yearbook/2022_Malawi_Statistical_Yearbook.pdf"
+    save_as: malawi_statistical_yearbook_2022.pdf
+
+parser: mw_yearbook2022_edu
+geography: Total country
+
+notes: >
+  Trend tables 4.2 (primary) and 4.3 (secondary), 2018-2021: GER/NER by sex,
+  enrolment, GPI; primary PTR, pupil-qualified teacher ratio, survival to
+  standards 5 and 8, completion rate by sex. Source line: Ministry of
+  Education EMIS; published by the NSO. NOT READ: 4.1 at-a-glance (identical
+  boys/girls enrolment 2018/19), 4.4 repetition by district (contradicts
+  4.1). CROSS-CHECK: primary GER 2021 126; enrolment 2020 5,419,637.

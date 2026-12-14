@@ -1,0 +1,35 @@
+# =====================================================================
+# MADAGASCAR RGPH-3 (2018) -- THEMATIC REPORT "COMPETENCES LINGUISTIQUES ET
+# SCOLARISATION A MADAGASCAR" (INSTAT, 2021) -- NSO'S OWN FILE (live).
+# 11 MB, 155 pages, text layer present.
+# =====================================================================
+country: Madagascar
+iso3: MDG
+indicator: Education
+survey: Madagascar RGPH 2018
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INSTAT), Madagascar
+publication_code: "RGPH-3, Competences linguistiques et scolarisation a Madagascar (2021)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://instat.mg/documents/upload/main/INSTAT-RGPH3_CompetencesLinguistiquesetScolarisation_Fev-2021.pdf"
+  save_as: madagascar_rgph3_competences_linguistiques_scolarisation.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://instat.mg/documents/upload/main/INSTAT-RGPH3_CompetencesLinguistiquesetScolarisation_Fev-2021.pdf"
+    save_as: madagascar_rgph3_competences_linguistiques_scolarisation.pdf
+
+parser: madagascar_rgph_2018_edu
+geography: Total country
+
+notes: >
+  Census 2018: pre-school gross enrolment ratio by region x residence x sex (T4.13); primary GER/NER by sex (T4.22); higher-education students, GER, NER by sex (T4.39); literacy by age 15-59 and sex, 2018 (T2.17; the 1993 columns are read for checks only -- 2000 floor); key indicators T1.2 (2018 and EPM 2010 columns where unambiguous). Rounds: Madagascar RGPH 2018, Madagascar EPM 2010 (INSTAT household survey). WITHHELD: T1.2 primary NER 1993 = 48.3 (below both sexes' 49.64 / 49.02 in T4.22), T1.2 rows with two values under three columns, T2.17 ENSEMBLE row, T4.22 indices, T4.35 (mixed columns). CROSS-CHECK: pre-school GER 33.1; primary GER 105.3; tertiary students 203,812; NER tertiary 4.0.

@@ -1,0 +1,33 @@
+# =====================================================================
+# CAMEROON -- 3eme RGPH 2005, Volume II Tome 2 - Scolarisation, instruction, alphabetisation -- NSO'S OWN FILE (Wayback `id_` capture).
+# =====================================================================
+country: Cameroon
+iso3: CMR
+indicator: Education
+survey: Cameroon RGPH 2005
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Bureau Central des Recensements et des Etudes de Population (BUCREP)"
+publication_code: "3eme RGPH 2005, Volume II Tome 2 - Scolarisation, instruction, alphabetisation"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20160405172529id_/http://www.bucrep.cm/index.php/fr/component/phocadownload/category/42-analyses-thmatiques?download=90:tome-2-scolarisation-instruction-alphabtisation-cameroun-volume-IV-Alphab"
+  save_as: cameroon_rgph_2005_tome2_scolarisation.pdf
+  download_timeout: 900
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "http://web.archive.org/web/20160405172529id_/http://www.bucrep.cm/index.php/fr/component/phocadownload/category/42-analyses-thmatiques?download=90:tome-2-scolarisation-instruction-alphabtisation-cameroun-volume-IV-Alphab"
+    save_as: cameroon_rgph_2005_tome2_scolarisation.pdf
+
+parser: cameroon_rgph_2005_edu
+geography: Total country
+
+notes: >
+  BUCREP thematic Tome 2 via Wayback id_ (live link 404). Regional tables (10 regions x urban/rural x sex): attendance at age 6 (3.5), primary / secondary / tertiary gross and net enrolment rates (3.6, 3.7, 3.9-3.13), literacy in official languages 15+ (5.2); national: attendance 6-11/6-14 (3.8), girls/boys ratio and parity index (3.14), 15+ by level of instruction (4.3) and highest diploma (4.2). All rows pass the between-checks. CROSS-CHECK: primary GER 105,8; NER 75,5; literacy 15+ 70,0.

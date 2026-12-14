@@ -1,0 +1,28 @@
+# =====================================================================
+# GUINEA DHS 2005 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Guinea/). Provenance as in
+# indicators/health/sources/guinea_dhs_2005.yaml; read in place, nothing downloaded.
+# =====================================================================
+country: Guinea
+iso3: GIN
+indicator: Education
+survey: Guinea DHS 2005
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Direction Nationale de la Statistique (DNS, now Institut National de la Statistique), with ORC Macro (MEASURE DHS)
+publication_code: Enquête Démographique et de Santé, Guinée 2005 (EDSG-III, final report, 2006)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.stat-guinee.org/images/Documents/Publications/INS/rapports_enquetes/INS_EDS%202005.pdf"
+  path: indicators/health/source_data/Guinea/guinea_dhs_2005_final_report.pdf
+
+parser: guinea_dhs_2005_edu
+geography: Total country
+
+notes: >
+  DHS-5 education tables (French), every background characteristic as printed: household-population attainment age 6+ by sex (2.3.1/2.3.2; no don't-know column, no median), NAR/GAR by sex for the de jure population, primary (6-11) and secondary (12-18), with ONE gender parity index per level defined on the GAR (2.4), attainment (DHS-5 four categories) of women 15-49 / men 15-59 (3.3.x), literacy of women 15-49 / men 15-59 (3.4.x). CROSS-CHECK (report totals): NAR primary 43.8, GAR primary 72.1, NAR secondary 16.8, GAR secondary 27.8, GPI secondary 0.55, no education 72.3 (female hh) / 55.2 (male hh) / 77.5 (women) / 51.2 (men 15-59), literate 16.1 (women) / 44.1 (men 15-59). NOT IN THIS ROUND: median years (not printed), 2.9 attendance of orphans, organised learning, out-of-school, completion, learning outcomes.

@@ -1,0 +1,42 @@
+# =====================================================================
+# ANGOLA RGPH 2014 -- RESULTADOS DEFINITIVOS (INE, 2016) -- NSO'S OWN FILE
+# via its Wayback `id_` capture of 2019-12-14 (the live path on ine.gov.ao
+# now returns 404).
+# =====================================================================
+country: Angola
+iso3: AGO
+indicator: Education
+survey: Angola RGPH 2014
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE), Angola
+publication_code: Resultados Definitivos do Recenseamento Geral da População e Habitação 2014
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20191214215245id_/https://www.ine.gov.ao/images/Populacao_Sociedade/Estudos_tematicos/PUBLICACAO_RESULTADOS_DEFINITIVOS_DO_CENSO_2014.pdf"
+  save_as: angola_censo_2014_resultados_definitivos.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.ine.gov.ao/images/Populacao_Sociedade/Estudos_tematicos/PUBLICACAO_RESULTADOS_DEFINITIVOS_DO_CENSO_2014.pdf"
+    save_as: angola_censo_2014_resultados_definitivos.pdf
+
+parser: ao_censo2014_edu
+geography: Total country
+
+notes: >
+  Quadro 11 literacy 15+ (literate counts by sex, literacy rate) for Angola,
+  urban, rural and the 18 provinces within each; Quadro 9 population 5-11 in
+  primary, 12-14 in 1st-cycle secondary, 15-18 in 2nd-cycle secondary
+  (counts by sex, age-group population as base_n); Quadro 17 attainment 18+
+  (national shares). Rows rebuilt from word positions (space-grouped digits).
+  Published counts are rounded: sums checked to a small tolerance.
+  CROSS-CHECK: literacy 65.6; literate women 3,784,923; 5-11 in primary
+  4,181,105.

@@ -1,0 +1,43 @@
+# =====================================================================
+# GUINEA-BISSAU MICS3 2006 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Guinea_Bissau/), INE
+# Guinea-Bissau's own copy on stat-guinebissau.com (see
+# indicators/health/sources/guinea_bissau_mics_2006.yaml); read in place.
+# =====================================================================
+country: Guinea-Bissau
+iso3: GNB
+indicator: Education
+survey: Guinea-Bissau MICS 2006
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE Guiné-Bissau); UNICEF (Global MICS Programme)
+publication_code: Enquête par grappes à indicateurs multiples (MICS3) Guinée-Bissau 2006, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.stat-guinebissau.com/Menu_principal/Pubica%C3%A7%C3%B5es/MICS/MICS-2006.pdf"
+  path: indicators/health/source_data/Guinea_Bissau/guinea_bissau_mics_2006_final_report.pdf
+
+parser: guinea_bissau_mics_2006_edu
+geography: Total country
+
+notes: >
+  8 MICS3 education tables (French; group headings printed vertically beside
+  their rows, rebuilt in the module), every background characteristic as
+  printed (sex, 4 regions, residence, age, mother's / woman's education, wealth
+  quintile, mother tongue of the household head): ECE attendance 36-59 months
+  (ED.1), primary and secondary net attendance (primary/secondary-age children
+  attending that level or higher = adjusted NAR) by sex (ED.3/ED.4), %
+  secondary-age attending primary (ED.4W), survival to the 5th grade (ED.5),
+  NET primary completion rate (children of completion age attending the last
+  grade, MICS3 indicator 59) and transition to secondary (ED.6), GPIs of the
+  NARs (ED.7), % literate women 15-24 (ED.8).
+  CROSS-CHECK (report totals): ECE 9.9, NAR 53.7 / 7.7, attending primary 57.2,
+  survival 79.7, net completion 4.1, transition 18.9, GPI 0.97 / 0.88, literate
+  28.6.
+  NOT IN THIS ROUND: ED.1's share of first graders who attended pre-school,
+  ED.2 (net intake), ED.5's grade-to-grade columns.

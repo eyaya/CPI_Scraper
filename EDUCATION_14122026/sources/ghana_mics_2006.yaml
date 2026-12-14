@@ -1,0 +1,43 @@
+# =====================================================================
+# GHANA MICS 2006 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Ghana/). UNICEF's MICS copy
+# (labelled fallback: see indicators/health/sources/ghana_mics_2006.yaml); read
+# in place, nothing downloaded or copied.
+# =====================================================================
+country: Ghana
+iso3: GHA
+indicator: Education
+survey: Ghana MICS 2006
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Ghana Statistical Service (GSS), with MoH, UNICEF Ghana and Macro International -- copy from UNICEF MICS (fallback)
+publication_code: Ghana Multiple Indicator Cluster Survey 2006, Monitoring the situation of children, women, and men (final report)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20220124071357id_/https://mics-surveys-prod.s3.amazonaws.com/MICS3/West%20and%20Central%20Africa/Ghana/2006/Final/Ghana%202006%20MICS_English.pdf"
+  path: indicators/health/source_data/Ghana/ghana_mics_2006_final_report.pdf
+
+parser: ghana_mics_2006_edu
+geography: Total country
+
+notes: >
+  MICS3 education tables (Total row printed last), every background
+  characteristic as printed (10 regions as region): ECE attendance 36-59
+  months (ED.1; pages 99-100 read split at x = 345 to drop the running text
+  printed beside the table), primary (6-11) and secondary (12-17) NAR by sex
+  (ED.3, ED.4), % of secondary-age children in primary (ED.4A), survival to
+  grade 5 (ED.5), the MICS3 "primary completion rate" filed as a gross intake
+  ratio to the last grade and the transition rate (ED.6), NAR gender parity
+  indices (ED.7), literacy of young women and men 15-24 (ED.8). Suppressed "*"
+  cells are not emitted.
+  CROSS-CHECK (report totals): ECE 51.6; NAR primary 75.3 (boys 75.4),
+  secondary 45.1; secondary-age in primary 28.9; survival to grade 5 90.1;
+  intake 24.2; transition 97.5; GPI 1.00 / 0.99; literate 67.9 (young women) /
+  75.4 (young men).
+  NOT IN THIS ROUND: ED.1's school-readiness column and ED.2 (primary entry)
+  -- not schema topics.

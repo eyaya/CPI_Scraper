@@ -1,0 +1,40 @@
+# =====================================================================
+# NAMIBIA 2023 POPULATION AND HOUSING CENSUS -- MAIN REPORT EXCEL TABLES
+# (30 October 2024) -- NSO'S OWN FILE (live). nsa.org.na/census/2023
+# =====================================================================
+country: Namibia
+iso3: NAM
+indicator: Education
+survey: Namibia PHC 2023
+survey_type: census
+data_owner: nso
+tier: 2
+source_type: xlsx
+agency: Namibia Statistics Agency (NSA)
+publication_code: 2023 Population and Housing Census Main Report - Excel tables
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://nsa.org.na/cms-media/api/media/file/2023-Population-and-Housing-Census-Main-report-Excel-Table_30-October-2024_for-the-website-1.xlsx"
+  save_as: namibia_phc_2023_main_report_tables.xlsx
+  download_timeout: 300
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://nsa.org.na/cms-media/api/media/file/2023-Population-and-Housing-Census-Main-report-Excel-Table_30-October-2024_for-the-website-1.xlsx"
+    save_as: namibia_phc_2023_main_report_tables.xlsx
+
+parser: na_phc2023_edu
+geography: Total country
+
+notes: >
+  Education chapter tables of the 2023 census main report, by sex and area
+  (national, urban/rural, 14 regions): ECD attendance of children 0-5 (Table
+  5.4), literacy 15+ and 15-34 (Figure 5.3/5.4 tables), attendance status of
+  the population 6+ (Table 5.7), primary enrolment 6-13 (Table 5.8),
+  attainment of school leavers 15+ (Table 5.9, national). Values as displayed.
+  CROSS-CHECK: literacy rate 87.3; regions and urban+rural sum to national;
+  attendance categories sum to the total.

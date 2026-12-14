@@ -1,0 +1,36 @@
+# =====================================================================
+# GABON DHS 2012 -- EDUCATION TABLES, from the report the health indicator
+# already retains, read in place through shared_copy: nothing downloaded or
+# copied. Provenance as in indicators/health/sources/gabon_dhs_2012.yaml.
+# =====================================================================
+country: Gabon
+iso3: GAB
+indicator: Education
+survey: Gabon DHS 2012
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Direction Générale de la Statistique (DGS, now INSTAT Gabon), with ICF International
+  (MEASURE DHS) -- copy from The DHS Program (fallback)
+publication_code: Enquête Démographique et de Santé 2012 (EDSG-II, rapport final, 2013)
+frequency: ad_hoc
+verify_ssl: false
+discover:
+  method: shared_copy
+  url: https://dhsprogram.com/pubs/pdf/FR276/FR276.pdf
+  path: indicators/health/source_data/Gabon/gabon_dhs_2012_final_report.pdf
+parser: gabon_dhs_2012_edu
+geography: Total country
+notes: '8 DHS-6 French education tables, every background characteristic as printed (residence
+  incl. Libreville/Port-Gentil and Autres villes, 10 provinces, 5 survey regions as zone):
+  household attainment age 6+ by sex (2.8.1/2.8.2, median years), NAR/GAR by sex with GPIs
+  for primary (6-11) and secondary (12-18) (2.9), attainment and literacy of women and men
+  15-49 (3.2.x, 3.3.x; men''s 15-59 rows kept as ''Men age 15-59''). DHS Program copy (fallback),
+  as in health. NOT IN THIS ROUND: organised learning, out-of-school and completion rates
+  (not tabulated). CROSS-CHECK (printed national totals): net_attendance_ratio primary = 87.1;
+  gross_attendance_ratio primary = 130.1; net_attendance_ratio secondary = 54.1; gross_attendance_ratio
+  secondary = 85.1; median_years_schooling all female = 5.7; median_years_schooling all male
+  = 6.4; attainment all female Sans instruction = 4.4; median_years_schooling all female =
+  7.8; median_years_schooling all male = 8.5; median_years_schooling all male = 8.5; literacy_rate
+  all female = 88.7; literacy_rate all male = 91.3; literacy_rate all male = 91.2.'

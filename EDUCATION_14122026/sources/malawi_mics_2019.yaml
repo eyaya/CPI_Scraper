@@ -1,0 +1,30 @@
+# =====================================================================
+# MALAWI MICS 2019 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Malawi/); provenance in
+# indicators/health/sources/malawi_mics_2019.yaml. Read in place, nothing downloaded.
+# =====================================================================
+country: Malawi
+iso3: MWI
+indicator: Education
+survey: Malawi MICS 2019
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Statistical Office (NSO) of Malawi; UNICEF (Global MICS Programme)
+publication_code: Malawi Multiple Indicator Cluster Survey 2019-20, Survey Findings Report
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://cms.nsomalawi.mw/api/download/78/Malawi_Multiple_Indicator_Cluster_Survey_MICS_2019-20.pdf"
+  path: indicators/health/source_data/Malawi/malawi_mics_2019_final_report.pdf
+
+parser: malawi_mics_2019_edu
+geography: Total country
+
+notes: >
+  Malawi MICS 2019-20 survey findings report (NSO) -> education rows. Parser docstring (malawi_mics_2019_edu.py) lists every table, the PDF quirks
+  handled and what is NOT in this round. Printed national totals checked
+  (CHECKS): 10.

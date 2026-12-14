@@ -1,0 +1,27 @@
+# =====================================================================
+# TANZANIA -- Statistical Abstract 2025, chapter 12 Education
+# read in place from indicators/trade/source_data/Tanzania/en-1790933026-Statistical Abstract 2025.pdf (retained by another indicator)
+# =====================================================================
+country: Tanzania
+iso3: TZA
+indicator: Education
+survey: "Tanzania Education Statistics (NBS Statistical Abstract)"
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "National Bureau of Statistics (NBS), Tanzania"
+publication_code: "Statistical Abstract 2025, chapter 12 Education"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.nbs.go.tz/ (Statistical Abstract 2025; file retained by the trade indicator)"
+  path: indicators/trade/source_data/Tanzania/en-1790933026-Statistical Abstract 2025.pdf
+
+parser: tanzania_abstract_2025_edu
+geography: Total country
+
+notes: >
+  Mainland secondary enrolment (public+private and private) by sex 2020-2025 (private 2025 withheld: M+F != total); Zanzibar secondary Forms I-VI by sex 2021-2024; Zanzibar primary by sex 2023-2025. Mainland primary not read (thousands; 12.3 vs 12.4 contradict). Mainland / Zanzibar as region rows (no URT total printed). CROSS-CHECK: mainland secondary 2025 3,425,822.

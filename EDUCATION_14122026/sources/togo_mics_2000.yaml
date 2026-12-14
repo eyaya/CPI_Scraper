@@ -1,0 +1,39 @@
+# =====================================================================
+# TOGO MICS2 2000 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Togo/), a Wayback capture of
+# INSEED's own copy (see indicators/health/sources/togo_mics_2000.yaml); read
+# in place.
+# =====================================================================
+country: Togo
+iso3: TGO
+indicator: Education
+survey: Togo MICS 2000
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Direction de la Statistique (now INSEED), with the Unité de Recherche Démographique (Université de Lomé); UNICEF (MICS programme)
+publication_code: Bilan de fin de décennie - Rapport des objectifs du Sommet mondial pour les enfants, Rapport final MICS2 (Togo, 2000)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20190728180621id_/http://www.inseed.tg:80/contenu/pdf/rapport-final-tg-mics-2-2000.pdf"
+  path: indicators/health/source_data/Togo/togo_mics_2000_final_report.pdf
+
+parser: togo_mics_2000_edu
+geography: Total country
+
+notes: >
+  4 MICS2 education tables (French, chapter 6), background characteristics as
+  printed: early-childhood programme attendance 36-59 months (6.1: sex, region,
+  residence, age, mother's education), net primary attendance for two age
+  definitions 5-11 and 6-14 by sex (6.2: region, residence), survival from CP1
+  to CM1 (6.3: sex, region, residence), literacy of the population 15+ by sex
+  (6.4: region, residence, age). "Maritime (avec Lomé)" (6.1) is an aggregate of
+  Lomé and Maritime (sans Lomé) and goes to breakdown zone.
+  CROSS-CHECK (report totals): ECE 8.6, NAR 63.0 (5-11) / 66.9 (6-14), girls 53.2,
+  survival 87.7, literate 53.0 (total) / 38.3 (women).
+  NOT EMITTED: 6.4's national male literacy rate -- printed 68.5 literate and
+  32.5 not literate (sum 101), so the row contradicts itself.

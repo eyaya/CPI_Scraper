@@ -1,0 +1,28 @@
+# =====================================================================
+# TANZANIA -- Statistical Abstract 2019 (July 2021), Section K Education
+# read in place from indicators/trade/source_data/Tanzania/en-1705575886-Statistical_Abstract_2019.zip (retained by another indicator)
+# =====================================================================
+country: Tanzania
+iso3: TZA
+indicator: Education
+survey: "Tanzania Education Statistics (NBS Statistical Abstract)"
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "National Bureau of Statistics (NBS), Tanzania"
+publication_code: "Statistical Abstract 2019 (July 2021), Section K Education"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.nbs.go.tz/ (Statistical Abstract 2019; zip retained by the trade indicator)"
+  path: indicators/trade/source_data/Tanzania/en-1705575886-Statistical_Abstract_2019.zip
+  unzip: false
+
+parser: tanzania_abstract_2019_edu
+geography: Total country
+
+notes: >
+  Mainland secondary enrolment by sex 2010-2019 (2013 withheld: M+F != total), private secondary 2011-2019 (2015 printed as zeros, withheld); Zanzibar secondary Forms I-IV by sex 2015-2019; Zanzibar primary by sex 2015-2019. CROSS-CHECK: mainland secondary 2010 1,638,699.

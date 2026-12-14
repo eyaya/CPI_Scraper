@@ -1,0 +1,36 @@
+# =====================================================================
+# CAMEROON DHS 2004 -- EDUCATION TABLES, from the report the health indicator
+# already retains, read in place through shared_copy: nothing downloaded or
+# copied. Provenance as in indicators/health/sources/cameroon_dhs_2004.yaml.
+# =====================================================================
+country: Cameroon
+iso3: CMR
+indicator: Education
+survey: Cameroon DHS 2004
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), Ministère de la Planification, de la Programmation
+  du Développement et de l'Aménagement du Territoire, with ORC Macro (MEASURE DHS)
+publication_code: Enquête Démographique et de Santé du Cameroun 2004 (EDSC-III, rapport final,
+  2005)
+frequency: ad_hoc
+verify_ssl: false
+discover:
+  method: shared_copy
+  url: https://web.archive.org/web/20071009003828id_/http://www.statistics-cameroon.org/pdf/EDS%20III/EDS%20Cameroun%202004/EDS%20doc%20uniq.pdf
+  path: indicators/health/source_data/Cameroon/cameroon_dhs_2004_final_report.pdf
+parser: cameroon_dhs_2004_edu
+geography: Total country
+notes: '8 French education tables, every background characteristic as printed (residence incl.
+  Yaoundé/Douala and Autres villes, 12 regions incl. Yaoundé and Douala): household attainment
+  age 6+ by sex (2.5.1/2.5.2, 4 levels, median years), NAR/GAR by sex for primary (6-11) and
+  secondary (12-18), de jure population, with one gender parity index of the GAR (2.6), attainment
+  and literacy of women and men 15-49 (3.3.x, 3.4.x). NOT IN THIS ROUND: organised learning,
+  out-of-school and completion rates (not tabulated). CROSS-CHECK (printed national totals):
+  net_attendance_ratio primary = 77.8; gross_attendance_ratio primary = 117.7; net_attendance_ratio
+  secondary = 32.8; gross_attendance_ratio secondary = 46.3; median_years_schooling all female
+  = 2.9; median_years_schooling all male = 4.3; attainment all female Aucun niveau = 22.4;
+  median_years_schooling all female = 5.5; median_years_schooling all male = 6.7; literacy_rate
+  all female = 64.8; literacy_rate all male = 81.3.'

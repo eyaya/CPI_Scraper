@@ -1,0 +1,43 @@
+# =====================================================================
+# GHANA DHS 2014 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Ghana/). GSS's own file via
+# its Wayback `id_` capture (see indicators/health/sources/ghana_dhs_2014.yaml);
+# read in place, nothing downloaded or copied.
+# =====================================================================
+country: Ghana
+iso3: GHA
+indicator: Education
+survey: Ghana DHS 2014
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Ghana Statistical Service (GSS), Ghana Health Service (GHS), with ICF International (The DHS Program)
+publication_code: Ghana Demographic and Health Survey 2014 (final report, 2015)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20190711195855id_/http://www.statsghana.gov.gh:80/gssmain/fileUpload/pressrelease/2014%20GDHS%20%20Report.pdf"
+  path: indicators/health/source_data/Ghana/ghana_dhs_2014_final_report.pdf
+
+parser: ghana_dhs_2014_edu
+geography: Total country
+
+notes: >
+  DHS-6 education tables, read with the health module's rotated-text page
+  reader: household attainment age 6+ by sex (2.12.1/2.12.2, 6-category
+  distribution + median years), NAR/GAR by sex with GPIs for primary (6-11) and
+  secondary (12-17) (2.13), attainment and literacy of women and men 15-49
+  (3.2.x, 3.4.x; men's 15-59 extension rows under "Men age 15-59"); every
+  background characteristic as printed (age, residence, 10 regions, wealth).
+  CROSS-CHECK (report totals): NAR primary 69.6, GAR primary 99.1, NAR
+  secondary 38.5, GAR secondary 49.9, GPI GAR secondary 0.89, median years 4.4
+  (female hh pop) / 5.9 (male), no education 26.2 (female hh pop) / 19.1
+  (women) / 9.4 (men), literate 67.1 (women) / 82.2 (men 15-49) / 81.2 (men
+  15-59).
+  NOT IN THIS ROUND: Tables 3.3.x (school attendance and reasons for stopping,
+  women/men 15-24) -- rows lost on the rotated pages and reasons are not a
+  schema topic; organised learning, out-of-school and completion rates (not
+  tabulated).

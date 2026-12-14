@@ -1,0 +1,34 @@
+# =====================================================================
+# RWANDA -- Rwanda Statistical Yearbook 2025, chapter 4 Education
+# NSO's own file
+# =====================================================================
+country: Rwanda
+iso3: RWA
+indicator: Education
+survey: "Rwanda Education Statistics (NISR Statistical Yearbook)"
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "National Institute of Statistics of Rwanda (NISR)"
+publication_code: "Rwanda Statistical Yearbook 2025, chapter 4 Education"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.statistics.gov.rw/sites/default/files/documents/2025-12/RWANDA_STATISTICAL_YEARBOOK_2025.pdf"
+  save_as: rwanda_statistical_yearbook_2025.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.statistics.gov.rw/sites/default/files/documents/2025-12/RWANDA_STATISTICAL_YEARBOOK_2025.pdf"
+    save_as: rwanda_statistical_yearbook_2025.pdf
+
+parser: rwanda_yearbook_2025_edu
+geography: Total country
+
+notes: >
+  School census (MINEDUC) and NESA exam figures published by NISR: enrolment by sex for pre-primary, primary, lower / upper secondary, TVET L1-5 (2017-2023/24) and HEIs (2016/17-2023/24); GER/NER primary 6-11, secondary 12-17, HE GER 18-22 (2021/22-2023/24); gender parity indices; P1-cohort survival to P6 / S6; promotion, repetition, dropout by level (2017/18-2022/23); national exam pass rates P6, S3, upper secondary, S6, TTC Y3, TVET L5 (2017-2024). Withheld: S3, upper-secondary and S6 exams 2017 (sexes do not sum to the printed totals). CROSS-CHECK: primary enrolment 2023/24 3,006,709; primary NER 95.0; P6 pass rate 2024 96.8.

@@ -1,0 +1,41 @@
+# =====================================================================
+# DR CONGO MICS 2017 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/DR_Congo/), read in place through
+# shared_copy: nothing downloaded or copied. Provenance as in
+# indicators/health/sources/drc_mics_2017.yaml.
+# =====================================================================
+country: DR_Congo
+iso3: COD
+indicator: Education
+survey: DR Congo MICS 2017
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), Ministère du Plan, with UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Enquête par grappes à indicateurs multiples avec volet paludisme (MICS-Palu RDC 2017-2018), Rapport de résultats de l'enquête
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20200428194218id_/https://mics-surveys-prod.s3.amazonaws.com/MICS6/West%20and%20Central%20Africa/Congo%2C%20Democratic%20Republic%20of%20the/2017-2018/Survey%20findings/Congo%2C%20Democratic%20Republic%20of%20the%2C%202017-18%20MICS%20SFR_French.pdf"
+  path: indicators/health/source_data/DR_Congo/drc_mics_2017_final_report.pdf
+
+parser: drc_mics_2017_edu
+geography: Total country
+
+notes: >
+  9 MICS6 French education tables of the MICS-Palu 2017-18, every background
+  characteristic as printed, Masculin/Feminin/Total blocks read as sex: literacy
+  of women and men 15-49 (SR.6.1W/M: distribution + % literate, 26 provinces),
+  pre-school participation 36-59 months (LN.1.1), organised-learning
+  participation at age 5 (LN.1.2), adjusted NAR / attendance / out-of-school for
+  primary 6-11 (LN.2.3), lower secondary 12-13 (LN.2.4 -- its misheaded middle
+  column is not emitted) and upper secondary 14-17 (LN.2.6), gross intake,
+  completion and transition (LN.2.7), gender parity indices (LN.2.8). Report
+  read from UNICEF's MICS copy (fallback, as in health). CROSS-CHECK (report
+  totals): literate 60.4 (women) / 80.8 (men), pre-school 5.1, organised
+  learning 43.0, ANAR 78.2 / 31.7 / 34.1, out of school 21.6 / 16.6 / 28.2,
+  completion 66.7 / 54.4 / 31.1, GPI primary 0.98. NOT IN THIS ROUND:
+  LN.2.1/2.2/2.5, LN.3.x, LN.4.x.

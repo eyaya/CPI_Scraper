@@ -1,0 +1,45 @@
+# =====================================================================
+# GUINEA-BISSAU MICS6 2018-19 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Guinea_Bissau/), INE
+# Guinea-Bissau's own copy on stat-guinebissau.com (see
+# indicators/health/sources/guinea_bissau_mics_2018.yaml); read in place.
+# =====================================================================
+country: Guinea-Bissau
+iso3: GNB
+indicator: Education
+survey: Guinea-Bissau MICS 2018-19
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE Guiné-Bissau); UNICEF (Global MICS Programme)
+publication_code: Inquérito aos Indicadores Múltiplos (MICS6) 2018-2019, Relatório Final dos Resultados do Inquérito
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.stat-guinebissau.com/Menu_principal/Pubica%C3%A7%C3%B5es/MICS/MICS6-2018.pdf"
+  path: indicators/health/source_data/Guinea_Bissau/guinea_bissau_mics_2018_final_report.pdf
+
+parser: guinea_bissau_mics_2018_edu
+geography: Total country
+
+notes: >
+  11 MICS6 education tables (Portuguese), every background characteristic as
+  printed (residence, 9 regions, age, mother's education, functional
+  difficulties, ethnicity, wealth quintile): % literate women / men 15-49
+  (SR.6.1W/M, incl. the 15-24 youth row), ECE attendance 36-59 months (LN.1.1),
+  organised-learning participation at age 5 (LN.1.2), adjusted NAR, attendance of
+  the level below and out-of-school rates by sex for primary 6-11 / lower
+  secondary 12-14 / upper secondary 15-17 (LN.2.3/2.4/2.6), gross intake to the
+  last grade, completion and transition rates (LN.2.7), GPIs of the adjusted NARs
+  (LN.2.8), foundational reading and numeracy 7-14 by sex + GPI (LN.4.1/4.2).
+  CROSS-CHECK (report totals): literate 32.6 (women) / 52.3 (men), ECE 36-59m
+  14.3, organised learning 45.0, adjusted NAR 68.7 / 9.0 / 6.5, out of school
+  27.7 / 23.3 / 31.9, GIR primary 67.6, completion 27.2 / 17.1 / 10.8, GPI upper
+  secondary 1.3, foundational reading 12.4, numeracy 7.5.
+  NOT EMITTED: LN.2.7 row "Sem Informação [B]" under mother's functional
+  difficulties (corrupt in the PDF: counts above the national total, a 544.1
+  transition rate); the wealth/area/orphanhood parity ratios (not gender parity).
+  NOT IN THIS ROUND: SR.6.1 distribution columns, LN.2.1/2.2/2.5, LN.3.x.

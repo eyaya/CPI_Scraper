@@ -1,0 +1,30 @@
+# =====================================================================
+# ZIMBABWE DHS 2010 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Zimbabwe/); provenance in
+# indicators/health/sources/zimbabwe_dhs_2010.yaml. Read in place, nothing downloaded.
+# =====================================================================
+country: Zimbabwe
+iso3: ZWE
+indicator: Education
+survey: Zimbabwe DHS 2010
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Zimbabwe National Statistics Agency (ZIMSTAT), with ICF International (MEASURE DHS)
+publication_code: Zimbabwe Demographic and Health Survey 2010-11 (final report, March 2012)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20150909172425id_/http://www.zimstat.co.zw/dmdocuments/Census/ZDHS2011/ZDHS2011.pdf"
+  path: indicators/health/source_data/Zimbabwe/zimbabwe_dhs_2010_final_report.pdf
+
+parser: zimbabwe_dhs_2010_edu
+geography: Total country
+
+notes: >
+  Zimbabwe DHS 2010-11 final report (ZIMSTAT, with ICF International) -> education rows. Parser docstring (zimbabwe_dhs_2010_edu.py) lists every table, the PDF
+  quirks handled and what is NOT in this round. Printed national totals
+  checked: see CHECKS in the module.

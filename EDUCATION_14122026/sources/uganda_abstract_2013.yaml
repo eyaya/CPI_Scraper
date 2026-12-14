@@ -1,0 +1,27 @@
+# =====================================================================
+# UGANDA -- Statistical Abstract 2013, section 2.2 Education
+# read in place from indicators/poverty/source_data/Uganda/UBOS_Statistical_Abstract_2013.pdf (retained by another indicator)
+# =====================================================================
+country: Uganda
+iso3: UGA
+indicator: Education
+survey: "Uganda Education Statistics (UBOS Statistical Abstract)"
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Uganda Bureau of Statistics (UBOS)"
+publication_code: "Statistical Abstract 2013, section 2.2 Education"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.ubos.org/publications/statistical/ (Statistical Abstract 2013; file retained by the poverty indicator)"
+  path: indicators/poverty/source_data/Uganda/UBOS_Statistical_Abstract_2013.pdf
+
+parser: uganda_abstract_2013_edu
+geography: Total country
+
+notes: >
+  Primary and secondary PTR, GER, NER 2007-2010, secondary enrolment 2007-2010, primary and secondary enrolment by sex 2008-2010 (appendix 2.2 A / D), and literacy 10+ by sex, residence and region from UNHS 2002/03, 2005/06, 2009/10 (own rounds). CROSS-CHECK: primary GER 2009 133; secondary enrolment 2010 1,225,692 (= appendix grand total); literacy 2009/10 73.

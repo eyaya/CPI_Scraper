@@ -1,0 +1,35 @@
+# =====================================================================
+# MALI -- EMOP 2026, passage 1 - rapport d analyse
+# 
+# =====================================================================
+country: Mali
+iso3: MLI
+indicator: Education
+survey: "Mali EMOP 2026 (passage 1)"
+survey_type: household_survey
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INSTAT) Mali"
+publication_code: "EMOP 2026, passage 1 - rapport d analyse"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.instat-mali.org/laravel-filemanager/files/shares/eq/rana26pas1_eq.pdf"
+  save_as: mali_emop_2026_passage1.pdf
+  download_timeout: 600
+
+# fall back to the copy retained on 2026-12-11 if the host refuses scripted clients
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.instat-mali.org/laravel-filemanager/files/shares/eq/rana26pas1_eq.pdf"
+    save_as: mali_emop_2026_passage1.pdf
+
+parser: mali_emop_2026_edu
+geography: Total country
+
+notes: >
+  INSTAT continuous household survey (Enquete Modulaire et Permanente aupres des Menages), passage 1 education module: gross and net enrolment rates of fondamental 1 (primary) and fondamental 2 (lower secondary) by region, milieu and sex. Confidence intervals / CVs printed from 2024 are not stored. Rows with every rate 0 (no sampled pupils) withheld. The 2014-2019 EMOP reports print these rates only as charts (not read). NOTE: the INSTAT Annuaire statistique (2015-2024 editions) was NOT used: its education tables are misaligned (labels shifted against values, broken digits) and self-contradictory (2015 ed. Segou girls GER 118.5 vs boys 31.3, total 75.4).

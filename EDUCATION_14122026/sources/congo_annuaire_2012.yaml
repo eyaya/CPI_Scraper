@@ -1,0 +1,40 @@
+# =====================================================================
+# CONGO -- INS, ANNUAIRE STATISTIQUE DU CONGO 2012, chapter 3.2 education --
+# NSO'S OWN FILE (live, ins-congo.cg/assets/Documents/ANNUAIRE STATISTIQUE/).
+# =====================================================================
+country: Congo
+iso3: COG
+indicator: Education
+survey: Congo Education Statistics (INS Annuaire)
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), Congo
+publication_code: Annuaire statistique du Congo 2012
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://ins-congo.cg/assets/Documents/ANNUAIRE%20STATISTIQUE/Annuaire%20Statistique%20du%20Congo/Annuaire%20Stat%20du%20Congo%202012.pdf"
+  save_as: congo_annuaire_statistique_2012.pdf
+  download_timeout: 900
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://ins-congo.cg/assets/Documents/ANNUAIRE%20STATISTIQUE/Annuaire%20Statistique%20du%20Congo/Annuaire%20Stat%20du%20Congo%202012.pdf"
+    save_as: congo_annuaire_statistique_2012.pdf
+
+parser: congo_annuaire_2012_edu
+geography: Total country
+
+notes: >
+  Gross enrolment rate by cycle (prescolaire, primaire, college, lycee) and
+  sex, and retention rates (primaire, college), five school years per edition
+  (2012 edition: 2007/08-2011/12; 2014 edition: 2009/10-2013/14; overlapping
+  years identical). Source line DEP/MEPSA, published by the NSO. Withheld: the
+  parity-index table (does not reproduce its own girls/boys rates); rows with
+  fewer cells than years. Other editions on ins-congo.cg: none found for
+  2013, 2015-2020 (404); 2009 Wayback copy (cnsee.org) is corrupt.

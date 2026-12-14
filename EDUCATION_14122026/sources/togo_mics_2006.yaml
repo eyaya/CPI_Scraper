@@ -1,0 +1,44 @@
+# =====================================================================
+# TOGO MICS3 2006 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Togo/), UNICEF's MICS copy via
+# a Wayback capture -- the labelled UNICEF fallback (see
+# indicators/health/sources/togo_mics_2006.yaml); read in place.
+# =====================================================================
+country: Togo
+iso3: TGO
+indicator: Education
+survey: Togo MICS 2006
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Direction Générale de la Statistique et de la Comptabilité Nationale (DGSCN, now INSEED); UNICEF -- copy from UNICEF MICS (fallback)
+publication_code: Enquête par grappes à indicateurs multiples (MICS3) Togo 2006, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20220124071327id_/https://mics-surveys-prod.s3.amazonaws.com/MICS3/West%20and%20Central%20Africa/Togo/2006/Final/Togo%202006%20MICS_French.pdf"
+  path: indicators/health/source_data/Togo/togo_mics_2006_final_report.pdf
+
+parser: togo_mics_2006_edu
+geography: Total country
+
+notes: >
+  8 MICS3 education tables (French), every background characteristic as
+  printed (sex, 6 regions, residence, age, mother's / woman's education, wealth
+  quintile, ethnicity of the household head): pre-school attendance 36-59
+  months (ED.1), primary 6-11 and secondary 12-18 net attendance (attending
+  that level or higher = adjusted NAR) by sex (ED.3/ED.4), % secondary-age
+  attending primary (ED.4W), survival to the 5th grade (ED.5), NET primary
+  completion rate (MICS3 indicator 59) and transition to secondary (ED.6), GPIs
+  of the NARs (ED.7), % literate women 15-24 (ED.8).
+  CROSS-CHECK (report totals): pre-school 15.7, NAR 79.3 / 38.8, attending
+  primary 27.7, survival 92.0, net completion 22.6, transition 44.9, GPI 0.9 /
+  0.7, literate 55.5.
+  NOT EMITTED (corrupt in the PDF): ED.4 "Missing/DK" (counts printed 0.7 and
+  4.0); ED.7 "Programme non-formel" and "Mère pas dans le ménage" (rows shifted:
+  they carry ED.4's "Mère pas dans le ménage" and "Missing/DK" secondary rates).
+  NOT IN THIS ROUND: ED.2 (admission), ED.1's first-grader pre-school share,
+  ED.5's grade-to-grade columns.

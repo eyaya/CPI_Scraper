@@ -1,0 +1,34 @@
+# =====================================================================
+# SOUTH_SUDAN -- 2025 South Sudan MICS7 Key Findings Report (April 2026)
+# NSO's own file
+# =====================================================================
+country: South_Sudan
+iso3: SSD
+indicator: Education
+survey: "South Sudan MICS 2025"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "National Bureau of Statistics (NBS), South Sudan (with UNICEF)"
+publication_code: "2025 South Sudan MICS7 Key Findings Report (April 2026)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.nbs.gov.ss/assets/images/Key%20Findings%20Report%20(KFR)%202026.04.13.pdf"
+  save_as: south_sudan_mics7_2025_key_findings.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.nbs.gov.ss/assets/images/Key%20Findings%20Report%20(KFR)%202026.04.13.pdf"
+    save_as: south_sudan_mics7_2025_key_findings.pdf
+
+parser: south_sudan_mics_2025_edu
+geography: Total country
+
+notes: >
+  Indicator summary table, learning block, national / urban / rural: ECE attendance, organised-learning participation, adjusted net attendance, out-of-school, gross intake to last grade, completion and effective transition -- under both the national 8+4 system and the ISCED classification (kept apart in population). CROSS-CHECK: primary ANAR 42.1 (national system) / 37.7 (ISCED); primary completion 15.3.

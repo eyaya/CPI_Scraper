@@ -1,0 +1,45 @@
+# =====================================================================
+# GHANA MICS 2017/18 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Ghana/). GSS's own file via
+# the Wayback Machine's `id_` capture (see indicators/health/sources/
+# ghana_mics_2017.yaml); read in place, nothing downloaded or copied.
+# =====================================================================
+country: Ghana
+iso3: GHA
+indicator: Education
+survey: Ghana MICS 2017
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Ghana Statistical Service (GSS); UNICEF (Global MICS Programme)
+publication_code: Ghana Multiple Indicator Cluster Survey (MICS 2017/18), Survey Findings Report
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20240701173356id_/https://statsghana.gov.gh/gssmain/fileUpload/pressrelease/MICS%206.pdf"
+  path: indicators/health/source_data/Ghana/ghana_mics_2017_final_report.pdf
+
+parser: ghana_mics_2017_edu
+geography: Total country
+
+notes: >
+  MICS6 Learning chapter + literacy, every background characteristic as printed,
+  Male | Female | Total blocks read as sex: % literate women/men 15-49 incl. the
+  15-24 youth row (SR.6.1W/M), ECE attendance 36-59 months (LN.1.1), participation
+  in organised learning (LN.1.2, SDG 4.2.2), adjusted NAR and out-of-school rates
+  for primary 6-11 / lower secondary 12-14 / upper secondary 15-17 (LN.2.3, 2.4,
+  2.6), gross intake to last grade, completion and effective transition rates
+  (LN.2.7), gender parity indices (LN.2.8), foundational reading and numeracy
+  skills 7-14 (LN.4.1, LN.4.2).
+  CROSS-CHECK (report totals): literate 65.0 (women) / 79.4 (men); ECE 70.9;
+  organised learning 88.1; ANAR 80.8 / 39.7 / 19.6 and out of school 6.5 / 6.9 /
+  24.9 (primary / lower / upper secondary); GIR primary 99.2; completion 71.0 /
+  47.4 / 47.4; GPI primary 1.03; foundational reading 21.4, numeracy 15.7.
+  Typographic repairs (FIXES/RELABEL in the module) change no figure. LN.2.8's own
+  NAR columns are not emitted (they restate LN.2.3-2.6, with lower secondary
+  printed 39.5 vs 39.7).
+  NOT IN THIS ROUND: school readiness, primary entry, age for grade, support for
+  learning (no schema topic); the literacy distributions (header not assignable).

@@ -1,0 +1,37 @@
+country: Ghana
+iso3: GHA
+indicator: Education
+survey: Ghana Education Admin Statistics (GSS StatsBank)
+survey_type: admin
+data_owner: nso
+tier: 1
+source_type: api
+agency: Ghana Statistical Service (GSS) — StatsBank (PxWeb)
+publication_code: Education Trend Statistics
+frequency: annual
+verify_ssl: false
+
+# --- API (PxWeb / JSON-stat2), single table ---
+# Administrative education trend statistics: gross and net enrolment rates, the
+# gender parity index and the pupil-trained-teacher ratio, by academic year, region,
+# school level and gender.
+api:
+  table_url: "https://statsbank.statsghana.gov.gh/api/v1/en/Education(Admin)/enrollment.px"
+  save_as: ghana_enrolment.json
+  dimensions:
+    year: ["*"]
+    variable: ["*"]
+    region: ["*"]
+    school_level: ["*"]
+    gender: ["*"]
+
+parser: ghana_admin_enrolment
+geography: Total country
+
+notes: >
+  Ghana GSS StatsBank administrative education trend statistics (enrollment.px):
+  gross enrolment rate (GER), net enrolment rate (NER), gender parity index (GPI)
+  and pupil-trained-teacher ratio (PTTR), by academic year (from ~2001/02),
+  region, school level (Preschool/KG/Primary/JHS/SHS) and gender. Folded into the education indicator 2026-12-10 (was the first country of
+  the School_Enrolment indicator). Figures originate in the Ministry of Education EMIS;
+  GSS publishes them as official statistics, so data_owner is nso.

@@ -1,0 +1,44 @@
+# =====================================================================
+# NIGERIA DHS 2008 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Nigeria/; the DHS Program
+# copy, labelled as the fallback in indicators/health/sources/nigeria_dhs_2008.yaml).
+# Read in place. NPC is the source of record for Nigeria's DHS rounds (user
+# decision 2026-11-27).
+# =====================================================================
+country: Nigeria
+iso3: NGA
+indicator: Education
+survey: Nigeria DHS 2008
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Population Commission (NPC), with ICF Macro (MEASURE DHS) -- copy from The DHS Program (fallback)
+publication_code: Nigeria Demographic and Health Survey 2008 (final report, 2009)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://dhsprogram.com/pubs/pdf/FR222/FR222.pdf"
+  path: indicators/health/source_data/Nigeria/nigeria_dhs_2008_final_report.pdf
+
+parser: nigeria_dhs_2008_edu
+geography: Total country
+
+notes: >
+  7 DHS-5 education tables, every background characteristic as printed
+  (residence, six zones, wealth; no states in this round): household attainment
+  age 6+ by sex (2.3.1/2.3.2, 7 categories incl. don't know/missing + median
+  years), NAR/GAR by sex with GPIs for primary 6-12 and secondary 13-17 (2.4;
+  ages from the chapter text, the footnote misprints "1-6 years"), attainment
+  and literacy of women and men 15-49 with the men's 50-59 extension under
+  "Men age 15-59" (3.2.x, 3.3.x).
+  CROSS-CHECK (report totals): NAR primary 62.1, GAR primary 84.3, NAR secondary
+  49.1, GAR secondary 73.0, GPI GAR secondary 0.82, median years 2.1 (female hh)
+  / 5.1 (male hh) / 8.2 (men 15-59), no education 39.9 (female hh) / 35.8
+  (women) / 18.8 (men), literate 53.7 (women) / 76.8 (men 15-49) / 74.4 (men
+  15-59).
+  NOT IN THIS ROUND: Table 2.5 (repetition and drop-out by grade) is printed
+  interleaved with running text and is not read; no organised learning,
+  out-of-school or completion tables.

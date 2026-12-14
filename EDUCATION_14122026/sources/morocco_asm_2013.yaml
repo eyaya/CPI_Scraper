@@ -1,0 +1,36 @@
+# =====================================================================
+# MOROCCO -- HCP ANNUAIRE STATISTIQUE DU MAROC 2013 (Excel, RAR archive of chapter
+# workbooks) -- NSO'S OWN FILE (live, hcp.ma/downloads "Annuaires statistiques du
+# Maroc (Format Excel)"). Education chapter, "Donnees generales" sheets.
+# =====================================================================
+country: Morocco
+iso3: MAR
+indicator: Education
+survey: Morocco Education Statistics (HCP Annuaire statistique)
+survey_type: admin
+data_owner: nso
+tier: 2
+source_type: rar
+agency: Haut-Commissariat au Plan (HCP)
+publication_code: "Annuaire statistique du Maroc 2013 (Format Excel)"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.hcp.ma/file/247153/"
+  save_as: morocco_annuaire_statistique_2013.rar
+  download_timeout: 300
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.hcp.ma/file/247153/"
+    save_as: morocco_annuaire_statistique_2013.rar
+
+parser: morocco_asm_2013_edu
+geography: Total country
+
+notes: >
+  Public primary, secondary collegial and secondary qualifiant pupils (total and girls; Urbain+Rural and Milieu rural) and pre-school pupils by type + Total (types sum to Total), school years 2010-2011 (no pre-school Total row in this edition: pre-school not read) ONLY -- each edition reprints (sometimes revised) earlier years, so a year is read from the latest edition that prints it. Source line: Ministere de l'Education Nationale; published by the NSO. RAR editions are unpacked with the OS bsdtar (Windows System32 tar.exe).
+  ADDED 2026-12-12: new entrants to the 1st year of public primary (total, girls; national, rural) for the same school years (new_entrants_first_grade).

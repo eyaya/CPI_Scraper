@@ -1,0 +1,41 @@
+# =====================================================================
+# GHANA DHS 2022 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Ghana/). GSS's own file via
+# the Wayback Machine's `id_` capture (see indicators/health/sources/ghana.yaml
+# for the provenance); read in place, nothing downloaded or copied.
+# =====================================================================
+country: Ghana
+iso3: GHA
+indicator: Education
+survey: Ghana DHS 2022
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Ghana Statistical Service (GSS), with ICF (The DHS Program)
+publication_code: Ghana Demographic and Health Survey 2022 (final report, 2024)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20240406203526id_/https://statsghana.gov.gh/gssmain/fileUpload/pressrelease/Ghana%20DHS%202022%20FINAL.pdf"
+  path: indicators/health/source_data/Ghana/ghana_dhs_2022_final_report.pdf
+
+parser: ghana_dhs_2022_edu
+geography: Total country
+
+notes: >
+  9 DHS-8 education tables, every background characteristic as printed:
+  household-population attainment age 6+ by sex (2.11.1/2.11.2: 7-category
+  distribution + median years), net and gross attendance ratios by sex with GPIs
+  for primary (7-12) and secondary (13-18) school (2.12), participation in
+  organised learning / adjusted NAR at age 5 (2.13), attainment and literacy of
+  women and men 15-49 (3.2.x, 3.3.x; the men's tables also carry the 15-59
+  extension rows, kept under population "Men age 15-59").
+  CROSS-CHECK (report totals): NAR primary 81.7, GAR primary 108.5, NAR secondary
+  55.6, GAR secondary 73.0, adjusted NAR age 5 88.4, median years 5.1 (female hh
+  pop) / 6.3 (male), no education 16.1 (women) / 10.0 (men), literate 60.8
+  (women) / 73.8 (men 15-49) / 71.7 (men 15-59).
+  NOT IN THIS ROUND: out-of-school, completion and learning-outcome rates (DHS-8
+  does not tabulate them).

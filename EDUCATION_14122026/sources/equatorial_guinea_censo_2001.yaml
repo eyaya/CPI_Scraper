@@ -1,0 +1,37 @@
+# =====================================================================
+# EQUATORIAL GUINEA III CENSO 2001 -- TEMA "ALFABETIZACION, ESCOLARIZACION E
+# INSTRUCCION" (DGECN, July 2002) -- NSO'S OWN FILE via Wayback `id_`
+# (2016-06-25).
+# =====================================================================
+country: Equatorial_Guinea
+iso3: GNQ
+indicator: Education
+survey: Equatorial Guinea Census 2001
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Direccion General de Estadistica y Cuentas Nacionales (now INEGE)
+publication_code: III Censo General de Poblacion y Viviendas 2001 - Alfabetizacion, escolarizacion e instruccion
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20160625212305id_/http://www.inege.gq:80/publicaciones/tema_V_Alfabetizacion_Escolarizacion_e_Instruccion.pdf"
+  save_as: equatorial_guinea_censo_2001_alfabetizacion.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "http://web.archive.org/web/20160625212305id_/http://www.inege.gq:80/publicaciones/tema_V_Alfabetizacion_Escolarizacion_e_Instruccion.pdf"
+    save_as: equatorial_guinea_censo_2001_alfabetizacion.pdf
+
+parser: equatorial_guinea_censo_2001_edu
+geography: Total country
+
+notes: >
+  Cuadro 1 schooling rates 5-24 by age group and sex; Cuadro 2 literacy counts
+  5+ by age and sex. Cuadro 3 (instruction level) withheld: corrupted figures.
+  CROSS-CHECK: schooling rate 5-24 84.6 (girls 80.7); literate 720.474.

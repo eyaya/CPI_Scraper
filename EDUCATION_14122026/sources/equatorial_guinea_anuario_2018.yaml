@@ -1,0 +1,40 @@
+# =====================================================================
+# EQUATORIAL GUINEA -- ANUARIO ESTADISTICO DE GUINEA ECUATORIAL 2018 (INEGE),
+# chapter 5 Educacion e investigacion -- NSO'S OWN FILE via Wayback `id_`
+# (2020-06-14); inege.gq does not resolve (DNS) on 2026-12-12.
+# =====================================================================
+country: Equatorial_Guinea
+iso3: GNQ
+indicator: Education
+survey: Equatorial Guinea Education Statistics (INEGE Anuario)
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estadistica de Guinea Ecuatorial (INEGE)
+publication_code: Anuario Estadistico de Guinea Ecuatorial 2018
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20200614130701id_/http://www.inege.gq/index.php/download/59/anuarios-estadisticos/1715/anuario-estadistico-2018.pdf"
+  save_as: equatorial_guinea_anuario_estadistico_2018.pdf
+  download_timeout: 900
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "http://web.archive.org/web/20200614130701id_/http://www.inege.gq/index.php/download/59/anuarios-estadisticos/1715/anuario-estadistico-2018.pdf"
+    save_as: equatorial_guinea_anuario_estadistico_2018.pdf
+
+parser: equatorial_guinea_anuario_2018_edu
+geography: Total country
+
+notes: >
+  Enrolment by sex, national / region / province: EIP (T47) and primary (T62)
+  2015-16 and 2016-17, secondary (T79) 2014-15 to 2016-17; secondary pupil-
+  teacher ratio (T84); UNGE students by sex 2017-18 (T94). Source line PRODEGE
+  / UNGE, published by the NSO. WITHHELD: T62 Bioko Sur 2015-16 (Centro Sur's
+  row printed twice); T79 2016-17 province rows (sum 46.780 vs national 46.702).
+  CROSS-CHECK: EIP 2015-16 51.824; secondary 2014-15 34.968; RAD 2016-17 14,5.

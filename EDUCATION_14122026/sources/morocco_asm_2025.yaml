@@ -1,0 +1,38 @@
+# =====================================================================
+# MOROCCO -- HCP ANNUAIRE STATISTIQUE DU MAROC 2025 (Excel, ZIP archive of chapter
+# workbooks) -- NSO'S OWN FILE (live, hcp.ma/downloads "Annuaires statistiques du
+# Maroc (Format Excel)"). Education chapter, "Donnees generales" sheets.
+# =====================================================================
+country: Morocco
+iso3: MAR
+indicator: Education
+survey: Morocco Education Statistics (HCP Annuaire statistique)
+survey_type: admin
+data_owner: nso
+tier: 2
+source_type: zip
+agency: Haut-Commissariat au Plan (HCP)
+publication_code: "Annuaire statistique du Maroc 2025 (Format Excel)"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.hcp.ma/file/248151/"
+  save_as: morocco_annuaire_statistique_2025.zip
+  download_timeout: 300
+  unzip: false   # the parser reads the education member of the chapter ZIP
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.hcp.ma/file/248151/"
+    save_as: morocco_annuaire_statistique_2025.zip
+  unzip: false   # the parser reads the education member of the chapter ZIP
+
+parser: morocco_asm_2025_edu
+geography: Total country
+
+notes: >
+  Public primary, secondary collegial and secondary qualifiant pupils (total and girls; Urbain+Rural and Milieu rural) and pre-school pupils by type + Total (types sum to Total), school years 2021-2024 ONLY -- each edition reprints (sometimes revised) earlier years, so a year is read from the latest edition that prints it. Source line: Ministere de l'Education Nationale; published by the NSO. RAR editions are unpacked with the OS bsdtar (Windows System32 tar.exe).
+  ADDED 2026-12-12: new entrants to the 1st year of public primary (total, girls; national, rural) and the % admitted at the 6th-year primary and 3rd-year collegial exams, June 2023 and June 2024 (period = the school year the exam closes), by sector, total and rural, both sexes and girls.

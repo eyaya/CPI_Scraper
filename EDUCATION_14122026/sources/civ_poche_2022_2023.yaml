@@ -1,0 +1,35 @@
+# =====================================================================
+# COTE_DIVOIRE -- Statistiques scolaires de poche 2022-2023
+# MINISTRY OF EDUCATION FILE (documented exception, NSO publishes none).
+# =====================================================================
+country: Cote_dIvoire
+iso3: CIV
+indicator: Education
+survey: "Côte d'Ivoire Education Statistics (MENA/DESPS statistiques de poche)"
+survey_type: admin
+data_owner: ministry_of_education
+tier: 3
+source_type: pdf
+agency: "Ministère de l'Education Nationale et de l'Alphabétisation, DESPS"
+publication_code: "Statistiques scolaires de poche 2022-2023"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.mena-desps.org/static/docs/statistics/poche/poche_20222023.pdf"
+  save_as: civ_poche_20222023.pdf
+  download_timeout: 600
+
+# fall back to the copy retained on 2026-12-11 if the host refuses scripted clients
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.mena-desps.org/static/docs/statistics/poche/poche_20222023.pdf"
+    save_as: civ_poche_20222023.pdf
+
+parser: civ_poche_2022_2023_edu
+geography: Total country
+
+notes: >
+  MINISTRY DATA -- documented exception (data_owner ministry_of_education): INS Cote d Ivoire publishes no education series online (www.ins.ci serves only the host default page, 2026-12-12). Rates computed by the ministry on INS RGPH 2021 population estimates. Primary 2022-2023 only (TBS, TNS, TAP, pupils by sex). CROSS-CHECK: primary TBS 104.76 (matches the 2024-2025 edition chart). Editions before 2022-2023 print the primary indicators only as charts (not read).

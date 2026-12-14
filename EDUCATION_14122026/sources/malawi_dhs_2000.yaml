@@ -1,0 +1,30 @@
+# =====================================================================
+# MALAWI DHS 2000 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Malawi/); provenance in
+# indicators/health/sources/malawi_dhs_2000.yaml. Read in place, nothing downloaded.
+# =====================================================================
+country: Malawi
+iso3: MWI
+indicator: Education
+survey: Malawi DHS 2000
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Statistical Office (NSO), with ORC Macro (MEASURE DHS+) -- copy from The DHS Program (fallback)
+publication_code: Malawi Demographic and Health Survey 2000 (final report, 2001)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.dhsprogram.com/pubs/pdf/FR123/FR123.pdf"
+  path: indicators/health/source_data/Malawi/malawi_dhs_2000_final_report.pdf
+
+parser: malawi_dhs_2000_edu
+geography: Total country
+
+notes: >
+  Malawi DHS 2000 final report (NSO, with ORC Macro) -> education rows. Parser docstring (malawi_dhs_2000_edu.py) lists every table, the PDF
+  quirks handled and what is NOT in this round. Printed national totals
+  checked: see CHECKS in the module.

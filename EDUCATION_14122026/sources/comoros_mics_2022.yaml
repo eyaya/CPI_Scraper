@@ -1,0 +1,36 @@
+# =====================================================================
+# COMOROS MICS 2022 -- EDUCATION TABLES -- NSO'S OWN FILE (Wayback `id_`
+# capture of INSEED's upload, 2024-10-30; byte-identical to the IPUMS-hosted
+# copy). INSEED's new site (inseed-comores.org/publications) no longer links it.
+# =====================================================================
+country: Comoros
+iso3: COM
+indicator: Education
+survey: Comoros MICS 2022
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et des Etudes Economiques et Démographiques (INSEED); UNICEF (Global MICS Programme)
+publication_code: Union des Comores, Enquête par Grappes à Indicateurs Multiples MICS-2022, Rapport des résultats de l'enquête (novembre 2023)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20241030035557id_/https://www.inseed-comores.org/wp-content/uploads/2024/02/Comoros-2022-MICS_French.pdf"
+  save_as: comoros_mics_2022_final_report.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "http://web.archive.org/web/20241030035557id_/https://www.inseed-comores.org/wp-content/uploads/2024/02/Comoros-2022-MICS_French.pdf"
+    save_as: comoros_mics_2022_final_report.pdf
+
+parser: comoros_mics_2022_edu
+geography: Total country
+
+notes: >
+  MICS6 (French) education tables, every background characteristic as printed (Ile = Mwali / Ndzuwani / Ngazidja, with Moroni and Reste de Ngazidja as sub-rows), Masculin/Féminin/Total blocks read as sex: % literate women/men 15-49 (SR.6.1W/M), ECE 36-59 months (LN.1.1), organised learning at age 5 (LN.1.2), adjusted NAR + out-of-school primary 6-11 / lower secondary 12-15 / upper secondary 16-18 (LN.2.3/2.4/2.6), gross intake to last grade, completion, transition (LN.2.7), GPIs (LN.2.8), foundational reading (French) and numeracy 7-14 (LN.4.1/4.2). Typography fixes only (footer / lettered footnote lines blanked, "(suite)" titles unified, "(*)" read as suppressed, "(,0)" read as 0.0, capitalised wrapped label tails rejoined, parity blocks dropped). CROSS-CHECK (report totals): literate 67.1 (W) / 72.6 (M), ECE 31.1, organised learning 77.1, ANAR 87.7 / 62.3 / 39.4, out-of-school 10.6 / 12.3 / 25.1, GIR primary 105.9, completion 81.5 / 59.9 / 36.7, GPI primary 1.05, reading 25.6, numeracy 25.5. Brings Comoros from 2012 to 2022. RGPH 2017: no education/literacy thematic report is online (INSEED's 2024 uploads list none; the global results report's Wayback copy is truncated at 1 MiB).
+  ADDED 2026-12-12: LN.2.1 school readiness (47.5) and LN.2.2 net intake rate to the first grade (62.2), every background characteristic.

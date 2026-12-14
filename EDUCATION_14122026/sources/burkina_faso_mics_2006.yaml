@@ -1,0 +1,28 @@
+# =====================================================================
+# BURKINA FASO MICS 2006 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Burkina_Faso/). Provenance as in
+# indicators/health/sources/burkina_faso_mics_2006.yaml; read in place, nothing downloaded or copied.
+# =====================================================================
+country: Burkina Faso
+iso3: BFA
+indicator: Education
+survey: Burkina Faso MICS 2006
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et de la Démographie (INSD); UNICEF (MICS programme)
+publication_code: Enquête par grappes à indicateurs multiples (MICS3) Burkina Faso 2006, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20210824023050id_/http://www.insd.bf/contenu/enquetes_recensements/enquete_mics/MICS3_BF_RAPPORT_FINAL.pdf"
+  path: indicators/health/source_data/Burkina_Faso/burkina_faso_mics_2006_final_report.pdf
+
+parser: burkina_faso_mics_2006_edu
+geography: Total country
+
+notes: >
+  MICS3 (French) education tables, every background characteristic as printed, Masculin/Féminin/Total blocks read as sex: pre-school attendance 36-59 months (ED.1), primary NAR age 7-12 (ED.3), secondary NAR age 13-19 (ED.4), net primary completion and transition rates (ED.6), GPIs of NARs (ED.7), youth literacy women 15-24 (ED.8). CROSS-CHECK (report totals): pre-school 2.2, NAR primary 46.2 (48.6 boys), NAR secondary 15.8, completion 16.9, transition 53.8, GPI 0.90 / 0.91, literate 25.0 (young women). NOT IN THIS ROUND: ED.2 primary entry, ED.4w, ED.5 reaching grade 5.

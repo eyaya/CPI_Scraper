@@ -1,0 +1,35 @@
+# =====================================================================
+# ALGERIA -- Donnees Statistiques n. 871 - Principaux indicateurs du secteur de l'education nationale 2018-2019 -- NSO'S OWN FILE (live).
+# =====================================================================
+country: Algeria
+iso3: DZA
+indicator: Education
+survey: Algeria Education Statistics (ONS)
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Office National des Statistiques (ONS)
+publication_code: "Donnees Statistiques n. 871 - Principaux indicateurs du secteur de l'education nationale 2018-2019"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.ons.dz/IMG/pdf/education_nat2018-2019.pdf"
+  save_as: algeria_ons_871_education_2018_2019.pdf
+  download_timeout: 600
+
+# fall back to the copy retained on 2026-12-11 if the host refuses scripted clients
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.ons.dz/IMG/pdf/education_nat2018-2019.pdf"
+    save_as: algeria_ons_871_education_2018_2019.pdf
+
+parser: algeria_ons_2018_edu
+geography: Total country
+
+notes: >
+  ONS article 2419. Enrolment by wilaya (48) and national, total and girls, 2015/16-2018/19: preparatory, primary, middle, secondary (Tab 01/05/09/11). CROSS-CHECK: wilayas sum to TOTAL in every column; primary 2018/19 4,513,749. No later edition found on ons.dz (2019-2020 onward return 404).
+  ADDED 2026-12-12: Tab 06 new entrants to the 1st year of primary by wilaya, total and girls, 2015/16-2018/19 (new_entrants_first_grade; wilayas sum to TOTAL; 2018/19 934,521).

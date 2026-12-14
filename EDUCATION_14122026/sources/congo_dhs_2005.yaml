@@ -1,0 +1,34 @@
+# =====================================================================
+# CONGO DHS 2005 -- EDUCATION TABLES, from the report the health indicator
+# already retains, read in place through shared_copy: nothing downloaded or
+# copied. Provenance as in indicators/health/sources/congo_dhs_2005.yaml.
+# =====================================================================
+country: Congo
+iso3: COG
+indicator: Education
+survey: Congo DHS 2005
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Centre National de la Statistique et des Études Économiques (CNSEE, now INS), with
+  ORC Macro (MEASURE DHS) -- copy from The DHS Program (fallback)
+publication_code: Enquête Démographique et de Santé du Congo (EDSC-I) 2005 (rapport final,
+  2006)
+frequency: ad_hoc
+verify_ssl: false
+discover:
+  method: shared_copy
+  url: https://dhsprogram.com/pubs/pdf/FR182/FR182.pdf
+  path: indicators/health/source_data/Congo/congo_dhs_2005_final_report.pdf
+parser: congo_dhs_2005_edu
+geography: Total country
+notes: '4 French education tables, every background characteristic as printed: highest level
+  attained by women 15-49 / men 15-59 (3.2.1/3.2.2, no median printed) and literacy of women
+  / men (3.3.1/3.3.2, distribution + % literate). WITHHELD: household attainment 2.3.1/2.3.2
+  -- every age row prints nearly the same distribution (6-9-year-olds 28.7% at secondary cycle
+  I), corrupt as printed. Table 2.4 (attendance by age band, sex x residence in columns) is
+  not NAR/GAR and is not read. DHS Program copy (fallback), as in health. CROSS-CHECK (printed
+  national totals): attainment all female Aucun = 7.2; attainment all female Secondaire 1er
+  cycle = 48.3; attainment all male Aucun = 1.8; attainment all male Supérieur = 10.1; literacy_rate
+  all female = 78.0; literacy_rate all male = 90.0.'

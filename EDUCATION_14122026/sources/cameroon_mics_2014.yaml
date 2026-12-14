@@ -1,0 +1,40 @@
+# =====================================================================
+# CAMEROON MICS 2014 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Cameroon/), read in place through
+# shared_copy: nothing downloaded or copied. Provenance as in
+# indicators/health/sources/cameroon_mics_2014.yaml.
+# =====================================================================
+country: Cameroon
+iso3: CMR
+indicator: Education
+survey: Cameroon MICS 2014
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), with the Ministère de la Santé Publique; UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Enquête par grappes à indicateurs multiples (MICS5) Cameroun 2014, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20191209231935id_/https://mics-surveys-prod.s3.amazonaws.com/MICS5/West%20and%20Central%20Africa/Cameroon/2014/Final/Cameroon%202014%20MICS_French.pdf"
+  path: indicators/health/source_data/Cameroon/cameroon_mics_2014_final_report.pdf
+
+parser: cameroon_mics_2014_edu
+geography: Total country
+
+notes: >
+  6 MICS5 French education tables (ED chapter), every background characteristic
+  as printed (12 survey regions, residence incl. Yaounde/Douala, mother's
+  education, wealth), Masculin/Feminin/Total blocks read as sex: % literate of
+  young women and men 15-24 (ED.1/ED.1M), primary 6-11 adjusted NAR / pre-school
+  / out of school (ED.4), secondary 12-18 adjusted NAR / primary / out of school
+  (ED.5), the MICS5 'primary completion rate' filed as a gross intake ratio to
+  the last grade (it exceeds 100 in places) and the effective transition rate
+  (ED.7), gender parity indices (ED.8). Report read from UNICEF's MICS copy
+  (fallback, as in health). CROSS-CHECK (report totals): literate 67.9 (young
+  women) / 82.6 (young men), ANAR 85.4 / 52.7, out of school 14.5 / 26.9,
+  completion (GIR-type) 81.0, effective transition 94.3, GPI 0.96 / 0.92. NOT IN
+  THIS ROUND: ED.2, ED.3, ED.6, ED.9, ED.10 (no schema topic).

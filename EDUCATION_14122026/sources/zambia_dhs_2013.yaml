@@ -1,0 +1,30 @@
+# =====================================================================
+# ZAMBIA DHS 2013-14 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Zambia/); provenance in
+# indicators/health/sources/zambia_dhs_2013.yaml. Read in place, nothing downloaded.
+# =====================================================================
+country: Zambia
+iso3: ZMB
+indicator: Education
+survey: Zambia DHS 2013
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Central Statistical Office (now Zambia Statistics Agency), Ministry of Health, TDRC, UNZA, with ICF International (The DHS Program)
+publication_code: Zambia Demographic and Health Survey 2013-14 (final report, 2014)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.zamstats.gov.zm/wp-content/uploads/2023/12/2013-2014-ZDHS-REPORT.pdf"
+  path: indicators/health/source_data/Zambia/zambia_dhs_2013_final_report.pdf
+
+parser: zambia_dhs_2013_edu
+geography: Total country
+
+notes: >
+  Zambia DHS 2013-14 final report -> education rows. Parser docstring
+  (zambia_dhs_2013_edu.py) lists every table and what is NOT in this round.
+  Printed national totals checked (CHECKS): 14.

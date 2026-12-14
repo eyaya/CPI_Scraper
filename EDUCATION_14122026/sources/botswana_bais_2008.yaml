@@ -1,0 +1,44 @@
+# =====================================================================
+# BOTSWANA BAIS III 2008 -- EDUCATION TABLES, from the Statistical Report the
+# health indicator already retains (indicators/health/source_data/Botswana/):
+# the CSO's own file via its Wayback `id_` capture. BAIS III was conducted
+# under the CSO's Programme of Household Surveys (CSO, now Statistics
+# Botswana), in collaboration with NACA. Read in place.
+# =====================================================================
+country: Botswana
+iso3: BWA
+indicator: Education
+survey: Botswana BAIS 2008
+survey_type: ais
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Central Statistics Office (now Statistics Botswana), in collaboration with NACA
+publication_code: Botswana AIDS Impact Survey III (BAIS III) Statistical Report (November 2009)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "http://web.archive.org/web/20161113181506id_/http://www.statsbots.org.bw/sites/default/files/BAIS%20III%20Statistical%20Report%202008.pdf"
+  path: indicators/health/source_data/Botswana/botswana_bais_iii_2008_statistical_report.pdf
+
+parser: botswana_bais_2008_edu
+geography: Total country
+
+notes: >
+  Two socio-economic tables, weighted counts as printed (the percents beside
+  them are not emitted: count and percent would share one series_id). Table 8:
+  population 10-64 by educational attainment (never attended, non-formal,
+  primary, secondary, higher) by residence, district (26 districts / towns as
+  region), sex and age group -- persons per category and all persons (column
+  percents not emitted; the national Total, repeated in each
+  block, emitted once -- block (d)'s copy misprints Primary as 19.9). Table 9:
+  persons 10-64 by sex -- ever attended school, educational attainment and
+  literacy (reads easily / with difficulty / not at all / not stated), numbers.
+  CROSS-CHECK (report totals): T8 all persons 1,017,894, primary 303,948 / 29.9;
+  T9 persons 1,031,677, ever attended 919,501 / 89.1, female higher 70,513 /
+  12.5, reads easily 810,124 / 78.5.
+  NOT IN THIS ROUND: attendance ratios, out-of-school, completion (not
+  tabulated). BAIS V 2021 (UNICEF copy) prints education only as a respondent
+  background characteristic, not as an education table.

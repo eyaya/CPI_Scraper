@@ -1,0 +1,40 @@
+# =====================================================================
+# ESWATINI (SWAZILAND) MICS 2010 -- EDUCATION TABLES, from the report the
+# health indicator already retains (indicators/health/source_data/Eswatini/):
+# the CSO's own file via its Wayback `id_` capture. Read in place.
+# =====================================================================
+country: Eswatini
+iso3: SWZ
+indicator: Education
+survey: Eswatini MICS 2010
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Central Statistical Office (CSO) of Eswatini; UNICEF (global MICS programme)
+publication_code: Swaziland Multiple Indicator Cluster Survey 2010, Final Report
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20180219045844id_/http://www.swazistats.org.sz:80/images/reports/2010%20SWAZILAND%20MICS4%20REPORT.pdf"
+  path: indicators/health/source_data/Eswatini/eswatini_mics_2010_final_report.pdf
+
+parser: eswatini_mics_2010_edu
+geography: Total country
+
+notes: >
+  7 MICS4 education tables, every background characteristic as printed (four
+  regions): ECE attendance 36-59 months (CD.1), youth literacy women / men 15-24
+  (ED.1A), adjusted NAR primary 6-12 (ED.4) and secondary 13-17 with % attending
+  primary (ED.5), survival to the last grade of primary (ED.6), the MICS4
+  "primary completion rate" -- by the report's definition a gross intake ratio
+  to the last grade, filed as such -- and the transition rate to secondary
+  (ED.7), gender parity indices (ED.8).
+  CROSS-CHECK (report totals): ECE 33.0, literate 94.2 (young women) / 90.9
+  (young men), ANAR primary 96.5 / secondary 47.2 (boys 42.0), survival to grade
+  7 92.7, completion (GIR) 91.3, transition 84.0, GPI primary 1.01 / secondary
+  1.24.
+  NOT IN THIS ROUND: ED.2, ED.3; ED.8A (urban / rural columns only, by single
+  year of age).

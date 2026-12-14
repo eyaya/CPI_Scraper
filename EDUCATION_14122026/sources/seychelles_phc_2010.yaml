@@ -1,0 +1,36 @@
+# =====================================================================
+# SEYCHELLES POPULATION AND HOUSING CENSUS 2010 -- REPORT -- NSO'S OWN FILE
+# (www.nbs.gov.sc/downloads/73-population-and-housing-census-2010-report;
+# scripted clients are refused, so the copy retained on 2026-12-12 is read
+# through the fallback). 227 pages, text layer present.
+# =====================================================================
+country: Seychelles
+iso3: SYC
+indicator: Education
+survey: Seychelles PHC 2010
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS), Seychelles
+publication_code: "Population and Housing Census 2010 Report"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.nbs.gov.sc/downloads/73-population-and-housing-census-2010-report/download"
+  save_as: seychelles_phc_2010_report.pdf
+  download_timeout: 300
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.nbs.gov.sc/downloads/73-population-and-housing-census-2010-report/download"
+    save_as: seychelles_phc_2010_report.pdf
+
+parser: seychelles_phc_2010_edu
+geography: Total country
+
+notes: >
+  Chapter 3: school attendance of the population 5+ by age (counts Yes / No / Not stated / Total and the printed % attending, Table 3.1); % of the population 5-29 not attending by age and sex (Table 3.2); highest educational attainment of the population 10+ and of Seychellois nationals 10+, counts and % by sex (Tables 3.3a/b). Checks: yes + no + not stated = total; female + male = total; categories = Total; % = 100. CROSS-CHECK: population 5+ 84,026, attending 17,979 (21.4%); population 10+ 77,295. Not read: D18a-c (education by disability).

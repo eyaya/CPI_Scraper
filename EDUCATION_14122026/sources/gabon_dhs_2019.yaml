@@ -1,0 +1,38 @@
+# =====================================================================
+# GABON DHS 2019 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Gabon/), read in place through
+# shared_copy: nothing downloaded or copied. Provenance as in
+# indicators/health/sources/gabon.yaml.
+# =====================================================================
+country: Gabon
+iso3: GAB
+indicator: Education
+survey: Gabon DHS 2019
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Direction Générale de la Statistique (DGS, now INSTAT Gabon), Ministère de la Santé, with ICF (The DHS Program) -- copy from The DHS Program (fallback)
+publication_code: Enquête Démographique et de Santé du Gabon (EDSG-III) 2019-2021 (rapport final, 2023)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://dhsprogram.com/pubs/pdf/FR371/FR371.pdf"
+  path: indicators/health/source_data/Gabon/gabon_dhs_2019_final_report.pdf
+
+parser: gabon_dhs_2019_edu
+geography: Total country
+
+notes: >
+  8 DHS-7 French education tables, every background characteristic as printed:
+  household attainment age 6+ by sex (2.11.1/2.11.2: 6 levels + DK + median
+  years), NAR/GAR by sex with GPIs for primary (6-10) and secondary (11-17)
+  (2.12), attainment and literacy of women and men 15-49 (3.2.x, 3.3.x), with
+  the 50-64 and 15-64 rows kept as 'Women/Men age 15-64'. Report read from the
+  DHS Program copy FR371 (fallback, as in health). CROSS-CHECK (report totals):
+  NAR primary 87.8, GAR primary 131.0, NAR secondary 63.6, GAR secondary 104.5,
+  median years 7.2 (female hh) / 7.5 (male hh), literate 90.0 (women 15-49) /
+  88.9 (women 15-64). NOT IN THIS ROUND: organised learning, out-of-school and
+  completion rates (not tabulated).

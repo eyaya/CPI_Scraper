@@ -1,0 +1,34 @@
+# =====================================================================
+# ALGERIA -- Eleves et etudiants inscrits entre 2000-2005 -- NSO'S OWN FILE (live).
+# =====================================================================
+country: Algeria
+iso3: DZA
+indicator: Education
+survey: Algeria Education Statistics (ONS)
+survey_type: admin
+data_owner: nso
+tier: 2
+source_type: pdf
+agency: Office National des Statistiques (ONS)
+publication_code: "Eleves et etudiants inscrits entre 2000-2005"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.ons.dz/IMG/pdf/eleves_et_etudiants_inscrits_entre_2000-2005.pdf"
+  save_as: algeria_ons_eleves_inscrits_2000_2005.pdf
+  download_timeout: 600
+
+# fall back to the copy retained on 2026-12-11 if the host refuses scripted clients
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.ons.dz/IMG/pdf/eleves_et_etudiants_inscrits_entre_2000-2005.pdf"
+    save_as: algeria_ons_eleves_inscrits_2000_2005.pdf
+
+parser: algeria_ons_2000_2005_edu
+geography: Total country
+
+notes: >
+  ONS page spip.php?rubrique46. National enrolment 2000/01-2004/05: enseignement fondamental 1st-2nd and 3rd cycles (old wording kept as its own populations) with girls' %, secondary with girls' %, MESRS graduation and post-graduation. Source line: Ministry of National Education / MESRS; published by the NSO. CROSS-CHECK: cycles sum to the fondamental total each year; 1st-2nd cycles 2000/01 4,720,950.

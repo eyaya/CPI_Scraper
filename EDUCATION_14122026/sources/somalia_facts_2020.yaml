@@ -1,0 +1,27 @@
+# =====================================================================
+# SOMALIA -- Somalia Facts & Figures 2020, education tables
+# read in place from indicators/trade/source_data/Somalia/Somalia-Facts-Figures-2020.pdf (retained by another indicator)
+# =====================================================================
+country: Somalia
+iso3: SOM
+indicator: Education
+survey: "Somalia Education Statistics (NBS Facts & Figures)"
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Somalia National Bureau of Statistics (SNBS)"
+publication_code: "Somalia Facts & Figures 2020, education tables"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://nbs.gov.so/ (Facts & Figures 2020; file retained by the trade indicator)"
+  path: indicators/trade/source_data/Somalia/Somalia-Facts-Figures-2020.pdf
+
+parser: somalia_facts_2020_edu
+geography: Total country
+
+notes: >
+  School year 2019/20: primary enrolment by authority and secondary enrolment by sex for the 10 regions of the federal member states reporting to the federal Ministry of Education (not Puntland / Somaliland; the population label says so). CROSS-CHECK: primary 317,881; secondary female 49,669. Facts & Figures 2024 withheld: three irreconcilable primary totals for one year.

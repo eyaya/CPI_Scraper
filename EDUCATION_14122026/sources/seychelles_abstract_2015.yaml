@@ -1,0 +1,35 @@
+# =====================================================================
+# SEYCHELLES -- NBS STATISTICAL ABSTRACT 2014-2015 EDITION -- EDUCATION CHAPTER -- NSO'S OWN FILE (live;
+# www.nbs.gov.sc answers scripted clients with 403, so the copy retained on
+# 2026-12-12 is read through the fallback).
+# =====================================================================
+country: Seychelles
+iso3: SYC
+indicator: Education
+survey: Seychelles Education Statistics (NBS Statistical Abstract)
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS), Seychelles
+publication_code: "Statistical Abstract 2014-2015 edition"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.nbs.gov.sc/downloads/59-statistical-abstract-2014-2015-edition/download"
+  save_as: seychelles_statistical_abstract_2014_2015.pdf
+  download_timeout: 300
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.nbs.gov.sc/downloads/59-statistical-abstract-2014-2015-edition/download"
+    save_as: seychelles_statistical_abstract_2014_2015.pdf
+
+parser: seychelles_abstract_2015_edu
+geography: Total country
+
+notes: >
+  Table 85 enrolment by level 2010-2014, read for 2010 ONLY (2011-2014 are printed, revised, by the 2024 edition: e.g. 2012 secondary 7,123 in this edition's own chart vs 7,076 in Table 85 and the 2024 edition). Levels sum to TOTAL every year. CROSS-CHECK: primary 2010 8,607; tertiary non-university 2010 2,551. Not read: the 2016-2022 editions (they repeat 2011+ totals; their by-sex school tables are a possible later round).

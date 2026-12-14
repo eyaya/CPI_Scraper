@@ -1,0 +1,27 @@
+# =====================================================================
+# SUDAN -- National Baseline Household Survey 2009, annex 1 tables C1-C2
+# read in place from indicators/poverty/source_data/Sudan/CBS_NBHS_2009_National_Baseline.pdf (retained by another indicator)
+# =====================================================================
+country: Sudan
+iso3: SDN
+indicator: Education
+survey: "Sudan NBHS 2009"
+survey_type: household_survey
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Central Bureau of Statistics (CBS), Sudan"
+publication_code: "National Baseline Household Survey 2009, annex 1 tables C1-C2"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20140206213403id_/http://cbs.gov.sd:80/files/Sudan%20National%20Baseline.pdf"
+  path: indicators/poverty/source_data/Sudan/CBS_NBHS_2009_National_Baseline.pdf
+
+parser: sudan_nbhs_2009_edu
+geography: Total country
+
+notes: >
+  15 northern states: literacy 10+ and 15+ (C1) and net primary (6-13) / secondary (14-16) rates (C2, a household attendance measure) by sex, residence, age (literacy), expenditure quintile and state. C2 poverty rows mis-set in the PDF, not read. CROSS-CHECK: literacy 15+ 62; primary net rate 67.

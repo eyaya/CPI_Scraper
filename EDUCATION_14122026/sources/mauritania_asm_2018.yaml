@@ -1,0 +1,36 @@
+# =====================================================================
+# MAURITANIA -- ANNUAIRE STATISTIQUE 2018 (Office National de la Statistique, now
+# ANSADE), CHAPTER 5 EDUCATION -- NSO'S OWN FILE (Wayback `id_` capture of
+# ansade.mr/images/Archive/doc/publication/; the live site is a script shell).
+# =====================================================================
+country: Mauritania
+iso3: MRT
+indicator: Education
+survey: Mauritania Education Statistics (ONS/ANSADE Annuaire statistique)
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Office National de la Statistique (ONS), now Agence Nationale de la Statistique et de l'Analyse Demographique et Economique (ANSADE)
+publication_code: "Annuaire Statistique 2018"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20210812105618id_/http://ansade.mr/images/Archive/doc/publication/Annuaire%20Statistique%202018.pdf"
+  save_as: mauritania_annuaire_statistique_2018.pdf
+  download_timeout: 300
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "http://web.archive.org/web/20210812105618id_/http://ansade.mr/images/Archive/doc/publication/Annuaire%20Statistique%202018.pdf"
+    save_as: mauritania_annuaire_statistique_2018.pdf
+
+parser: mauritania_asm_2018_edu
+geography: Total country
+
+notes: >
+  Tableaux 5.1-5.3, school years 2013/14-2015/16 (2016/17-2017/18 from the 2019 edition, identical): fundamental-education gross and net enrolment ratios, retention to 6AF and repetition rate (by sex where printed), pupils by sex in fundamental and secondary education. Source line: DSPC / Ministere de l'Education Nationale; published by the NSO. Thousands printed with spaces: figures assigned to year columns by x position. Not read: gross intake ratio to 1AF (no schema topic), teachers, exam passes. No edition after 2019 is online (ansade.mr Wayback captures stop at 2019).
+  ADDED 2026-12-12: Tableau 5.1 gross intake ratio to 1AF by sex (gross_intake_ratio_first_grade).

@@ -1,0 +1,31 @@
+# =====================================================================
+# TANZANIA DHS-MIS 2015-16 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Tanzania/; the DHS
+# Program copy, the health round's labelled fallback); provenance in
+# indicators/health/sources/tanzania_dhs_2015.yaml. Read in place, nothing downloaded.
+# =====================================================================
+country: Tanzania
+iso3: TZA
+indicator: Education
+survey: Tanzania DHS 2015
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS) and Office of the Chief Government Statistician (OCGS) Zanzibar, with ICF (The DHS Program) -- copy from The DHS Program (fallback)
+publication_code: Tanzania Demographic and Health Survey and Malaria Indicator Survey (TDHS-MIS) 2015-16 (final report, Dec 2016; DHS FR321)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://dhsprogram.com/pubs/pdf/FR321/FR321.pdf"
+  path: indicators/health/source_data/Tanzania/tanzania_dhs_mis_2015_16_final_report_FR321.pdf
+
+parser: tanzania_dhs_2015_edu
+geography: Total country
+
+notes: >
+  Tanzania DHS-MIS 2015-16 final report -> education rows. Parser docstring
+  (tanzania_dhs_2015_edu.py) lists every table, the page quirks handled and
+  what is NOT in this round. Printed national totals checked (CHECKS): 12.

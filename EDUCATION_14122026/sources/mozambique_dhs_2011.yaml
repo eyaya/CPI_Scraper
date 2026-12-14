@@ -1,0 +1,40 @@
+# =====================================================================
+# MOZAMBIQUE IDS 2011 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Mozambique/), a
+# Wayback capture of INE Moçambique's own file (see
+# indicators/health/sources/mozambique_dhs_2011.yaml); read in place.
+# =====================================================================
+country: Mozambique
+iso3: MOZ
+indicator: Education
+survey: Mozambique DHS 2011
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE Moçambique), Ministério da Saúde (MISAU), with ICF International (MEASURE DHS)
+publication_code: Moçambique Inquérito Demográfico e de Saúde (IDS) 2011 (relatório final, 2013)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20150409192505id_/http://www.ine.gov.mz/operacoes-estatisticas/inqueritos/inquerito-demografico-e-de-saude/ids-2011.pdf"
+  path: indicators/health/source_data/Mozambique/mozambique_ids_2011_relatorio_final.pdf
+
+parser: mozambique_dhs_2011_edu
+geography: Total country
+
+notes: >
+  7 DHS-6 education tables (Portuguese), every background characteristic as
+  printed (age, residence, 11 provinces, wealth quintile): household attainment
+  age 6+ by sex with median years (2.12.1/2.12.2; the "Média de anos
+  completados" column is a median -- 0.0 wherever half have no completed year),
+  NAR/GAR primary 6-12 and secondary 13-17 by sex + GPIs (2.13), women's / men's
+  attainment and median years (3.2.1/3.2.2) and literacy (3.3.1/3.3.2); the
+  men's 50-64 extension rows go to the population "Men age 15-64".
+  CROSS-CHECK (report totals): NAR 77.1 / 23.7, GAR 121.0 / 34.5, GPI secondary
+  0.90, no education 32.8 (female hh pop), median years 1.2 / 2.8 (hh pop) and
+  2.8 (women), no education 31.2 women / 12.8 men, literate 40.2 women / 69.9
+  men / 67.8 men 15-64.
+  NOT IN THIS ROUND: Quadro 2.11 (orphanhood attendance ratio).

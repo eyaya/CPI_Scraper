@@ -1,0 +1,33 @@
+# =====================================================================
+# GABON -- RGPL 2013 - Resultats globaux (decembre 2015) -- NSO'S OWN FILE (Wayback `id_` capture).
+# =====================================================================
+country: Gabon
+iso3: GAB
+indicator: Education
+survey: Gabon RGPL 2013
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Direction Generale de la Statistique (DGS) / Commission Nationale du Recensement"
+publication_code: "RGPL 2013 - Resultats globaux (decembre 2015)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20251116040611id_/https://instatgabon.org/uploads/folder_1/RESULTATS-GLOBAUX-RGPL2013-OK_DECEMBRE-2015-1.pdf"
+  save_as: gabon_rgpl_2013_resultats_globaux.pdf
+  download_timeout: 900
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "http://web.archive.org/web/20251116040611id_/https://instatgabon.org/uploads/folder_1/RESULTATS-GLOBAUX-RGPL2013-OK_DECEMBRE-2015-1.pdf"
+    save_as: gabon_rgpl_2013_resultats_globaux.pdf
+
+parser: gabon_rgpl_2013_edu
+geography: Total country
+
+notes: >
+  Chapter 4: 6-16 school status counts and attendance rate (T47), province attendance / left-school shares (T48), GER by cycle (T50), NER primary / sec 1 / sec 2 by province (T53-55), literacy 20-24 (T60). WITHHELD: T48 boys/girls attendance columns (identical in every province; national 92,5/92,5 vs T47 92,7/93,1). CROSS-CHECK: attendance 92,9; 6-16 total 411 219; primary GER 144,7.

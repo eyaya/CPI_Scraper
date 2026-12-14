@@ -1,0 +1,38 @@
+# =====================================================================
+# BURUNDI DHS 2016 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Burundi/), read in place through
+# shared_copy: nothing downloaded or copied. Provenance as in
+# indicators/health/sources/burundi.yaml.
+# =====================================================================
+country: Burundi
+iso3: BDI
+indicator: Education
+survey: Burundi DHS 2016
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut de Statistiques et d'Etudes Economiques du Burundi (ISTEEBU, now INSBU), with MSPLS and ICF
+publication_code: Troisième Enquête Démographique et de Santé au Burundi (EDSB-III) 2016-2017 (final report, 2017)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20211229021254id_/https://www.isteebu.bi/wp-content/uploads/2020/10/EDS-III.pdf"
+  path: indicators/health/source_data/Burundi/burundi_dhs_2016_final_report.pdf
+
+parser: burundi_dhs_2016_edu
+geography: Total country
+
+notes: >
+  9 DHS-7 French education tables, every background characteristic as printed
+  (18 provinces): household attainment age 6+ by sex (2.11.1/2.11.2, median
+  years), NAR/GAR by sex with GPIs for primary (7-12) and secondary (13-18)
+  (2.12), attainment and literacy of women and men 15-49 (3.2.x, 3.3.x; men's
+  15-59 rows kept as 'Men age 15-59'), and ECE attendance of children 36-59
+  months (18.9). CROSS-CHECK (report totals): NAR primary 80.7, GAR primary
+  114.2, NAR secondary 30.0, GAR secondary 50.2, median years 1.4 (female hh) /
+  2.2 (male hh), literate 67.9 (women) / 79.0 (men 15-49), ECE 36-59 months 7.2.
+  NOT IN THIS ROUND: out-of-school and completion rates (not tabulated); Table
+  18.6 (a child-labour table).

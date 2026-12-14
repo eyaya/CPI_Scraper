@@ -1,0 +1,40 @@
+# =====================================================================
+# DJIBOUTI MICS 2006 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Djibouti/), read in place through
+# shared_copy: nothing downloaded or copied. Provenance as in
+# indicators/health/sources/djibouti_mics_2006.yaml.
+# =====================================================================
+country: Djibouti
+iso3: DJI
+indicator: Education
+survey: Djibouti MICS 2006
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Ministère de la Santé with the Direction de la Statistique et des Etudes Démographiques (DISED, now INSTAD); PAPFAM -- copy from the IPUMS-MICS archive (fallback)
+publication_code: EDIM - Enquête Djiboutienne à Indicateurs Multiples 2006, Rapport final (décembre 2007)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://mics.ipums.org/mics/resources/enum_materials_pdf/report_dj2006a_fre.pdf"
+  path: indicators/health/source_data/Djibouti/djibouti_edim_2006_final_report.pdf
+
+parser: djibouti_mics_2006_edu
+geography: Total country
+
+notes: >
+  5 MICS3 French education tables of the EDIM 2006, every background
+  characteristic as printed (sex, district Djibouti / Autres districts,
+  residence, age, mother's education): pre-school attendance 36-59 months
+  (B.III.1), net primary attendance ratio 6-11 by sex (B.III.3), net secondary
+  attendance ratio 12-18 by sex (B.III.6), gender parity indices by district
+  (B.III.8, no national row printed), % literate of women 15-24 (B.III.9). Rows
+  rebuilt from PDF word boxes with the health module's line builder. Report read
+  from the IPUMS-MICS archive copy (fallback, as in health; Ministere de la
+  Sante with DISED, now INSTAD, as technical partner). CROSS-CHECK (report
+  totals): pre-school 13.5, NAR primary 66.2 (girls 65.7), NAR secondary 40.9
+  (girls 36.8), women 15-24 literate 47.5. NOT IN THIS ROUND: B.III.1 grade-1
+  pre-school share (no schema topic), B.III.4/B.III.7, QD.8.

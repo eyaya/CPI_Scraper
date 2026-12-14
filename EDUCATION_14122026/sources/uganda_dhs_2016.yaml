@@ -1,0 +1,30 @@
+# =====================================================================
+# UGANDA DHS 2016 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Uganda/); provenance in
+# indicators/health/sources/uganda_dhs_2016.yaml. Read in place, nothing downloaded.
+# =====================================================================
+country: Uganda
+iso3: UGA
+indicator: Education
+survey: Uganda DHS 2016
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Uganda Bureau of Statistics (UBOS), with ICF (The DHS Program)"
+publication_code: "Uganda Demographic and Health Survey 2016 (final report, 2018)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.ubos.org/wp-content/uploads/publications/07_2018UDHS_2016_FInal.pdf"
+  path: indicators/health/source_data/Uganda/uganda_dhs_2016_final_report.pdf
+
+parser: uganda_dhs_2016_edu
+geography: Total country
+
+notes: >
+  Uganda DHS 2016 final report (UBOS, with ICF) -> education rows. Parser docstring (uganda_dhs_2016_edu.py) lists every table, the PDF quirks
+  handled and what is NOT in this round. Printed national totals checked
+  (CHECKS): 11.

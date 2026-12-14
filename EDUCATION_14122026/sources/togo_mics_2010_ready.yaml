@@ -1,0 +1,34 @@
+# =====================================================================
+# TOGO MICS4 2010 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Togo/), a Wayback capture of
+# INSEED's own copy (see indicators/health/sources/togo_mics_2010.yaml); read
+# in place.
+# =====================================================================
+country: Togo
+iso3: TGO
+indicator: Education
+survey: Togo MICS 2010
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Direction Générale de la Statistique et de la Comptabilité Nationale (DGSCN, now INSEED); UNICEF (MICS programme)
+publication_code: Enquête par grappes à indicateurs multiples (MICS4) Togo 2010, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20180127235104id_/http://www.inseed.tg:80/contenu/pdf/mics4-final-togo-dgcn-2010.pdf"
+  path: indicators/health/source_data/Togo/togo_mics_2010_final_report.pdf
+
+parser: togo_mics_2010_ready_edu
+geography: Total country
+
+notes: >
+  School readiness (MICS Tableau ED.2, "Préparation à l'école"): percentage of
+  children attending the first grade of primary who attended pre-school the
+  previous year, with the weighted number of first-graders (base_n), by sex,
+  region, urban/rural, mother's education and wealth quintile. Read from the
+  same retained report as togo_mics_2010 (shared_copy), same survey label. Added
+  2026-12-12. CROSS-CHECK: total 16.4.

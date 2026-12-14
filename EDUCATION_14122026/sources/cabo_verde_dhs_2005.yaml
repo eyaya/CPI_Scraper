@@ -1,0 +1,37 @@
+# =====================================================================
+# CABO VERDE IDSR-II 2005 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Cabo_Verde/), INE's
+# own copy (see indicators/health/sources/cabo_verde_dhs_2005.yaml); read in place.
+# =====================================================================
+country: Cabo_Verde
+iso3: CPV
+indicator: Education
+survey: Cabo Verde DHS 2005
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE) and Ministério da Saúde, with Macro International
+publication_code: Segundo Inquérito Demográfico e de Saúde Reprodutiva (IDSR-II) Cabo Verde 2005 (relatório final, Junho 2008)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://bdmi.ine.cv/site_deploy_api/Uploads/20250401_140407_863c81bd-aa49-4e24-a216-eba61617e664.pdf"
+  path: indicators/health/source_data/Cabo_Verde/cabo_verde_dhs_2005_final_report.pdf
+
+parser: cabo_verde_dhs_2005_edu
+geography: Total country
+
+notes: >
+  5 education tables (Portuguese), every background characteristic as printed
+  (age, residence, 9 islands as region, Santiago's 3 sub-domains as zone):
+  attainment of the male / female household population 6+ (2.4.1/2.4.2),
+  literacy of women 15-49 -- distribution + % can read (3.2), attainment of
+  women 15-49 / men 15-59 (3.3.1/3.3.2).
+  CROSS-CHECK (report totals): no level 8.5 / secondary 28.6 (male hh pop),
+  women can read 85.3, secondary or more 43.5, women no level 5.6 /
+  post-secondary 3.5, men no level 2.1 / secondary 42.6.
+  NOT EMITTED: the "Média de anos" columns -- means (5.6 years for women per the
+  text), and the schema carries median years only. No men's literacy table.

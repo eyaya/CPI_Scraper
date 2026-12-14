@@ -1,0 +1,27 @@
+# =====================================================================
+# UGANDA -- Statistical Abstract 2024, chapter 13.1 Education
+# read in place from indicators/poverty/source_data/Uganda/UBOS_Statistical_Abstract_2024.pdf (retained by another indicator)
+# =====================================================================
+country: Uganda
+iso3: UGA
+indicator: Education
+survey: "Uganda Education Statistics (UBOS Statistical Abstract)"
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Uganda Bureau of Statistics (UBOS)"
+publication_code: "Statistical Abstract 2024, chapter 13.1 Education"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.ubos.org/publications/statistical/ (Statistical Abstract 2024; file retained by the poverty indicator)"
+  path: indicators/poverty/source_data/Uganda/UBOS_Statistical_Abstract_2024.pdf
+
+parser: uganda_abstract_2024_edu
+geography: Total country
+
+notes: >
+  Annual School Census indicators (MoES, published by UBOS) 2013-2017: pre-primary / primary / secondary GER, NER, pupil-teacher ratios, exact enrolment, P.7 and S.4 completion and transition rates by sex, tertiary and BTVET enrolment by sex. CROSS-CHECK: primary GER 2013 113; primary enrolment 2017 8,840,589; secondary 2016 1,457,277. Table 13.22 literacy withheld (2024 rows mis-set, contradict the text).

@@ -1,0 +1,28 @@
+# =====================================================================
+# BENIN MICS 2014 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Benin/). Provenance as in
+# indicators/health/sources/benin_mics_2014.yaml; read in place, nothing downloaded.
+# =====================================================================
+country: Benin
+iso3: BEN
+indicator: Education
+survey: Benin MICS 2014
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et de l'Analyse Economique (INSAE, now INStaD); UNICEF (Global MICS Programme)
+publication_code: Enquête par grappes à indicateurs multiples 2014 (MICS5), Rapport final (INSAE, 2015)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20170929054904id_/http://insae-bj.org:80/autres_enquetes.html?file=files/enquetes-recensements/autres/RAPPORT+FINAL+DE+L'ENQUETE+MICS+2014+AU+BENIN.pdf"
+  path: indicators/health/source_data/Benin/benin_mics_2014_final_report.pdf
+
+parser: benin_mics_2014_edu
+geography: Total country
+
+notes: >
+  MICS5 education tables (French, Total first), every background characteristic as printed, Masculin/Féminin/Total blocks read as sex: % literate of young women/men 15-24 (ED.1/ED.1M); primary (6-11) adjusted NAR, % attending pre-school, out-of-school (ED.4); secondary (12-18) adjusted NAR, % attending primary, out-of-school (ED.5); survival rate to the last primary grade (ED.6); MICS5 primary 'completion rate' filed as gross_intake_ratio_last_grade, simple and effective transition rates to secondary (ED.7); GPIs of the adjusted NARs (ED.8). CROSS-CHECK (report totals): literate 43.9 (women 15-24) / 59.6 (men 15-24); adjusted NAR 74.9 primary / 44.0 secondary; out-of-school 25.1 / 37.6; survival 87.4; completion (GIR) 70.5; transition 88.6 simple / 95.6 effective; GPI 0.95 / 0.76. NOT IN THIS ROUND: ED.2 school readiness, ED.3 net intake (no schema topic), ED.9 girls' share of out-of-school.

@@ -1,0 +1,41 @@
+# =====================================================================
+# GHANA DHS 2008 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Ghana/). The DHS Program's
+# copy (labelled fallback: see indicators/health/sources/ghana_dhs_2008.yaml);
+# read in place, nothing downloaded or copied.
+# =====================================================================
+country: Ghana
+iso3: GHA
+indicator: Education
+survey: Ghana DHS 2008
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Ghana Statistical Service (GSS), Ghana Health Service (GHS), with ICF Macro (MEASURE DHS) -- copy from The DHS Program (fallback)
+publication_code: Ghana Demographic and Health Survey 2008 (final report, 2009)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.dhsprogram.com/pubs/pdf/FR221/FR221%5B13Aug2012%5D.pdf"
+  path: indicators/health/source_data/Ghana/ghana_dhs_2008_final_report.pdf
+
+parser: ghana_dhs_2008_edu
+geography: Total country
+
+notes: >
+  DHS-5 education tables, read with the health module's page reader, every
+  background characteristic as printed (age, residence, 10 regions, wealth):
+  household attainment age 6+ by sex (2.4.1/2.4.2, 6 categories + don't
+  know/missing + median years), NAR/GAR by sex with GPIs for primary (6-11) and
+  secondary (12-17) (2.5), attainment and literacy of women and men 15-49
+  (3.2.x, 3.3.x; men's 15-59 extension rows under "Men age 15-59").
+  CROSS-CHECK (report totals): NAR primary 73.8, GAR primary 107.7, NAR
+  secondary 42.1, GAR secondary 56.7, GPI GAR secondary 0.90; median years 3.7
+  / 5.4 (female / male hh pop), 8.6 (men 15-59); no education 31.3 / 22.3
+  (female / male hh pop), 21.2 (women), 13.3 (men); literate 62.9 (women) /
+  77.1 (men 15-49) / 76.8 (men 15-59).
+  NOT IN THIS ROUND: organised learning, out-of-school and completion rates
+  (not tabulated).

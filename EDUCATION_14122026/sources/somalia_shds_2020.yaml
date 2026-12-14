@@ -1,0 +1,38 @@
+# =====================================================================
+# SOMALIA SHDS 2020 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Somalia/; the SNBS's own file
+# -- see indicators/health/sources/somalia_shds_2020.yaml). Read in place.
+# =====================================================================
+country: Somalia
+iso3: SOM
+indicator: Education
+survey: Somalia SHDS 2020
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Directorate of National Statistics (now Somalia National Bureau of Statistics, SNBS), Ministry of Planning, Investment and Economic Development
+publication_code: The Somali Health and Demographic Survey 2020 (main report)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://nbs.gov.so/wp-content/uploads/2023/05/SHDS-Report-2020.pdf"
+  path: indicators/health/source_data/Somalia/somalia_shds_2020_final_report.pdf
+
+parser: somalia_shds_2020_edu
+geography: Total country
+
+notes: >
+  3 education tables, every background characteristic as printed (residence
+  Urban / Rural / Nomadic, wealth quintile): NAR/GAR by sex with GPIs for primary
+  (6-13) and secondary (14-18) (2.4); attainment and literacy of ALL women 15-49
+  (3.2, 3.3). Fieldwork 2018-19 -> period 2018.
+  WITHHELD: Table 2.4's primary GAR TOTAL column, which in every row exceeds
+  both the male and female GARs (national 41.2 / 37.4 / 43.9); the sex-specific
+  GARs and the GPI are consistent and kept.
+  CROSS-CHECK (report totals): NAR primary 22.0 / secondary 14.1; GAR primary
+  female 37.4, GPI 0.91; GAR secondary 24.2; no education 74.8; literate 32.2.
+  NOT IN THIS ROUND: men (no men's questionnaire), out-of-school, completion
+  and learning outcomes (not tabulated).

@@ -1,0 +1,44 @@
+# =====================================================================
+# ESWATINI MICS 2021-22 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Eswatini/).
+# UNICEF's MICS copy of the Survey Findings Report is the labelled fallback,
+# as for health. Implementing agency: Central Statistical Office (CSO).
+# =====================================================================
+country: Eswatini
+iso3: SWZ
+indicator: Education
+survey: Eswatini MICS 2021
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Central Statistical Office (CSO) of Eswatini; UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Eswatini Multiple Indicator Cluster Survey 2021-2022, Survey Findings Report
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20240316084751id_/https://mics-surveys-prod.s3.amazonaws.com/MICS6/Eastern%20and%20Southern%20Africa/Eswatini/2021-2022/Survey%20findings/Eswatini%202021-22%20MICS%20Survey%20Findings%20Report_updated_English.pdf"
+  path: indicators/health/source_data/Eswatini/eswatini_mics_2021_final_report.pdf
+
+parser: eswatini_mics_2021_edu
+geography: Total country
+
+notes: >
+  11 MICS6 education tables, every background characteristic as printed (four
+  regions): literacy of women / men 15-49 with distribution (SR.6.1W/M), ECE
+  attendance 36-59 months (LN.1.1), organised learning age 5 (LN.1.2), adjusted
+  NAR / out-of-school for primary 6-12 (LN.2.3), lower secondary 13-15 (LN.2.4),
+  upper secondary 16-17 (LN.2.6), gross intake / completion / transition
+  (LN.2.7), gender parity indices (LN.2.8), foundational reading and numeracy
+  7-14 by sex with their GPIs (LN.4.1/4.2 -- split by columns across pages
+  under one title; the Total block is read as its own part).
+  CROSS-CHECK (report totals): literate 93.1 (women) / 89.0 (men), ECE 9.3,
+  organised learning 79.9, ANAR primary 94.6 / lower sec 50.8 / upper sec 28.9,
+  OOS primary 4.4 / lower sec 6.4 / upper sec 15.3, GIR primary 122.7,
+  completion primary 79.7 / lower sec 57.3 / upper sec 36.5, GPI primary 1.00 /
+  upper sec 1.64, foundational reading 49.2 (girls 56.6), numeracy 28.9 (boys
+  26.5).
+  NOT IN THIS ROUND: the trailing wealth / area / functioning parity blocks (no
+  schema topic); LN.2.1, LN.2.2, LN.2.5, LN.3.x, LN.4.CS1/CS2, LN.5.x.

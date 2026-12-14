@@ -1,0 +1,40 @@
+# =====================================================================
+# SIERRA LEONE 2015 POPULATION AND HOUSING CENSUS -- THEMATIC REPORT ON
+# EDUCATION AND LITERACY -- NSO'S OWN FILE (live), Statistics Sierra Leone
+# census 2015 page (www.statistics.sl/index.php/census/census-2015.html).
+# =====================================================================
+country: Sierra Leone
+iso3: SLE
+indicator: Education
+survey: Sierra Leone PHC 2015
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Statistics Sierra Leone (Stats SL)
+publication_code: "2015 Population and Housing Census, Thematic Report on Education and Literacy"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.statistics.sl/images/StatisticsSL/Documents/Census/2015/sl_2015_phc_thematic_report_on_education_and_literacy.pdf"
+  save_as: sierra_leone_phc_2015_education_literacy.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.statistics.sl/images/StatisticsSL/Documents/Census/2015/sl_2015_phc_thematic_report_on_education_and_literacy.pdf"
+    save_as: sierra_leone_phc_2015_education_literacy.pdf
+
+parser: sierra_leone_phc_2015_edu
+geography: Total country
+
+notes: >
+  GER / NER and GPI for pre-primary (NER), primary, JSS and SSS by sex,
+  residence and region (Tables 3.6, 3.10, 3.12, 3.17, 3.19, 3.21, 3.23) and
+  percentage literate by sex, residence and region (Table 4.2). Enrolment
+  counts WITHHELD: Tables 3.8 and 3.9 contradict each other (1,223,307 vs
+  1,305,349 primary pupils). CROSS-CHECK: primary GER 105.5; primary NER
+  65.4; literacy 51.4. District tables not read.

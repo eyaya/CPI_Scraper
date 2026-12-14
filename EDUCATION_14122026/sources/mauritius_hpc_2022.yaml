@@ -1,0 +1,39 @@
+# =====================================================================
+# MAURITIUS 2022 HOUSING AND POPULATION CENSUS -- THEMATIC REPORT VOLUME VI,
+# EDUCATIONAL CHARACTERISTICS (January 2026) -- NSO'S OWN FILE (live).
+# Linked from the Statistics Mauritius Education subject page. 2.5 MB, ~305
+# pages, text layer present.
+# =====================================================================
+country: Mauritius
+iso3: MUS
+indicator: Education
+survey: Mauritius HPC 2022
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Statistics Mauritius
+publication_code: 2022 Housing and Population Census, Thematic Report Vol. VI - Educational Characteristics
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_TR_Vol6_EducationalCharacteristics_Yr22_%20120126.pdf"
+  save_as: mauritius_hpc_2022_vol6_education.pdf
+  download_timeout: 600
+
+parser: mauritius_phc_2022_edu
+geography: Total country
+
+notes: >
+  Counts of the resident population aged 2+: Table E3 school attendance (now /
+  past / never & child not yet at school) and Table E5 educational attainment
+  (13 categories), by single year and five-year age group and sex, for the
+  Republic and each island. Every row's categories are checked against its
+  printed total. E5's partly rotated column heads were rebuilt from the
+  printed text and Appendix V (ISCED 2011 mapping).
+  CROSS-CHECK (report): all ages 1,210,941; now attending 251,907; university
+  degree or above 89,766.
+  NOT IN THIS ROUND: E1/E2 languages, E4 (non-attendance by locality), E6-E12
+  fields of study.

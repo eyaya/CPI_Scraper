@@ -1,0 +1,43 @@
+# =====================================================================
+# MADAGASCAR MICS 2018 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Madagascar/), read in place through
+# shared_copy: nothing downloaded or copied. Provenance as in
+# indicators/health/sources/madagascar_mics_2018.yaml.
+# =====================================================================
+country: Madagascar
+iso3: MDG
+indicator: Education
+survey: Madagascar MICS 2018
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INSTAT), with UNICEF (Global MICS Programme)
+publication_code: Enquête par grappes à indicateurs multiples - MICS Madagascar 2018, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.instat.mg/documents/upload/main/INSTAT_MICS-2018VF1_08-2019.pdf"
+  path: indicators/health/source_data/Madagascar/madagascar_mics_2018_final_report.pdf
+
+parser: madagascar_mics_2018_edu
+geography: Total country
+
+notes: >
+  9 MICS6 French education tables, every background characteristic as printed
+  (22 regions), Masculin/Feminin/Total blocks read as sex: literacy of women and
+  men 15-49 (SR.6.1W/M: distribution + % literate), ECE attendance 36-59 months
+  (LN.1.1), organised-learning participation at age 5 (LN.1.2), adjusted NAR /
+  pre-school attendance / out-of-school rate for primary 6-10 (LN.2.3), lower
+  secondary 11-14 (LN.2.4) and upper secondary 15-17 (LN.2.6), gross intake,
+  completion and transition rates (LN.2.7), gender parity indices (LN.2.8).
+  Pages built with the health module's own spread-splitting reader. CROSS-CHECK
+  (report totals): literate 60.1 (women) / 62.0 (men), ECE 36-59m 14.9,
+  organised learning 59.4, ANAR primary 76.1 / lower sec 27.2 / upper sec 12.8,
+  out of school 21.8 / 35.6 / 65.7, completion 55.9 / 26.4 / 15.3, GPI primary
+  1.07. NOT IN THIS ROUND: LN.2.1, LN.2.2, LN.2.5, LN.3.x (no schema topic);
+  LN.4.x foundational skills (mirrored half-sheets that do not split cleanly).
+  LN.2.7 carries 21 of the 22 regions: Vatovavy Fitovinany has no text row at
+  the spread break in the PDF, so it is not emitted.

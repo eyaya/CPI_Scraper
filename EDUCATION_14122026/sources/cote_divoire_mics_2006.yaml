@@ -1,0 +1,28 @@
+# =====================================================================
+# CÔTE D'IVOIRE MICS 2006 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Cote_dIvoire/). Provenance as in
+# indicators/health/sources/cote_divoire_mics_2006.yaml; read in place, nothing downloaded.
+# =====================================================================
+country: Cote_dIvoire
+iso3: CIV
+indicator: Education
+survey: Côte d'Ivoire MICS 2006
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS, now ANStat); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Enquête à Indicateurs Multiples de la Côte d'Ivoire (MICS3) 2006, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20220119030610id_/https://mics-surveys-prod.s3.amazonaws.com/MICS3/West%20and%20Central%20Africa/C%C3%B4te%20d'Ivoire/2006/Final/Cote%20d'Ivoire%202006%20MICS_French.pdf"
+  path: indicators/health/source_data/Cote_dIvoire/cote_divoire_mics_2006_final_report.pdf
+
+parser: cote_divoire_mics_2006_edu
+geography: Total country
+
+notes: >
+  MICS3 education tables (French, Ensemble last), rows rebuilt against a declared vocabulary per group (health _mics_rows.rebuild_vocab); every background characteristic as printed, Masculin/Féminin/Ensemble blocks read as sex: ECE attendance 36-59 months (ED.1), primary NAR 6-11 (ED.3), % of secondary-age (12-18) children attending primary (ED.4W), survival to the fifth grade (ED.5), net primary completion rate (age 11) and transition to secondary (ED.6), GPIs of the NARs (ED.7), % literate women 15-24 (ED.8). Report from UNICEF's MICS copy (labelled fallback, as for the health round). CROSS-CHECK (report totals): ECE 5.5; NAR primary 55.1 (girls 51.3); attending primary at secondary age 25.0; survival to grade 5 52.1; net completion 17.0; transition 55.6; GPI 0.88 / 0.71; literate 39.6 (women 15-24). NOT IN THIS ROUND: ED.4 secondary NAR (no text layer on its page in this copy), ED.2 net intake (no schema topic).

@@ -1,0 +1,43 @@
+# =====================================================================
+# ERITREA EPHS 2010 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Eritrea/; the copy posted by
+# Fafo, the NSO's named technical partner and co-publisher -- a labelled
+# FALLBACK, no Eritrean government host resolves; see
+# indicators/health/sources/eritrea_ephs_2010.yaml). Read in place.
+# =====================================================================
+country: Eritrea
+iso3: ERI
+indicator: Education
+survey: Eritrea EPHS 2010
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Statistics Office (NSO) of Eritrea, with Fafo AIS -- copy from Fafo (fallback)
+publication_code: Eritrea Population and Health Survey 2010 (final report, August 2013)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.fafo.no/images/pub/2013/EPHS2010.pdf"
+  path: indicators/health/source_data/Eritrea/eritrea_ephs_2010_final_report.pdf
+
+parser: eritrea_ephs_2010_edu
+geography: Total country
+
+notes: >
+  5 DHS-5-style education tables, every background characteristic as printed
+  (6 zobas as region; residence Total urban / Asmara / Other Town / Rural):
+  household attainment age 6+ by sex with median years and the published
+  literacy rate (2-6/2-7); NAR/GAR by sex with the GAR gender parity index for
+  primary (7-11), middle (12-14, level lower_secondary) and secondary (15-18,
+  level upper_secondary) (2-9); attainment of women and men 15-49 with median
+  years (3-2/3-3; men's 15-59 rows under "Men age 15-59"). Printed as-is: a
+  median of 0.0 for "Total urban" in 2-6/2-7.
+  CROSS-CHECK (report totals): NAR / GAR primary 56.7 / 84.4, middle 40.9 /
+  75.3, secondary 30.7 / 47.4; GPI primary 0.96; literacy rate 51.9 (female hh
+  pop 6+) / 63.7 (male); median years 2.0 (male hh pop); no education 37.9
+  (women) / 13.9 (men); median years men 15-59 6.3.
+  NOT IN THIS ROUND: literacy of women/men 15-49 (not tabulated), reasons for
+  not attending school (no schema topic).

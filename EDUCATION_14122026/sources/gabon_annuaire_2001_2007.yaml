@@ -1,0 +1,39 @@
+# =====================================================================
+# GABON -- DGSEE, ANNUAIRE STATISTIQUE DU GABON 2001-2007, chapter IV.2
+# education -- NSO'S OWN FILE via Wayback `id_` (2012-03-05); the live
+# stat-gabon.org no longer serves /documents/PDF/.
+# =====================================================================
+country: Gabon
+iso3: GAB
+indicator: Education
+survey: Gabon Education Statistics (DGSEE Annuaire)
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Direction Generale de la Statistique et des Etudes Economiques (DGSEE), Gabon
+publication_code: Annuaire statistique du Gabon 2001-2007
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20120305175029id_/http://www.stat-gabon.org/documents/PDF/Donnees%20stat/Compteannuaire/Ann0107d.pdf"
+  save_as: gabon_annuaire_statistique_2001_2007.pdf
+  download_timeout: 900
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "http://web.archive.org/web/20120305175029id_/http://www.stat-gabon.org/documents/PDF/Donnees%20stat/Compteannuaire/Ann0107d.pdf"
+    save_as: gabon_annuaire_statistique_2001_2007.pdf
+
+parser: gabon_annuaire_2001_2007_edu
+geography: Total country
+
+notes: >
+  Tableau IV.2.1.4 population scolarisee 2001/02-2007/08: pre-primary (Ministry
+  of Social Affairs schools only), primary by sex (2002/03-2005/06), university
+  (excl. USTM, 2001/02-2005/06). Sources MEN / MESRIT, published by the NSO.
+  CROSS-CHECK: primary 2002/03 279 868 (girls 138 411 + boys 141 457).
+  The 2009 yearbook (Ann09.pdf) is an image scan -- dead end (no OCR).

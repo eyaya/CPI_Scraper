@@ -1,0 +1,39 @@
+# =====================================================================
+# NAMIBIA DHS 2000 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Namibia/). The DHS Program's
+# copy (FR141) is the labelled fallback, as for health; CBS (now NSA) a named
+# collaborator of MoHSS. Read in place.
+# =====================================================================
+country: Namibia
+iso3: NAM
+indicator: Education
+survey: Namibia DHS 2000
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Ministry of Health and Social Services (MoHSS) in collaboration with the Central Bureau of Statistics (CBS, National Planning Commission), with ORC Macro (MEASURE DHS) -- copy from The DHS Program (fallback)
+publication_code: Namibia Demographic and Health Survey 2000 (final report, 2003)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://dhsprogram.com/pubs/pdf/FR141/FR141.pdf"
+  path: indicators/health/source_data/Namibia/namibia_dhs_2000_final_report.pdf
+
+parser: namibia_dhs_2000_edu
+geography: Total country
+
+notes: >
+  6 DHS-4 education tables, every background characteristic as printed (13
+  regions, four education directorates): household attainment age 6+ by sex
+  (2.5.1/2.5.2), NAR/GAR by sex for primary (7-13) and secondary (14-18), de jure
+  (2.6, no GPI printed), attainment of women 15-49 / men 15-59 in five
+  categories + median years (2.13.x), literacy distribution of women and men
+  (2.14 -- no percent-literate column is printed and none is derived).
+  CROSS-CHECK (report totals): median years 4.8 (female hh pop) / 4.3 (male),
+  NAR primary 86.2, GAR primary 111.2, NAR secondary 43.0, GAR secondary 65.6,
+  no education 9.5 (women), incomplete primary 25.2 (men), median years 7.2
+  (men), reads a whole sentence 78.5 (women), cannot read 13.2 (men).
+  NOT IN THIS ROUND: literacy rate, out-of-school, completion, learning outcomes.

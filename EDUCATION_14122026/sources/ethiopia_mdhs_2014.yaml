@@ -1,0 +1,30 @@
+# =====================================================================
+# ETHIOPIA MINI DHS 2014 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Ethiopia/); provenance in
+# indicators/health/sources/ethiopia_mdhs_2014.yaml. Read in place, nothing downloaded.
+# =====================================================================
+country: Ethiopia
+iso3: ETH
+indicator: Education
+survey: Ethiopia Mini DHS 2014
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Central Statistical Agency (CSA, now Ethiopian Statistical Service)"
+publication_code: "Ethiopia Mini Demographic and Health Survey 2014 (report, August 2014)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20190728194903id_/http://www.statsethiopia.gov.et:80/wp-content/uploads/2019/06/Ethiopia-Demographic-Health-Survey-Report-2014.pdf"
+  path: indicators/health/source_data/Ethiopia/ethiopia_mdhs_2014_report.pdf
+
+parser: ethiopia_mdhs_2014_edu
+geography: Total country
+
+notes: >
+  Ethiopia Mini DHS 2014 report (CSA) -> education rows. Parser docstring (ethiopia_mdhs_2014_edu.py) lists every table, the PDF quirks
+  handled and what is NOT in this round. Printed national totals checked
+  (CHECKS): 10.

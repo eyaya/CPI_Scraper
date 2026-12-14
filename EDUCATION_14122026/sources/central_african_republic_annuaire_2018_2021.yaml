@@ -1,0 +1,34 @@
+# =====================================================================
+# CENTRAL AFRICAN REPUBLIC -- ICASEES, Annuaire statistique 2018-2021 (VF) -- NSO'S OWN FILE (live).
+# icasees.org/index.php/publications/annuaires-statistiques
+# =====================================================================
+country: Central_African_Republic
+iso3: CAF
+indicator: Education
+survey: Central African Republic Education Statistics (ICASEES Annuaire)
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut Centrafricain des Statistiques et des Etudes Economiques et Sociales (ICASEES)
+publication_code: "Annuaire statistique 2018-2021 (VF)"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://icasees.org/index.php/publications/liste-des-publications/annuaire-statistique-2018-2021-vf/download"
+  save_as: central_african_republic_annuaire_statistique_2018_2021.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://icasees.org/index.php/publications/liste-des-publications/annuaire-statistique-2018-2021-vf/download"
+    save_as: central_african_republic_annuaire_statistique_2018_2021.pdf
+
+parser: central_african_republic_annuaire_2018_2021_edu
+geography: Total country
+
+notes: >
+  Tableaux 70 / 71: fondamental 2 + general secondary pupils by sex and pupil-teacher ratio, by Inspection academique and national, 2017-18 and 2018-19 (space-grouped thousands resolved by g+b=t and m+f=T; IA rows sum to the national row). Withheld: fondamental 1 tables 68-69 bis (corrupt national rows). CROSS-CHECK: pupils 2017-18 165.286; girls 2018-19 62.840. Source line: MEN statistical yearbook (ministry), published by the NSO.

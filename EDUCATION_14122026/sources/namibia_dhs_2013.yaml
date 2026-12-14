@@ -1,0 +1,39 @@
+# =====================================================================
+# NAMIBIA DHS 2013 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Namibia/). The DHS Program's
+# copy (FR298) is the labelled fallback, as for health: NSA's portal is
+# script-rendered with no file list and has no Wayback copy. Read in place.
+# =====================================================================
+country: Namibia
+iso3: NAM
+indicator: Education
+survey: Namibia DHS 2013
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Ministry of Health and Social Services (MoHSS) and Namibia Statistics Agency (NSA), with ICF International -- copy from The DHS Program (fallback)
+publication_code: Namibia Demographic and Health Survey 2013 (final report, 2014)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://dhsprogram.com/pubs/pdf/FR298/FR298.pdf"
+  path: indicators/health/source_data/Namibia/namibia_dhs_2013_final_report.pdf
+
+parser: namibia_dhs_2013_edu
+geography: Total country
+
+notes: >
+  7 DHS-6 education tables, every background characteristic as printed (14
+  regions as region): household-population attainment age 6+ by sex
+  (2.11.1/2.11.2: 7-category distribution + median years), net and gross
+  attendance ratios by sex with GPIs for primary (6-12) and secondary (13-17)
+  school (2.12; the ages are from the chapter text, the table footnote prints
+  template placeholders), attainment and literacy of women and men 15-49 (3.2.x,
+  3.3.x).
+  CROSS-CHECK (report totals): NAR primary 90.1, GAR primary 129.6, NAR secondary
+  49.6, GAR secondary 60.5, median years 6.6 (female hh pop) / 6.0 (male), no
+  education 4.6 (women) / 7.7 (men), literate 93.4 (women) / 90.5 (men).
+  NOT IN THIS ROUND: out-of-school, completion and learning outcomes.

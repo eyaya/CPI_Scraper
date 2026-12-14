@@ -1,0 +1,27 @@
+# =====================================================================
+# KENYA -- Statistical Abstract 2013, Education chapter
+# read in place from indicators/gdp/source_data/Kenya/KNBS_Statistical_Abstract_2013.pdf (retained by another indicator)
+# =====================================================================
+country: Kenya
+iso3: KEN
+indicator: Education
+survey: "Kenya Education Statistics (KNBS Statistical Abstract)"
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Kenya National Bureau of Statistics (KNBS)"
+publication_code: "Statistical Abstract 2013, Education chapter"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.knbs.or.ke/wp-content/uploads/2023/09/2013-Statistical-Abstract.pdf"
+  path: indicators/gdp/source_data/Kenya/KNBS_Statistical_Abstract_2013.pdf
+
+parser: kenya_abstract_2013_edu
+geography: Total country
+
+notes: >
+  Read only for years the 2018 edition does not print (it revises 2009-2012): enrolment 2004-2008 (primary 2007-2008 withheld, Table 147 vs 149 disagree), secondary enrolment by sex 2009-2012 (totals equal both editions), university enrolment 2007/08-2010/11. CROSS-CHECK: primary 2004 7,394,763; secondary 2008 1,335,907.

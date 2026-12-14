@@ -1,0 +1,35 @@
+# =====================================================================
+# TOGO -- QUIBB 2015 rapport final (avril 2016)
+# NSO'S OWN FILE (Wayback id_ capture of www.inseed.tg).
+# =====================================================================
+country: Togo
+iso3: TGO
+indicator: Education
+survey: "Togo QUIBB 2015"
+survey_type: household_survey
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique et des Etudes Economiques et Démographiques (INSEED)"
+publication_code: "QUIBB 2015 rapport final (avril 2016)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20180821041322id_/http://www.inseed.tg:80/contenu/pdf/pb/pb-rap-final-QUIBB-tg-2015.pdf"
+  save_as: togo_quibb_2015_rapport.pdf
+  download_timeout: 600
+
+# fall back to the copy retained on 2026-12-11 if the host refuses scripted clients
+fallback:
+  discover:
+    method: retained_copy
+    url: "http://web.archive.org/web/20180821041322id_/http://www.inseed.tg:80/contenu/pdf/pb/pb-rap-final-QUIBB-tg-2015.pdf"
+    save_as: togo_quibb_2015_rapport.pdf
+
+parser: togo_quibb_2015_edu
+geography: Total country
+
+notes: >
+  NSO's own report via its Wayback id_ capture (inseed.tg now answers 404). Tableau II-I literacy 15+ by sex and age; Annexe 2.1 literacy and primary (6-11) / secondary (12-18) net attendance, national, urban/rural, sex. Socio-economic-group rows withheld (0/100 for empty cells); study domains not read ('Milieu Rural' repeats 'Rural' but prints a different access figure). CROSS-CHECK: literacy 63.3, primary NAR 84.8, secondary NAR 49.1.

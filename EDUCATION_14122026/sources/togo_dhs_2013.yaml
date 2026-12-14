@@ -1,0 +1,28 @@
+# =====================================================================
+# TOGO DHS 2013 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Togo/). Provenance as in
+# indicators/health/sources/togo.yaml; read in place, nothing downloaded or copied.
+# =====================================================================
+country: Togo
+iso3: TGO
+indicator: Education
+survey: Togo DHS 2013
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et des Etudes Economiques et Démographiques (INSEED, then DGSCN), Ministère de la Santé, with ICF International (The DHS Program)
+publication_code: Troisième Enquête Démographique et de Santé au Togo 2013-2014 (EDST-III, final report, 2015)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20180127151208id_/http://www.inseed.tg:80/contenu/pdf/pb/pb-rap-final-edst3-tg-2013.pdf"
+  path: indicators/health/source_data/Togo/togo_dhs_2013_final_report.pdf
+
+parser: togo_dhs_2013_edu
+geography: Total country
+
+notes: >
+  DHS-6 education tables (French), every background characteristic as printed: household-population attainment age 6+ by sex + median years (2.9.1/2.9.2), NAR/GAR by sex with GPIs for primary (6-11) and secondary (12-17) (2.10), attainment and literacy (DHS-6 layout: secondary or higher, reading ability, missing) of women and men 15-49 (+ men 15-59) (3.2.x, 3.3.x). CROSS-CHECK (report totals): NAR primary 83.1, GAR primary 123.7, NAR secondary 51.2, GAR secondary 78.5, no education 33.2 (female hh pop) / 31.8 (women) / 11.3 (men), median years 4.4 (male hh pop) / 6.8 (men 15-59), literate 52.3 (women), secondary or higher 34.8 (women). NOT IN THIS ROUND: organised learning, out-of-school, completion, learning outcomes (not tabulated by DHS-6).

@@ -1,0 +1,41 @@
+# =====================================================================
+# TUNISIA MICS 2018 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Tunisia/), read in place through
+# shared_copy: nothing downloaded or copied. Provenance as in
+# indicators/health/sources/tunisia_mics_2018.yaml.
+# =====================================================================
+country: Tunisia
+iso3: TUN
+indicator: Education
+survey: Tunisia MICS 2018
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Enquête par grappes à indicateurs multiples (MICS6) Tunisie 2018, Rapport des résultats de l'enquête
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20240812122440id_/https://mics-surveys-prod.s3.amazonaws.com/MICS6/Middle%20East%20and%20North%20Africa/Tunisia/2018/Survey%20findings/Tunisia%202018%20MICS%20%5B20220323%5D_French.pdf"
+  path: indicators/health/source_data/Tunisia/tunisia_mics_2018_final_report.pdf
+
+parser: tunisia_mics_2018_edu
+geography: Total country
+
+notes: >
+  8 MICS6 French education tables, every background characteristic as printed
+  (the 7 statistical regions kept as breakdown zone, as in health),
+  Masculin/Feminin/Total blocks read as sex: men's literacy distribution + %
+  literate (SR.6.1M), pre-school attendance 36-59 months (LN.1.1), organised-
+  learning participation at age 5 (LN.1.2), adjusted NAR / attendance / out-of-
+  school for primary 6-11 (LN.2.3), college 12-14 incl. vocational training
+  (LN.2.4) and lycee 15-17 (LN.2.6), gross intake, completion and transition
+  (LN.2.7), gender parity indices (LN.2.8). Report read from UNICEF's MICS copy
+  (fallback, as in health). CROSS-CHECK (report totals): men literate 89.8, pre-
+  school 50.6, organised learning 90.3, ANAR 96.9 / 82.0 / 59.3, out of school
+  2.8 / 7.4 / 26.8, completion 95.0 / 74.2 / 48.7, GPI lycee 1.37. NOT IN THIS
+  ROUND: SR.6.1W (body not located by the reader), LN.2.1/2.2/2.5, LN.3.x,
+  LN.4.x.

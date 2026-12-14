@@ -1,0 +1,42 @@
+# =====================================================================
+# SOUTH AFRICA DHS 2016 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/South_Africa/).
+# The DHS Program's copy (FR337) is the labelled fallback, as for health:
+# Stats SA only ever posted the SADHS 2016 key indicators report. Read in
+# place, nothing downloaded or copied.
+# =====================================================================
+country: South_Africa
+iso3: ZAF
+indicator: Education
+survey: South Africa DHS 2016
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Department of Health (NDoH), Statistics South Africa (Stats SA), South African Medical Research Council (SAMRC), with ICF -- copy from The DHS Program (fallback)
+publication_code: South Africa Demographic and Health Survey 2016 (final report, January 2019)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://dhsprogram.com/pubs/pdf/FR337/FR337.pdf"
+  path: indicators/health/source_data/South_Africa/south_africa_dhs_2016_final_report.pdf
+
+parser: south_africa_dhs_2016_edu
+geography: Total country
+
+notes: >
+  7 DHS-7 education tables, every background characteristic as printed (nine
+  provinces as region; residence Urban / Non-urban): household-population
+  attainment age 6+ by sex (2.12.1/2.12.2: 7-category distribution + median
+  years), net and gross attendance ratios by sex with GPIs for primary (7-13)
+  and secondary (14-18) school (2.13), attainment and literacy of women and men
+  15-49 (3.2.x, 3.3.x; the men's tables also carry the 15-59 extension rows,
+  kept under population "Men age 15-59").
+  CROSS-CHECK (report totals): NAR primary 88.3, GAR primary 112.3, NAR secondary
+  76.6, GAR secondary 108.8, median years 8.8 (female hh pop) / 8.5 (male), no
+  education 2.0 (women) / 1.9 (men), literate 96.3 (women) / 94.9 (men 15-49) /
+  93.6 (men 15-59).
+  NOT IN THIS ROUND: organised-learning participation, out-of-school,
+  completion and learning outcomes (not tabulated in DHS-7).

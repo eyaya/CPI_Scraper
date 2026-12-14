@@ -1,0 +1,36 @@
+# =====================================================================
+# CAMEROON DHS 2011 -- EDUCATION TABLES, from the report the health indicator
+# already retains, read in place through shared_copy: nothing downloaded or
+# copied. Provenance as in indicators/health/sources/cameroon_dhs_2011.yaml.
+# =====================================================================
+country: Cameroon
+iso3: CMR
+indicator: Education
+survey: Cameroon DHS 2011
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), Ministère de la Santé Publique, with ICF
+  International (MEASURE DHS) and UNICEF (MICS)
+publication_code: Enquête Démographique et de Santé et à Indicateurs Multiples (EDS-MICS)
+  2011 (rapport final, 2012)
+frequency: ad_hoc
+verify_ssl: false
+discover:
+  method: shared_copy
+  url: https://ins-cameroun.cm/wp-content/uploads/2025/06/EDSMICS2011.pdf
+  path: indicators/health/source_data/Cameroon/cameroon_dhs_2011_final_report.pdf
+parser: cameroon_dhs_2011_edu
+geography: Total country
+notes: '8 DHS-6 French education tables, every background characteristic as printed (residence
+  incl. Yaoundé/Douala and Autres villes; 12 regions incl. Yaoundé and Douala): household
+  attainment age 6+ by sex (2.11.1/2.11.2, median years), NAR/GAR by sex with GPIs for primary
+  (6-11) and secondary (12-18) (2.12), attainment and literacy of women and men 15-49 (3.2.x,
+  3.3.x; men''s 50-59 row kept as an age row under ''Men age 15-59''). NOT IN THIS ROUND:
+  organised learning, out-of-school and completion rates (not tabulated). CROSS-CHECK (printed
+  national totals): net_attendance_ratio primary = 78.5; gross_attendance_ratio primary =
+  110.9; net_attendance_ratio secondary = 45.9; gross_attendance_ratio secondary = 65.6; median_years_schooling
+  all female = 3.7; median_years_schooling all male = 4.7; attainment all female Sans instruction
+  = 20.0; median_years_schooling all female = 5.6; median_years_schooling all male = 7.2;
+  literacy_rate all female = 69.2; literacy_rate all male = 82.2.'

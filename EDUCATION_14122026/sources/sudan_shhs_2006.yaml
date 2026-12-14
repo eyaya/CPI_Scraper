@@ -1,0 +1,46 @@
+# =====================================================================
+# SUDAN HOUSEHOLD HEALTH SURVEY (SHHS) 2006 -- EDUCATION TABLES, from the
+# report the health indicator already retains (indicators/health/source_data/
+# Sudan/; UNICEF's childinfo.org copy via Wayback, labelled as the fallback in
+# indicators/health/sources/sudan_shhs_2006.yaml: no CBS copy survives).
+# Read in place. PRE-SECESSION: covers all 25 states of the old Sudan.
+# =====================================================================
+country: Sudan
+iso3: SDN
+indicator: Education
+survey: Sudan SHHS 2006
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Federal Ministry of Health and Central Bureau of Statistics (CBS); MoH-GoSS and SSCCSE; UNICEF MICS copy (fallback)
+publication_code: Sudan Household Health Survey (SHHS) 2006, National Report (December 2007)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20111015015503id_/http://www.childinfo.org/files/MICS3_Sudan_2006_FinalReport_En.pdf"
+  path: indicators/health/source_data/Sudan/sudan_shhs_2006_final_report.pdf
+
+parser: sudan_shhs_2006_edu
+geography: Total country
+
+notes: >
+  7 education tables (chapter 8), every background characteristic as printed
+  (25 states incl. the ten southern states, sex, age, mother's education,
+  wealth): primary NAR by sex (8.2; attending primary or secondary, ages 7-14 as
+  tabulated), its gender parity index (8.3), secondary NAR by sex (8.4; ages
+  15-17), secondary-age children attending primary (8.5), survival to grade 5
+  (8.6), net primary completion rate (8.7), transition to secondary (8.8). The
+  national "SUDAN" row is read as the Total.
+  PRE-SECESSION SCOPE: the national figure is for Sudan before South Sudan's
+  secession and is not comparable with Sudan MICS 2014 as it stands.
+  CROSS-CHECK (report totals): primary NAR 53.7 (boys 55.7), GPI 0.93, secondary
+  NAR 18.9, secondary-age attending primary 35.5, survival to grade 5 90.3,
+  completion 19.4, transition 64.5.
+  STATE ROWS WITHHELD in 8.5 and 8.7: the state block is printed one row out of
+  step (labels on the next state's figures, the first state's figures on the
+  "State" heading line, E. Equatoria repeating them).
+  NOT IN THIS ROUND: 8.1 net intake, 9.4 orphans' attendance (no schema topic);
+  no literacy table.

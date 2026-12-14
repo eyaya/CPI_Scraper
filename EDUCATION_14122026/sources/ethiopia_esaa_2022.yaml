@@ -1,0 +1,34 @@
+# =====================================================================
+# ETHIOPIA -- Education Statistics Annual Abstract 2022/23 (2015 E.C.)
+# NSO's own file
+# =====================================================================
+country: Ethiopia
+iso3: ETH
+indicator: Education
+survey: "Ethiopia Education Statistics Annual Abstract (MoE)"
+survey_type: admin
+data_owner: ministry_of_education
+tier: 3
+source_type: pdf
+agency: "Ministry of Education, Ethiopia (EMIS) -- documented exception: the Ethiopian Statistics Service publishes no education statistics"
+publication_code: "Education Statistics Annual Abstract 2022/23 (2015 E.C.)"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://moe.gov.et/storage/Books/ESAA%202022-23%20Final.pdf"
+  save_as: ethiopia_esaa_2022_23.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://moe.gov.et/storage/Books/ESAA%202022-23%20Final.pdf"
+    save_as: ethiopia_esaa_2022_23.pdf
+
+parser: ethiopia_esaa_2022_edu
+geography: Total country
+
+notes: >
+  MINISTRY DATA (flagged exception, data_owner ministry_of_education). GER grades 1-8 by sex 2013/14-2022/23 (Table 3.7) and secondary pupil-teacher ratio by region 2013/14-2022/23 (Table 4.4). NER trend and secondary GER/NER tables not read (scrambled text layer). CROSS-CHECK: GER 2022/23 96.1; secondary PTR 2018/19 24.2.

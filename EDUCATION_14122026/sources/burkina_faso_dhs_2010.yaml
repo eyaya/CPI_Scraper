@@ -1,0 +1,28 @@
+# =====================================================================
+# BURKINA FASO DHS 2010 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Burkina_Faso/). Provenance as in
+# indicators/health/sources/burkina_faso_dhs_2010.yaml; read in place, nothing downloaded.
+# =====================================================================
+country: Burkina Faso
+iso3: BFA
+indicator: Education
+survey: Burkina Faso DHS 2010
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et de la Démographie (INSD), with ICF International (The DHS Program)
+publication_code: Enquête Démographique et de Santé et à Indicateurs Multiples du Burkina Faso 2010 (EDSBF-MICS IV, final report, 2012)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20230716045243id_/https://www.insd.bf/sites/default/files/2021-12/edsbf-mics_rapport_definitif_0.pdf"
+  path: indicators/health/source_data/Burkina_Faso/burkina_faso_dhs_2010_final_report.pdf
+
+parser: burkina_faso_dhs_2010_edu
+geography: Total country
+
+notes: >
+  DHS-6 education tables (French), every background characteristic as printed: household-population attainment age 6+ by sex (2.9.1/2.9.2; no don't-know column and no median printed in this round), NAR/GAR by sex with GPIs for primary (6-11) and secondary (12-18) (2.10), attainment (no median) and literacy of women and men 15-49 (+ men 15-59) (3.2.x, 3.3.x); literacy's combined residual column (no card / blind / missing) kept as one category. CROSS-CHECK (report totals): NAR primary 44.4, GAR primary 64.9, NAR secondary 16.2, GAR secondary 23.0, no education 69.8 (female hh) / 59.8 (male hh) / 73.9 (women) / 59.3 (men 15-49) / 61.7 (men 15-59), literate 22.5 (women) / 37.6 (men 15-49) / 35.5 (men 15-59). NOT IN THIS ROUND: median years (not printed), organised learning, out-of-school, completion, learning outcomes.

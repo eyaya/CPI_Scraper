@@ -1,0 +1,33 @@
+# =====================================================================
+# TUNISIA -- INS statistiques: Enseignement superieur -- NSO'S OWN PAGE (live HTML table).
+# =====================================================================
+country: Tunisia
+iso3: TUN
+indicator: Education
+survey: Tunisia Education Statistics (INS)
+survey_type: admin
+data_owner: nso
+tier: 2
+source_type: html
+agency: Institut National de la Statistique (INS), Tunisia
+publication_code: "INS statistiques: Enseignement superieur"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.ins.tn/statistiques/84"
+  save_as: tunisia_ins_statistiques_84.html
+  download_timeout: 120
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.ins.tn/statistiques/84"
+    save_as: tunisia_ins_statistiques_84.html
+
+parser: tunisia_ins_tertiary_edu
+geography: Total country
+
+notes: >
+  Regular students enrolled in higher education by field of study (21 fields), 2014-2022; no total row printed, none summed. Source line: Ministere de l'Enseignement Superieur et de la Recherche Scientifique. CROSS-CHECK: Sante 2014 20,529; Arts 2022 13,002.

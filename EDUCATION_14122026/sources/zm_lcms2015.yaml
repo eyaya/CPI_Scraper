@@ -1,0 +1,38 @@
+# =====================================================================
+# ZAMBIA -- 2015 LIVING CONDITIONS MONITORING SURVEY REPORT -- NSO'S OWN FILE
+# (live). www.zamstats.gov.zm/wp-content/uploads/2023/12/ ; 194 pages, text.
+# =====================================================================
+country: Zambia
+iso3: ZMB
+indicator: Education
+survey: Zambia LCMS 2015
+survey_type: household_survey
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Zambia Statistics Agency (formerly Central Statistical Office)
+publication_code: 2015 Living Conditions Monitoring Survey Report
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.zamstats.gov.zm/wp-content/uploads/2023/12/2015-Living-Conditions-Monitoring-Survey.pdf"
+  save_as: zambia_lcms_2015_report.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.zamstats.gov.zm/wp-content/uploads/2023/12/2015-Living-Conditions-Monitoring-Survey.pdf"
+    save_as: zambia_lcms_2015_report.pdf
+
+parser: zm_lcms2015_edu
+geography: Total country
+
+notes: >
+  Chapter 6: school attendance rates by age group (Tables 6.1/6.2), gross
+  attendance rates (6.4/6.5) and net attendance rates (6.7/6.8) by grade
+  group, by sex for Zambia, rural/urban and the ten provinces; stratum rows
+  not read. Weighted population estimate kept as base_n.
+  CROSS-CHECK: attendance 7-13 83.1; primary GAR 104.1; secondary NAR 43.7.

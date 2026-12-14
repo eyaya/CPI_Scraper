@@ -1,0 +1,30 @@
+# =====================================================================
+# ZAMBIA DHS 2024 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Zambia/); provenance in
+# indicators/health/sources/zambia.yaml. Read in place, nothing downloaded.
+# =====================================================================
+country: Zambia
+iso3: ZMB
+indicator: Education
+survey: Zambia DHS 2024
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Zambia Statistics Agency (ZamStats), Ministry of Health, UTH Virology Laboratory, with ICF (The DHS Program)
+publication_code: Zambia Demographic and Health Survey 2024 (final report, November 2025)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.zamstats.gov.zm/wp-content/uploads/2025/12/ZDHS-2024.pdf"
+  path: indicators/health/source_data/Zambia/zambia_dhs_2024_final_report.pdf
+
+parser: zambia_dhs_2024_edu
+geography: Total country
+
+notes: >
+  Zambia DHS 2024 final report (ZamStats, Ministry of Health, UTH Virology Laboratory, with ICF) -> education rows. Parser docstring (zambia_dhs_2024_edu.py) lists every table, the PDF quirks
+  handled and what is NOT in this round. Printed national totals checked
+  (CHECKS): 12.

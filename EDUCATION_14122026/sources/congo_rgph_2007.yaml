@@ -1,0 +1,33 @@
+# =====================================================================
+# CONGO -- RGPH 2007 - principales donnees -- NSO'S OWN FILE (Wayback `id_` capture).
+# =====================================================================
+country: Congo
+iso3: COG
+indicator: Education
+survey: Congo RGPH 2007
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Centre National de la Statistique et des Etudes Economiques (CNSEE, now INS)"
+publication_code: "RGPH 2007 - principales donnees"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20111113144639id_/http://www.cnsee.org/pdf/rgph2007pd.pdf"
+  save_as: congo_rgph_2007_principales_donnees.pdf
+  download_timeout: 900
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "http://web.archive.org/web/20111113144639id_/http://www.cnsee.org/pdf/rgph2007pd.pdf"
+    save_as: congo_rgph_2007_principales_donnees.pdf
+
+parser: congo_rgph_2007_edu
+geography: Total country
+
+notes: >
+  Tableau 14 (national literacy in French, illiteracy, primary GER / NER, 6-16 rate by sex) and Tableau 29 (same for the indigenous / Pygmy population). No education thematic report found online. CROSS-CHECK: primary GER 115,3; NER indigenous 44,0.

@@ -1,0 +1,39 @@
+# =====================================================================
+# THE GAMBIA DHS 2019-20 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Gambia/; GBoS's own
+# file via Wayback -- see indicators/health/sources/gambia.yaml). Read in place.
+# =====================================================================
+country: Gambia
+iso3: GMB
+indicator: Education
+survey: Gambia DHS 2019
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Gambia Bureau of Statistics (GBoS), with Ministry of Health and ICF (The DHS Program)
+publication_code: The Gambia Demographic and Health Survey 2019-20 (final report, 2021)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20210520091337id_/https://www.gbosdata.org/downloads-file/the-201920-gambia-demography-and-health-survey-fin"
+  path: indicators/health/source_data/Gambia/gambia_dhs_2019_20_final_report.pdf
+
+parser: gambia_dhs_2019_edu
+geography: Total country
+
+notes: >
+  8 DHS-7 education tables, every background characteristic as printed (8 Local
+  Government Areas as region): household attainment age 6+ by sex
+  (2.12.1/2.12.2, distribution + median years; 2.12.2 prints a "Don't
+  know/missing" age row), NAR/GAR by sex with GPIs for primary (7-12) and
+  secondary (13-18) (2.13), attainment and literacy of women and men 15-49
+  (3.2.x, 3.3.x; men's 15-59 extension rows under "Men age 15-59").
+  CROSS-CHECK (report totals): NAR primary 74.1, GAR primary 100.1, NAR
+  secondary 46.1, GAR secondary 62.5, GPI NAR primary 1.12, median years 1.6
+  (female hh pop) / 2.2 (male), no education 34.7 (women) / 21.6 (men), literate
+  47.2 (women) / 67.4 (men 15-49) / 66.8 (men 15-59).
+  NOT IN THIS ROUND: organised learning participation (not tabulated), out-of-
+  school, completion and learning-outcome rates.

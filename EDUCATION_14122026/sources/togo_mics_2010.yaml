@@ -1,0 +1,40 @@
+# =====================================================================
+# TOGO MICS4 2010 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Togo/), a Wayback capture of
+# INSEED's own copy (see indicators/health/sources/togo_mics_2010.yaml); read
+# in place.
+# =====================================================================
+country: Togo
+iso3: TGO
+indicator: Education
+survey: Togo MICS 2010
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Direction Générale de la Statistique et de la Comptabilité Nationale (DGSCN, now INSEED); UNICEF (MICS programme)
+publication_code: Enquête par grappes à indicateurs multiples (MICS4) Togo 2010, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20180127235104id_/http://www.inseed.tg:80/contenu/pdf/mics4-final-togo-dgcn-2010.pdf"
+  path: indicators/health/source_data/Togo/togo_mics_2010_final_report.pdf
+
+parser: togo_mics_2010_edu
+geography: Total country
+
+notes: >
+  7 MICS4 education tables (French), every background characteristic as
+  printed (sex, 6 regions, residence, age, mother's / respondent's education,
+  wealth quintile): ECE attendance 36-59 months (CD.1), % literate young women /
+  young men 15-24 (ED.1), adjusted NAR primary 6-11 (ED.4) and secondary 12-18 +
+  % attending primary (ED.5) by sex, survival to the last grade (ED.6), gross
+  intake ratio to the last grade (the report's "taux d'achèvement", a gross rate
+  per its text) and transition to secondary (ED.7), GPIs of the adjusted NARs
+  (ED.8).
+  CROSS-CHECK (report totals): ECE 28.8, literate 59.3 (women) / 80.0 (men),
+  adjusted NAR 88.6 / 46.0, attending primary 29.0, survival 89.6, GIR 83.6,
+  transition 75.9, GPI 1.0 / 0.8.
+  NOT IN THIS ROUND: ED.2 (school readiness), ED.3 (net intake).

@@ -1,0 +1,28 @@
+# =====================================================================
+# SUDAN -- 5th Population and Housing Census 2008, census tables (Education: ED1, ED3)
+# read in place from indicators/labour/source_data/Sudan/CBS_Sudan_Census2008_Tables.zip (retained by another indicator)
+# =====================================================================
+country: Sudan
+iso3: SDN
+indicator: Education
+survey: "Sudan Census 2008"
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Central Bureau of Statistics (CBS), Sudan"
+publication_code: "5th Population and Housing Census 2008, census tables (Education: ED1, ED3)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20110911id_/http://www.cbs.gov.sd/Census%20_Tables.zip"
+  path: indicators/labour/source_data/Sudan/CBS_Sudan_Census2008_Tables.zip
+  unzip: false
+
+parser: sudan_census_2008_edu
+geography: Total country
+
+notes: >
+  Northern Sudan block only (today's Sudan; census predates the 2011 secession), as in the labour indicator. ED1 literacy status counts 6+ by age, sex and residence, and by the 15 northern states; ED3 school attendance status counts by single age, sex and residence. Weighted estimates with decimals kept to 6 places. CROSS-CHECK: Northern Sudan 6+ 24,965,967; literate 14,273,638; currently attending 6,795,791.

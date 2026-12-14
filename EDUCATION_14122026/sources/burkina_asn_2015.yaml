@@ -1,0 +1,35 @@
+# =====================================================================
+# BURKINA FASO -- Annuaire statistique national 2015, chapitre 05 Education et Formation
+# 
+# =====================================================================
+country: Burkina Faso
+iso3: BFA
+indicator: Education
+survey: "Burkina Faso Education Statistics (INSD Annuaire statistique)"
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut national de la statistique et de la démographie (INSD)"
+publication_code: "Annuaire statistique national 2015, chapitre 05 Education et Formation"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.insd.bf/sites/default/files/2021-12/Annuaire_statistique_National_2015.pdf"
+  save_as: burkina_annuaire_statistique_2015.pdf
+  download_timeout: 600
+
+# fall back to the copy retained on 2026-12-11 if the host refuses scripted clients
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.insd.bf/sites/default/files/2021-12/Annuaire_statistique_National_2015.pdf"
+    save_as: burkina_annuaire_statistique_2015.pdf
+
+parser: burkina_asn_2015_edu
+geography: Total country
+
+notes: >
+  Same admin tables as the 2024 edition for school years 2002/03-2014/15 only (max_period 2014): years from 2015/16 come from the 2024 edition, the newest published figures (e.g. 2015/16 completion 57.9 here vs 58.2 in 2024). The 2016-2023 editions are on the same page and fully overlapped, not read. CROSS-CHECK: primary GER 2006/07 67.0; completion 2004/05 32.2; PTR 2010/11 54.3.

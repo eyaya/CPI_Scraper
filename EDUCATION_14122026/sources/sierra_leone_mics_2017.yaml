@@ -1,0 +1,47 @@
+# =====================================================================
+# SIERRA LEONE MICS 2017 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Sierra_Leone/; Stats
+# SL's own file via Wayback -- see indicators/health/sources/
+# sierra_leone_mics_2017.yaml). Read in place, nothing downloaded or copied.
+# =====================================================================
+country: Sierra Leone
+iso3: SLE
+indicator: Education
+survey: Sierra Leone MICS 2017
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Statistics Sierra Leone (Stats SL); UNICEF (Global MICS Programme)
+publication_code: Sierra Leone Multiple Indicator Cluster Survey 2017, Survey Findings Report
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20201114095542id_/https://www.statistics.sl/images/StatisticsSL/Documents/Publications/2017/sierra_leone_mics6_2017_report.pdf"
+  path: indicators/health/source_data/Sierra_Leone/sierra_leone_mics_2017_final_report.pdf
+
+parser: sierra_leone_mics_2017_edu
+geography: Total country
+
+notes: >
+  11 MICS6 education tables, every background characteristic as printed (4
+  regions = pre-2017 provinces as region, 14 districts): literacy distribution
+  + % literate, women / men 15-49 (SR.6.1W/M); ECE 36-59 months (LN.1.1);
+  organised learning / adjusted NAR at age 5 (LN.1.2); adjusted NAR and
+  out-of-school rates by sex, primary 6-11 / lower sec 12-14 / upper sec 15-17
+  (LN.2.3/2.4/2.6); gross intake, completion, transition (LN.2.7); GPIs of the
+  adjusted NARs (LN.2.8); foundational reading / numeracy 7-14 (LN.4.1/4.2).
+  WITHHELD (corrupt in the PDF): LN.4.1's four mother's-education rows (female
+  count replaced by a repeated percentage, total block shifted) and LN.2.8's
+  mother's-education "No information" / "Missing/DK" rows (cells missing, GPI
+  not placeable). The women's literacy table prints no functional-difficulty
+  heading; it is inserted as the men's table prints it.
+  CROSS-CHECK (report totals): literate 41.5 (women) / 58.3 (men); ECE 11.5;
+  adjusted NAR age 5 63.9; ANAR 81.8 / 36.2 / 28.6; OOS 18.1 / 19.0 / 36.0;
+  GIR primary 84.9; completion 64.2 / 44.2 / 21.7; GPI primary 1.07;
+  foundational reading 16.0, numeracy 12.2.
+  NOT IN THIS ROUND: school readiness, primary entry, age for grade, support for
+  learning, component reading/numeracy tasks, the wealth/area/orphanhood parity
+  ratios under LN.2.8 (SDG 4.5.1, no schema topic).

@@ -1,0 +1,42 @@
+# =====================================================================
+# CHAD MICS 2019 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Chad/), read in place through
+# shared_copy: nothing downloaded or copied. Provenance as in
+# indicators/health/sources/chad_mics_2019.yaml.
+# =====================================================================
+country: Chad
+iso3: TCD
+indicator: Education
+survey: Chad MICS 2019
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique, des Etudes Economiques et Démographiques (INSEED); UNICEF (Global MICS Programme)
+publication_code: MICS6-Tchad 2019, Enquête par grappes à indicateurs multiples, Rapport des résultats de l'enquête (INSEED/UNICEF, 2021)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20210814190833id_/https://www.inseed.td/index.php/blog-with-right-sidebar/document/send/7-documents-et-publications-demographique/401-rapport-mics-tchad-2019"
+  path: indicators/health/source_data/Chad/chad_mics_2019_final_report.pdf
+
+parser: chad_mics_2019_edu
+geography: Total country
+
+notes: >
+  6 MICS6 French education tables, Masculin/Feminin/Total blocks read as sex:
+  ECE attendance 36-59 months (LN.1.1, full), organised-learning participation
+  at age 5 (LN.1.2), primary adjusted NAR / pre-school / out of school (LN.2.3,
+  first page: total, residence, provinces, age), upper-secondary attendance
+  (LN.2.6), gross intake, completion and transition (LN.2.7), gender parity
+  indices (LN.2.8). PARTIAL: most continuation pages print no title, so
+  LN.2.6/2.7/2.8 are read to their first page break only (16, 9 and 19 of 22
+  provinces) and LN.2.3's second page (education, religion, ethnicity, wealth)
+  is not read. CROSS-CHECK (report totals): ECE 36-59m 1.0, organised learning
+  0.8, ANAR primary 43.0 (girls 40.4), out of school primary 56.8, ANAR upper
+  sec 6.8, out of school 63.6, completion 27.0 / 13.6 / 5.0, transition 90.2,
+  GPI primary 0.9. NOT IN THIS ROUND: LN.2.4 (header split across a page break),
+  SR.6.1W/M literacy (extracted columns disagree with the header),
+  LN.2.1/2.2/2.5, LN.3.x, LN.4.x.

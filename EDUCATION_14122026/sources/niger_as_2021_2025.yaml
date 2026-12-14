@@ -1,0 +1,35 @@
+# =====================================================================
+# NIGER -- Annuaire statistique 2021-2025
+# 
+# =====================================================================
+country: Niger
+iso3: NER
+indicator: Education
+survey: "Niger Education Statistics (INS Annuaire statistique)"
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INS) Niger"
+publication_code: "Annuaire statistique 2021-2025"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.stat-niger.org/wp-content/uploads/annuaire_bulletin/annuaire/annuaire_statistique_ins_2021_2025_vf.pdf"
+  save_as: niger_annuaire_statistique_2021_2025.pdf
+  download_timeout: 600
+
+# fall back to the copy retained on 2026-12-11 if the host refuses scripted clients
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.stat-niger.org/wp-content/uploads/annuaire_bulletin/annuaire/annuaire_statistique_ins_2021_2025_vf.pdf"
+    save_as: niger_annuaire_statistique_2021_2025.pdf
+
+parser: niger_as_2021_2025_edu
+geography: Total country
+
+notes: >
+  INS yearbook (stat-niger.org/?page_id=1555) republishing the education ministries statistics (data_owner nso, admin). Each older edition is read only for years before the next edition, so every year carries the latest published figure. Annuaire statistique 2021-2025 (newest edition): primary GER/NER/completion and pupils by sex (T14.09), secondary enrolment by cycle (T14.10), lower-secondary GER/NER/completion (T14.17), 2020/21-2024/25. WITHHELD: T14.18 upper secondary (17-19 population with 22 girls, GER 194-235%), primary NER 2021/22 (total outside boys/girls), first-cycle enrolment block (boys 2022/23 printed 3 56 821). CROSS-CHECK: primary GER 2020/21 68.31.

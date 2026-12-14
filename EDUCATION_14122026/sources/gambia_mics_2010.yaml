@@ -1,0 +1,43 @@
+# =====================================================================
+# GAMBIA MICS 2010 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Gambia/). GBoS's own file (see
+# indicators/health/sources/gambia_mics_2010.yaml); read in place, nothing
+# downloaded or copied.
+# =====================================================================
+country: Gambia
+iso3: GMB
+indicator: Education
+survey: Gambia MICS 2010
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Gambia Bureau of Statistics (GBoS), with MoBSE, MoHSW and other national bodies; UNICEF (Global MICS Programme)
+publication_code: The Gambia Multiple Indicator Cluster Survey 2010, Final Report
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.gbosdata.org/downloads-file/226-the-gambia-multiple-indicator-cluster-survey-4"
+  path: indicators/health/source_data/Gambia/gambia_mics_2010_final_report.pdf
+
+parser: gambia_mics_2010_edu
+geography: Total country
+
+notes: >
+  MICS4 education tables (Total row printed last), read with the health
+  module's page normaliser, every background characteristic as printed (8
+  LGAs as region): ECE attendance 36-59 months (CD.1), literacy of young women
+  15-24 (ED.1), primary (7-12) and secondary (13-18) adjusted NAR by sex and %
+  of secondary-age children in primary (ED.4, ED.5), survival to the last
+  primary grade (ED.6), the MICS4 "primary completion rate" filed as a gross
+  intake ratio to the last grade and the transition rate (ED.7), ANAR gender
+  parity indices (ED.8).
+  CROSS-CHECK (report totals): ECE 18.1; literate 48.2 (young women); ANAR
+  primary 62.6 (girls 64.1), secondary 34.2; secondary-age in primary 19.3;
+  survival 95.3; intake 74.5; transition 56.8; GPI 1.05 / 1.00.
+  WITHHELD: ED.7 "Mother not in household" (prints a transition rate of
+  239.8 -- misprinted).
+  NOT IN THIS ROUND: CD.2-CD.5 (not schema topics), ED.2 readiness, ED.3 entry,
+  ED.9 orphan attendance.

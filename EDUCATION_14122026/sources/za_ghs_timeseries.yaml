@@ -1,0 +1,44 @@
+# =====================================================================
+# SOUTH AFRICA -- GENERAL HOUSEHOLD SURVEY (P0318), "GHS 2023 Time Series of
+# selected variables, 2002-2023" (Excel, revised 2024-07-12) -- NSO'S OWN FILE
+# via its Wayback `id_` capture of 2024-11-03.
+# www.statssa.gov.za sits behind an Incapsula bot wall that answers scripted
+# clients with a 212-byte challenge page, so the archived original bytes are
+# read; a retained copy is the fallback.
+# =====================================================================
+country: South_Africa
+iso3: ZAF
+indicator: Education
+survey: South Africa GHS
+survey_type: household_survey
+data_owner: nso
+tier: 2
+source_type: xlsx
+agency: Statistics South Africa (Stats SA)
+publication_code: GHS 2023 Time Series of selected variables, 2002-2023
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20241103171900id_/https://www.statssa.gov.za/publications/P0318/GHS%202023%20Time%20Series%20of%20selected%20variables,%202002-2023.xlsx"
+  save_as: za_ghs_time_series_2002_2023.xlsx
+  download_timeout: 300
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.statssa.gov.za/publications/P0318/GHS%202023%20Time%20Series%20of%20selected%20variables,%202002-2023.xlsx"
+    save_as: za_ghs_time_series_2002_2023.xlsx
+
+parser: za_ghs_timeseries_edu
+geography: Total country
+
+notes: >
+  National GHS estimates, one round per year 2002-2023: attendance at an
+  educational institution, persons 5+ and 7-24 (worksheets 13-14); highest
+  level of attainment, persons 20+ (18); functional literacy, Grade 7+ vs
+  Grade 6 and lower, persons 20+ (19); child care arrangement of children 0-4,
+  2013-2023 (12). Count and percent blocks; values as displayed by each
+  cell's number format. CROSS-CHECK: categories sum to the count Total;
+  attending 5+ 2002 14,873,147; attainment 20+ total 2023 38,787,446.

@@ -1,0 +1,40 @@
+# =====================================================================
+# SOUTH SUDAN SHHS 2010 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/South_Sudan/; NBS's
+# own file via Wayback -- see indicators/health/sources/south_sudan_shhs_2010.yaml).
+# Read in place, nothing downloaded or copied.
+# =====================================================================
+country: South_Sudan
+iso3: SSD
+indicator: Education
+survey: South Sudan SHHS 2010
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS) and Ministry of Health of South Sudan; UNICEF
+publication_code: South Sudan Household Health Survey 2010 (SHHS 2), Final Report
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20240703132311id_/https://nbs.gov.ss/wp-content/uploads/2024/07/South-Sudan-2010-MICS_English.pdf"
+  path: indicators/health/source_data/South_Sudan/south_sudan_shhs_2010_final_report.pdf
+
+parser: south_sudan_shhs_2010_edu
+geography: Total country
+
+notes: >
+  6 MICS4-methodology education tables, every background characteristic as
+  printed (10 states as region); primary 6-13, secondary 14-16: literacy of
+  young women 15-24 (ED.1); primary adjusted NAR by sex (ED.4); secondary
+  adjusted NAR and % attending primary by sex (ED.5); survival to grade 8
+  (ED.6); primary completion rate (MICS4 definition) and transition to
+  secondary (ED.7); GPIs of the adjusted NARs (ED.8). ED.6's mother's-education
+  "None" row prints 5 of 8 cells and is withheld.
+  CROSS-CHECK (report totals): literate 13.2; ANAR primary 26.2 (girls 23.4) /
+  secondary 4.4; attending primary at secondary age 35.8; survival to grade 8
+  64.5; completion 10.8; transition 56.0; GPI primary 0.81 / secondary 0.43.
+  NOT IN THIS ROUND: school readiness (ED.2), net intake rate (ED.3) -- no
+  schema topic.

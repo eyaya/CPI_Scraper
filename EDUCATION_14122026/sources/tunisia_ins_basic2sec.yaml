@@ -1,0 +1,33 @@
+# =====================================================================
+# TUNISIA -- INS statistiques: 2eme cycle de l'enseignement de base public et enseignement secondaire public -- NSO'S OWN PAGE (live HTML table).
+# =====================================================================
+country: Tunisia
+iso3: TUN
+indicator: Education
+survey: Tunisia Education Statistics (INS)
+survey_type: admin
+data_owner: nso
+tier: 2
+source_type: html
+agency: Institut National de la Statistique (INS), Tunisia
+publication_code: "INS statistiques: 2eme cycle de l'enseignement de base public et enseignement secondaire public"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.ins.tn/statistiques/82"
+  save_as: tunisia_ins_statistiques_82.html
+  download_timeout: 120
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.ins.tn/statistiques/82"
+    save_as: tunisia_ins_statistiques_82.html
+
+parser: tunisia_ins_basic2sec_edu
+geography: Total country
+
+notes: >
+  Pupils enrolled in public basic second cycle + public secondary (one printed figure), male and female, 2015-2023. CROSS-CHECK: male 2015 410,515; female 2023 573,066.

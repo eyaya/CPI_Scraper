@@ -1,0 +1,38 @@
+# =====================================================================
+# MADAGASCAR DHS 2021 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Madagascar/), read in place through
+# shared_copy: nothing downloaded or copied. Provenance as in
+# indicators/health/sources/madagascar.yaml.
+# =====================================================================
+country: Madagascar
+iso3: MDG
+indicator: Education
+survey: Madagascar DHS 2021
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INSTAT), with ICF (The DHS Program)
+publication_code: Enquête Démographique et de Santé à Madagascar (EDSMD-V) 2021 (final report, 2022)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://instat.mg/documents/upload/main/INSTAT_EDSMD-V_2021_07-09-2022.pdf"
+  path: indicators/health/source_data/Madagascar/madagascar_dhs_2021_final_report.pdf
+
+parser: madagascar_dhs_2021_edu
+geography: Total country
+
+notes: >
+  8 DHS-8 French education tables, every background characteristic as printed:
+  household attainment age 6+ by sex (2.12.1/2.12.2: 8 national levels + DK +
+  median years), NAR/GAR by sex with GPIs for primary (6-10) and secondary
+  (11-17) (2.13), attainment and literacy of women and men 15-49 (3.2.x, 3.3.x;
+  men's 15-59 extension kept as 'Men age 15-59'). Antananarivo / Analamanga sans
+  Antananarivo kept as special_area. CROSS-CHECK (report totals): NAR primary
+  73.4, GAR primary 107.5, NAR secondary 29.2, GAR secondary 36.0, median years
+  2.9 (female hh) / 2.8 (male hh), literate 76.1 (women) / 78.7 (men 15-49). NOT
+  IN THIS ROUND: organised learning, out-of-school and completion rates (not
+  tabulated).

@@ -1,0 +1,37 @@
+# =====================================================================
+# BURUNDI DHS 2010 -- EDUCATION TABLES, from the report the health indicator
+# already retains, read in place through shared_copy: nothing downloaded or
+# copied. Provenance as in indicators/health/sources/burundi_dhs_2010.yaml.
+# =====================================================================
+country: Burundi
+iso3: BDI
+indicator: Education
+survey: Burundi DHS 2010
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut de Statistiques et d'Etudes Economiques du Burundi (ISTEEBU) and Institut
+  National de Santé Publique (INSP), with ICF International
+publication_code: Enquête Démographique et de Santé au Burundi 2010 (EDSB-II, final report,
+  2012)
+frequency: ad_hoc
+verify_ssl: false
+discover:
+  method: shared_copy
+  url: https://web.archive.org/web/20211228234614id_/https://www.isteebu.bi/wp-content/uploads/2020/10/Burundi-EDS-2010-FINAL-REPORT.pdf
+  path: indicators/health/source_data/Burundi/burundi_dhs_2010_final_report.pdf
+parser: burundi_dhs_2010_edu
+geography: Total country
+notes: '8 DHS-6 French education tables, every background characteristic as printed (5 regions):
+  household attainment age 6+ by sex (2.12.1/2.12.2, secondary premier/second cycle, median
+  years), NAR/GAR by sex with GPIs for primary (7-12) and secondary (13-18) (2.13), attainment
+  and literacy of women and men 15-49 (3.2.x, 3.3.x; men''s 15-59 rows kept as ''Men age 15-59'').
+  Medians printed ''a'' (not computed) are not emitted. NOT IN THIS ROUND: organised learning,
+  out-of-school and completion rates (not tabulated). CROSS-CHECK (printed national totals):
+  net_attendance_ratio primary = 73.3; gross_attendance_ratio primary = 131.2; net_attendance_ratio
+  secondary = 11.9; gross_attendance_ratio secondary = 26.0; median_years_schooling all female
+  = 0.5; median_years_schooling all male = 1.8; attainment all female Aucun = 44.8; median_years_schooling
+  all female = 1.6; median_years_schooling all male = 3.9; median_years_schooling all male
+  = 3.6; literacy_rate all female = 61.5; literacy_rate all male = 79.0; literacy_rate all
+  male = 76.9.'

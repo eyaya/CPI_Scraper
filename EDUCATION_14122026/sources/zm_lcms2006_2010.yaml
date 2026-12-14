@@ -1,0 +1,43 @@
+# =====================================================================
+# ZAMBIA -- LIVING CONDITIONS MONITORING SURVEY REPORT 2006 & 2010 (Central
+# Statistical Office) -- NSO'S OWN FILE (live).
+# www.zamstats.gov.zm/wp-content/uploads/2023/12/ ; 384 pages, text layer.
+# Two rounds: tables "a" = Zambia LCMS 2010, tables "b" = Zambia LCMS 2006.
+# =====================================================================
+country: Zambia
+iso3: ZMB
+indicator: Education
+survey: Zambia LCMS 2010
+survey_type: household_survey
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Central Statistical Office (now Zambia Statistics Agency)
+publication_code: Living Conditions Monitoring Survey Report 2006 and 2010
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.zamstats.gov.zm/wp-content/uploads/2023/12/2006-2010-Living-Conditions-Monitoring-Survey.pdf"
+  save_as: zambia_lcms_2006_2010_report.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.zamstats.gov.zm/wp-content/uploads/2023/12/2006-2010-Living-Conditions-Monitoring-Survey.pdf"
+    save_as: zambia_lcms_2006_2010_report.pdf
+
+parser: zm_lcms2006_2010_edu
+geography: Total country
+
+notes: >
+  Chapter 6, 2010 ("a") and 2006 ("b") tables: school attendance rates by age
+  group (6.1/6.2), gross (6.4/6.5) and net (6.7/6.8) attendance rates by grade
+  group, by sex for All Zambia, rural/urban and the nine provinces (stratum
+  and poverty rows not read). Column maps read per table from the printed
+  headers (age-band order differs between tables). Population estimates are
+  in thousands and not carried. No literacy table is printed.
+  CROSS-CHECK: attendance 7-13 2010 82.8; primary GAR 2010 107.9; All-Zambia
+  blocks identical across residence and province tables.

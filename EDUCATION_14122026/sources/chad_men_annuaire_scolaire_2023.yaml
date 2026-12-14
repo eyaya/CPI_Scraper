@@ -1,0 +1,42 @@
+# =====================================================================
+# CHAD -- ANNUAIRE STATISTIQUE SCOLAIRE 2022-2023 (Ministry of National
+# Education, MEN) -- distributed by INSEED (the NSO) in its "Annuaire
+# statistique" section; read from INSEED's copy via Wayback `id_`
+# (2024-07-25). MINISTRY DATA: documented exception (user decision
+# 2026-12-10), data_owner ministry_of_education.
+# =====================================================================
+country: Chad
+iso3: TCD
+indicator: Education
+survey: Chad Education Statistics (MEN Annuaire scolaire)
+survey_type: admin
+data_owner: ministry_of_education
+tier: 3
+source_type: pdf
+agency: Ministere de l'Education Nationale (MEN), Tchad -- distributed by INSEED
+publication_code: Annuaire statistique scolaire 2022-2023
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20240725233243id_/https://www.inseed.td/index.php/blog-with-right-sidebar/document/send/13-annuaire-statistique/489-annuaire-statistique-scolaire-2023"
+  save_as: chad_annuaire_statistique_scolaire_2022_2023.pdf
+  download_timeout: 900
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "http://web.archive.org/web/20240725233243id_/https://www.inseed.td/index.php/blog-with-right-sidebar/document/send/13-annuaire-statistique/489-annuaire-statistique-scolaire-2023"
+    save_as: chad_annuaire_statistique_scolaire_2022_2023.pdf
+
+parser: chad_men_annuaire_scolaire_2023_edu
+geography: Total country
+
+notes: >
+  Evolution of the main indicators 2016/17-2022/23, national: gross enrolment
+  rates (prescolaire, primaire, moyen, secondaire), their gender parity indices,
+  completion rates (TAP primary; taux d'achevement moyen / secondaire) and their
+  parity indices. INSEED publishes no education series of its own.
+  CROSS-CHECK: TBS primaire 2016/17 81,70%; TBS secondaire 2022/23 22,23%.
+  The 2021/22 edition (same INSEED section) covers years already in this one.

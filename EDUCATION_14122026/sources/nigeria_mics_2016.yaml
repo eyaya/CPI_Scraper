@@ -1,0 +1,41 @@
+# =====================================================================
+# NIGERIA MICS 2016-17 (MICS5) -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Nigeria/; NBS's own
+# file, as in indicators/health/sources/nigeria_mics_2016.yaml). Read in place.
+# =====================================================================
+country: Nigeria
+iso3: NGA
+indicator: Education
+survey: Nigeria MICS 2016
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS), with NPHCDA and NACA; UNICEF (Global MICS Programme)
+publication_code: Nigeria Multiple Indicator Cluster Survey 2016-17 (MICS5), Survey Findings Report
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://nigerianstat.gov.ng/download/630"
+  path: indicators/health/source_data/Nigeria/nigeria_mics_2016_final_report.pdf
+
+parser: nigeria_mics_2016_edu
+geography: Total country
+
+notes: >
+  6 MICS5 education tables, every background characteristic as printed (six
+  zones, 36 states + FCT): literacy of young women / men 15-24 (ED.1, ED.1M),
+  primary (6-11) adjusted NAR / not attending / pre-school / out-of-school by sex
+  (ED.4), secondary (12-17) adjusted NAR / attending primary / out-of-school by
+  sex (ED.5), survival to grade 6 (ED.6), completion (MICS5 definition),
+  transition and effective transition (ED.7). Pages via the health round's
+  reader; reprinted Total rows kept once after checking they agree; "209." read
+  as 209 (typography).
+  CROSS-CHECK (report totals): literate 59.3 (young women) / 70.9 (young men),
+  adjusted NAR primary 60.9 (boys 62.6), OOS primary 27.2, adjusted NAR
+  secondary 46.9, OOS secondary 25.8, survival 94.1, completion 63.0,
+  transition 49.0, effective transition 66.9.
+  NOT IN THIS ROUND: ED.8 gender parity (misprinted -- missing cells, one-decimal
+  values); ED.2, ED.3, ED.9 (no schema topic).

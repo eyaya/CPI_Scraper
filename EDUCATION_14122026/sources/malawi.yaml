@@ -1,0 +1,36 @@
+country: Malawi
+iso3: MWI
+indicator: Education
+survey: Malawi PHC 2018
+survey_type: census
+data_owner: nso
+tier: 2
+source_type: excel
+agency: National Statistical Office (NSO)
+publication_code: 2018 MPHC Series C
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://cms.nsomalawi.mw/api/download/279/Series-C.-Education-Tables.xlsx"
+  save_as: malawi_2018_series_c.xlsx
+
+# FALLBACK (2026-12-10): cms.nsomalawi.mw intermittently returns 502. The run
+# then reads the workbook retained in source_data/ from an earlier download.
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://cms.nsomalawi.mw/api/download/279/Series-C.-Education-Tables.xlsx"
+    save_as: malawi_2018_series_c.xlsx
+
+parser: malawi_nso_education
+geography: Total country
+
+notes: >
+  Malawi NSO 2018 census education (Series C tables). Two topics: school attendance
+  (Table C1 — population 5+ that never / ever attended school) and literacy status
+  (Table C3 — literate / illiterate), each by sex at national, region and district
+  level. National literacy: 10,301,467 of 15,011,343 (5+) are literate. Adds a 3rd
+  country to education (with Ghana and Tanzania). Deferred: highest qualification
+  (C4), the age-by-attendance detail (C2), and the primary/secondary tables (C5-C7).

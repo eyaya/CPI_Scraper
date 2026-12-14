@@ -1,0 +1,28 @@
+# =====================================================================
+# BURKINA FASO DHS 2021 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Burkina_Faso/). Provenance as in
+# indicators/health/sources/burkina_faso.yaml; read in place, nothing downloaded or copied.
+# =====================================================================
+country: Burkina Faso
+iso3: BFA
+indicator: Education
+survey: Burkina Faso DHS 2021
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et de la Démographie (INSD), with ICF (The DHS Program)
+publication_code: Enquête Démographique et de Santé du Burkina Faso 2021 (EDSBF-V, final report, 2023; corrected 2024)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20250118103105id_/https://www.insd.bf/sites/default/files/2024-11/Burkina%20Faso%202021%20DHS%20Final%20Report%2009072024.pdf"
+  path: indicators/health/source_data/Burkina_Faso/burkina_faso_dhs_2021_final_report.pdf
+
+parser: burkina_faso_dhs_2021_edu
+geography: Total country
+
+notes: >
+  DHS-8 education tables (French), every background characteristic as printed: household-population attainment age 6+ by sex + median years (2.11.1/2.11.2), NAR/GAR by sex with GPIs for primary (6-11) and secondary (12-18) (2.12), organised learning / adjusted NAR at age 5 (2.13), attainment and literacy of women and men 15-49 (+ men 15-59) (3.2.x, 3.3.x). CROSS-CHECK (report totals): NAR primary 60.9, GAR primary 82.1, NAR secondary 32.0, GAR secondary 44.7, adjusted NAR age 5 15.9, median years men hh pop 1.0, no education 58.3 (women) / 45.2 (men), literate 38.6 (women) / 52.0 (men 15-49) / 48.6 (men 15-59). NOT IN THIS ROUND: out-of-school, completion and learning-outcome rates (not tabulated by DHS-8).

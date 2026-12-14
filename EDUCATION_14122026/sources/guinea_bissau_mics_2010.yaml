@@ -1,0 +1,40 @@
+# =====================================================================
+# GUINEA-BISSAU MICS4 2010 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Guinea_Bissau/), INE
+# Guinea-Bissau's own copy on stat-guinebissau.com (see
+# indicators/health/sources/guinea_bissau_mics_2010.yaml); read in place.
+# =====================================================================
+country: Guinea-Bissau
+iso3: GNB
+indicator: Education
+survey: Guinea-Bissau MICS 2010
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE Guiné-Bissau); UNICEF (Global MICS Programme)
+publication_code: Inquérito aos Indicadores Múltiplos (MICS4) Guiné-Bissau 2010, Relatório Final
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.stat-guinebissau.com/Menu_principal/Pubica%C3%A7%C3%B5es/MICS/MICS4-2010.pdf"
+  path: indicators/health/source_data/Guinea_Bissau/guinea_bissau_mics_2010_final_report.pdf
+
+parser: guinea_bissau_mics_2010_edu
+geography: Total country
+
+notes: >
+  6 MICS4 education tables (Portuguese), every background characteristic as
+  printed (sex, residence, 4 provinces, 9 regions, age, mother's education,
+  wealth quintile): % literate young women 15-24 (ED.1; no men's questionnaire),
+  adjusted NAR primary 7-12 by sex (ED.4), adjusted NAR secondary 13-17 and %
+  attending primary by sex (ED.5), survival to the 6th grade (ED.6), gross
+  intake ratio to the last grade (the report's "taxa de sucesso do primário",
+  >100 in places) and transition to secondary (ED.7), GPIs of the adjusted NARs
+  (ED.8).
+  CROSS-CHECK (report totals): literate 39.8, adjusted NAR 67.4 / 23.5, survival
+  79.2, GIR 85.5, transition 86.3, GPI 0.94 / 0.73.
+  NOT IN THIS ROUND: ED.2 (school readiness), ED.3 (net intake); no
+  out-of-school rate is tabulated.

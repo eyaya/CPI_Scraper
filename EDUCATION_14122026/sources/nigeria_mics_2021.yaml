@@ -1,0 +1,44 @@
+# =====================================================================
+# NIGERIA MICS 2021 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Nigeria/; UNICEF's MICS copy
+# via Wayback, labelled fallback -- see indicators/health/sources/
+# nigeria_mics_2021.yaml). Read in place, nothing downloaded or copied.
+# =====================================================================
+country: Nigeria
+iso3: NGA
+indicator: Education
+survey: Nigeria MICS 2021
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS), with NPHCDA; UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Nigeria Multiple Indicator Cluster Survey 2021, Survey Findings Report (MICS/NICS)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20230130120916id_/https://mics-surveys-prod.s3.amazonaws.com/MICS6/West%20and%20Central%20Africa/Nigeria/2021/Survey%20findings/Nigeria%202021_MICS_SFR_English.pdf"
+  path: indicators/health/source_data/Nigeria/nigeria_mics_2021_final_report.pdf
+
+parser: nigeria_mics_2021_edu
+geography: Total country
+
+notes: >
+  11 MICS6 education tables, every background characteristic as printed (6
+  geopolitical zones, 36 states + FCT): literacy distribution by level attended
+  and % literate, women / men 15-49 (SR.6.1W/M); ECE attendance 36-59 months
+  (LN.1.1); organised learning / adjusted NAR at age 5 (LN.1.2); adjusted NAR,
+  out-of-school rates by sex for primary (6-11), junior secondary (12-14),
+  senior secondary (15-17) (LN.2.3/2.4/2.6; LN.2.6 prints no zone rows);
+  gross intake, completion and transition rates (LN.2.7); GPIs of the adjusted
+  NARs (LN.2.8); foundational reading / numeracy 7-14 with GPI (LN.4.1/4.2).
+  CROSS-CHECK (report totals): literate 42.5 (women) / 55.2 (men); ECE 36-59m
+  37.8; adjusted NAR age 5 63.2; ANAR primary 68.4 / junior sec 47.6 / senior
+  sec 46.7; OOS 25.6 / 24.9 / 34.3; GIR primary 66.2; completion 73.1 / 67.7 /
+  53.6; transition 84.0; GPI primary 0.99 / senior sec 1.11; foundational
+  reading 26.8, numeracy 25.3.
+  NOT IN THIS ROUND: school readiness, primary entry, age for grade, support
+  for learning, reading/numeracy component tasks; the wealth/area/difficulty
+  parity ratios printed inside LN.2.8 and LN.4.x (SDG 4.5.1, no schema topic).

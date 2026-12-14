@@ -1,0 +1,43 @@
+# =====================================================================
+# ESWATINI 2017 POPULATION AND HOUSING CENSUS -- VOLUME 5, LITERACY AND
+# EDUCATION, ECONOMIC ACTIVITY AND YOUTH (Central Statistical Office,
+# December 2019) -- NSO'S OWN FILE via its Wayback `id_` capture of
+# 2026-09-07 (gov.sz did not answer, twice).
+# =====================================================================
+country: Eswatini
+iso3: SWZ
+indicator: Education
+survey: Eswatini PHC 2017
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Central Statistical Office (CSO), Eswatini
+publication_code: 2017 Population and Housing Census, Volume 5
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20260907155506id_/https://gov.sz/images/FinanceDocuments/Volume-5.pdf"
+  save_as: eswatini_phc_2017_volume5_education.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://gov.sz/images/FinanceDocuments/Volume-5.pdf"
+    save_as: eswatini_phc_2017_volume5_education.pdf
+
+parser: sz_phc2017_vol5_edu
+geography: Total country
+
+notes: >
+  Literacy 10+ by sex 2007/2017 (Table 1.2.1), by region 2007/2017 and
+  urban/rural 2017 (1.2.2), by age x region 2017 (1.2.3); attendance status
+  5+ by region and sex (1.3.1); ECCDE attendance 3-6 (1.4.1); completion of
+  primary / secondary / tertiary by sex, region and age (1.5.1). 2007 figures
+  go to round "Eswatini PHC 2007". WITHHELD (self-contradictory): 2007
+  urban/rural literacy, urban/rural rows of 1.3.1 and 1.5.1, all of 1.3.2
+  (header contradicts its Total row).
+  CROSS-CHECK: literacy 96.0 (2017), female 88.3 (2007); ECCDE 21.8.

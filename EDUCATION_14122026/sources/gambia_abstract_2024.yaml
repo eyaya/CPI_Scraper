@@ -1,0 +1,41 @@
+# =====================================================================
+# THE GAMBIA -- 2024 GAMBIA STATISTICAL ABSTRACT, CHAPTER 5 EDUCATION --
+# NSO'S OWN FILE (live). GBoS downloads page
+#   www.gbosdata.org/downloads/50-the-gambia-statistical-yearbooks-abstracts
+# (the "downloads-file" link serves the PDF directly).
+# =====================================================================
+country: Gambia
+iso3: GMB
+indicator: Education
+survey: Gambia Education Statistics (GBoS Statistical Abstract)
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: The Gambia Bureau of Statistics (GBoS)
+publication_code: "The 2024 Gambia Statistical Abstract, Chapter 5 Education"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.gbosdata.org/downloads-file/636-the-2024-gambia-statistical-abstract"
+  save_as: gambia_statistical_abstract_2024.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.gbosdata.org/downloads-file/636-the-2024-gambia-statistical-abstract"
+    save_as: gambia_statistical_abstract_2024.pdf
+
+parser: gambia_abstract_2024_edu
+geography: Total country
+
+notes: >
+  National 2015-2024 trend tables (source line MoBSE / PPARBD statistical
+  yearbook 2023/2024): ECD participants by sex (5.2); lower basic, upper basic
+  and senior secondary enrolment total and girls (5.3, 5.9, 5.17); upper basic
+  and senior secondary PTR, pupil-qualified-teacher ratio and repeaters % (5.10,
+  5.18). CROSS-CHECK: ECD boys + girls = total; PTR / PqTR recompute from the
+  trend tables' counts. Earlier abstracts (2016-2023) are on the same page.

@@ -1,0 +1,33 @@
+# =====================================================================
+# CHAD -- RGPH2 2009 - Scolarisation, alphabetisation et niveau d'instruction (septembre 2014) -- NSO'S OWN FILE (Wayback `id_` capture).
+# =====================================================================
+country: Chad
+iso3: TCD
+indicator: Education
+survey: Chad RGPH 2009
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique, des Etudes Economiques et Demographiques (INSEED)"
+publication_code: "RGPH2 2009 - Scolarisation, alphabetisation et niveau d'instruction (septembre 2014)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20250815153013id_/https://www.inseed.td/index.php/component/jdownloads/send/0-/225-scolarisation-alphabetisation-et-niveau-d-instruction"
+  save_as: chad_rgph2_2009_scolarisation_alphabetisation.pdf
+  download_timeout: 900
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "http://web.archive.org/web/20250815153013id_/https://www.inseed.td/index.php/component/jdownloads/send/0-/225-scolarisation-alphabetisation-et-niveau-d-instruction"
+    save_as: chad_rgph2_2009_scolarisation_alphabetisation.pdf
+
+parser: chad_rgph2_2009_edu
+geography: Total country
+
+notes: >
+  Synoptic table: GER / NER primary, secondary 1st / 2nd cycle, secondary; literacy 15+ and 15-24; total / boys / girls / urban / rural. CROSS-CHECK: primary GER 68,3; literacy 15+ 22,3.

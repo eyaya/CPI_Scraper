@@ -1,0 +1,35 @@
+# =====================================================================
+# TOGO -- Annuaire statistique du Togo 2010-2013, section 2.4 education
+# NSO'S OWN FILE (Wayback id_ capture).
+# =====================================================================
+country: Togo
+iso3: TGO
+indicator: Education
+survey: "Togo Education Statistics (INSEED Annuaire statistique)"
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique et des Etudes Economiques et Démographiques (INSEED)"
+publication_code: "Annuaire statistique du Togo 2010-2013, section 2.4 education"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20250601033704id_/https://inseed.tg/download/1700/"
+  save_as: togo_annuaire_statistique_2010_2013.pdf
+  download_timeout: 600
+
+# fall back to the copy retained on 2026-12-11 if the host refuses scripted clients
+fallback:
+  discover:
+    method: retained_copy
+    url: "http://web.archive.org/web/20250601033704id_/https://inseed.tg/download/1700/"
+    save_as: togo_annuaire_statistique_2010_2013.pdf
+
+parser: togo_annuaire_2010_2013_edu
+geography: Total country
+
+notes: >
+  NSO yearbook via Wayback id_ capture of inseed.tg/download/1700 (site now 404). Pupils by sex and region 2010/11-2012/13: pre-school (T2.39), general secondary 1st cycle (T2.50) and 2nd cycle (T2.58); source line MEPSA/DPEE. Spaced thousands split under M+F=T; regions sum to TOGO. PRIMARY WITHHELD: region table 2.44 and prefecture table 2.45 contradict (Plateaux 2011-12 326,730 vs 297,019; Lome-Golfe 2012-13 1,610,572 vs 282,967). CROSS-CHECK: pre-school 2012/13 86,680; upper secondary 2011/12 126,795.

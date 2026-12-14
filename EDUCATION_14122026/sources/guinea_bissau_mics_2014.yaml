@@ -1,0 +1,43 @@
+# =====================================================================
+# GUINEA-BISSAU MICS5 2014 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Guinea_Bissau/), INE
+# Guinea-Bissau's own copy on stat-guinebissau.com (see
+# indicators/health/sources/guinea_bissau_mics_2014.yaml); read in place.
+# =====================================================================
+country: Guinea-Bissau
+iso3: GNB
+indicator: Education
+survey: Guinea-Bissau MICS 2014
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE Guiné-Bissau); UNICEF (Global MICS Programme)
+publication_code: Inquérito aos Indicadores Múltiplos (MICS5) 2014, Relatório Final
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.stat-guinebissau.com/Menu_principal/Pubica%C3%A7%C3%B5es/MICS/MICS5-2014.pdf"
+  path: indicators/health/source_data/Guinea_Bissau/guinea_bissau_mics_2014_final_report.pdf
+
+parser: guinea_bissau_mics_2014_edu
+geography: Total country
+
+notes: >
+  8 MICS5 education tables (Portuguese, A3 spreads), every background
+  characteristic as printed (sex, 9 regions, 4 provinces, residence, age,
+  mother's education, wealth quintile): ECE attendance 36-59 months (CD.1), %
+  literate young women / men 15-24 (ED.1/ED.1M), adjusted NAR, attendance
+  distribution and out-of-school rate by sex for primary (ED.4) and secondary
+  (ED.5), survival to the last grade of primary (ED.6), gross intake ratio to
+  the last grade (the report's "taxa de conclusão", >100 in places) and simple /
+  effective transition to secondary (ED.7), GPIs of the adjusted NARs (ED.8).
+  CROSS-CHECK (report totals): ECE 13.1, literate 50.5 (women) / 70.4 (men),
+  adjusted NAR primary 62.4 / secondary 20.4, out of school 37.6 / 21.9,
+  survival 73.4, GIR 75.7, transition 72.8 simple / 88.7 effective, GPI 1.00 /
+  0.81.
+  NOT EMITTED: ED.6 "Em falta/NS" row (2 of 6 cells printed).
+  NOT IN THIS ROUND: ED.2 (school readiness), ED.3 (net intake), ED.9 (girls'
+  share of out-of-school children; not a schema topic).

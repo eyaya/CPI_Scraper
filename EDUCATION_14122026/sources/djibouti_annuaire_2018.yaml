@@ -1,0 +1,27 @@
+# =====================================================================
+# DJIBOUTI -- Annuaire Statistique Edition 2018 (DISED), chapitre 2.5 Education
+# read in place from indicators/trade/source_data/Djibouti/Annuaire_Statistique_2018.pdf (retained by another indicator)
+# =====================================================================
+country: Djibouti
+iso3: DJI
+indicator: Education
+survey: "Djibouti Education Statistics (INSTAD Annuaire Statistique)"
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique de Djibouti (INSTAD, ex-DISED)"
+publication_code: "Annuaire Statistique Edition 2018 (DISED), chapitre 2.5 Education"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://firebasestorage.googleapis.com/v0/b/instad-dj.appspot.com/o/Annuaire%20statistique%2F2018%2FAnnuaire_Statistique_2018.pdf?alt=media&token=2f041641-bb5f-462b-b7a1-ef87053ccc45"
+  path: indicators/trade/source_data/Djibouti/Annuaire_Statistique_2018.pdf
+
+parser: djibouti_annuaire_2018_edu
+geography: Total country
+
+notes: >
+  Public primary 2013-14 to 2016-17, private primary and public middle / secondary / technical 2013-14 to 2015-16, private middle 2013-14 to 2017-18. Overlap with 2022 edition verified equal.

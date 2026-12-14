@@ -1,0 +1,33 @@
+# =====================================================================
+# BENIN MICS 2021 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Benin/). Provenance as in
+# indicators/health/sources/benin_mics_2021.yaml; read in place, nothing downloaded or copied.
+# =====================================================================
+country: Benin
+iso3: BEN
+indicator: Education
+survey: Benin MICS 2021
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique et de la Démographie (INStaD); UNICEF (Global MICS Programme)
+publication_code: Enquête par Grappes à Indicateurs Multiples, Bénin, 2021-2022, Rapport des résultats de l'enquête (MICS6, INStaD 2023)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20240729232626id_/https://instad.bj/images/docs/insae-statistiques/enquetes-recensements/MICS/Benin%20MICS%202021-2022%20SFR%2020231222_ECDI&Malaria%20Adjusted.pdf"
+  path: indicators/health/source_data/Benin/benin_mics_2021_final_report.pdf
+
+parser: benin_mics_2021_ready_edu
+geography: Total country
+
+notes: >
+  School readiness (MICS Tableau LN.2.1, "Préparation à l'école"): percentage of
+  children attending the first grade of primary who attended pre-school the
+  previous year, with the weighted number of first-graders (base_n), by sex,
+  region, urban/rural, mother's education and wealth quintile. Read from the
+  same retained report as benin_mics_2021 (shared_copy), same survey label. Added
+  2026-12-12. CROSS-CHECK: total 17.4.

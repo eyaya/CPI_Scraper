@@ -1,0 +1,44 @@
+# =====================================================================
+# LESOTHO MICS 2018 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Lesotho/). UNICEF's MICS copy
+# of the Survey Findings Report is the labelled fallback, as for health.
+# Implementing agency: Bureau of Statistics (BoS). Read in place.
+# =====================================================================
+country: Lesotho
+iso3: LSO
+indicator: Education
+survey: Lesotho MICS 2018
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Bureau of Statistics (BoS) of Lesotho; UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Lesotho Multiple Indicator Cluster Survey 2018, Survey Findings Report
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20210420084323id_/https://mics-surveys-prod.s3.amazonaws.com/MICS6/Eastern%20and%20Southern%20Africa/Lesotho/2018/Survey%20findings/Lesotho%202018%20MICS%20Survey%20Findings%20Report_English.pdf"
+  path: indicators/health/source_data/Lesotho/lesotho_mics_2018_final_report.pdf
+
+parser: lesotho_mics_2018_edu
+geography: Total country
+
+notes: >
+  12 MICS6 education tables, every background characteristic as printed
+  (ecological zones as zone): literacy of women / men 15-49 with distribution
+  (SR.6.1W/M), ECE attendance 36-59 months (LN.1.1), organised learning age 5
+  (LN.1.2), adjusted NAR / out-of-school for primary 6-12 (LN.2.3), secondary
+  13-17 (LN.2.4CS, Lesotho-specific), lower secondary 13-15 (LN.2.4), upper
+  secondary 16-17 (LN.2.6), gross intake / completion / transition (LN.2.7),
+  gender parity indices (LN.2.8), foundational reading and numeracy 7-14
+  (LN.4.1/4.2).
+  CROSS-CHECK (report totals): literate 92.1 (women) / 75.9 (men), ECE 45.8,
+  organised learning 84.9, ANAR primary 96.6 / secondary 56.1 / lower sec 54.5 /
+  upper sec 22.1, OOS primary 2.7 / lower sec 14.1 / upper sec 35.6, GIR primary
+  105.4, completion primary 79.9 / lower sec 44.3 / upper sec 31.8, GPI primary
+  1.01 / lower sec 1.58, foundational reading 44.2, numeracy 15.0.
+  WITHHELD: LN.2.7 "No information" row (lower-secondary gross intake printed
+  387.1); LN.4.2 "Lowlands" (row split over two lines in an order that cannot be
+  attributed to male/female).

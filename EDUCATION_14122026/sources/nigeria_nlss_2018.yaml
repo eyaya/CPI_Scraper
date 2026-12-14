@@ -1,0 +1,34 @@
+# =====================================================================
+# NIGERIA -- Nigeria Living Standards Survey 2018/2019 report -- NSO'S OWN FILE (live), NBS e-library
+# (nigerianstat.gov.ng/elibrary/read/1123).
+# =====================================================================
+country: Nigeria
+iso3: NGA
+indicator: Education
+survey: "Nigeria NLSS 2018/19"
+survey_type: household_survey
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS)
+publication_code: "Nigeria Living Standards Survey 2018/2019 report"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://nigerianstat.gov.ng/download/1123"
+  save_as: nigeria_nlss_2018_19_report.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://nigerianstat.gov.ng/download/1123"
+    save_as: nigeria_nlss_2018_19_report.pdf
+
+parser: nigeria_nlss_2018_edu
+geography: Total country
+
+notes: >
+  Literacy in any language (5+), net attendance and gross enrolment by level (primary / JSS / SSS / all) and sex, for Nigeria, urban/rural and states (Borno not surveyed). Tables 2.2-2.4 not read: the report prints their age bands as spreadsheet dates. CROSS-CHECK: primary NAR 65.8; SSS GER female 61.8; literacy 63.2.

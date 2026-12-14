@@ -1,0 +1,30 @@
+# =====================================================================
+# ZIMBABWE DHS 2005 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Zimbabwe/); provenance in
+# indicators/health/sources/zimbabwe_dhs_2005.yaml. Read in place, nothing downloaded.
+# =====================================================================
+country: Zimbabwe
+iso3: ZWE
+indicator: Education
+survey: Zimbabwe DHS 2005
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Central Statistical Office (CSO, now ZIMSTAT), with Macro International (MEASURE DHS)
+publication_code: Zimbabwe Demographic and Health Survey 2005-06 (final report, 2007)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20150402092621id_/http://www.zimstat.co.zw/dmdocuments/Census/ZDHSOLD/ZDHS2006.pdf"
+  path: indicators/health/source_data/Zimbabwe/zimbabwe_dhs_2005_final_report.pdf
+
+parser: zimbabwe_dhs_2005_edu
+geography: Total country
+
+notes: >
+  Zimbabwe DHS 2005-06 final report (CSO, now ZIMSTAT, with Macro International) -> education rows. Parser docstring (zimbabwe_dhs_2005_edu.py) lists every table, the PDF
+  quirks handled and what is NOT in this round. Printed national totals
+  checked: see CHECKS in the module.

@@ -1,0 +1,41 @@
+# =====================================================================
+# GAMBIA DHS 2013 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Gambia/). GBoS's own file via
+# its Wayback `id_` capture (see indicators/health/sources/gambia_dhs_2013.yaml);
+# read in place, nothing downloaded or copied.
+# =====================================================================
+country: Gambia
+iso3: GMB
+indicator: Education
+survey: Gambia DHS 2013
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Gambia Bureau of Statistics (GBoS), with Ministry of Health and Social Welfare and ICF International (MEASURE DHS)
+publication_code: The Gambia Demographic and Health Survey 2013 (final report, 2014)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20191211093631id_/http://www.gbos.gov.gm/uploads/survey/Gambia-Demographic-and-Health-Survey-2013.pdf"
+  path: indicators/health/source_data/Gambia/gambia_dhs_2013_final_report.pdf
+
+parser: gambia_dhs_2013_edu
+geography: Total country
+
+notes: >
+  DHS-6 education tables, read with the health module's page reader, every
+  background characteristic as printed (8 Local Government Areas as region):
+  household attainment age 6+ by sex (2.12.1/2.12.2, 6 categories + don't
+  know/missing + median years), NAR/GAR by sex with GPIs for primary (7-12) and
+  secondary (13-18) (2.13), attainment and literacy of women and men 15-49
+  (3.2.x, 3.3.x; men's 15-59 extension rows under "Men age 15-59").
+  CROSS-CHECK (report totals): NAR primary 65.6, GAR primary 89.6, NAR
+  secondary 41.0, GAR secondary 54.8, GPI NAR secondary 0.89; median years 0.0
+  (female hh pop) / 1.1 (male) / 6.7 (men 15-59); no education 51.5 / 42.5
+  (female / male hh pop), 46.5 (women), 30.5 (men); literate 45.0 (women) /
+  69.9 (men 15-49) / 68.3 (men 15-59).
+  NOT IN THIS ROUND: Table 2.11 (attendance by survivorship of parents);
+  organised learning, out-of-school and completion rates (not tabulated).

@@ -1,0 +1,28 @@
+# =====================================================================
+# GUINEA DHS 2018 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Guinea/). Provenance as in
+# indicators/health/sources/guinea_dhs_2018.yaml; read in place, nothing downloaded.
+# =====================================================================
+country: Guinea
+iso3: GIN
+indicator: Education
+survey: Guinea DHS 2018
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), with ICF (The DHS Program)
+publication_code: Enquête Démographique et de Santé (EDS V) 2018 (final report, 2019)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.stat-guinee.org/images/Documents/Publications/INS/rapports_enquetes/Rapport%20final%20EDS%202018%20(1).pdf"
+  path: indicators/health/source_data/Guinea/guinea_dhs_2018_final_report.pdf
+
+parser: guinea_dhs_2018_edu
+geography: Total country
+
+notes: >
+  DHS-7 education tables (French), every background characteristic as printed: household-population attainment age 6+ by sex + median years (2.12.1/2.12.2), NAR/GAR by sex with GPIs for primary (6-11) and secondary (12-18) (2.13), attainment (no median printed) and literacy of women and men 15-49 (+ men 15-59) (3.2.x, 3.3.x). CROSS-CHECK (report totals): NAR primary 60.5, GAR primary 89.4, NAR secondary 28.1, GAR secondary 40.0, no education 60.6 (female hh pop) / 45.1 (men 15-49) / 48.6 (men 15-59), median years 0.0 (female hh pop), literate 24.4 (women). NOT IN THIS ROUND: organised learning, out-of-school, completion, learning outcomes (not tabulated by DHS-7).

@@ -1,0 +1,27 @@
+# =====================================================================
+# BURUNDI -- Annuaire Statistique 2021, chapitre 7 Enseignement
+# read in place from indicators/public_debt/source_data/Burundi/INSBU_Annuaire_2021.pdf (retained by another indicator)
+# =====================================================================
+country: Burundi
+iso3: BDI
+indicator: Education
+survey: "Burundi Education Statistics (INSBU Annuaire Statistique)"
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique du Burundi (INSBU)"
+publication_code: "Annuaire Statistique 2021, chapitre 7 Enseignement"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://api.insbu.bi/storage/documents/01KNPCJ8ZPKVPN6J1B5W0T56MB.pdf"
+  path: indicators/public_debt/source_data/Burundi/INSBU_Annuaire_2021.pdf
+
+parser: burundi_annuaire_2021_edu
+geography: Total country
+
+notes: >
+  School-census indicators (Annuaire Statistique Scolaire, published by INSBU): pre-school enrolment, GER by sex and pupil-educator ratio 2017-18 to 2020-21; basic-education (fondamental) pupil-teacher ratio 2010-11 to 2020-21 and enrolment by sex where Table 7.02 equals the provincial total of 7.05 (2011, 2012, 2014, 2015, 2018); post-basic enrolment by sex and PTR 2010-11 to 2014-15 (later years withheld: 7.07 and 7.06 totals disagree every year). CROSS-CHECK: basic enrolment 2018-19 2,480,260.

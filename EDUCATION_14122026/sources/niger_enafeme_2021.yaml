@@ -1,0 +1,28 @@
+# =====================================================================
+# NIGER ENAFEME 2021 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Niger/). Provenance as in
+# indicators/health/sources/niger_enafeme_2021.yaml; read in place, nothing downloaded or copied.
+# =====================================================================
+country: Niger
+iso3: NER
+indicator: Education
+survey: Niger ENAFEME 2021
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), with Utica International
+publication_code: Enquête Nationale sur la Fécondité et la Mortalité des Enfants de Moins de Cinq Ans (ENAFEME) 2021 (rapport final, mars 2022)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "http://stat-niger.org/wp-content/uploads/rapport_enquete/Rapport_ENAFEME_2021.pdf"
+  path: indicators/health/source_data/Niger/niger_enafeme_2021_final_report.pdf
+
+parser: niger_enafeme_2021_edu
+geography: Total country
+
+notes: >
+  INS Niger's DHS-style ENAFEME 2021 (Niger's most recent DHS-type round), education tables (French), every background characteristic as printed: household-population attainment age 6+ by sex + median years (2.12.1/2.12.2), NAR/GAR by sex with GPIs for primary (7-12) and secondary (13-19) (2.13), attainment (5 categories, no higher column) and literacy of women and men 15-49 (+ men 15-59) (3.2.x, 3.3.x). CROSS-CHECK (report totals): NAR primary 45.9, GAR primary 58.6, NAR secondary 20.2, GAR secondary 27.0, no education 64.2 (female hh pop) / 69.8 (women) / 58.3 (men 15-49) / 60.5 (men 15-59), literate 17.0 (women) / 35.0 (men 15-49) / 33.8 (men 15-59). NOT IN THIS ROUND: organised learning, out-of-school, completion, learning outcomes (not tabulated).

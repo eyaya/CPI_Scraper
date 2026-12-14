@@ -1,0 +1,35 @@
+# =====================================================================
+# NIGER -- Annuaire statistique 2011-2015
+# 
+# =====================================================================
+country: Niger
+iso3: NER
+indicator: Education
+survey: "Niger Education Statistics (INS Annuaire statistique)"
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INS) Niger"
+publication_code: "Annuaire statistique 2011-2015"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://stat-niger.org/wp-content/uploads/2020/06/ANNUAIRE_STATISTIQUE_2011-2015.pdf"
+  save_as: niger_annuaire_statistique_2011_2015.pdf
+  download_timeout: 600
+
+# fall back to the copy retained on 2026-12-11 if the host refuses scripted clients
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://stat-niger.org/wp-content/uploads/2020/06/ANNUAIRE_STATISTIQUE_2011-2015.pdf"
+    save_as: niger_annuaire_statistique_2011_2015.pdf
+
+parser: niger_as_2011_2015_edu
+geography: Total country
+
+notes: >
+  INS yearbook (stat-niger.org/?page_id=1555) republishing the education ministries statistics (data_owner nso, admin). Each older edition is read only for years before the next edition, so every year carries the latest published figure. Annuaire statistique 2011-2015: primary GER and pupils by sex 2010/11-2014/15 (revises 2010/11: 67.1 vs 76.1 in the 2007-2011 edition), secondary enrolment by cycle up to 2013/14. CROSS-CHECK: primary GER 2010/11 67.1.

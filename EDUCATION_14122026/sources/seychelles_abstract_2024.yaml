@@ -1,0 +1,47 @@
+# =====================================================================
+# SEYCHELLES -- STATISTICAL ABSTRACT 2024 EDITION (Excel), EDUCATION CHAPTER
+# -- NSO'S OWN FILE (live). National Bureau of Statistics:
+#   www.nbs.gov.sc/downloads/5-other-publications/41-annual-publications
+# =====================================================================
+country: Seychelles
+iso3: SYC
+indicator: Education
+survey: Seychelles Education Statistics (NBS Statistical Abstract)
+survey_type: admin
+data_owner: nso
+tier: 2
+source_type: xlsx
+agency: National Bureau of Statistics (NBS), Seychelles
+publication_code: Statistical Abstract 2024 edition
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.nbs.gov.sc/downloads/1683-statistical-abstract-2024-edition/download"
+  save_as: seychelles_statistical_abstract_2024.xlsx
+  download_timeout: 300
+
+# www.nbs.gov.sc answers scripted clients with 403 / connection resets (a
+# browser-like fetch on 2026-12-11 succeeded); the copy retained then is read.
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.nbs.gov.sc/downloads/1683-statistical-abstract-2024-edition/download"
+    save_as: seychelles_statistical_abstract_2024.xlsx
+
+parser: seychelles_abstract_2024_edu
+geography: Total country
+
+notes: >
+  School enrolment by level 2011-2023 (creche, primary, special education,
+  secondary S1-S5, A level, tertiary non-university, university), both sexes,
+  from the enrolment chart's data table (ED_Chart_01); 2023 male / female
+  enrolment for creche, primary and secondary from ED.05-ED.07 Grand Total
+  rows (their both-sexes totals equal the chart's 2023 figures). Source line:
+  Ministry of Education EMIS; published by the NSO, data_owner nso.
+  CROSS-CHECK (sheets): primary 2011 8,695; primary 2023 female 4,705;
+  secondary 2023 7,465.
+  EARLIER EDITIONS (2007-2022) are on the same page and could extend the
+  by-sex series back.
+  ADDED 2026-12-12: Grand Total pupil/class ratios of ED.05-07 (pupils_per_class, as displayed: 18 / 22 / 25) and the printed Total pass rate of 8 A-level / IGCSE results tables (exam_pass_rate); ED.04.03's Total pass rate of 103% is impossible and withheld; tables printing no Total row are not read.

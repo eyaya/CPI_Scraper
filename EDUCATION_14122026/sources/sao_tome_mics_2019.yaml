@@ -1,0 +1,37 @@
+# =====================================================================
+# SAO TOME AND PRINCIPE MICS 2019 -- MICS6 final report (Portuguese, Dec 2020).
+# Implementing agency: INE STP (with UNICEF). INE's own copy is no longer
+# served (www.ine.st/Documentacao/ returns 404): read from the co-publisher's
+# copy (UNICEF MICS repository) via its Wayback `id_` capture -- labelled
+# fallback.
+# =====================================================================
+country: Sao_Tome_and_Principe
+iso3: STP
+indicator: Education
+survey: Sao Tome and Principe MICS 2019
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatistica (INE), Sao Tome e Principe, with UNICEF
+publication_code: "MICS 2019 - MICS6 final report (Portuguese, Dec 2020)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20220210013610id_/https://mics-surveys-prod.s3.amazonaws.com/MICS6/West%20and%20Central%20Africa/Sao%20Tome%20and%20Principe/2019/Survey%20findings/Sao%20Tome%20e%20Principe%202019%20MICS%20Survey%20Findings%20Report_Portuguese.pdf"
+  save_as: stp_mics_2019_final_report_pt.pdf
+  download_timeout: 900
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "http://web.archive.org/web/20220210013610id_/https://mics-surveys-prod.s3.amazonaws.com/MICS6/West%20and%20Central%20Africa/Sao%20Tome%20and%20Principe/2019/Survey%20findings/Sao%20Tome%20e%20Principe%202019%20MICS%20Survey%20Findings%20Report_Portuguese.pdf"
+    save_as: stp_mics_2019_final_report_pt.pdf
+
+parser: sao_tome_mics_2019_edu
+geography: Total country
+
+notes: >
+  SR.6.1W/M, LN.1.2, LN.2.3/2.4/2.6/2.7/2.8. CROSS-CHECK: basico ANAR 89.8; completion basico 87.1; women literacy 75.7. Source copy: UNICEF MICS repository (co-publisher), INE copy gone.

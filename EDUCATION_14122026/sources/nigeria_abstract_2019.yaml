@@ -1,0 +1,34 @@
+# =====================================================================
+# NIGERIA -- Annual Abstract of Statistics 2019, Chapter 9 Education -- NSO'S OWN FILE (live), NBS e-library
+# (nigerianstat.gov.ng/elibrary/read/1241069).
+# =====================================================================
+country: Nigeria
+iso3: NGA
+indicator: Education
+survey: "Nigeria Education Statistics (NBS Annual Abstract)"
+survey_type: admin
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS)
+publication_code: "Annual Abstract of Statistics 2019, Chapter 9 Education"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://nigerianstat.gov.ng/download/1241069"
+  save_as: nigeria_annual_abstract_2019.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://nigerianstat.gov.ng/download/1241069"
+    save_as: nigeria_annual_abstract_2019.pdf
+
+parser: nigeria_abstract_2019_edu
+geography: Total country
+
+notes: >
+  National series only, 2013/14-2016/17, source line Federal Ministry of Education: primary enrolment public/private by sex (9.6), primary GER 2014/15 (9.15 national), JSS enrolment by sex (9.25, 2016/17 row is a copy of 2013/14 and withheld), JSS student-teacher ratios (9.41), SSS enrolment by ownership and sex (9.43). WITHHELD as self-contradictory: 9.14, 9.16, 9.21 and the by-state enrolment tables (see parser docstring).

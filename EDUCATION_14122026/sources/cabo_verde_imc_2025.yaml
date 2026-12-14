@@ -1,0 +1,36 @@
+# =====================================================================
+# CABO VERDE -- IMC 2025, "Estatísticas das famílias e condições de vida"
+# (Principais Quadros workbook) -- NSO'S OWN FILE (live), INE Cabo Verde
+# publication API (theme 21, dissemination type 10).
+# =====================================================================
+country: Cabo_Verde
+iso3: CPV
+indicator: Education
+survey: Cabo Verde IMC 2025
+survey_type: household_survey
+data_owner: nso
+tier: 2
+source_type: excel
+agency: Instituto Nacional de Estatística (INE) Cabo Verde
+publication_code: "IMC 2025 - Estatísticas das famílias e condições de vida"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://bdmi.ine.cv/site_deploy_api/Uploads/20260615_092832_dc4d8b48-91ba-4d40-83da-21b90d18e9e2.xlsx"
+  save_as: cabo_verde_imc_2025_condicoes_vida.xlsx
+  download_timeout: 300
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://bdmi.ine.cv/site_deploy_api/Uploads/20260615_092832_dc4d8b48-91ba-4d40-83da-21b90d18e9e2.xlsx"
+    save_as: cabo_verde_imc_2025_condicoes_vida.xlsx
+
+parser: cabo_verde_imc_2025_edu
+geography: Total country
+
+notes: >
+  Tabela 9: literacy rate 15+ and youth 15-24 by sex, Cabo Verde / Urbano /
+  Rural / 22 concelhos, values as displayed (one decimal). Also SDG 4 evolution tables 2022-2025: completion (13.2-13.5) and out of school (14.2-14.4), each year its own round (fills 2023, whose edition has no workbook).

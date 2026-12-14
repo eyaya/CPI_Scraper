@@ -1,0 +1,43 @@
+# =====================================================================
+# SEYCHELLES POPULATION AND HOUSING CENSUS 2022 -- MAIN REPORT -- NSO'S OWN
+# FILE (live). www.nbs.gov.sc/downloads/36-data-acquisition-census
+# 10.5 MB, 301 pages, text layer present.
+# =====================================================================
+country: Seychelles
+iso3: SYC
+indicator: Education
+survey: Seychelles PHC 2022
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: National Bureau of Statistics (NBS), Seychelles
+publication_code: Seychelles Population and Housing Census 2022 (main report)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.nbs.gov.sc/downloads/1555-seychelles-population-and-housing-census-2022/download"
+  save_as: seychelles_phc_2022_main_report.pdf
+  download_timeout: 600
+
+# www.nbs.gov.sc answers scripted clients with 403 / connection resets (a
+# browser-like fetch on 2026-12-11 succeeded); the copy retained then is read.
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://www.nbs.gov.sc/downloads/1555-seychelles-population-and-housing-census-2022/download"
+    save_as: seychelles_phc_2022_main_report.pdf
+
+parser: seychelles_phc_2022_edu
+geography: Total country
+
+notes: >
+  Table 3.4: school attendance of persons 4-29 by five-year age group and sex
+  -- a JOINT percent distribution (male + female = both sexes within each age
+  row), labelled as such in `population`. Table 3.5: highest level of
+  education attained, population 15+, counts by sex (incl. non-response) and
+  the valid percentage distribution.
+  CROSS-CHECK (report): presently attending 63.8%; total 15+ 83,038;
+  secondary year 4-5 28.8%.

@@ -1,0 +1,41 @@
+# =====================================================================
+# CENTRAL AFRICAN REPUBLIC MICS 2018 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Central_African_Republic/), read in place through
+# shared_copy: nothing downloaded or copied. Provenance as in
+# indicators/health/sources/central_african_republic_mics_2018.yaml.
+# =====================================================================
+country: Central African Republic
+iso3: CAF
+indicator: Education
+survey: Central African Republic MICS 2018
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut Centrafricain des Statistiques et des Etudes Economiques et Sociales (ICASEES); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: MICS6-RCA Enquête par grappes à indicateurs multiples 2018-2019, Rapport final des résultats de l'enquête
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20221018004603id_/https://mics-surveys-prod.s3.amazonaws.com/MICS6/West%20and%20Central%20Africa/Central%20African%20Republic/2018-2019/Survey%20findings/French.pdf"
+  path: indicators/health/source_data/Central_African_Republic/central_african_republic_mics_2018_final_report.pdf
+
+parser: central_african_republic_mics_2018_edu
+geography: Total country
+
+notes: >
+  8 MICS6 French education tables, every background characteristic as printed (7
+  regions, residence, education, functional difficulty, religion, ethnicity,
+  wealth), Masculin/Feminin/Total blocks read as sex: women's % literate
+  (SR.6.1W), pre-school attendance 36-59 months (LN.1.1), organised-learning
+  participation at age 5 (LN.1.2), adjusted NAR / out-of-school rate for
+  fondamental 1 (primary, 6-11; LN.2.3), fondamental 2 (lower secondary, 12-15;
+  LN.2.4 -- its misheaded middle column is not emitted) and secondary (16-18;
+  LN.2.6), gross intake, completion and transition (LN.2.7), gender parity
+  indices (LN.2.8). Report read from UNICEF's MICS copy (fallback, as in
+  health). CROSS-CHECK (report totals): women literate 24.9, pre-school 6.3,
+  organised learning 42.9, ANAR 72.8 / 13.3 / 5.4, out of school 26.5 / 24.2 /
+  48.8, completion 26.8 / 12.3 / 6.2, GPI fondamental 1 0.91. NOT IN THIS ROUND:
+  SR.6.1M, LN.2.1/2.2/2.5, LN.3.x, LN.4.x.

@@ -1,0 +1,41 @@
+# =====================================================================
+# NAMIBIA 2011 POPULATION AND HOUSING CENSUS MAIN REPORT -- NSO'S OWN FILE
+# (live). nsa.org.na/census/2011 ; 20 MB, 214 pages, text layer present.
+# =====================================================================
+country: Namibia
+iso3: NAM
+indicator: Education
+survey: Namibia PHC 2011
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Namibia Statistics Agency (NSA)
+publication_code: Namibia 2011 Population and Housing Census Main Report
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://nsa.org.na/cms-media/api/media/file/Namibia-2011-Population-and-Housing-Census-Main-Report-1.pdf"
+  save_as: namibia_phc_2011_main_report.pdf
+  download_timeout: 600
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "https://nsa.org.na/cms-media/api/media/file/Namibia-2011-Population-and-Housing-Census-Main-Report-1.pdf"
+    save_as: namibia_phc_2011_main_report.pdf
+
+parser: na_phc2011_edu
+geography: Total country
+
+notes: >
+  Annexure: Table 5.4 literacy status and rate, population 5+, by sex and area
+  (national, urban/rural, 13 regions); Tables 5.5-5.20 literacy 15+ by age
+  group and sex, one table per area; Tables 5.21-5.36 school enrolment
+  (at school / enrolment rate) of the population 5-24 by single age and sex,
+  one table per area. Rows rebuilt from word positions (space-grouped digits).
+  CROSS-CHECK: literacy 5+ 85.3, 15+ 88.7; enrolment 5-24 63.2; regions sum
+  to Namibia; F+M = T throughout.
+  NOT IN THIS ROUND: ECD (5.2/5.3), attendance annex 5.37-5.52.

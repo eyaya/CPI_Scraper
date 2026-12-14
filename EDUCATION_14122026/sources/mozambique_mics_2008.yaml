@@ -1,0 +1,42 @@
+# =====================================================================
+# MOZAMBIQUE MICS 2008 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Mozambique/):
+# UNICEF's MICS copy via its Wayback `id_` capture, the UNICEF MICS FALLBACK
+# (INE's portal no longer carries the report; see
+# indicators/health/sources/mozambique_mics_2008.yaml); read in place.
+# =====================================================================
+country: Mozambique
+iso3: MOZ
+indicator: Education
+survey: Mozambique MICS 2008
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatística (INE Moçambique); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Moçambique - Inquérito de Indicadores Múltiplos 2008 (MICS3), Relatório final
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20201210122344id_/https://mics-surveys-prod.s3.amazonaws.com/MICS3/Eastern%20and%20Southern%20Africa/Mozambique/2008/Final/Mozambique%202008%20MICS_Portuguese.pdf"
+  path: indicators/health/source_data/Mozambique/mozambique_mics_2008_final_report.pdf
+
+parser: mozambique_mics_2008_edu
+geography: Total country
+
+notes: >
+  8 MICS3 education tables (Portuguese), every background characteristic as
+  printed (residence, 11 provinces, sex, age, mother's education, wealth
+  quintile): NAR primary 6-12 (10.2a) and secondary 13-17 (10.3a) by sex,
+  secondary-age children in primary (10.3b), survival to grades 5 and 7 (10.4),
+  net primary completion and transition to secondary (10.5), GPIs (10.6), %
+  literate women 15-24 (10.7a), literacy status of the household population 15+
+  for both sexes, men and women (10.7b).
+  CROSS-CHECK (report totals): NAR primary 81.2 (female 80.2), NAR secondary
+  20.4, secondary-age in primary 43.9, survival to grade 5 77.2 / grade 7 60.2,
+  completion 15.3, transition 72.8, GPI 0.97 / 0.98, women 15-24 literate 47.2,
+  can read and write 46.9 (15+) / 63.2 (men).
+  NOT IN THIS ROUND: 10.1a (net intake to grade 1), 10.2b/10.2c (share who ever
+  repeated a grade), 12.12 (attendance of orphans) -- not schema topics.

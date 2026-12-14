@@ -1,0 +1,33 @@
+# =====================================================================
+# CÔTE D'IVOIRE MICS 2016 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Cote_dIvoire/). Provenance as in
+# indicators/health/sources/cote_divoire_mics_2016.yaml; read in place, nothing downloaded or copied.
+# =====================================================================
+country: Cote_dIvoire
+iso3: CIV
+indicator: Education
+survey: Côte d'Ivoire MICS 2016
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)
+publication_code: Enquête par grappes à indicateurs multiples (MICS5) Côte d'Ivoire 2016, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20200212111043id_/https://mics-surveys-prod.s3.amazonaws.com/MICS5/West%20and%20Central%20Africa/C%C3%B4te%20d%27Ivoire/2016/Final/Cote%20d%27Ivoire%202016%20MICS_French.pdf"
+  path: indicators/health/source_data/Cote_dIvoire/cote_divoire_mics_2016_final_report.pdf
+
+parser: cote_divoire_mics_2016_ready_edu
+geography: Total country
+
+notes: >
+  School readiness (MICS Tableau ED.2, "Préparation à l'école"): percentage of
+  children attending the first grade of primary who attended pre-school the
+  previous year, with the weighted number of first-graders (base_n), by sex,
+  region, urban/rural, mother's education and wealth quintile. Read from the
+  same retained report as cote_divoire_mics_2016 (shared_copy), same survey label. Added
+  2026-12-12. CROSS-CHECK: total 16.4.

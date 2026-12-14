@@ -1,0 +1,35 @@
+# =====================================================================
+# MAURITANIA RGPH 2013 -- ANALYSIS REPORT, CHAPTER 8 EDUCATION (ONS, now
+# ANSADE) -- NSO'S OWN FILE (Wayback `id_` capture of ansade.mr/images/RGPH2013/;
+# the live site is a script shell). 52 pages, text layer present.
+# =====================================================================
+country: Mauritania
+iso3: MRT
+indicator: Education
+survey: Mauritania RGPH 2013
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Office National de la Statistique (ONS), now ANSADE
+publication_code: "RGPH 2013, Chapitre 8 : Education"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20210812105220id_/http://ansade.mr/images/RGPH2013/Chapitre08_Education_fr.pdf"
+  save_as: mauritania_rgph_2013_ch08_education.pdf
+  download_timeout: 300
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "http://web.archive.org/web/20210812105220id_/http://ansade.mr/images/RGPH2013/Chapitre08_Education_fr.pdf"
+    save_as: mauritania_rgph_2013_ch08_education.pdf
+
+parser: mauritania_rgph_2013_edu
+geography: Total country
+
+notes: >
+  Census 2013 (and 2000-census trend columns, round "Mauritania RGPH 2000"; 1988 below the floor, not emitted): illiteracy by wilaya and by age x sex; instruction level 6+ (%); highest diploma 10+ (counts); fundamental and secondary GER and NER by sex, by residence (urban / rural / nomadic) and by wilaya. Wilaya names kept as printed (spellings differ between tables). WITHHELD: Tableau 8.14 (secondary GER by wilaya: 2013 columns repeat 8.18's net ratios; 2000 Brakna = Trarza), 8.13 Hodh El Gharbi 2000 (total 59.9 outside 45.1 / 55), 8.16 nomadic secondary NER 2000 (4.7 > GER 0.7). CROSS-CHECK: illiteracy 36.3; fundamental GER 72.4, NER 47.2; secondary NER 30.3; population 10+ 2,402,574.

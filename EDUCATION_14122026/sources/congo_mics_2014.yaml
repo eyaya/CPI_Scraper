@@ -1,0 +1,40 @@
+# =====================================================================
+# CONGO MICS 2014 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Congo/), read in place through
+# shared_copy: nothing downloaded or copied. Provenance as in
+# indicators/health/sources/congo_mics_2014.yaml.
+# =====================================================================
+country: Congo
+iso3: COG
+indicator: Education
+survey: Congo MICS 2014
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS), with UNICEF (Global MICS Programme)
+publication_code: Enquête par grappes à indicateurs multiples MICS5 Congo 2014-2015, Rapport final
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20240711232314id_/https://ins-congo.cg/download/congo-2014-15-mics/?wpdmdl=4137&refresh=668f04a1ce7c31720648865"
+  path: indicators/health/source_data/Congo/congo_mics_2014_final_report.pdf
+
+parser: congo_mics_2014_edu
+geography: Total country
+
+notes: >
+  3 MICS5 French education tables (ED chapter), background characteristics as
+  printed (12 departements, residence, mother's education, wealth),
+  Masculin/Feminin/Total blocks read as sex: secondary 12-18 adjusted NAR /
+  primary attendance / out of school (ED.5; its continuation page with mother's
+  education and wealth is not attached), the MICS5 'primary completion rate'
+  filed as a gross intake ratio to the last grade plus the effective transition
+  rate (ED.7), gender parity indices (ED.8; two mother's-education rows with
+  unplaceable missing cells are not read). CROSS-CHECK (report totals): ANAR
+  secondary 67.4 (girls 67.5), out of school 13.6, completion (GIR-type) 91.0,
+  effective transition 97.1, GPI 1.00 / 1.00. NOT IN THIS ROUND: ED.1/ED.1M
+  youth literacy and ED.4 primary attendance (ED.4's sex blocks are printed on
+  separate pages and not located as one table), ED.2/3/6/9/10.

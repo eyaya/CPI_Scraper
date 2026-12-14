@@ -1,0 +1,37 @@
+# =====================================================================
+# SAO TOME AND PRINCIPE MICS 2014 -- MICS5 final report (English).
+# Implementing agency: INE STP (with UNICEF). INE's own copy is no longer
+# served (www.ine.st/Documentacao/ returns 404): read from the co-publisher's
+# copy (UNICEF MICS repository) via its Wayback `id_` capture -- labelled
+# fallback.
+# =====================================================================
+country: Sao_Tome_and_Principe
+iso3: STP
+indicator: Education
+survey: Sao Tome and Principe MICS 2014
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Instituto Nacional de Estatistica (INE), Sao Tome e Principe, with UNICEF
+publication_code: "MICS 2014 - MICS5 final report (English)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "http://web.archive.org/web/20220120094423id_/https://mics-surveys-prod.s3.amazonaws.com/MICS5/West%20and%20Central%20Africa/Sao%20Tome%20and%20Principe/2014/Final/Sao%20Tome%20and%20Principe%202014%20MICS_English.pdf"
+  save_as: stp_mics_2014_final_report_en.pdf
+  download_timeout: 900
+
+fallback:
+  discover:
+    method: retained_copy
+    url: "http://web.archive.org/web/20220120094423id_/https://mics-surveys-prod.s3.amazonaws.com/MICS5/West%20and%20Central%20Africa/Sao%20Tome%20and%20Principe/2014/Final/Sao%20Tome%20and%20Principe%202014%20MICS_English.pdf"
+    save_as: stp_mics_2014_final_report_en.pdf
+
+parser: sao_tome_mics_2014_edu
+geography: Total country
+
+notes: >
+  ED tables (CD.1, ED.1/1M, ED.4-ED.8). CROSS-CHECK: primary ANAR 94.1; secondary ANAR 60.4; GIR last grade 111.9. Source copy: UNICEF MICS repository (co-publisher), INE copy gone.

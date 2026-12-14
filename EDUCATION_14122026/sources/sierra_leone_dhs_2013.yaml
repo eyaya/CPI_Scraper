@@ -1,0 +1,40 @@
+# =====================================================================
+# SIERRA LEONE DHS 2013 -- EDUCATION TABLES, from the report the health
+# indicator already retains (indicators/health/source_data/Sierra_Leone/;
+# Stats SL's own copy via Wayback, as in
+# indicators/health/sources/sierra_leone_dhs_2013.yaml). Read in place.
+# =====================================================================
+country: Sierra Leone
+iso3: SLE
+indicator: Education
+survey: Sierra Leone DHS 2013
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Statistics Sierra Leone (SSL), with Ministry of Health and Sanitation and ICF International (MEASURE DHS)
+publication_code: Sierra Leone Demographic and Health Survey 2013 (final report, 2014)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20210818092721id_/http://www.statistics.sl/images/StatisticsSL/Documents/Publications/2013/demographic_and_health_survey_2013_final-report_2.pdf"
+  path: indicators/health/source_data/Sierra_Leone/sierra_leone_dhs_2013_final_report.pdf
+
+parser: sierra_leone_dhs_2013_edu
+geography: Total country
+
+notes: >
+  7 DHS-6 education tables, every background characteristic as printed (4
+  regions, 14 districts): household attainment age 6+ by sex (2.12.1/2.12.2,
+  7 categories incl. don't know/missing + median years), NAR/GAR by sex with
+  GPIs, primary 6-11 and secondary 12-17 (2.13), attainment and literacy of
+  women and men 15-49 with the men's 50-59 extension under "Men age 15-59"
+  (3.2.x, 3.3.x). Pages via the health round's orientation-aware reader.
+  CROSS-CHECK (report totals): NAR primary 71.2, GAR primary 104.0, NAR
+  secondary 40.0, GAR secondary 64.9, GPI GAR secondary 0.85, no education 51.0
+  (female hh) / 55.8 (women) / 40.3 (men), median years 5.3 (men 15-49) / 4.8
+  (men 15-59), literate 35.5 (women) / 53.9 (men 15-49) / 51.5 (men 15-59).
+  NOT IN THIS ROUND: Table 2.11 (attendance by orphanhood); organised
+  learning, out-of-school, completion.

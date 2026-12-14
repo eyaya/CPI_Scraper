@@ -1,0 +1,33 @@
+# =====================================================================
+# CHAD DHS 2004 -- EDUCATION TABLES, from the report the health indicator
+# already retains, read in place through shared_copy: nothing downloaded or
+# copied. Provenance as in indicators/health/sources/chad_dhs_2004.yaml.
+# =====================================================================
+country: Chad
+iso3: TCD
+indicator: Education
+survey: Chad DHS 2004
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique, des Études Économiques et Démographiques (INSEED),
+  with ORC Macro (MEASURE DHS) -- copy from The DHS Program (fallback)
+publication_code: Enquête Démographique et de Santé, Tchad 2004 (EDST-II, final report, 2005)
+frequency: ad_hoc
+verify_ssl: false
+discover:
+  method: shared_copy
+  url: https://dhsprogram.com/pubs/pdf/FR170/FR170-TD04.pdf
+  path: indicators/health/source_data/Chad/chad_dhs_2004_final_report.pdf
+parser: chad_dhs_2004_edu
+geography: Total country
+notes: '5 French education tables, every background characteristic as printed (residence N''Djamena/Autres
+  villes/Ensemble urbain/Rural, 8 survey zones, wealth quintiles): highest level attained
+  by the household population age 6+ by sex (2.3.1/2.3.2, no median printed), by women 15-49
+  and men 15-59 side by side (3.2), and literacy of women 15-49 / men 15-59 (3.4.1/3.4.2,
+  distribution + % literate). Table 2.4 (attendance by age band, sex x residence in columns)
+  is not NAR/GAR and is not read. DHS Program copy (fallback), as in health. CROSS-CHECK (printed
+  national totals): attainment all male Aucune instruction = 53.7; attainment all female Aucune
+  instruction = 73.0; attainment all female Aucune instruction = 74.8; attainment all male
+  Secondaire ou plus = 20.5; literacy_rate all female = 12.1; literacy_rate all male = 35.1.'

@@ -1,0 +1,37 @@
+# =====================================================================
+# TUNISIA MICS 2011 -- EDUCATION TABLES, from the report the health indicator
+# already retains, read in place through shared_copy: nothing downloaded or
+# copied. Provenance as in indicators/health/sources/tunisia_mics_2011.yaml.
+# =====================================================================
+country: Tunisia
+iso3: TUN
+indicator: Education
+survey: Tunisia MICS 2011
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Institut National de la Statistique (INS) with the Ministère du Développement et de
+  la Coopération Internationale (MDCI); UNICEF (Global MICS Programme)
+publication_code: Suivi de la situation des enfants et des femmes - Enquête par grappes à
+  indicateurs multiples (MICS4) Tunisie 2011-2012, Rapport final (juin 2013)
+frequency: ad_hoc
+verify_ssl: false
+discover:
+  method: shared_copy
+  url: https://web.archive.org/web/20171122193550id_/http://www.ins.nat.tn/sites/default/files/publication/pdf/mics4-fr.pdf
+  path: indicators/health/source_data/Tunisia/tunisia_mics_2011_final_report.pdf
+parser: tunisia_mics_2011_edu
+geography: Total country
+notes: '7 MICS4 French education tables, rows rebuilt against the printed labels as in the
+  health module (statistical regions as zone): literacy of women 15-24 (ED.1), first-graders
+  who attended pre-school (ED.2), adjusted NAR primary and secondary by sex (ED.4, ED.5),
+  survival to the last primary grade (ED.6), the MICS4 ''completion'' rate filed as gross
+  intake ratio to the last grade and the transition rate (ED.7), and the GPIs of the adjusted
+  NAR (ED.8). NOT READ: ED.3 net intake (not a schema topic). CROSS-CHECK (printed national
+  totals): literacy_rate all female = 94.1; early_learning_participation pre_primary = 79.5;
+  adjusted_net_attendance_rate primary = 98.0; adjusted_net_attendance_rate primary female
+  = 97.7; adjusted_net_attendance_rate secondary = 72.8; adjusted_net_attendance_rate secondary
+  male = 69.2; survival_rate primary = 96.6; gross_intake_ratio_last_grade primary = 99.1;
+  transition_rate secondary = 88.0; gender_parity_index primary = 0.99; gender_parity_index
+  secondary = 1.11.'

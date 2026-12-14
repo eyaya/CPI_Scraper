@@ -1,0 +1,30 @@
+# =====================================================================
+# SENEGAL DHS 2017 -- EDUCATION TABLES, from the report the health indicator
+# already retains (indicators/health/source_data/Senegal/). Provenance as in
+# indicators/health/sources/senegal_dhs_2017.yaml; read in place, nothing downloaded or copied.
+# =====================================================================
+country: Senegal
+iso3: SEN
+indicator: Education
+survey: Senegal DHS 2017
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Agence Nationale de la Statistique et de la Démographie (ANSD), Ministère de la Santé et de l'Action Sociale, with ICF (The DHS Program)"
+publication_code: "Enquête Démographique et de Santé Continue (EDS-Continue) 2017 (rapport, 2018)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.ansd.sn/sites/default/files/2023-05/FR345.pdf"
+  path: indicators/health/source_data/Senegal/senegal_dhs_2017_final_report.pdf
+
+parser: senegal_dhs_2017_edu
+geography: Total country
+
+notes: >
+  Senegal continuous DHS 2017 (EDS-Continue, ANSD with ICF) -> education rows. Table-by-table scope, withheld rows and NOT IN THIS ROUND are documented
+  in indicators/education/parsers/senegal_dhs_2017_edu.py. CROSS-CHECK (report totals):
+  net_attendance_ratio primary (De facto household population of primary school age (6-11 years)) = 53.8; gross_attendance_ratio primary (De facto household population of primary school age (6-11 years)) = 80.6; net_attendance_ratio secondary (De facto household population of secondary school age (12-18 years)) = 25.8; gross_attendance_ratio secondary (De facto household population of secondary school age (12-18 years)) = 62.7; attainment all female No education (De facto female household population age 6 and over) = 49.7; attainment all male No education (De facto male household population age 6 and over) = 43.9; attainment all female No education (Women age 15-49) = 46.2; median_years_schooling all female (Women age 15-49) = 2.5; attainment all male No education (Men age 15-49) = 35.6; median_years_schooling all male (Men age 15-59) = 4.2; literacy_rate all female (Women age 15-49) = 47.4; literacy_rate all male (Men age 15-49) = 60.4; literacy_rate all male (Men age 15-59) = 59.1; early_learning_participation pre_primary (Children age 3-5) = 24.4.
