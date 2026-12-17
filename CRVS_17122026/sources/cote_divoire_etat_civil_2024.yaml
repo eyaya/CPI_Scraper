@@ -1,0 +1,28 @@
+country: Cote_dIvoire
+iso3: CIV
+indicator: CRVS
+survey: "Côte d'Ivoire rapport d'analyse de l'annuaire d'état civil 2024"
+survey_type: civil_registration
+data_owner: ministry
+tier: 3
+source_type: pdf
+agency: "Ministère de l'Intérieur et de la Sécurité, Côte d'Ivoire"
+publication_code: "Côte d'Ivoire rapport d'analyse de l'annuaire d'état civil 2024"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://interieur.gouv.ci/uploads/publications/17521622111.pdf"
+  save_as: cote_divoire_etat_civil_2024.pdf
+  download_timeout: 300
+
+parser: cote_divoire_etat_civil_2024
+geography: Total country
+
+notes: >
+  Births and deaths recorded 2020-2024 by sex, share of expected deaths registered, and 2024
+  births registered within 12 months by district. The births recorded in 2024 (1,058,113)
+  include late registrations; 589,667 were registered within 12 months. Deaths 2022 are
+  printed 57,745 in Tableau 5 and 58,787 elsewhere.
+  Also marriages and divorces granted by the courts, 2020-2024.

@@ -1,0 +1,19 @@
+country: Tanzania
+iso3: TZA
+indicator: CRVS
+survey: "Tanzania DHS 2004"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "National Bureau of Statistics, with ORC Macro"
+publication_code: tanzania_dhs_2004_birthreg
+frequency: ad_hoc
+verify_ssl: false
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20181126071254id_/http://www.ocgs.go.tz:80/php/ReportOCGS/2004-05%20TDHS.pdf"
+  path: indicators/health/source_data/Tanzania/tanzania_dhs_2004_05_final_report.pdf
+parser: tanzania_dhs_2004_birthreg
+geography: Total country
+notes: "Table 9.10, share of births with a birth certificate; notification forms are not read. Read in place from the report the health indicator retains. CROSS-CHECK: 7.1."

@@ -1,0 +1,27 @@
+# Read in place from the yearbook another indicator retains (provenance:
+# indicators/education/sources/seychelles_abstract_2024.yaml).
+country: Seychelles
+iso3: SYC
+indicator: CRVS
+survey: "Seychelles Statistical Abstract 2024"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: excel
+agency: "National Bureau of Statistics (NBS), Seychelles"
+publication_code: "Statistical Abstract 2024, Tables PV.03.00 to PV.10.01"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.nbs.gov.sc/downloads/1683-statistical-abstract-2024-edition/download"
+  path: "indicators/education/source_data/Seychelles/seychelles_statistical_abstract_2024.xlsx"
+
+parser: seychelles_civil_status
+geography: "Total country"
+
+notes: >
+  Registered births 1960-2023 by sex, status of birth, month and district; deaths by sex, age
+  and, for ages 5 and over, cause. Where it overlaps the 1971-2016 workbook this later edition
+  is the preferred series.

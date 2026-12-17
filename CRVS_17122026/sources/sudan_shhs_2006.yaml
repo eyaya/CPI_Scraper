@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/sudan_shhs_2006.yaml).
+country: Sudan
+iso3: SDN
+indicator: CRVS
+survey: "Sudan SHHS 2006"
+survey_type: household_survey
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Federal Ministry of Health and Central Bureau of Statistics (CBS); MoH-GoSS and SSCCSE; UNICEF MICS copy (fallback)"
+publication_code: "Sudan Household Health Survey (SHHS) 2006, National Report (December 2007)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20111015015503id_/http://www.childinfo.org/files/MICS3_Sudan_2006_FinalReport_En.pdf"
+  path: indicators/health/source_data/Sudan/sudan_shhs_2006_final_report.pdf
+
+parser: sudan_shhs_2006_birthreg
+geography: Total country
+
+notes: >
+  Table 9.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 32.6.

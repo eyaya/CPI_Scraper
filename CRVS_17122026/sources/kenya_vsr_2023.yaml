@@ -1,0 +1,28 @@
+country: Kenya
+iso3: KEN
+indicator: CRVS
+survey: "Kenya Vital Statistics Report"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Kenya National Bureau of Statistics (KNBS), with Civil Registration Services"
+publication_code: "Kenya Vital Statistics Report"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://apai-crvs.uneca.org/sites/default/files/resourceuploads/kenya-vital-statistics-report-2023.pdf"
+  save_as: kenya_vsr_2023.pdf
+  download_timeout: 300
+
+parser: kenya_vsr_2023
+geography: Total country
+
+notes: >
+  Births and deaths registered within six months, 2019-2023, by sex, place and county, with
+  completeness. The printed rate is checked against registered / expected in every county.
+  Births by sex do not add up in 2019 and 2023, as printed.
+  Also 2023 deaths by age and sex, and the ten leading medically certified causes of death
+  2019-2023, total and by sex.

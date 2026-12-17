@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/kenya_turkana_mics_2013.yaml).
+country: Kenya
+iso3: KEN
+indicator: CRVS
+survey: "Kenya (Turkana) MICS 2013"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Population Studies and Research Institute (PSRI), University of Nairobi, in collaboration with the Kenya National Bureau of Statistics (KNBS); UNICEF (global MICS programme) -- copy from UNICEF MICS (fallback)"
+publication_code: "Turkana County Multiple Indicator Cluster Survey 2013/14, Final Report"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20220122032236id_/https://mics-surveys-prod.s3.amazonaws.com/MICS5/Eastern%20and%20Southern%20Africa/Kenya%20(Turkana%20County)/2013-2014/Final/Kenya%20(Turkana%20County)%202013-14%20MICS_English.pdf"
+  path: indicators/health/source_data/Kenya/kenya_turkana_mics_2013_final_report.pdf
+
+parser: kenya_turkana_mics_2013_birthreg
+geography: Turkana County
+
+notes: >
+  Table CP.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 40.1.

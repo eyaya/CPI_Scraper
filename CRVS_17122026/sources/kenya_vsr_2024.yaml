@@ -1,0 +1,27 @@
+country: Kenya
+iso3: KEN
+indicator: CRVS
+survey: "Kenya Vital Statistics Report"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Kenya National Bureau of Statistics (KNBS), with Civil Registration Services"
+publication_code: "Kenya Vital Statistics Report"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://apai-crvs.uneca.org/sites/default/files/resourceuploads/kenya-vital-statistics-report-abridged-version-2024.pdf"
+  save_as: kenya_vsr_2024.pdf
+  download_timeout: 300
+
+parser: kenya_vsr_2024
+geography: Total country
+
+notes: >
+  Abridged version: 2024 births, deaths by sex and birth registration completeness. County
+  figures are only in the full report, not yet collected.
+  Also marriages registered 2020-2024 (bar labels of section 7.2, checked against the printed
+  total of 80,132).

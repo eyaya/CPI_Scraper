@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/senegal_dhs_2010.yaml).
+country: Senegal
+iso3: SEN
+indicator: CRVS
+survey: "Senegal DHS 2010"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Agence Nationale de la Statistique et de la Démographie (ANSD), with ICF Macro (MEASURE DHS)"
+publication_code: "Enquête Démographique et de Santé à Indicateurs Multiples (EDS-MICS) 2010-2011 (rapport final, 2012)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.ansd.sn/sites/default/files/2022-11/EDS-MICS_2010-11_Rapport_final_0.pdf"
+  path: indicators/health/source_data/Senegal/senegal_dhs_2010_final_report.pdf
+
+parser: senegal_dhs_2010_birthreg
+geography: Total country
+
+notes: >
+  Table 18.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 74.6.

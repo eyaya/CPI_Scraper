@@ -1,0 +1,28 @@
+country: Uganda
+iso3: UGA
+indicator: CRVS
+survey: "Uganda Vital Statistics Report 2024"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Uganda Bureau of Statistics (UBOS), with NIRA"
+publication_code: "Uganda Vital Statistics Report 2024"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.ubos.org/wp-content/uploads/publications/Uganda-Vital-Statistics-Report-2024.pdf"
+  save_as: uganda_vsr_2024.pdf
+  download_timeout: 300
+
+parser: uganda_vsr_2024
+geography: Total country
+
+notes: >
+  Births and deaths registered 2020-2024 and completeness. Completeness uses births registered
+  before age 1. Table 3.1 prints the 2022 births as 192,799; Table 4.1 gives 692,799, which is
+  the sum of male and female and is the one read. Some deaths have no sex.
+  Also marriages 2020-2024 by type (register of the Uganda Registration Services Bureau) and
+  the twenty leading certified causes of death in health facilities, 2024.

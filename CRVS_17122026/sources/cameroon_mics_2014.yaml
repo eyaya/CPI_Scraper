@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/cameroon_mics_2014.yaml).
+country: Cameroon
+iso3: CMR
+indicator: CRVS
+survey: "Cameroon MICS 2014"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INS), with the Ministère de la Santé Publique; UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)"
+publication_code: "Enquête par grappes à indicateurs multiples (MICS5) Cameroun 2014, Rapport final"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20191209231935id_/https://mics-surveys-prod.s3.amazonaws.com/MICS5/West%20and%20Central%20Africa/Cameroon/2014/Final/Cameroon%202014%20MICS_French.pdf"
+  path: indicators/health/source_data/Cameroon/cameroon_mics_2014_final_report.pdf
+
+parser: cameroon_mics_2014_birthreg
+geography: Total country
+
+notes: >
+  Table CP.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 66.1.

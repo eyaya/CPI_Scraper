@@ -1,0 +1,20 @@
+country: Equatorial_Guinea
+iso3: GNQ
+indicator: CRVS
+survey: "equatorial guinea hechos 2023"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Instituto Nacional de Estadística de Guinea Ecuatorial (INEGE)"
+publication_code: equatorial_guinea_hechos_2023
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20241031225609id_/https://inege.org/wp-content/uploads/2024/10/PUBLICACION-HECHOS-VITALES-1.pdf"
+  save_as: equatorial_guinea_hechos_2023.pdf
+  download_timeout: 300
+parser: equatorial_guinea_hechos_2023
+geography: Total country
+notes: "Events reported by health facilities and local councils, not the civil register. Read from the Internet Archive copy."

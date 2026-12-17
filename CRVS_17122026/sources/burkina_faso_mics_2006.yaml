@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/burkina_faso_mics_2006.yaml).
+country: Burkina Faso
+iso3: BFA
+indicator: CRVS
+survey: "Burkina Faso MICS 2006"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique et de la Démographie (INSD); UNICEF (MICS programme)"
+publication_code: "Enquête par grappes à indicateurs multiples (MICS3) Burkina Faso 2006, Rapport final"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20210824023050id_/http://www.insd.bf/contenu/enquetes_recensements/enquete_mics/MICS3_BF_RAPPORT_FINAL.pdf"
+  path: indicators/health/source_data/Burkina_Faso/burkina_faso_mics_2006_final_report.pdf
+
+parser: burkina_faso_mics_2006_birthreg
+geography: Total country
+
+notes: >
+  Table CP.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 63.7.

@@ -1,0 +1,26 @@
+# Read in place from the yearbook another indicator retains (provenance:
+# indicators/mpi/sources/mauritania.yaml).
+country: Mauritania
+iso3: MRT
+indicator: CRVS
+survey: "Mauritania civil registration (ANRPTS)"
+survey_type: civil_registration
+data_owner: civil_registration_authority
+tier: 3
+source_type: pdf
+agency: "Agence Nationale de la Statistique et de l'Analyse Démographique et Économique (ANSADE)"
+publication_code: "Annuaire Sociodémographique 2024, Tableaux 7.1 and 7.6"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://admin.ansade.mr/wp-content/uploads/2026/01/Annuaire-Demographie-2.pdf"
+  path: "indicators/mpi/source_data/Mauritania/ANSADE_Annuaire_Sociodemographique_2024.pdf"
+
+parser: mauritania_anrpts
+geography: "Total country"
+
+notes: >
+  Death records by wilaya 2020-2024. Enrolment in the population registry (any age) is not
+  birth registration and is not read.

@@ -1,0 +1,23 @@
+country: Sao_Tome_and_Principe
+iso3: STP
+indicator: CRVS
+survey: "Sao Tome and Principe MICS 2014"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Instituto Nacional de Estatistica (INE), Sao Tome e Principe, with UNICEF"
+publication_code: "MICS 2014 - MICS5 final report (English)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "http://web.archive.org/web/20220120094423id_/https://mics-surveys-prod.s3.amazonaws.com/MICS5/West%20and%20Central%20Africa/Sao%20Tome%20and%20Principe/2014/Final/Sao%20Tome%20and%20Principe%202014%20MICS_English.pdf"
+  path: indicators/education/source_data/Sao_Tome_and_Principe/stp_mics_2014_final_report_en.pdf
+
+parser: sao_tome_mics_2014_birthreg
+geography: Total country
+
+notes: >
+  Birth registration of children under 5. Report retained by the education indicator (copy of the co-publisher, UNICEF).

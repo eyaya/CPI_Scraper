@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/uganda_dhs_2000.yaml).
+country: Uganda
+iso3: UGA
+indicator: CRVS
+survey: "Uganda DHS 2000"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Uganda Bureau of Statistics (UBOS), with ORC Macro (MEASURE DHS+)"
+publication_code: "Uganda Demographic and Health Survey 2000-2001 (final report, 2001)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.ubos.org/wp-content/uploads/publications/03_2018Uganda_DHS_2000-01_Final_Report.pdf"
+  path: indicators/health/source_data/Uganda/uganda_dhs_2000_01_final_report.pdf
+
+parser: uganda_dhs_2000_birthreg
+geography: Total country
+
+notes: >
+  Table 9.26: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 4.2.

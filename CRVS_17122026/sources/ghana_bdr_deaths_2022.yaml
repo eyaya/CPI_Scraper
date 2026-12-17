@@ -1,0 +1,26 @@
+country: Ghana
+iso3: GHA
+indicator: CRVS
+survey: "Ghana Statistical Report on Death Registration 2022"
+survey_type: civil_registration
+data_owner: civil_registration_authority
+tier: 3
+source_type: pdf
+agency: "Births and Deaths Registry (BDR), Ghana"
+publication_code: "Ghana Statistical Report on Death Registration 2022"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/2026id_/https://bdr.gov.gh/storage/formidable/7/STATISTICAL-REPORT-ON-DEATH-REGISTRATION-2022.pdf"
+  save_as: ghana_bdr_deaths_2022.pdf
+  download_timeout: 300
+
+parser: ghana_bdr_deaths_2022
+geography: Total country
+
+notes: >
+  Deaths registered 2010-2022, by region from 2013, and 2022 by sex and place of death. The
+  2010-2012 totals are in a picture and were read by eye. Regions changed in 2019. Archived
+  copy: bdr.gov.gh timed out. The companion report on births could not be obtained.

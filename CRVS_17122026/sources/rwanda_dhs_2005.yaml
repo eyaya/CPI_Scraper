@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/rwanda_dhs_2005.yaml).
+country: Rwanda
+iso3: RWA
+indicator: CRVS
+survey: "Rwanda DHS 2005"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Direction de la Statistique / Institut National de la Statistique du Rwanda (now NISR), with ORC Macro (MEASURE DHS)"
+publication_code: "Rwanda Demographic and Health Survey 2005 (final report, 2006)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20071124154658id_/http://www.statistics.gov.rw/IMG/pdf/dhs2005.pdf"
+  path: indicators/health/source_data/Rwanda/rwanda_dhs_2005_final_report.pdf
+
+parser: rwanda_dhs_2005_birthreg
+geography: Total country
+
+notes: >
+  Table 2.8: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 82.4.

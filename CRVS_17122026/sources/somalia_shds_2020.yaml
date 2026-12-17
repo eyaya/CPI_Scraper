@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/somalia_shds_2020.yaml).
+country: Somalia
+iso3: SOM
+indicator: CRVS
+survey: "Somalia SHDS 2020"
+survey_type: household_survey
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Directorate of National Statistics (now Somalia National Bureau of Statistics, SNBS), Ministry of Planning, Investment and Economic Development"
+publication_code: "The Somali Health and Demographic Survey 2020 (main report)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://nbs.gov.so/wp-content/uploads/2023/05/SHDS-Report-2020.pdf"
+  path: indicators/health/source_data/Somalia/somalia_shds_2020_final_report.pdf
+
+parser: somalia_shds_2020_birthreg
+geography: Total country
+
+notes: >
+  Table 2.10: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 5.9.

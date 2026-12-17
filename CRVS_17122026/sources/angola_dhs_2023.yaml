@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/angola.yaml).
+country: Angola
+iso3: AGO
+indicator: CRVS
+survey: "Angola DHS 2023"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Instituto Nacional de Estatística (INE), Ministério da Saúde (MINSA), with ICF (The DHS Program)"
+publication_code: "Inquérito de Indicadores Múltiplos e de Saúde (IIMS) 2023-2024 (relatório final, Maio 2025)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.ine.gov.ao/Arquivos/arquivosCarregados//Carregados/Publicacao_638818795475855073.pdf"
+  path: indicators/health/source_data/Angola/angola_dhs_2023_final_report.pdf
+
+parser: angola_dhs_2023_birthreg
+geography: Total country
+
+notes: >
+  Table 2.10: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 37.7.

@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/cameroon_dhs_2011.yaml).
+country: Cameroon
+iso3: CMR
+indicator: CRVS
+survey: "Cameroon DHS 2011"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INS), Ministère de la Santé Publique, with ICF International (MEASURE DHS) and UNICEF (MICS)"
+publication_code: "Enquête Démographique et de Santé et à Indicateurs Multiples (EDS-MICS) 2011 (rapport final, 2012)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://ins-cameroun.cm/wp-content/uploads/2025/06/EDSMICS2011.pdf"
+  path: indicators/health/source_data/Cameroon/cameroon_dhs_2011_final_report.pdf
+
+parser: cameroon_dhs_2011_birthreg
+geography: Total country
+
+notes: >
+  Table 20.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 61.4.

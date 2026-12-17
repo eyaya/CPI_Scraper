@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/comoros.yaml).
+country: Comoros
+iso3: COM
+indicator: CRVS
+survey: "Comoros DHS 2012"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Direction Générale de la Statistique et de la Prospective (DGSP, now INSEED), with ICF International -- copy from The DHS Program (fallback)"
+publication_code: "Enquête Démographique et de Santé et à Indicateurs Multiples (EDSC-MICS II) 2012 (final report, 2014)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://dhsprogram.com/pubs/pdf/FR278/FR278.pdf"
+  path: indicators/health/source_data/Comoros/comoros_dhs_2012_final_report.pdf
+
+parser: comoros_dhs_2012_birthreg
+geography: Total country
+
+notes: >
+  Table 15.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 87.3.

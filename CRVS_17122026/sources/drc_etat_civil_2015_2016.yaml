@@ -1,0 +1,27 @@
+# Read in place from the yearbook another indicator retains (provenance:
+# indicators/education/sources/drc_ins_annuaire_2020.yaml).
+country: DR_Congo
+iso3: COD
+indicator: CRVS
+survey: "DR Congo civil registration"
+survey_type: civil_registration
+data_owner: ministry
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INS), RDC"
+publication_code: "Annuaire statistique 2020, Tableaux 64, 65, 69 and 70"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "http://web.archive.org/web/20210930082801id_/http://www.ins.cd/wp-content/uploads/2021/09/ANNUAIRE-STAT.-2020_RDC.pdf"
+  path: "indicators/education/source_data/DR_Congo/drc_ins_annuaire_statistique_2020.pdf"
+
+parser: drc_etat_civil_2015_2016
+geography: "Total country"
+
+notes: >
+  Births 2015 (and the 2016 national row) and deaths 2015-2016 by province. Six provincial
+  rows and the national row of 2015 do not add up as printed. No national row of deaths is
+  printed.

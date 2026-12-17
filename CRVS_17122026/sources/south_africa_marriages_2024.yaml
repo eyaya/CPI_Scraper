@@ -1,0 +1,30 @@
+country: South_Africa
+iso3: ZAF
+indicator: CRVS
+survey: "South Africa Marriages and divorces (P0307) 2024"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Statistics South Africa (Stats SA)"
+publication_code: "South Africa Marriages and divorces (P0307) 2024"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20260320153822id_/https://www.statssa.gov.za/publications/P0307/P03072024.pdf"
+  save_as: south_africa_marriages_2024.pdf
+  download_timeout: 300
+
+parser: south_africa_marriages_2024
+geography: Total country
+
+notes: >
+  2015-2024: all marriages and unions, crude rate, civil and customary marriages, civil
+  unions, divorces; provinces for 2024 (unions 2020-2024). The yearly figures of marriages are
+  labels of charts; for every year the three kinds add up to the printed total. Divorces of
+  2024 are decrees granted in that year by magistrates and high courts; earlier editions call
+  them "published divorces", so time_basis is left as not stated. Copy from the Internet
+  Archive, because statssa.gov.za answers automated requests with a bot check, which is not
+  bypassed.

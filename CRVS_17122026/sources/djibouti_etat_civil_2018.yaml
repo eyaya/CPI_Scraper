@@ -1,0 +1,25 @@
+# Read in place from the yearbook another indicator retains (provenance:
+# indicators/education/sources/djibouti_annuaire_2018.yaml).
+country: Djibouti
+iso3: DJI
+indicator: CRVS
+survey: "Djibouti civil registration"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique de Djibouti (INSTAD, ex-DISED)"
+publication_code: "Annuaire Statistique 2018, Tableaux 2.2.1 and 2.2.2"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://firebasestorage.googleapis.com/v0/b/instad-dj.appspot.com/o/Annuaire%20statistique%2F2018%2FAnnuaire_Statistique_2018.pdf?alt=media&token=2f041641-bb5f-462b-b7a1-ef87053ccc45"
+  path: "indicators/public_debt/source_data/Djibouti/Annuaire_Statistique_2018.pdf"
+
+parser: djibouti_etat_civil_2018
+geography: "Djibouti-ville"
+
+notes: >
+  The capital only. 2013-2015, and months of 2017.

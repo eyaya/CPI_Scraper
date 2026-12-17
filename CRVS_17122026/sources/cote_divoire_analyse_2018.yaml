@@ -1,0 +1,20 @@
+country: Cote_dIvoire
+iso3: CIV
+indicator: CRVS
+survey: "cote divoire analyse 2018"
+survey_type: civil_registration
+data_owner: ministry
+tier: 3
+source_type: pdf
+agency: "Ministère de l'Intérieur et de la Sécurité (DESPSE)"
+publication_code: cote_divoire_analyse_2018
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://www.despse.ci/media_transferes/rapport_danalyse_annuaire_2018.pdf"
+  save_as: cote_divoire_analyse_2018.pdf
+  download_timeout: 300
+parser: cote_divoire_analyse_2018
+geography: Total country
+notes: "Births 2015-2018, deaths 2014-2018, marriages and divorces 2016-2018."

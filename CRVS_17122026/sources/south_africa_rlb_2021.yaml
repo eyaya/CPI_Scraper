@@ -1,0 +1,26 @@
+country: South_Africa
+iso3: ZAF
+indicator: CRVS
+survey: "South Africa Recorded Live Births (P0305) 2021"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Statistics South Africa (Stats SA)"
+publication_code: "South Africa Recorded Live Births (P0305) 2021"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://apai-crvs.uneca.org/sites/default/files/resourceuploads/south-africa-statistical-release-births-2022.pdf"
+  save_as: south_africa_rlb_2021.pdf
+  download_timeout: 300
+
+parser: south_africa_rlb_2021
+geography: Total country
+
+notes: >
+  Births by year of registration 1998-2004, current and late, and by year of birth and sex
+  2001-2004. Later years are read from the 2024 edition, which revises births by year of birth.
+  Copy from the UN-ECA CRVS library.

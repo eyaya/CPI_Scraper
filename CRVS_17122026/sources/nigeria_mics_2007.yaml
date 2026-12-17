@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/nigeria_mics_2007.yaml).
+country: Nigeria
+iso3: NGA
+indicator: CRVS
+survey: "Nigeria MICS 2007"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "National Bureau of Statistics (NBS); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)"
+publication_code: "Nigeria Multiple Indicator Cluster Survey 2007 (MICS3), Final Report"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20220124071309id_/https://mics-surveys-prod.s3.amazonaws.com/MICS3/West%20and%20Central%20Africa/Nigeria/2007/Final/Nigeria%202007%20MICS_English.pdf"
+  path: indicators/health/source_data/Nigeria/nigeria_mics_2007_final_report.pdf
+
+parser: nigeria_mics_2007_birthreg
+geography: Total country
+
+notes: >
+  Table CP.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 23.3.

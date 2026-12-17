@@ -1,0 +1,25 @@
+# Read in place from the yearbook another indicator retains (provenance:
+# indicators/population/sources/congo_annuaire.yaml).
+country: Congo
+iso3: COG
+indicator: CRVS
+survey: "Congo civil registration"
+survey_type: civil_registration
+data_owner: civil_registration_authority
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INS)"
+publication_code: "Annuaire statistique 2014, Tableaux 2.2.56 and 2.2.76"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://ins-congo.cg/assets/Documents/ANNUAIRE%20STATISTIQUE/Annuaire%20Statistique%20du%20Congo/Annuaire%20Stat%20du%20Congo%202014.pdf"
+  path: "indicators/population/source_data/Congo/INS_Congo_Annuaire_2014.pdf"
+
+parser: congo_etat_civil_2014
+geography: "Total country"
+
+notes: >
+  Events that occurred in the year and were declared, by department, 2011-2014.

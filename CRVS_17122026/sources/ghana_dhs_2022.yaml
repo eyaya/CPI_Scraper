@@ -1,0 +1,28 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/ghana.yaml).
+country: Ghana
+iso3: GHA
+indicator: CRVS
+survey: Ghana DHS 2022
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: Ghana Statistical Service (GSS), with ICF (The DHS Program)
+publication_code: Ghana Demographic and Health Survey 2022 (final report, 2024)
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20240406203526id_/https://statsghana.gov.gh/gssmain/fileUpload/pressrelease/Ghana%20DHS%202022%20FINAL.pdf"
+  path: indicators/health/source_data/Ghana/ghana_dhs_2022_final_report.pdf
+
+parser: ghana_dhs_2022_birthreg
+geography: Total country
+
+notes: >
+  Table 2.10: registered with and without a birth certificate, by age, sex,
+  residence, region and wealth. The age row "<1" is the roadmap's under-one
+  measure. CROSS-CHECK: registered 74.5 (61.4 with a certificate, 13.1
+  without); under one 61.1.

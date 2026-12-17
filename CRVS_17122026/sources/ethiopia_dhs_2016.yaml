@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/ethiopia_dhs_2016.yaml).
+country: Ethiopia
+iso3: ETH
+indicator: CRVS
+survey: "Ethiopia DHS 2016"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Central Statistical Agency (CSA, now Ethiopian Statistical Service), with ICF (The DHS Program)"
+publication_code: "Ethiopia Demographic and Health Survey 2016 (final report, 2017)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20230409023855id_/https://www.statsethiopia.gov.et/download/ethiopia-demographic-health-survey-report-2016/?wpdmdl=6847&refresh=64303098c54ca1680879768"
+  path: indicators/health/source_data/Ethiopia/ethiopia_dhs_2016_final_report.pdf
+
+parser: ethiopia_dhs_2016_birthreg
+geography: Total country
+
+notes: >
+  Table 2.11: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 2.7.

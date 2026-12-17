@@ -1,0 +1,19 @@
+country: Tanzania
+iso3: TZA
+indicator: CRVS
+survey: "Tanzania AIS 2003"
+survey_type: ais
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "National Bureau of Statistics, with TACAIDS and ORC Macro"
+publication_code: tanzania_ais_2003_birthreg
+frequency: ad_hoc
+verify_ssl: false
+discover:
+  method: shared_copy
+  url: "https://dhsprogram.com/pubs/pdf/AIS1/AIS1.pdf"
+  path: indicators/health/source_data/Tanzania/tanzania_ais_2003_04_final_report.pdf
+parser: tanzania_ais_2003_birthreg
+geography: Total country
+notes: "Table 3.9, most recent births. Read in place from the report the health indicator retains. CROSS-CHECK: registered 10.7."

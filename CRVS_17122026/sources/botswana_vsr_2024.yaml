@@ -1,0 +1,29 @@
+country: Botswana
+iso3: BWA
+indicator: CRVS
+survey: "Botswana Vital Statistics Report 2024"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Statistics Botswana"
+publication_code: "Botswana Vital Statistics Report 2024"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.statsbots.org.bw/sites/default/files/Vital%20Statistics%20Report%202024.pdf"
+  save_as: botswana_vsr_2024.pdf
+  download_timeout: 300
+
+parser: botswana_vsr_2024
+geography: Total country
+
+notes: >
+  Births of the year by sex 2016-2024, deaths of the year 2014-2024, infant deaths,
+  completeness of both, and 2024 deaths by district. Completeness exceeds 100 in some years
+  because the denominator is a projection. Births registered in 2024 whatever their year:
+  49,180 (Table B1, not read).
+  Marriages 2015-2024 by type, and 2024 deaths by age. Deaths by age are read for both sexes
+  together only: Table D3 heads its columns the other way round from Table D1.

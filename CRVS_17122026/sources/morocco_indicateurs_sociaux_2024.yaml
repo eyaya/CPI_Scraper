@@ -1,0 +1,24 @@
+country: Morocco
+iso3: MAR
+indicator: CRVS
+survey: "Morocco Les indicateurs sociaux du Maroc 2024"
+survey_type: civil_registration
+data_owner: ministry
+tier: 3
+source_type: pdf
+agency: "Haut-Commissariat au Plan (HCP), Morocco, from the Ministry of Justice"
+publication_code: "Morocco Les indicateurs sociaux du Maroc 2024"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.hcp.ma/file/240386/"
+  save_as: morocco_indicateurs_sociaux_2024.pdf
+  download_timeout: 300
+
+parser: morocco_indicateurs_sociaux_2024
+geography: Total country
+
+notes: >
+  The same tables, read for 2021 and 2022 only.

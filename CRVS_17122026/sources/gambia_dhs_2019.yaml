@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/gambia.yaml).
+country: Gambia
+iso3: GMB
+indicator: CRVS
+survey: "Gambia DHS 2019"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Gambia Bureau of Statistics (GBoS), with Ministry of Health and ICF (The DHS Program)"
+publication_code: "The Gambia Demographic and Health Survey 2019-20 (final report, 2021)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20210520091337id_/https://www.gbosdata.org/downloads-file/the-201920-gambia-demography-and-health-survey-fin"
+  path: indicators/health/source_data/Gambia/gambia_dhs_2019_20_final_report.pdf
+
+parser: gambia_dhs_2019_birthreg
+geography: Total country
+
+notes: >
+  Table 2.11: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 59.0.

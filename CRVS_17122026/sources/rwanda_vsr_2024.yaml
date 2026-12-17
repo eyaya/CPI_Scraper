@@ -1,0 +1,26 @@
+country: Rwanda
+iso3: RWA
+indicator: CRVS
+survey: "Rwanda Vital Statistics Report 2024"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "National Institute of Statistics of Rwanda (NISR)"
+publication_code: "Rwanda Vital Statistics Report 2024"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://statistics.gov.rw/sites/default/files/documents/2025-04/Rwanda%20Vital%20Statistics%20Report%202024_N.pdf"
+  save_as: rwanda_vsr_2024.pdf
+  download_timeout: 300
+
+parser: rwanda_vsr_2024
+geography: Total country
+
+notes: >
+  2024 births by district and deaths by province, by sex.
+  Also marriages 2019-2024 with the crude marriage rate, and 2024 deaths by district and by
+  place.

@@ -1,0 +1,26 @@
+# Read in place from the yearbook another indicator retains (provenance:
+# indicators/population/sources/drc.yaml).
+country: DR_Congo
+iso3: COD
+indicator: CRVS
+survey: "DR Congo civil registration"
+survey_type: civil_registration
+data_owner: ministry
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INS RDC)"
+publication_code: "Annuaire statistique 2015, Tableaux 2.8 and 2.11"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "http://web.archive.org/web/20171021163944id_/http://www.ins-rdc.org/sites/default/files/Annuaire%20statistique%202015%20Web.pdf"
+  path: "indicators/population/source_data/DR_Congo/INS_RDC_Annuaire_statistique_2015.pdf"
+
+parser: drc_etat_civil_2010_2014
+geography: "Total country"
+
+notes: >
+  Births and deaths by sex and former province, 2010-2014 (ministry of the interior).
+  Reporting is partial and swings by a factor of two between years: not a trend.

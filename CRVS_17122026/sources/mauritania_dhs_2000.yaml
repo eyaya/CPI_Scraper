@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/mauritania_dhs_2000.yaml).
+country: Mauritania
+iso3: MRT
+indicator: CRVS
+survey: "Mauritania DHS 2000"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Office National de la Statistique (ONS, now ANSADE), with ORC Macro (MEASURE DHS+) -- copy from The DHS Program (fallback)"
+publication_code: "Enquête Démographique et de Santé Mauritanie 2000-2001 (EDSM 2000-01, final report, 2001)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://dhsprogram.com/pubs/pdf/FR127/FR127.pdf"
+  path: indicators/health/source_data/Mauritania/mauritania_dhs_2000_final_report.pdf
+
+parser: mauritania_dhs_2000_birthreg
+geography: Total country
+
+notes: >
+  Table 7.12: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 55.2.

@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/niger_dhs_2006.yaml).
+country: Niger
+iso3: NER
+indicator: CRVS
+survey: "Niger DHS 2006"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INS), with Macro International (MEASURE DHS) and UNICEF (MICS)"
+publication_code: "Enquête Démographique et de Santé et à Indicateurs Multiples du Niger 2006 (EDSN-MICS III, final report, 2007)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.stat-niger.org/wp-content/uploads/2020/06/EDS8MICS2006.pdf"
+  path: indicators/health/source_data/Niger/niger_dhs_2006_final_report.pdf
+
+parser: niger_dhs_2006_birthreg
+geography: Total country
+
+notes: >
+  Table 16.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 31.8.

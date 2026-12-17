@@ -1,0 +1,27 @@
+country: Malawi
+iso3: MWI
+indicator: CRVS
+survey: "Malawi Vital Statistics Report 2017-2022"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "National Statistical Office (NSO) of Malawi, with the National Registration Bureau"
+publication_code: "Malawi Vital Statistics Report 2017-2022"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://apai-crvs.uneca.org/sites/default/files/resourceuploads/malawi-vital-statistics-report-2024.pdf"
+  save_as: malawi_vsr_2022.pdf
+  download_timeout: 300
+
+parser: malawi_vsr_2022
+geography: Total country
+
+notes: >
+  Births 2015-2022 and deaths 2018-2022 registered in the year they occurred, by sex, with
+  completeness; 2022 by district.
+  Also the ten leading certified causes of death in 2022, total and by sex. The total printed
+  under Table 6.2 (4,539) is not the sum of its rows (4,507) and is not read.

@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/zimbabwe.yaml).
+country: Zimbabwe
+iso3: ZWE
+indicator: CRVS
+survey: "Zimbabwe DHS 2023"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Zimbabwe National Statistics Agency (ZIMSTAT), with ICF (The DHS Program)"
+publication_code: "Zimbabwe Demographic and Health Survey 2023-24 (final report)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://zimstat.co.zw/wp-content/uploads/demography/zdhs/zhds2023_24_report.pdf"
+  path: indicators/health/source_data/Zimbabwe/zimbabwe_dhs_2023_final_report.pdf
+
+parser: zimbabwe_dhs_2023_birthreg
+geography: Total country
+
+notes: >
+  Table 2.10: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 56.6.

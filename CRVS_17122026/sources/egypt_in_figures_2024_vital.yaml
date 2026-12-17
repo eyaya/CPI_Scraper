@@ -1,0 +1,23 @@
+country: Egypt
+iso3: EGY
+indicator: CRVS
+survey: "Egypt in Figures 2024"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Central Agency for Public Mobilization and Statistics (CAPMAS), Egypt"
+publication_code: "Egypt in Figures 2024"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.capmas.gov.eg:8080/Publication/Pdf/31a65c03-ab92-466b-b562-cd3908fedf86.pdf"
+  path: indicators/poverty/source_data/Egypt/capmas_egypt_in_figures_2024.pdf
+
+parser: egypt_in_figures_2024_vital
+geography: Total country
+
+notes: >
+  Births and deaths: national series in thousands, latest year (provisional) by governorate. Crude rates are in the same tables and are not read.

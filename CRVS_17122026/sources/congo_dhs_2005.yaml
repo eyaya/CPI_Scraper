@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/congo_dhs_2005.yaml).
+country: Congo
+iso3: COG
+indicator: CRVS
+survey: "Congo DHS 2005"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Centre National de la Statistique et des Études Économiques (CNSEE, now INS), with ORC Macro (MEASURE DHS) -- copy from The DHS Program (fallback)"
+publication_code: "Enquête Démographique et de Santé du Congo (EDSC-I) 2005 (rapport final, 2006)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://dhsprogram.com/pubs/pdf/FR182/FR182.pdf"
+  path: indicators/health/source_data/Congo/congo_dhs_2005_final_report.pdf
+
+parser: congo_dhs_2005_birthreg
+geography: Total country
+
+notes: >
+  Table 2.8: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 81.1.

@@ -1,0 +1,19 @@
+country: Tanzania
+iso3: TZA
+indicator: CRVS
+survey: "Tanzania PHC 2022"
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "National Bureau of Statistics"
+publication_code: tanzania_census_2022_birthcert
+frequency: ad_hoc
+verify_ssl: false
+discover:
+  method: shared_copy
+  url: "https://sensa.nbs.go.tz/publication/01.%20URT_Demographic_and_Socioeconomic_Profile.pdf"
+  path: indicators/education/source_data/Tanzania/tanzania_urt_profile_2022phc.pdf
+parser: tanzania_census_2022_birthcert
+geography: Total country
+notes: "Tables 6.1-6.4, share of people of every age who hold a birth certificate. Read in place from the report the education indicator retains. CROSS-CHECK: 28.8."

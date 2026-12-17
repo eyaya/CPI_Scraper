@@ -1,0 +1,20 @@
+country: Botswana
+iso3: BWA
+indicator: CRVS
+survey: "botswana vsr 2011"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Statistics Botswana"
+publication_code: botswana_vsr_2011
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20161113195205id_/http://www.statsbots.org.bw/sites/default/files/publications/Vital%20%20Statistics%20Report%202011.pdf"
+  save_as: botswana_vsr_2011.pdf
+  download_timeout: 300
+parser: botswana_vsr_2011
+geography: Total country
+notes: "Deaths 2011 by age, marriages 2001-2004. Later years are held from the 2024 report."

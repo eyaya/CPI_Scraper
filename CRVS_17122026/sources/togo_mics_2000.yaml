@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/togo_mics_2000.yaml).
+country: Togo
+iso3: TGO
+indicator: CRVS
+survey: "Togo MICS 2000"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Direction de la Statistique (now INSEED), with the Unité de Recherche Démographique (Université de Lomé); UNICEF (MICS programme)"
+publication_code: "Bilan de fin de décennie - Rapport des objectifs du Sommet mondial pour les enfants, Rapport final MICS2 (Togo, 2000)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20190728180621id_/http://www.inseed.tg:80/contenu/pdf/rapport-final-tg-mics-2-2000.pdf"
+  path: indicators/health/source_data/Togo/togo_mics_2000_final_report.pdf
+
+parser: togo_mics_2000_birthreg
+geography: Total country
+
+notes: >
+  Table 12.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 82.5.

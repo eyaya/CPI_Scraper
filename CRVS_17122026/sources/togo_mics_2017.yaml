@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/togo_mics_2017.yaml).
+country: Togo
+iso3: TGO
+indicator: CRVS
+survey: "Togo MICS 2017"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique et des Etudes Economiques et Démographiques (INSEED); UNICEF (Global MICS Programme)"
+publication_code: "Enquête par grappes à indicateurs multiples (MICS6) Togo 2017, Rapport final des résultats de l'enquête"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://inseed.tg/download/2726/"
+  path: indicators/health/source_data/Togo/togo_mics_2017_final_report.pdf
+
+parser: togo_mics_2017_birthreg
+geography: Total country
+
+notes: >
+  Table PR.1.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 82.9.

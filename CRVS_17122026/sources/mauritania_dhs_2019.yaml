@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/mauritania.yaml).
+country: Mauritania
+iso3: MRT
+indicator: CRVS
+survey: "Mauritania DHS 2019"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Office National de la Statistique (ONS, now ANSADE) and Ministère de la Santé, with ICF (The DHS Program)"
+publication_code: "Enquête Démographique et de Santé de la Mauritanie (EDSM) 2019-2021 (final report, 2021)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20250719124308id_/https://ansade.mr/wp-content/uploads/2022/05/EDSM.pdf"
+  path: indicators/health/source_data/Mauritania/mauritania_dhs_2019_21_final_report.pdf
+
+parser: mauritania_dhs_2019_birthreg
+geography: Total country
+
+notes: >
+  Table 2.11: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 44.8.

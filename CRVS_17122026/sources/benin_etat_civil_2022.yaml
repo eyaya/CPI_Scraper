@@ -1,0 +1,27 @@
+country: Benin
+iso3: BEN
+indicator: CRVS
+survey: "Benin annuaire des statistiques de l'état civil 2022"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique et de la Démographie (INStaD), Benin"
+publication_code: "Benin annuaire des statistiques de l'état civil 2022"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/2026id_/https://instad.bj/images/docs/insae-statistiques/Etat-civil/ANNUAIRE_DES_STAT_DE_L'ETAT_CIVIL_2022.pdf"
+  save_as: benin_etat_civil_2022.pdf
+  download_timeout: 300
+
+parser: benin_etat_civil_2022
+geography: Total country
+
+notes: >
+  Births, deaths and marriages registered in 2022, by sex and department. The text of the
+  yearbook gives 11,371 deaths, its annex 11,393; the annex adds up and is read. Death
+  registration is very low (INStaD expects about 80,000 deaths a year). Communes are printed
+  but not read. Archived copy: instad.bj does not serve the file to automated requests.

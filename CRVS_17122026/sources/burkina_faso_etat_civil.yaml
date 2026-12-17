@@ -1,0 +1,26 @@
+# Read in place from the yearbook another indicator retains (provenance:
+# indicators/education/sources/burkina_asn_2024.yaml).
+country: Burkina Faso
+iso3: BFA
+indicator: CRVS
+survey: "Burkina Faso civil registration"
+survey_type: civil_registration
+data_owner: ministry
+tier: 3
+source_type: pdf
+agency: "Institut national de la statistique et de la démographie (INSD)"
+publication_code: "Annuaire statistique 2024, Tableau 2.1.26"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.insd.bf/sites/default/files/2026-01/Annuaire%20statistique%20national%202024%20VF-31-12-2025.pdf"
+  path: "indicators/education/source_data/Burkina_Faso/burkina_annuaire_statistique_2024.pdf"
+
+parser: burkina_faso_etat_civil
+geography: "Total country"
+
+notes: >
+  Birth and death records established 2019-2023 (ministry of territorial administration). The
+  PDF hides leading digits in its text layer; they are decoded.

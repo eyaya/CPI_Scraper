@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/zimbabwe_mics_2014.yaml).
+country: Zimbabwe
+iso3: ZWE
+indicator: CRVS
+survey: "Zimbabwe MICS 2014"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Zimbabwe National Statistics Agency (ZIMSTAT); UNICEF (Global MICS Programme)"
+publication_code: "Zimbabwe Multiple Indicator Cluster Survey 2014, Final Report"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20150909224237id_/http://www.zimstat.co.zw/dmdocuments/Health/MICS2014/MICS_REPORT_Final_2014.pdf"
+  path: indicators/health/source_data/Zimbabwe/zimbabwe_mics_2014_final_report.pdf
+
+parser: zimbabwe_mics_2014_birthreg
+geography: Total country
+
+notes: >
+  Table CP.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 32.3.

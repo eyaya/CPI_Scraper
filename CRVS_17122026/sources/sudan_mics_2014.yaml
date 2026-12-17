@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/sudan_mics_2014.yaml).
+country: Sudan
+iso3: SDN
+indicator: CRVS
+survey: "Sudan MICS 2014"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Central Bureau of Statistics (CBS); UNICEF (Global MICS Programme)"
+publication_code: "Sudan Multiple Indicator Cluster Survey 2014, Final Report (December 2015)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20190422001308id_/http://cbs.gov.sd/resources/uploads/files/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%20%D9%84%D9%84%D9%85%D8%B3%D8%AD%20%D9%85%D8%AA%D8%B9%D8%AF%20%D8%A7%D9%84%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA%202014.pdf"
+  path: indicators/health/source_data/Sudan/sudan_mics_2014_final_report.pdf
+
+parser: sudan_mics_2014_birthreg
+geography: Total country
+
+notes: >
+  Table CP.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 67.3.

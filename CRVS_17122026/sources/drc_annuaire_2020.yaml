@@ -1,0 +1,20 @@
+country: DR_Congo
+iso3: COD
+indicator: CRVS
+survey: "drc annuaire 2020"
+survey_type: civil_registration
+data_owner: ministry
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (from the Ministry of the Interior)"
+publication_code: drc_annuaire_2020
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://aws-a.medias-ccifi.org/fileadmin/cru-1792674935/repcongo/user_upload/ANNUAIRE-STAT.-2020_RDC_2_.pdf"
+  save_as: drc_annuaire_2020.pdf
+  download_timeout: 300
+parser: drc_annuaire_2020
+geography: Total country
+notes: "Marriages and divorces by province, 2015-2016. No national total is printed and several provinces did not report."

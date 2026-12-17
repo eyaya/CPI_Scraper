@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/niger_enafeme_2021.yaml).
+country: Niger
+iso3: NER
+indicator: CRVS
+survey: "Niger ENAFEME 2021"
+survey_type: household_survey
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INS), with Utica International"
+publication_code: "Enquête Nationale sur la Fécondité et la Mortalité des Enfants de Moins de Cinq Ans (ENAFEME) 2021 (rapport final, mars 2022)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "http://stat-niger.org/wp-content/uploads/rapport_enquete/Rapport_ENAFEME_2021.pdf"
+  path: indicators/health/source_data/Niger/niger_enafeme_2021_final_report.pdf
+
+parser: niger_enafeme_2021_birthreg
+geography: Total country
+
+notes: >
+  Table 2.11: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 65.9.

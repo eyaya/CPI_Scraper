@@ -1,0 +1,26 @@
+# Read in place from the yearbook another indicator retains (provenance:
+# indicators/education/sources/tanzania_abstract_2025.yaml).
+country: Tanzania
+iso3: TZA
+indicator: CRVS
+survey: "Tanzania CRVS system (RITA)"
+survey_type: civil_registration
+data_owner: civil_registration_authority
+tier: 3
+source_type: pdf
+agency: "National Bureau of Statistics (NBS), Tanzania"
+publication_code: "Statistical Abstract 2025, Tables 3.6 and 3.7"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.nbs.go.tz/ (Statistical Abstract 2025; file retained by the trade indicator)"
+  path: "indicators/trade/source_data/Tanzania/en-1790933026-Statistical Abstract 2025.pdf"
+
+parser: tanzania_rita
+geography: "Mainland Tanzania"
+
+notes: >
+  Births and deaths registered by region, in time or late, 2024-2025. Mainland only. The
+  abstract does not say whether 2025 is a full year.

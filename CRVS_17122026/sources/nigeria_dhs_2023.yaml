@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/nigeria.yaml).
+country: Nigeria
+iso3: NGA
+indicator: CRVS
+survey: "Nigeria DHS 2023"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "National Population Commission (NPC), Federal Ministry of Health and Social Welfare, with ICF (The DHS Program)"
+publication_code: "Nigeria Demographic and Health Survey 2023-24 (2024 NDHS final report, 2025)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://cdn.sanity.io/files/5otlgtiz/production/85827e6e5105f14e496d9cd0bcdd92f201a54ce1.pdf"
+  path: indicators/health/source_data/Nigeria/nigeria_dhs_2023_24_final_report.pdf
+
+parser: nigeria_dhs_2023_birthreg
+geography: Total country
+
+notes: >
+  Table 2.10: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 39.7.

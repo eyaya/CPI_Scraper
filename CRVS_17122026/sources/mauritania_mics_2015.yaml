@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/mauritania_mics_2015.yaml).
+country: Mauritania
+iso3: MRT
+indicator: CRVS
+survey: "Mauritania MICS 2015"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Office National de la Statistique (ONS, now ANSADE); UNICEF (Global MICS Programme)"
+publication_code: "Enquête par grappes à indicateurs multiples (MICS5) Mauritanie 2015, Rapport final"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20180218235640id_/http://www.ons.mr:80/images/mics/MICS5_rapport.pdf"
+  path: indicators/health/source_data/Mauritania/mauritania_mics_2015_final_report.pdf
+
+parser: mauritania_mics_2015_birthreg
+geography: Total country
+
+notes: >
+  Table CP.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 65.6.

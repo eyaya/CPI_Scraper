@@ -1,0 +1,20 @@
+country: Botswana
+iso3: BWA
+indicator: CRVS
+survey: "botswana vsr 2016"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Statistics Botswana"
+publication_code: botswana_vsr_2016
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://www.statsbots.org.bw/sites/default/files/publications/VItal%20Statistics%202016.pdf"
+  save_as: botswana_vsr_2016.pdf
+  download_timeout: 300
+parser: botswana_vsr_2016
+geography: Total country
+notes: "Births 2011-2015, deaths 2016 by age. Later years are held from the 2024 report."

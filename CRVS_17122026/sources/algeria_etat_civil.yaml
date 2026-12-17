@@ -1,0 +1,27 @@
+# Read in place from the yearbook another indicator retains (provenance:
+# indicators/population/sources/algeria.yaml).
+country: Algeria
+iso3: DZA
+indicator: CRVS
+survey: "Algeria civil registration"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Office National des Statistiques (ONS)"
+publication_code: "Rétrospective Statistique 1962-2020, chapter I, Tableau 1"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.ons.dz/spip.php?article2849"
+  path: "indicators/population/source_data/Algeria/CH1_Demographie1962_2020Fr.pdf"
+
+parser: algeria_etat_civil
+geography: "Total country"
+
+notes: >
+  Births, deaths and still births as entered in the civil register ("données brutes"),
+  1963-2019. 1963 is an estimate; deaths 1973 are not printed. ONS corrects the register for
+  under-registration in Tableau 2 (rounded), which is not read.

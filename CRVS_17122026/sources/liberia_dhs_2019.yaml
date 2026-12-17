@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/liberia.yaml).
+country: Liberia
+iso3: LBR
+indicator: CRVS
+survey: "Liberia DHS 2019"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Liberia Institute of Statistics and Geo-Information Services (LISGIS), with Ministry of Health and ICF (The DHS Program)"
+publication_code: "Liberia Demographic and Health Survey 2019-20 (final report, 2021)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20240710032545id_/https://lisgis.gov.lr/admin_area/surveys/pdf/2024062540683822019-20%20FR362.pdf"
+  path: indicators/health/source_data/Liberia/liberia_dhs_2019_20_final_report.pdf
+
+parser: liberia_dhs_2019_birthreg
+geography: Total country
+
+notes: >
+  Table 2.11: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 66.3.

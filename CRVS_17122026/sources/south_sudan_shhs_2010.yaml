@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/south_sudan_shhs_2010.yaml).
+country: South_Sudan
+iso3: SSD
+indicator: CRVS
+survey: "South Sudan SHHS 2010"
+survey_type: household_survey
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "National Bureau of Statistics (NBS) and Ministry of Health of South Sudan; UNICEF"
+publication_code: "South Sudan Household Health Survey 2010 (SHHS 2), Final Report"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20240703132311id_/https://nbs.gov.ss/wp-content/uploads/2024/07/South-Sudan-2010-MICS_English.pdf"
+  path: indicators/health/source_data/South_Sudan/south_sudan_shhs_2010_final_report.pdf
+
+parser: south_sudan_shhs_2010_birthreg
+geography: Total country
+
+notes: >
+  Table CP.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 35.4.

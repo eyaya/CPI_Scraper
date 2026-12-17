@@ -1,0 +1,20 @@
+country: Nigeria
+iso3: NGA
+indicator: CRVS
+survey: "nigeria demographic bulletin 2017"
+survey_type: civil_registration
+data_owner: civil_registration_authority
+tier: 3
+source_type: pdf
+agency: "National Bureau of Statistics (births: National Population Commission; marriages: state marriage registries)"
+publication_code: nigeria_demographic_bulletin_2017
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://www.nigerianstat.gov.ng/download/775"
+  save_as: nigeria_demographic_bulletin_2017.pdf
+  download_timeout: 300
+parser: nigeria_demographic_bulletin_2017
+geography: Total country
+notes: "Births registered at any age in 2016 by state, marriages 2014-2016. Deaths there come from state health ministries and are left out."

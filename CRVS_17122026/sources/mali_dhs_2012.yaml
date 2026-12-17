@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/mali_dhs_2012.yaml).
+country: Mali
+iso3: MLI
+indicator: CRVS
+survey: "Mali DHS 2012"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Cellule de Planification et de Statistique (CPS/SSDSPF), Institut National de la Statistique (INSTAT), INFO-STAT, with ICF International"
+publication_code: "Enquête Démographique et de Santé au Mali 2012-2013 (EDSM-V, final report, 2014)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.instat-mali.org/laravel-filemanager/files/shares/pub/eds5-12-13_pub.pdf"
+  path: indicators/health/source_data/Mali/mali_dhs_2012_final_report.pdf
+
+parser: mali_dhs_2012_birthreg
+geography: Total country
+
+notes: >
+  Table 16.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 84.3.

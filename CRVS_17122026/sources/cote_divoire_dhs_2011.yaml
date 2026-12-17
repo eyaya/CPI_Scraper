@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/cote_divoire_dhs_2011.yaml).
+country: Cote_dIvoire
+iso3: CIV
+indicator: CRVS
+survey: "Côte d'Ivoire DHS 2011"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INS), Ministère de la Santé et de la Lutte contre le Sida (MSLS), with ICF International (The DHS Program)"
+publication_code: "Enquête Démographique et de Santé et à Indicateurs Multiples 2011-2012 (EDS-MICS 2011-2012, final report, 2013)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20151113144009id_/http://www.ins.ci/EDS%20&%20MICS/EDS-MICS2011-2012_Rapport_Final.pdf"
+  path: indicators/health/source_data/Cote_dIvoire/cote_divoire_dhs_2011_final_report.pdf
+
+parser: cote_divoire_dhs_2011_birthreg
+geography: Total country
+
+notes: >
+  Table 19.1.2: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 65.0.

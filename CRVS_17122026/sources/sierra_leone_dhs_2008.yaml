@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/sierra_leone_dhs_2008.yaml).
+country: Sierra Leone
+iso3: SLE
+indicator: CRVS
+survey: "Sierra Leone DHS 2008"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Statistics Sierra Leone (SSL), with Ministry of Health and Sanitation and Macro International (MEASURE DHS)"
+publication_code: "Sierra Leone Demographic and Health Survey 2008 (final report, 2009)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20201116112120id_/https://www.statistics.sl/images/StatisticsSL/Documents/sierra_leone_demographic_and_health_survey_report_2008.pdf"
+  path: indicators/health/source_data/Sierra_Leone/sierra_leone_dhs_2008_final_report.pdf
+
+parser: sierra_leone_dhs_2008_birthreg
+geography: Total country
+
+notes: >
+  Table 2.13: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 50.9.

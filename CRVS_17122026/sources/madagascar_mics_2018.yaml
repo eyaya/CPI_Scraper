@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/madagascar_mics_2018.yaml).
+country: Madagascar
+iso3: MDG
+indicator: CRVS
+survey: "Madagascar MICS 2018"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INSTAT), with UNICEF (Global MICS Programme)"
+publication_code: "Enquête par grappes à indicateurs multiples - MICS Madagascar 2018, Rapport final"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.instat.mg/documents/upload/main/INSTAT_MICS-2018VF1_08-2019.pdf"
+  path: indicators/health/source_data/Madagascar/madagascar_mics_2018_final_report.pdf
+
+parser: madagascar_mics_2018_birthreg
+geography: Total country
+
+notes: >
+  Table PR.1.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 78.6.

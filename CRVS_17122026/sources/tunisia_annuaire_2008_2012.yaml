@@ -1,0 +1,20 @@
+country: Tunisia
+iso3: TUN
+indicator: CRVS
+survey: "tunisia annuaire 2008 2012"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique"
+publication_code: tunisia_annuaire_2008_2012
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire_2012.pdf"
+  save_as: tunisia_annuaire_2008_2012.pdf
+  download_timeout: 300
+parser: tunisia_annuaire_2008_2012
+geography: Total country
+notes: "Births 1994-2012, other events 2008-2012. Each year is read from the latest edition that prints it. Deaths are as registered; the 2019-2023 yearbook prints corrected deaths."

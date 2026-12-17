@@ -1,0 +1,27 @@
+country: Lesotho
+iso3: LSO
+indicator: CRVS
+survey: "Lesotho Vital Statistics Report 2022"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Bureau of Statistics (BOS) Lesotho"
+publication_code: "Lesotho Vital Statistics Report 2022"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://apai-crvs.uneca.org/sites/default/files/resourceuploads/lesotho-2022-vital-statistics-report.pdf"
+  save_as: lesotho_vsr_2022.pdf
+  download_timeout: 300
+
+parser: lesotho_vsr_2022
+geography: Total country
+
+notes: >
+  Births and deaths by year of occurrence 2018-2022 with completeness; 2022 by district.
+  DEATHS BY SEX ARE NOT READ: the report gives 7,537 as male deaths in Tables 3.5 and 5.2 and
+  as female deaths in Table 5.4.
+  Also marriages and divorces 2018-2022 with their crude rates.

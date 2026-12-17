@@ -1,0 +1,20 @@
+country: Angola
+iso3: AGO
+indicator: CRVS
+survey: "angola anuario social 2022"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Instituto Nacional de Estatística (from the Ministry of Justice and Human Rights)"
+publication_code: angola_anuario_social_2022
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://www.ine.gov.ao/Arquivos/arquivosCarregados/Carregados/Publicacao_638734024815201396.pdf"
+  save_as: angola_anuario_social_2022.pdf
+  download_timeout: 300
+parser: angola_anuario_social_2022
+geography: Total country
+notes: "Births entered in the register at any age, 2017-2019. These are registration campaigns, not the births of the year."

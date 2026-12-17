@@ -1,0 +1,26 @@
+# Read in place from the yearbook another indicator retains (provenance:
+# indicators/education/sources/kenya_abstract_2013.yaml).
+country: Kenya
+iso3: KEN
+indicator: CRVS
+survey: "Kenya Civil Registration Services"
+survey_type: civil_registration
+data_owner: civil_registration_authority
+tier: 3
+source_type: pdf
+agency: "Kenya National Bureau of Statistics (KNBS)"
+publication_code: "Statistical Abstract 2013, Tables 7(b) and 7(c)"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.knbs.or.ke/wp-content/uploads/2023/09/2013-Statistical-Abstract.pdf"
+  path: "indicators/gdp/source_data/Kenya/KNBS_Statistical_Abstract_2013.pdf"
+
+parser: kenya_crs_2010_2012
+geography: "Total country"
+
+notes: >
+  Births and deaths registered by county, and the coverage rates CRS publishes. Table 7(d),
+  births by place of occurrence, is NOT read: its 2010 column adds up to the 2012 total.

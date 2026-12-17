@@ -1,0 +1,20 @@
+country: Djibouti
+iso3: DJI
+indicator: CRVS
+survey: "djibouti annuaire 2012"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Direction de la Statistique et des Etudes Démographiques"
+publication_code: djibouti_annuaire_2012
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "http://www.ministere-finances.dj/Annuaire2012Ver02102012-Correct3.pdf"
+  save_as: djibouti_annuaire_2012.pdf
+  download_timeout: 300
+parser: djibouti_annuaire_2012
+geography: Djibouti-ville
+notes: "Djibouti-ville only: births 2000-2010, deaths 2000-2011, marriages and divorces 2004-2009."

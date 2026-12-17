@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/gambia_mics_2005.yaml).
+country: Gambia
+iso3: GMB
+indicator: CRVS
+survey: "Gambia MICS 2005"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Gambia Bureau of Statistics (GBoS), with DoSBSE, DoSHSW, NaNA and other national bodies; UNICEF and World Bank"
+publication_code: "The Gambia Multiple Indicator Cluster Survey 2005/2006 Report"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.gbosdata.org/downloads-file/225-the-gambia-multiple-indicator-cluster-survey-3"
+  path: indicators/health/source_data/Gambia/gambia_mics_2005_final_report.pdf
+
+parser: gambia_mics_2005_birthreg
+geography: Total country
+
+notes: >
+  Table CP.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 55.1.

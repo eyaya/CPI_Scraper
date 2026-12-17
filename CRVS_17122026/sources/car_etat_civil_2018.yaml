@@ -1,0 +1,26 @@
+# Read in place from the yearbook another indicator retains (provenance:
+# indicators/education/sources/central_african_republic_annuaire_2018_2021.yaml).
+country: Central_African_Republic
+iso3: CAF
+indicator: CRVS
+survey: "Central African Republic civil registration"
+survey_type: civil_registration
+data_owner: civil_registration_authority
+tier: 3
+source_type: pdf
+agency: "Institut Centrafricain des Statistiques et des Etudes Economiques et Sociales (ICASEES)"
+publication_code: "Annuaire statistique 2018-2021, Tableau 123"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://icasees.org/index.php/publications/liste-des-publications/annuaire-statistique-2018-2021-vf/download"
+  path: "indicators/education/source_data/Central_African_Republic/central_african_republic_annuaire_statistique_2018_2021.pdf"
+
+parser: car_etat_civil_2018
+geography: "Bangui, Bimbo and Bégoua"
+
+notes: >
+  Three town halls only, 2018. NOT national. Bangui prints 0 deaths, i.e. none reported; the
+  total is flagged.

@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/congo_mics_2014.yaml).
+country: Congo
+iso3: COG
+indicator: CRVS
+survey: "Congo MICS 2014"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INS), with UNICEF (Global MICS Programme)"
+publication_code: "Enquête par grappes à indicateurs multiples MICS5 Congo 2014-2015, Rapport final"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20240711232314id_/https://ins-congo.cg/download/congo-2014-15-mics/?wpdmdl=4137&refresh=668f04a1ce7c31720648865"
+  path: indicators/health/source_data/Congo/congo_mics_2014_final_report.pdf
+
+parser: congo_mics_2014_birthreg
+geography: Total country
+
+notes: >
+  Table CP.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 95.9.

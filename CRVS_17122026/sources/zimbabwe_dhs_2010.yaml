@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/zimbabwe_dhs_2010.yaml).
+country: Zimbabwe
+iso3: ZWE
+indicator: CRVS
+survey: "Zimbabwe DHS 2010"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Zimbabwe National Statistics Agency (ZIMSTAT), with ICF International (MEASURE DHS)"
+publication_code: "Zimbabwe Demographic and Health Survey 2010-11 (final report, March 2012)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20150909172425id_/http://www.zimstat.co.zw/dmdocuments/Census/ZDHS2011/ZDHS2011.pdf"
+  path: indicators/health/source_data/Zimbabwe/zimbabwe_dhs_2010_final_report.pdf
+
+parser: zimbabwe_dhs_2010_birthreg
+geography: Total country
+
+notes: >
+  Table 2.9: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 48.8.

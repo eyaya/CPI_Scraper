@@ -1,0 +1,20 @@
+country: Zambia
+iso3: ZMB
+indicator: CRVS
+survey: "zambia vsr 2016"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Zambia Statistics Agency"
+publication_code: zambia_vsr_2016
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://www.zamstats.gov.zm/wp-content/uploads/2023/12/2016-VITAL-Statstics-Report.pdf"
+  save_as: zambia_vsr_2016.pdf
+  download_timeout: 300
+parser: zambia_vsr_2016
+geography: Total country
+notes: "Birth completeness 2013-2016 and deaths 2016 by province. Births 2013-2017 are held from the 2017 report."

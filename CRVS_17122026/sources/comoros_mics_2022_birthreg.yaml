@@ -1,0 +1,19 @@
+country: Comoros
+iso3: COM
+indicator: CRVS
+survey: "Comoros MICS 2022"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique et des Etudes Economiques et Démographiques (INSEED), with UNICEF"
+publication_code: comoros_mics_2022_birthreg
+frequency: ad_hoc
+verify_ssl: false
+discover:
+  method: shared_copy
+  url: "http://web.archive.org/web/20241030035557id_/https://www.inseed-comores.org/wp-content/uploads/2024/02/Comoros-2022-MICS_French.pdf"
+  path: indicators/education/source_data/Comoros/comoros_mics_2022_final_report.pdf
+parser: comoros_mics_2022_birthreg
+geography: Total country
+notes: "Table PR.1.1. Read in place from the report the education indicator retains. CROSS-CHECK: registered 95.1."

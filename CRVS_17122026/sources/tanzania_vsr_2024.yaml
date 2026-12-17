@@ -1,0 +1,20 @@
+country: Tanzania
+iso3: TZA
+indicator: CRVS
+survey: "tanzania vsr 2024"
+survey_type: civil_registration
+data_owner: civil_registration_authority
+tier: 3
+source_type: pdf
+agency: "Registration Insolvency and Trusteeship Agency (RITA)"
+publication_code: tanzania_vsr_2024
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/2025id_/https://rita.go.tz/files/pages/documents/Tanzania_Vital_Statistics_Report_June_2024.pdf"
+  save_as: tanzania_vsr_2024.pdf
+  download_timeout: 300
+parser: tanzania_vsr_2024
+geography: Mainland Tanzania
+notes: "Mainland Tanzania 2020-2023. The chart of marriages (Figure 7.1) repeats the chart of divorces, so marriages are read from the text, which gives 2021-2023."

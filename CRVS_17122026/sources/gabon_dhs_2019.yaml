@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/gabon.yaml).
+country: Gabon
+iso3: GAB
+indicator: CRVS
+survey: "Gabon DHS 2019"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Direction Générale de la Statistique (DGS, now INSTAT Gabon), Ministère de la Santé, with ICF (The DHS Program) -- copy from The DHS Program (fallback)"
+publication_code: "Enquête Démographique et de Santé du Gabon (EDSG-III) 2019-2021 (rapport final, 2023)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://dhsprogram.com/pubs/pdf/FR371/FR371.pdf"
+  path: indicators/health/source_data/Gabon/gabon_dhs_2019_final_report.pdf
+
+parser: gabon_dhs_2019_birthreg
+geography: Total country
+
+notes: >
+  Table 18.2: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 95.7.

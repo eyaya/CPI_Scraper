@@ -1,0 +1,20 @@
+country: Tunisia
+iso3: TUN
+indicator: CRVS
+survey: "tunisia annuaire 2003 2007"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique"
+publication_code: tunisia_annuaire_2003_2007
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://www.ins.tn/sites/default/files-ftp3/files/publication/pdf/anunaire-2007.pdf"
+  save_as: tunisia_annuaire_2003_2007.pdf
+  download_timeout: 300
+parser: tunisia_annuaire_2003_2007
+geography: Total country
+notes: "Births 1989-1993, other events 2003-2007. Each year is read from the latest edition that prints it. Deaths are as registered; the 2019-2023 yearbook prints corrected deaths."

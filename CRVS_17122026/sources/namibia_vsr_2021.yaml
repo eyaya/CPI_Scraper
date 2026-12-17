@@ -1,0 +1,27 @@
+country: Namibia
+iso3: NAM
+indicator: CRVS
+survey: "Namibia Vital Statistics Report 2018-2021"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Namibia Statistics Agency (NSA)"
+publication_code: "Namibia Vital Statistics Report 2018-2021"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://apai-crvs.uneca.org/sites/default/files/resourceuploads/namibia-vital-statistics-report-2024.pdf"
+  save_as: namibia_vsr_2021.pdf
+  download_timeout: 300
+
+parser: namibia_vsr_2021
+geography: Total country
+
+notes: >
+  Births and deaths by sex 2018-2021, both by year of occurrence and by year of registration.
+  Regional annex tables are printed sideways and not read.
+  Also marriages 1990-2021 by type of contract, infant deaths by sex and deaths by age and sex
+  2018-2021.

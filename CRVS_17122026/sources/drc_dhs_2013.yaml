@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/drc_dhs_2013.yaml).
+country: DR_Congo
+iso3: COD
+indicator: CRVS
+survey: "DR Congo DHS 2013"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Ministère du Plan (MPSMRM) and Ministère de la Santé Publique, with the INS and ICF International"
+publication_code: "Enquête Démographique et de Santé en RDC 2013-2014 (EDS-RDC II, final report, 2014)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20150821015132id_/http://www.ins-rdc.org/sites/default/files/eds%202013_2014.pdf"
+  path: indicators/health/source_data/DR_Congo/drc_dhs_2013_14_final_report.pdf
+
+parser: drc_dhs_2013_birthreg
+geography: Total country
+
+notes: >
+  Table 19.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 24.6.

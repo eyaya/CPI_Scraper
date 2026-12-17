@@ -1,0 +1,142 @@
+3694 files; errors 1
+  ERR indicators\labour\source_data\Mozambique\Relatorio_IOF_2022.pdf EmptyFileError("Cannot open empty file: filename='C:/Users/peter/OneDrive - Smart Workplac
+HEALTH reports 239 with numeric birth-reg page 169 countries 46
+  Angola 2 angola_dhs_2015_final_report.pdf:[8, 18, 363]; angola_dhs_2023_final_report.pdf:[11, 681]
+  Benin 6 benin_dhs_2001_final_report.pdf:[3, 38, 39, 325]; benin_dhs_2006_final_report.pdf:[8, 321, 407, 432]; benin_dhs_2011_final_report.pdf:[12, 340, 476]; benin_mics_2014_final_report.pdf:[6, 9, 11, 20, 136, 212]; benin_dhs_2017_final_report.pdf:[19]; benin_mics_2021_final_report.pdf:[12, 41, 112, 206, 315, 316]
+  Botswana 1 botswana_phc_2022_analytical_report_vol3.pdf:[114, 115]
+  Burkina_Faso 4 burkina_faso_dhs_2003_final_report.pdf:[389]; burkina_faso_mics_2006_final_report.pdf:[6, 145, 177, 178, 179, 196]; burkina_faso_dhs_2010_final_report.pdf:[436]; burkina_faso_dhs_2021_final_report.pdf:[5, 13, 569, 572, 574, 576]
+  Burundi 3 burundi_mics_2005_final_report.pdf:[6, 10, 95, 176, 177, 178]; burundi_dhs_2010_final_report.pdf:[9, 14, 43, 44, 292, 331]; burundi_dhs_2016_final_report.pdf:[9, 19]
+  Cabo_Verde 1 cabo_verde_dhs_2018_final_report.pdf:[373]
+  Cameroon 3 cameroon_dhs_2011_final_report.pdf:[9, 18, 384, 480]; cameroon_dhs_2018_final_report.pdf:[5, 11, 66, 68]; cameroon_mics_2014_final_report.pdf:[24, 40, 234, 398]
+  Central_African_Republic 1 central_african_republic_mics_2018_final_report.pdf:[6, 12, 45, 157, 341, 483]
+  Chad 4 chad_dhs_2004_final_report.pdf:[7, 57, 349]; chad_mics_2010_final_report.pdf:[24, 226, 227, 304, 306, 308]; chad_dhs_2014_final_report.pdf:[10, 20, 414, 415, 562]; chad_mics_2019_final_report.pdf:[6, 10, 43, 359, 360, 538]
+  Comoros 1 comoros_dhs_2012_final_report.pdf:[7, 13, 244, 348]
+  Congo 3 congo_dhs_2005_final_report.pdf:[10, 50, 300]; congo_dhs_2011_12_final_report.pdf:[18, 302, 384]; congo_mics_2014_final_report.pdf:[20, 40, 286, 453, 540]
+  Cote_dIvoire 4 cote_divoire_ais_2005_final_report.pdf:[30, 262]; cote_divoire_dhs_2011_final_report.pdf:[18, 394, 396, 502]; cote_divoire_mics_2006_final_report.pdf:[112, 138, 139, 140, 141, 142]; cote_divoire_mics_2016_final_report.pdf:[8, 13, 164, 165, 320]
+  DR_Congo 4 drc_dhs_2007_final_report.pdf:[294, 412]; drc_dhs_2013_14_final_report.pdf:[15, 17, 98, 358, 466, 609]; drc_mics_2017_final_report.pdf:[8, 9, 35, 127, 128, 285]; drc_dhs_2023_24_final_report.pdf:[10, 24, 597, 600, 603, 606]
+  Djibouti 1 djibouti_edim_2006_final_report.pdf:[9, 10, 18, 56, 77, 136]
+  Equatorial_Guinea 1 equatorial_guinea_dhs_2011_final_report.pdf:[49]
+  Eswatini 4 eswatini_dhs_2006_final_report.pdf:[11, 50, 51]; eswatini_mics_2010_final_report.pdf:[7, 14, 184, 185, 296, 298]; eswatini_mics_2014_final_report.pdf:[10, 16, 19, 23, 196, 373]; eswatini_mics_2021_final_report.pdf:[10, 302, 415, 417, 419, 421]
+  Ethiopia 3 ethiopia_dhs_2005_final_report.pdf:[3, 10, 55]; ethiopia_dhs_2016_final_report.pdf:[4, 10, 46, 47, 59]; ethiopia_dhs_2024_25_final_report.pdf:[5, 11, 55, 68, 504, 506]
+  Gabon 3 gabon_dhs_2000_final_report.pdf:[12, 169, 170, 313]; gabon_dhs_2012_final_report.pdf:[9, 17, 336, 425]; gabon_dhs_2019_final_report.pdf:[9, 19]
+  Gambia 5 gambia_dhs_2013_final_report.pdf:[5, 11, 40, 41]; gambia_mics_2005_final_report.pdf:[11, 14, 156, 184, 186, 188]; gambia_mics_2010_final_report.pdf:[7, 174, 175, 229, 231, 233]; gambia_dhs_2019_20_final_report.pdf:[5, 11, 59]; gambia_mics_2018_final_report.pdf:[38, 347, 459, 461, 463, 465]
+  Ghana 7 ghana_dhs_2003_final_report.pdf:[403]; ghana_dhs_2008_final_report.pdf:[10, 57, 58]; ghana_dhs_2014_final_report.pdf:[5, 11, 46, 47]; ghana_mics_2006_final_report.pdf:[5, 10, 110, 158, 160, 162]; ghana_mics_2011_final_report.pdf:[5, 6, 10, 15, 125, 178]; ghana_mics_2017_final_report.pdf:[9, 13, 41, 280, 365, 367]; ghana_dhs_2022_final_report.pdf:[5, 11, 52, 63, 439, 442]
+  Guinea 5 guinea_dhs_2005_final_report.pdf:[83, 371]; guinea_dhs_2012_final_report.pdf:[8, 15, 360, 458]; guinea_dhs_2018_final_report.pdf:[5, 11]; guinea_mics_2016_final_report.pdf:[11, 20, 273, 403]; guinea_dhs_2024_final_report.pdf:[10, 24, 528, 531, 534, 536]
+  Guinea_Bissau 4 guinea_bissau_mics_2006_final_report.pdf:[6, 11, 163, 198, 199, 200]; guinea_bissau_mics_2010_final_report.pdf:[3, 7, 131, 194, 196, 198]; guinea_bissau_mics_2014_final_report.pdf:[7, 10, 11, 122, 194, 203]; guinea_bissau_mics_2018_final_report.pdf:[470, 471, 646, 649, 652, 655]
+  Kenya 7 kenya_bungoma_mics_2013_final_report.pdf:[9, 14, 17, 176, 280]; kenya_dhs_2003_final_report.pdf:[6, 13, 173, 174]; kenya_dhs_2008_09_final_report.pdf:[4, 10, 51, 52, 349, 351]; kenya_dhs_2014_final_report.pdf:[4, 10, 49, 50, 432, 434]; kenya_dhs_2022_main_report_vol1.pdf:[5, 11, 12, 80]; kenya_turkana_mics_2013_final_report.pdf:[9, 14, 17, 174, 278]; kenya_dhs_2025_26_final_report.pdf:[3, 9, 10, 49, 67, 68]
+  Lesotho 3 lesotho_dhs_2004_final_report.pdf:[128, 129]; lesotho_dhs_2009_final_report.pdf:[5, 10, 49]; lesotho_mics_2018_final_report.pdf:[9, 33, 183, 267, 268, 269]
+  Liberia 3 liberia_dhs_2007_final_report.pdf:[5, 11, 48]; liberia_dhs_2013_final_report.pdf:[5, 11, 46, 47]; liberia_dhs_2019_20_final_report.pdf:[5, 11, 68]
+  Madagascar 4 madagascar_dhs_2008_final_report.pdf:[89, 389]; madagascar_dhs_2003_final_report.pdf:[14, 175, 176, 371]; madagascar_dhs_2021_final_report.pdf:[5, 11, 54]; madagascar_mics_2018_final_report.pdf:[7, 13, 17, 26, 110, 275]
+  Malawi 4 malawi_dhs_2000_final_report.pdf:[57]; malawi_dhs_2015_final_report.pdf:[4, 10, 17, 46, 57, 344]; malawi_dhs_2024_final_report.pdf:[5, 11, 21, 67, 435, 438]; malawi_mics_2019_final_report.pdf:[11, 45, 323, 324, 462, 465]
+  Mali 5 mali_dhs_2001_final_report.pdf:[77, 380]; mali_dhs_2006_final_report.pdf:[7, 300]; mali_dhs_2012_final_report.pdf:[9, 16, 97, 296, 482]; mali_dhs_2018_final_report.pdf:[5, 11]; mali_dhs_2023_final_report.pdf:[5, 11, 575, 578, 581, 584]
+  Mauritania 4 mauritania_dhs_2000_final_report.pdf:[11, 139, 306]; mauritania_mics_2011_final_report.pdf:[4, 9, 154, 207, 209, 211]; mauritania_mics_2015_final_report.pdf:[9, 21, 218, 219, 340]; mauritania_dhs_2019_21_final_report.pdf:[5, 11]
+  Mozambique 4 mozambique_ids_2011_relatorio_final.pdf:[5, 9, 49]; mozambique_mics_2008_final_report.pdf:[6, 12, 127]; mozambique_imasida_2015_relatorio_final.pdf:[5, 11, 49, 62, 341, 342]; mozambique_ids_2022_23_relatorio_final.pdf:[3, 11]
+  Namibia 2 namibia_dhs_2000_final_report.pdf:[5, 9, 146, 258]; namibia_dhs_2013_final_report.pdf:[5, 11, 42, 43]
+  Niger 2 niger_dhs_2006_final_report.pdf:[8, 297, 377]; niger_dhs_2012_final_report.pdf:[8, 16, 284, 399]
+  Nigeria 8 nigeria_dhs_2013_final_report.pdf:[5, 11, 48, 49, 50, 445]; nigeria_dhs_2008_final_report.pdf:[5, 12, 19, 57, 58, 59]; nigeria_mics_2007_final_report.pdf:[11, 106, 108, 109, 111, 112]; nigeria_mics_2011_final_report.pdf:[7, 11, 23, 211, 212, 305]; nigeria_dhs_2018_final_report.pdf:[5, 11, 42, 57, 75, 76]; nigeria_mics_2016_final_report.pdf:[10, 19, 240, 241, 440]; nigeria_dhs_2023_24_final_report.pdf:[5, 11, 73, 74, 
+  Rwanda 5 rwanda_dhs_2005_final_report.pdf:[9, 16, 51, 52, 309, 353]; rwanda_dhs_2010_final_report.pdf:[5, 11, 16, 53, 54, 322]; rwanda_dhs_2014_final_report.pdf:[4, 10, 17, 50, 51, 392]; rwanda_dhs_2019_final_report.pdf:[5, 11, 19, 63, 417]; rwanda_dhs_2025_final_report.pdf:[5, 11, 19, 62, 445, 447]
+  Sao_Tome_and_Principe 1 sao_tome_and_principe_dhs_2008_final_report.pdf:[58]
+  Senegal 9 senegal_dhs_2005_final_report.pdf:[405]; senegal_dhs_2014_tableaux.pdf:[5, 21]; senegal_dhs_2012_report.pdf:[4, 6, 35, 169]; senegal_dhs_2010_final_report.pdf:[342]; senegal_dhs_2015_final_report.pdf:[7, 14, 247, 331]; senegal_dhs_2016_final_report.pdf:[3, 7, 11, 62, 239, 337]; senegal_dhs_2018_final_report.pdf:[7, 13, 258]; senegal_dhs_2017_final_report.pdf:[6, 14]; senegal_dhs_2023_tableaux.pdf:[275, 278, 280, 282,
+  Sierra_Leone 5 sierra_leone_dhs_2008_final_report.pdf:[5, 11, 63]; sierra_leone_dhs_2013_final_report.pdf:[5, 11, 48, 49]; sierra_leone_mics_2010_final_report.pdf:[6, 11, 121, 164, 165, 166]; sierra_leone_dhs_2019_final_report.pdf:[3, 9, 66]; sierra_leone_mics_2017_final_report.pdf:[10, 30, 260, 261, 351, 353]
+  Somalia 1 somalia_shds_2020_final_report.pdf:[18, 76, 356, 359]
+  South_Sudan 1 south_sudan_shhs_2010_final_report.pdf:[12, 25, 153, 198, 200, 202]
+  Sudan 2 sudan_shhs_2006_final_report.pdf:[9, 11, 18, 22, 132, 215]; sudan_mics_2014_final_report.pdf:[11, 14, 17, 20, 37, 220]
+  Tanzania 7 tanzania_ais_2003_04_final_report.pdf:[5, 8]; tanzania_ais_2007_08_final_report.pdf:[4, 8, 42, 43]; tanzania_ais_2011_12_final_report.pdf:[5, 9, 43]; tanzania_dhs_2004_05_final_report.pdf:[5, 167]; tanzania_dhs_2010_final_report.pdf:[9, 53, 54]; tanzania_dhs_mis_2015_16_final_report_FR321.pdf:[5, 11, 64, 78, 493, 496]; tanzania_dhs_mis_2022_final_report.pdf:[5, 11, 73, 653, 656, 659]
+  Togo 5 togo_mics_2000_final_report.pdf:[124, 125]; togo_mics_2006_final_report.pdf:[6, 11, 19, 168, 217, 218]; togo_mics_2010_final_report.pdf:[8, 182]; togo_dhs_2013_final_report.pdf:[8, 16, 207, 333, 438, 439]; togo_mics_2017_final_report.pdf:[5, 29, 317, 318, 430, 432]
+  Tunisia 2 tunisia_mics_2011_final_report.pdf:[10, 108, 142, 143, 144, 145]; tunisia_mics_2018_final_report.pdf:[10, 36, 105, 203, 287, 288]
+  Uganda 4 uganda_dhs_2000_01_final_report.pdf:[13, 162, 348]; uganda_dhs_2006_final_report.pdf:[4, 12, 53, 54]; uganda_dhs_2011_final_report.pdf:[5, 11, 41, 42]; uganda_dhs_2016_final_report.pdf:[5, 11, 49, 63]
+  Zambia 4 zambia_dhs_2007_final_report.pdf:[5, 12, 59, 60]; zambia_dhs_2013_final_report.pdf:[5, 11, 48]; zambia_dhs_2018_final_report.pdf:[5, 11, 62]; zambia_dhs_2024_final_report.pdf:[5, 11, 54, 62, 457, 460]
+  Zimbabwe 7 zimbabwe_dhs_2005_final_report.pdf:[10, 47]; zimbabwe_dhs_2010_final_report.pdf:[5, 11, 39, 40]; zimbabwe_mics_2009_final_report.pdf:[5, 9, 18, 25, 147, 193]; zimbabwe_dhs_2023_final_report.pdf:[4, 11, 36, 49]; zimbabwe_dhs_2015_final_report.pdf:[5, 11, 56]; zimbabwe_mics_2014_final_report.pdf:[20, 23, 34, 254]; zimbabwe_mics_2019_final_report.pdf:[10, 33, 255, 391, 393, 395]
+NO birth-reg table page: 70 botswana_bais_v_2021_report.pdf; botswana_bais_iii_2008_statistical_report.pdf; burkina_faso_mis_2014_final_report.pdf; burkina_faso_mis_2017_final_report.pdf; cabo_verde_dhs_2005_final_report.pdf; cameroon_dhs_2004_final_report.pdf; cameroon_mis_2022_final_report.pdf; cote_divoire_dhs_2021_final_report.pdf; eritrea_dhs_2002_final_report.pdf; eritrea_ephs_2010_final_report.pdf; ethiopia_dhs_2000_final_report.pdf; ethiopia_dhs_2011_final_report.pdf; ethiopia_mdhs_2014_report.pdf; ethiopia_mdhs_2019_final_report.pdf; ghana_glss_2005_report.pdf; ghana_glss_2012_report.pdf; ghana_glss_2016_report.pdf; ghana_gmhs_2017_report.pdf; ghana_mis_2016_final_report.pdf; ghana_mis_2019_final_report.pdf; ghana_phc_2010_disability_monograph.pdf; ghana_phc_2021_vol3f_difficulty.pdf; ghana_phc_2010_national_analytical_report.pdf; guinea_mis_2021_final_report.pdf; guinea_bissau_mics_2000_final_report.pdf; kenya_mis_2010_final_report.pdf; kenya_mis_2015_final_report.pdf; kenya_mis_2020_final_report.pdf; liberia_mis_2009_final_report.pdf; liberia_mis_2011_final_report.pdf; liberia_mis_2016_final_report.pdf; liberia_mis_2022_final_report.pdf; malawi_census_2008_disability.pdf; malawi_census_2018_disability.pdf; malawi_dhs_2004_final_report.pdf; malawi_dhs_2010_final_report.pdf; malawi_ihs_2004_report.pdf; malawi_ihs_2016_report.pdf; malawi_ihs_2010_report.pdf; malawi_ihs_2024_report.pdf; malawi_ihs_2019_report.pdf; malawi_mics_2006_final_report.pdf; malawi_mics_2013_final_report.pdf; mali_mis_2015_final_report.pdf; mali_mis_2021_final_report.pdf; morocco_rgph_2024_handicap_report.pdf; mozambique_ids_2003_relatorio_final.pdf; mozambique_imasida_2015_relatorio_suplementar.pdf; mozambique_insida_2009_relatorio_final.pdf; niger_mis_2021_final_report.pdf; nigeria_dhs_2003_final_report.pdf; niger_enafeme_2021_final_report.pdf; nigeria_mis_2010_final_report.pdf; nigeria_mis_2015_final_report.pdf; nigeria_mis_2021_final_report.pdf; rwanda_dhs_2007_final_report.pdf; rwanda_mis_2023_final_report.pdf; senegal_dhs_2019_kir.pdf; seychelles_phc_2022_functional_limitation_report.pdf; senegal_mis_2020_final_report.pdf; sierra_leone_mis_2013_final_report.pdf; sierra_leone_mis_2016_final_report.pdf; south_africa_dhs_2016_final_report.pdf; tanzania_mis_2017_final_report.pdf; uganda_mis_2009_final_report.pdf; uganda_mis_2014_15_final_report.pdf; uganda_mis_2018_19_final_report.pdf; uganda_mis_2024_25_final_report.pdf; zambia_dhs_2001_final_report.pdf; uganda_dhs_2022_final_report.pdf
+
+ADMIN candidates (non-health), pages with >=40 numbers
+  Algeria | population | CH1_Demographie1962_2020Fr.pdf | {'civil': [5, 6, 7, 8, 9, 10, 11]}
+  Angola | education | angola_censo_2014_resultados_definitivos.pdf | {'birth_reg': [16, 47, 79, 80, 85, 135, 136], 'civil': [5, 47]}
+  Angola | mpi | angola_ipm_2020.pdf | {'birth_reg': [20, 59], 'civil': [8, 20, 28, 29, 31, 32, 37]}
+  Benin | unemployment | benin_eriesi_2018.pdf | {'completeness': [52]}
+  Botswana | mpi | botswana_pilot_mpi_2021.pdf | {'civil': [16, 29, 30]}
+  Botswana | population | botswana_projections_2011_2026.pdf | {'death_reg': [25, 100], 'civil': [25, 101], 'completeness': [100]}
+  Burkina_Faso | education | burkina_annuaire_statistique_2024.pdf | {'civil': [20, 43]}
+  Burundi | labour | 01M0WF6F346CZ0KBK8A07YJVSP.pdf | {'civil': [198]}
+  Burundi | poverty | ECVMB_2013-2014_Profil_pauvrete.pdf | {'civil': [83]}
+  Burundi | public_debt | INSBU_Annuaire_2021.pdf | {'civil': [200]}
+  Central_African_Republic | education | central_african_republic_annuaire_statistique_2016.pdf | {'death_reg': [82], 'civil': [4, 8, 82, 130], 'marriage': [82]}
+  Central_African_Republic | education | central_african_republic_annuaire_statistique_2017.pdf | {'death_reg': [79], 'civil': [9, 79, 136], 'marriage': [79]}
+  Central_African_Republic | education | central_african_republic_annuaire_statistique_2018_2021.pdf | {'civil': [4]}
+  Comoros | education | comoros_mics_2022_final_report.pdf | {'birth_reg': [9, 40, 131, 298, 423, 425, 427], 'completeness': [11, 12, 46, 440, 441, 442, 443]}
+  Comoros | population | RGPH2017_Etat_et_Structure_de_la_population.pdf | {'civil': [26]}
+  Comoros | population | RGPH2017_Theme0_Resultats_globaux.pdf | {'civil': [55]}
+  Congo | education | congo_annuaire_statistique_2012.pdf | {'civil': [7, 45, 46, 47, 48, 58, 59], 'marriage': [117, 224]}
+  Congo | education | congo_annuaire_statistique_2014.pdf | {'civil': [9, 47, 48, 49, 50, 60, 61], 'marriage': [132, 248]}
+  Congo | population | INS_Congo_Annuaire_2010.pdf | {'civil': [41, 42, 50, 51, 52, 53, 54], 'marriage': [77, 175]}
+  Congo | ppi | ASN-CH28-Statistiques-des-Prix.pdf | {'civil': [25]}
+  Cote_dIvoire | population | INS_RGPH2014_Rapport_global.pdf | {'birth_reg': [87, 88, 89, 149], 'civil': [35, 87, 88, 89, 145, 149]}
+  Cote_dIvoire | poverty | ci_env2011.pdf | {'civil': [5, 30, 31]}
+  DR_Congo | education | drc_ins_annuaire_statistique_2020.pdf | {'birth_reg': [11, 97, 98, 99], 'death_reg': [12, 90, 107], 'civil': [11, 12, 97, 98, 99, 107, 108], 'marriage': [12, 108, 109]}
+  DR_Congo | labour | INS_RDC_Enquete_123_2012_Rapport_global.pdf | {'civil': [56, 57]}
+  DR_Congo | population | INS_RDC_Annuaire_statistique_2015.pdf | {'birth_reg': [11, 138, 140], 'death_reg': [12, 141], 'civil': [12, 141], 'marriage': [12, 150]}
+  DR_Congo | poverty | EGI-ODD-2020-Rapport-final.pdf | {'civil': [86, 87]}
+  Djibouti | gdp | Annuaire Statistique 2025.pdf | {'birth_reg': [5, 30], 'death_reg': [5, 31], 'civil': [3], 'marriage': [5, 32]}
+  Djibouti | gdp | Annuaire_Statistique_E2024_VF.pdf | {'birth_reg': [6, 31], 'death_reg': [6, 32], 'civil': [4], 'marriage': [6, 33, 34]}
+  Djibouti | population | Annuaire_Statistique_2023.pdf | {'birth_reg': [6, 35], 'death_reg': [6, 36], 'civil': [4], 'marriage': [6, 37, 38], 'completeness': [51]}
+  Djibouti | population | Tome 1_Etat et structure de la population_18112025.pdf | {'birth_reg': [77, 144, 146], 'civil': [77, 78, 114, 115, 116, 117, 118], 'completeness': [146]}
+  Djibouti | public_debt | Annuaire_Statistique_2018.pdf | {'birth_reg': [5, 35], 'death_reg': [5, 36], 'civil': [3], 'marriage': [5, 37], 'completeness': [52]}
+  Djibouti | public_debt | Annuaire_Statistique_2022.pdf | {'birth_reg': [6, 35], 'death_reg': [6, 36], 'civil': [4], 'marriage': [6, 37, 38], 'completeness': [51]}
+  Djibouti | trade | Annuaire_Statistique_2017.pdf | {'birth_reg': [6, 37], 'death_reg': [6, 38], 'civil': [3], 'marriage': [6, 39], 'completeness': [54]}
+  Egypt | poverty | capmas_egypt_in_figures_2019.pdf | {'civil': [41, 42, 43, 44, 45, 46, 47]}
+  Egypt | poverty | capmas_egypt_in_figures_2020.pdf | {'civil': [40, 41, 42, 43, 44, 45, 46]}
+  Egypt | poverty | capmas_egypt_in_figures_2024.pdf | {'civil': [41, 42, 43, 44, 45, 46, 47]}
+  Eswatini | population | CSO_Eswatini_Population_Projections_2017_2038.pdf | {'civil': [8, 10, 21, 29]}
+  Gabon | education | gabon_annuaire_statistique_2001_2007.pdf | {'birth_reg': [100], 'death_reg': [4, 113, 114, 115]}
+  Gabon | education | gabon_rgpl_2013_resultats_globaux.pdf | {'civil': [33, 61]}
+  Gabon | gdp | Annuaire_statistique_Gabon_2004-2008.pdf | {'birth_reg': [95], 'death_reg': [106, 107]}
+  Gabon | population | INSTAT_Annuaire_Gabon_2016-2020.pdf | {'birth_reg': [33], 'death_reg': [33], 'civil': [3, 29, 33], 'marriage': [33]}
+  Guinea | education | guinea_ins_annuaire_statistique_2021.pdf | {'death_reg': [24, 34], 'civil': [34]}
+  Guinea | population | RGPH3_etat_structure.pdf | {'civil': [6, 7, 11, 79, 80, 102]}
+  Kenya | gdp | KNBS_Statistical_Abstract_2013.pdf | {'birth_reg': [10, 41, 43, 44], 'death_reg': [10, 42], 'civil': [10, 39]}
+  Kenya | gdp | KNBS_Statistical_Abstract_2018.pdf | {'birth_reg': [19, 251], 'death_reg': [19, 252], 'civil': [19, 249, 250, 251, 252]}
+  Lesotho | population | Lesotho_Population_Projections_Report_2016_2036.pdf | {'civil': [25]}
+  Madagascar | population | madagascar_rgph3_tome1.pdf | {'civil': [70], 'completeness': [40]}
+  Madagascar | poverty | INSTAT_Epm04_01-2006.pdf | {'civil': [22]}
+  Madagascar | poverty | INSTAT_Epm10_08-2011.pdf | {'civil': [268]}
+  Mali | population | mali_rgph5_etat_structure.pdf | {'civil': [12, 47, 117, 125, 126, 127, 128], 'completeness': [125, 126, 127]}
+  Mauritania | mpi | ANSADE_Annuaire_Sociodemographique_2024.pdf | {'death_reg': [4, 17, 20], 'civil': [4], 'completeness': [87]}
+  Mauritania | poverty | ONS_Profil_Pauvrete_2000.pdf | {'civil': [57]}
+  Mauritania | poverty | ONS_Profil_Pauvrete_2008.pdf | {'civil': [103, 171, 172, 173]}
+  Mauritania | poverty | ONS_Profil_Pauvrete_2014.pdf | {'civil': [92, 154, 156]}
+  Namibia | education | namibia_phc_2011_main_report.pdf | {'birth_reg': [6, 35], 'death_reg': [44]}
+  Niger | education | niger_annuaire_statistique_2021_2025.pdf | {'completeness': [10]}
+  Niger | labour | niger_eriesi_2017.pdf | {'completeness': [171]}
+  Nigeria | education | nigeria_annual_abstract_2019.pdf | {'birth_reg': [8, 72, 73, 74, 75], 'civil': [5]}
+  Nigeria | population | NBS_Demographic_Bulletin_2020.pdf | {'birth_reg': [11], 'death_reg': [12], 'civil': [11]}
+  Nigeria | population | NBS_Demographic_Bulletin_2022.pdf | {'civil': [19]}
+  Sao_Tome_and_Principe | education | stp_mics_2014_final_report_en.pdf | {'birth_reg': [10, 16, 20, 40, 206]}
+  Sao_Tome_and_Principe | education | stp_mics_2019_final_report_pt.pdf | {'birth_reg': [7, 38, 209, 288, 290, 292, 294], 'completeness': [308, 311, 314]}
+  Sao_Tome_and_Principe | population | stp_projeccoes_demograficas_2012_2035.pdf | {'civil': [51, 52, 106]}
+  Senegal | population | senegal_rgph5_ch1.pdf | {'civil': [11, 18, 19, 58], 'completeness': [17]}
+  Senegal | poverty | sn_esps_2011_rapport.pdf | {'civil': [59]}
+  Seychelles | education | seychelles_phc_2010_report.pdf | {'civil': [41, 42]}
+  Seychelles | education | seychelles_statistical_abstract_1163_2020.pdf | {'birth_reg': [3, 19, 142], 'death_reg': [3, 24, 25], 'civil': [3, 142], 'marriage': [3, 34]}
+  Seychelles | education | seychelles_statistical_abstract_1604_2022.pdf | {'birth_reg': [2, 15, 135], 'death_reg': [2, 20, 21], 'civil': [2, 4, 135], 'marriage': [2, 30]}
+  Seychelles | education | seychelles_statistical_abstract_2007.pdf | {'birth_reg': [4, 20, 154], 'death_reg': [24, 25], 'civil': [4, 6, 14, 15, 16, 17, 18], 'marriage': [4, 32]}
+  Seychelles | education | seychelles_statistical_abstract_2014_2015.pdf | {'birth_reg': [3, 18, 141], 'death_reg': [3, 23, 24], 'civil': [3, 141], 'marriage': [3, 32]}
+  Seychelles | education | seychelles_statistical_abstract_283_2016.pdf | {'birth_reg': [3, 17, 144], 'death_reg': [3, 22, 23], 'civil': [3, 4, 144], 'marriage': [3, 31]}
+  Seychelles | education | seychelles_statistical_abstract_517_2017.pdf | {'birth_reg': [3, 17, 148], 'death_reg': [3, 22, 23], 'civil': [3, 4, 148], 'marriage': [3, 30]}
+  Seychelles | education | seychelles_statistical_abstract_771_2018.pdf | {'birth_reg': [3, 17, 151], 'death_reg': [3, 22, 23], 'civil': [3, 4, 151], 'marriage': [3, 32]}
+  Seychelles | education | seychelles_statistical_abstract_947_2019.pdf | {'birth_reg': [1, 15, 150], 'death_reg': [1, 20, 21], 'civil': [1, 2, 150], 'marriage': [1, 30]}
+  Sierra_Leone | poverty | sierra_leone_integrated_household_survey2018_report.pdf | {'death_reg': [138]}
+  Somalia | poverty | SIHBS_2022_report.pdf | {'civil': [18]}
+  South_Sudan | education | south_sudan_mics7_2025_key_findings.pdf | {'birth_reg': [17], 'civil': [24]}
+  Tanzania | education | tanzania_urt_profile_2022phc.pdf | {'birth_reg': [12, 62, 114]}
+  Tanzania | trade | en-1790933026-Statistical Abstract 2025.pdf | {'birth_reg': [6, 45], 'death_reg': [6, 46]}
+  Uganda | poverty | UBOS_Statistical_Abstract_2024.pdf | {'birth_reg': [77, 101], 'death_reg': [59, 101]}
+  Uganda | poverty | UNHS_2012_13_report.pdf | {'birth_reg': [6, 10, 162]}
+  Zambia | trade | Vol-202-2020-The-Monthly-January.pdf | {'civil': [39]}
+  Zambia | trade | Vol-214-2021-The-Monthly-January.pdf | {'civil': [47]}
+  Zambia | trade | Vol-238-of-2023-The-Monthly-January.pdf | {'civil': [49]}
+  Zambia | trade | Vol-263-of-2025-The-Monthly-February.pdf | {'civil': [51]}
+  Zambia | trade | Vol-274-of-2026-The_Monthly_January.pdf | {'civil': [45]}
+  Zambia | trade | Vol-283-of-2026-The-Monthly-October.pdf | {'civil': [58]}
+  Zambia | trade | Vol_250_of_2024_The_Monthly_January.pdf | {'civil': [45]}
+  Zambia | trade | Vol_261_of_2024_The_Monthly_December.pdf | {'civil': [43]}
+  Zimbabwe | education | zimbabwe_phc_2022_gender_thematic_report.pdf | {'birth_reg': [2, 5, 13, 29, 30, 84], 'death_reg': [3, 7], 'civil': [2, 29]}

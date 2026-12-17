@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/madagascar_dhs_2003.yaml).
+country: Madagascar
+iso3: MDG
+indicator: CRVS
+survey: "Madagascar DHS 2003"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INSTAT), with ORC Macro (MEASURE DHS)"
+publication_code: "Enquête Démographique et de Santé de Madagascar (EDSMD-III) 2003-2004 (rapport final, 2005)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.instat.mg/documents/upload/main/INSTAT_EDSMD-III_2003-2004_28-02-2005.pdf"
+  path: indicators/health/source_data/Madagascar/madagascar_dhs_2003_final_report.pdf
+
+parser: madagascar_dhs_2003_birthreg
+geography: Total country
+
+notes: >
+  Table 8.17: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 74.8.

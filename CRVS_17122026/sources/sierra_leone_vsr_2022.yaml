@@ -1,0 +1,20 @@
+country: Sierra Leone
+iso3: SLE
+indicator: CRVS
+survey: "sierra leone vsr 2022"
+survey_type: civil_registration
+data_owner: civil_registration_authority
+tier: 3
+source_type: pdf
+agency: "National Civil Registration Authority"
+publication_code: sierra_leone_vsr_2022
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://ncra.gov.sl/wp-content/uploads/2023/11/Sierra-Leone-VS-Report-2022-Final-2.pdf"
+  save_as: sierra_leone_vsr_2022.pdf
+  download_timeout: 300
+parser: sierra_leone_vsr_2022
+geography: Total country
+notes: "Births and deaths 2020-2022, marriages and divorces 2021-2022, districts for 2022."

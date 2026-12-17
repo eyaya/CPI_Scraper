@@ -1,0 +1,27 @@
+# Read in place from the yearbook another indicator retains (provenance:
+# indicators/population/sources/nigeria.yaml).
+country: Nigeria
+iso3: NGA
+indicator: CRVS
+survey: "Nigeria National Population Commission registration"
+survey_type: civil_registration
+data_owner: civil_registration_authority
+tier: 3
+source_type: pdf
+agency: "National Bureau of Statistics (NBS)"
+publication_code: "Demographic Statistics Bulletin 2020, Annex 2 and Table 9"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://nigerianstat.gov.ng/download/1241121"
+  path: "indicators/population/source_data/Nigeria/NBS_Demographic_Bulletin_2020.pdf"
+
+parser: nigeria_npc
+geography: "Total country"
+
+notes: >
+  Births by state and sector, deaths by sex, 2017-2019. Births count children of any age
+  registered in the year. Several states are blank, FCT repeats Benue line for line, and
+  recorded deaths (10,000-15,000 a year) are a fraction of those that occur.

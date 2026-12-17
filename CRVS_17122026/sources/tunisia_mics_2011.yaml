@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/tunisia_mics_2011.yaml).
+country: Tunisia
+iso3: TUN
+indicator: CRVS
+survey: "Tunisia MICS 2011"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INS) with the Ministère du Développement et de la Coopération Internationale (MDCI); UNICEF (Global MICS Programme)"
+publication_code: "Suivi de la situation des enfants et des femmes - Enquête par grappes à indicateurs multiples (MICS4) Tunisie 2011-2012, Rapport final (juin 2013)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20171122193550id_/http://www.ins.nat.tn/sites/default/files/publication/pdf/mics4-fr.pdf"
+  path: indicators/health/source_data/Tunisia/tunisia_mics_2011_final_report.pdf
+
+parser: tunisia_mics_2011_birthreg
+geography: Total country
+
+notes: >
+  Table CP.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 99.2.

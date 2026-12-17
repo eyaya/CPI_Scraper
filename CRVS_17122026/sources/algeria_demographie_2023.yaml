@@ -1,0 +1,30 @@
+country: Algeria
+iso3: DZA
+indicator: CRVS
+survey: "Algeria Démographie algérienne 2020-2023"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Office National des Statistiques (ONS), Algeria, from the civil registration offices of the communes; divorces from the Ministry of Justice"
+publication_code: "Algeria Démographie algérienne 2020-2023"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.ambassade-algerie.ch/decouvrir-l-algerie/04/demographie_algerienne2020_2023.pdf"
+  save_as: algeria_demographie_2023.pdf
+  download_timeout: 300
+
+parser: algeria_demographie_2023
+geography: Total country
+
+notes: >
+  Births, deaths, infant deaths, still births and marriages registered 2020-2023 by sex (the
+  twelve months are added up as a check); 2007-2019 from the summary table, where births,
+  deaths and marriages are printed in thousands. Until 2019 ONS corrected births and deaths
+  for under-registration, from 2020 it publishes the register as it is: the two parts are NOT
+  one series, and the earlier rows are flagged. Divorces 2007-2023. The 2014 and 2015 divorces
+  are printed with overlapping characters in the file's text and were read from the page.
+  Publication N° 1030, copy on the site of the Algerian embassy in Switzerland.

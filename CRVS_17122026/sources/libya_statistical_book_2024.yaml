@@ -1,0 +1,28 @@
+country: Libya
+iso3: LBY
+indicator: CRVS
+survey: "Libya Statistical Book 2024"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Bureau of Statistics and Census, Libya, from the Civil Status Authority"
+publication_code: "Libya Statistical Book 2024"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://bsc.ly/wp-content/uploads/2026/05/%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A6%D9%8A-2024.pdf"
+  save_as: libya_statistical_book_2024.pdf
+  download_timeout: 300
+
+parser: libya_statistical_book_2024
+geography: Total country
+
+notes: >
+  Events of LIBYANS only: births and deaths by sex 2016-2022, deaths by age and sex 2022,
+  infant deaths, marriages and divorces 2018-2022. The marriages of 2021 (133,359) are more
+  than twice those of any other year because September to December are very high; kept as
+  published and flagged. Male deaths of 2019 are 18,513 in one table and 18,568 in another;
+  the first adds up and is read.

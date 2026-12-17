@@ -1,0 +1,26 @@
+country: Cote_dIvoire
+iso3: CIV
+indicator: CRVS
+survey: "Côte d'Ivoire annuaire statistique d'état civil 2024"
+survey_type: civil_registration
+data_owner: ministry
+tier: 3
+source_type: pdf
+agency: "Ministère de l'Intérieur et de la Sécurité (DESPSE), Côte d'Ivoire"
+publication_code: "Côte d'Ivoire annuaire statistique d'état civil 2024"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://interieur.gouv.ci/uploads/publications/175216312423.pdf"
+  save_as: cote_divoire_annuaire_2024.pdf
+  download_timeout: 300
+
+parser: cote_divoire_annuaire_2024
+geography: Total country
+
+notes: >
+  Births, deaths and marriages registered 2020-2024 in the 33 regions and autonomous
+  districts, 2024 births and deaths by sex. National totals are read from the analysis report
+  of the same yearbook.

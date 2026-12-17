@@ -1,0 +1,20 @@
+country: Cote_dIvoire
+iso3: CIV
+indicator: CRVS
+survey: "cote divoire analyse 2023"
+survey_type: civil_registration
+data_owner: ministry
+tier: 3
+source_type: pdf
+agency: "Ministère de l'Intérieur et de la Sécurité (DESPSE)"
+publication_code: cote_divoire_analyse_2023
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://interieur.gouv.ci/uploads/publications/172890685178.pdf"
+  save_as: cote_divoire_analyse_2023.pdf
+  download_timeout: 300
+parser: cote_divoire_analyse_2023
+geography: Total country
+notes: "2019 only; 2020-2024 are held from the 2024 report."

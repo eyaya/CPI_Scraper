@@ -1,0 +1,20 @@
+country: Mali
+iso3: MLI
+indicator: CRVS
+survey: "mali census 2022"
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INSTAT)"
+publication_code: mali_census_2022
+frequency: ad_hoc
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20260415195328id_/https://www.instat-mali.org/laravel-filemanager/files/shares/rgph/rapport-enregistrement-faits-etat-civil-enr%C3%B4lement-ravec-rgph5_rgph.pdf"
+  save_as: mali_census_2022.pdf
+  download_timeout: 300
+parser: mali_census_2022
+geography: Total country
+notes: "RGPH5 census, declaration of births and deaths to civil registration. The Internet Archive copy is cut at 5 MB, after the tables read here."

@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/cote_divoire_mics_2006.yaml).
+country: Cote_dIvoire
+iso3: CIV
+indicator: CRVS
+survey: "Côte d'Ivoire MICS 2006"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INS, now ANStat); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)"
+publication_code: "Enquête à Indicateurs Multiples de la Côte d'Ivoire (MICS3) 2006, Rapport final"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20220119030610id_/https://mics-surveys-prod.s3.amazonaws.com/MICS3/West%20and%20Central%20Africa/C%C3%B4te%20d'Ivoire/2006/Final/Cote%20d'Ivoire%202006%20MICS_French.pdf"
+  path: indicators/health/source_data/Cote_dIvoire/cote_divoire_mics_2006_final_report.pdf
+
+parser: cote_divoire_mics_2006_birthreg
+geography: Total country
+
+notes: >
+  Table CP.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 54.9.

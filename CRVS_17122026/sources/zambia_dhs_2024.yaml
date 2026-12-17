@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/zambia.yaml).
+country: Zambia
+iso3: ZMB
+indicator: CRVS
+survey: "Zambia DHS 2024"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Zambia Statistics Agency (ZamStats), Ministry of Health, UTH Virology Laboratory, with ICF (The DHS Program)"
+publication_code: "Zambia Demographic and Health Survey 2024 (final report, November 2025)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.zamstats.gov.zm/wp-content/uploads/2025/12/ZDHS-2024.pdf"
+  path: indicators/health/source_data/Zambia/zambia_dhs_2024_final_report.pdf
+
+parser: zambia_dhs_2024_birthreg
+geography: Total country
+
+notes: >
+  Table 2.10: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 7.9.

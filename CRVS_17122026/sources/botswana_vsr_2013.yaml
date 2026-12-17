@@ -1,0 +1,20 @@
+country: Botswana
+iso3: BWA
+indicator: CRVS
+survey: "botswana vsr 2013"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Statistics Botswana"
+publication_code: botswana_vsr_2013
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20161113190831id_/http://www.statsbots.org.bw/sites/default/files/publications/Vital%20Statistics%20Report%202013.pdf"
+  save_as: botswana_vsr_2013.pdf
+  download_timeout: 300
+parser: botswana_vsr_2013
+geography: Total country
+notes: "Deaths 2013 by age. Later years are held from the 2024 report."

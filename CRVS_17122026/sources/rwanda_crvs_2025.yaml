@@ -1,0 +1,27 @@
+country: Rwanda
+iso3: RWA
+indicator: CRVS
+survey: "Rwanda Civil Registration and Vital Statistics"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "National Institute of Statistics of Rwanda (NISR)"
+publication_code: "Rwanda Civil Registration and Vital Statistics"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://statistics.gov.rw/sites/default/files/documents/2026-07/CRVS%20%20BOOKLET%202025%20FINAL.pdf"
+  save_as: rwanda_crvs_2025.pdf
+  download_timeout: 300
+
+parser: rwanda_crvs_2025
+geography: Total country
+
+notes: >
+  Births and deaths by sex with completeness, 2019-2025. The 2025 male births (195,629) are a
+  misprint: the same table gives 195,630 as EXPECTED male births, and total minus females is
+  180,795. Kept as printed, flagged.
+  Also marriages 2019-2025 (Figure 14).

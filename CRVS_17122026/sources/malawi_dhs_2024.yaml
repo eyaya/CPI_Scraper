@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/malawi.yaml).
+country: Malawi
+iso3: MWI
+indicator: CRVS
+survey: "Malawi DHS 2024"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "National Statistical Office (NSO), with ICF (The DHS Program)"
+publication_code: "Malawi Demographic and Health Survey 2024 (final report, 2026)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://cms.nsomalawi.mw/api/download/758/2024-MDHS-Main-Report.pdf"
+  path: indicators/health/source_data/Malawi/malawi_dhs_2024_final_report.pdf
+
+parser: malawi_dhs_2024_birthreg
+geography: Total country
+
+notes: >
+  Table 2.10: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 78.2.

@@ -1,0 +1,19 @@
+country: Cameroon
+iso3: CMR
+indicator: CRVS
+survey: "Cameroon DHS 2018"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INS), with ICF"
+publication_code: cameroon_dhs_2018_birthreg
+frequency: ad_hoc
+verify_ssl: false
+discover:
+  method: shared_copy
+  url: "https://ins-cameroun.cm/wp-content/uploads/2025/06/Enquete-Demographique-de-Sante-EDS5.pdf"
+  path: indicators/health/source_data/Cameroon/cameroon_dhs_2018_final_report.pdf
+parser: cameroon_dhs_2018_birthreg
+geography: Total country
+notes: "Table 2.11, children under 5. Read in place from the report the health indicator retains. CROSS-CHECK: registered 61.9. The North-West and South-West were only partly covered because of insecurity."

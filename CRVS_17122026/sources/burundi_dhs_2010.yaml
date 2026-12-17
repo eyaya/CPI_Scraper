@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/burundi_dhs_2010.yaml).
+country: Burundi
+iso3: BDI
+indicator: CRVS
+survey: "Burundi DHS 2010"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut de Statistiques et d'Etudes Economiques du Burundi (ISTEEBU) and Institut National de Santé Publique (INSP), with ICF International"
+publication_code: "Enquête Démographique et de Santé au Burundi 2010 (EDSB-II, final report, 2012)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20211228234614id_/https://www.isteebu.bi/wp-content/uploads/2020/10/Burundi-EDS-2010-FINAL-REPORT.pdf"
+  path: indicators/health/source_data/Burundi/burundi_dhs_2010_final_report.pdf
+
+parser: burundi_dhs_2010_birthreg
+geography: Total country
+
+notes: >
+  Table 2.11: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 75.2.

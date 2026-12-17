@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/sierra_leone_mics_2017.yaml).
+country: Sierra Leone
+iso3: SLE
+indicator: CRVS
+survey: "Sierra Leone MICS 2017"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Statistics Sierra Leone (Stats SL); UNICEF (Global MICS Programme)"
+publication_code: "Sierra Leone Multiple Indicator Cluster Survey 2017, Survey Findings Report"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20201114095542id_/https://www.statistics.sl/images/StatisticsSL/Documents/Publications/2017/sierra_leone_mics6_2017_report.pdf"
+  path: indicators/health/source_data/Sierra_Leone/sierra_leone_mics_2017_final_report.pdf
+
+parser: sierra_leone_mics_2017_birthreg
+geography: Total country
+
+notes: >
+  Table PR.1.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 81.1.

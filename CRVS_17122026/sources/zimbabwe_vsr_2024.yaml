@@ -1,0 +1,29 @@
+country: Zimbabwe
+iso3: ZWE
+indicator: CRVS
+survey: "Zimbabwe Vital Statistics Report 2023-2024"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Zimbabwe National Statistics Agency (ZIMSTAT)"
+publication_code: "Zimbabwe Vital Statistics Report 2023-2024"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.zimstat.co.zw/wp-content/uploads/demography/vital/2023_2024_Vital_Statistics_Report.pdf"
+  save_as: zimbabwe_vsr_2024.pdf
+  download_timeout: 300
+
+parser: zimbabwe_vsr_2024
+geography: Total country
+
+notes: >
+  All births registered (627,190 in 2023, mostly years late) and births of the year registered
+  (134,597), by province, with completeness of births and deaths. Harare and Bulawayo death
+  completeness is capped at 100 by the publisher.
+  Also marriages and divorces 2023 and 2024, deaths by age and sex, and 2024 deaths by cause
+  and sex (135 causes and cause groups; group headings are flagged and must not be added to
+  their parts).

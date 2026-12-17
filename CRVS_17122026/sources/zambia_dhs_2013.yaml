@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/zambia_dhs_2013.yaml).
+country: Zambia
+iso3: ZMB
+indicator: CRVS
+survey: "Zambia DHS 2013"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Central Statistical Office (now Zambia Statistics Agency), Ministry of Health, TDRC, UNZA, with ICF International (The DHS Program)"
+publication_code: "Zambia Demographic and Health Survey 2013-14 (final report, 2014)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.zamstats.gov.zm/wp-content/uploads/2023/12/2013-2014-ZDHS-REPORT.pdf"
+  path: indicators/health/source_data/Zambia/zambia_dhs_2013_final_report.pdf
+
+parser: zambia_dhs_2013_birthreg
+geography: Total country
+
+notes: >
+  Table 2.9: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 11.3.

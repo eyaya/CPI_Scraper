@@ -1,0 +1,28 @@
+country: South_Africa
+iso3: ZAF
+indicator: CRVS
+survey: "South Africa Recorded Live Births (P0305) 2024"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Statistics South Africa (Stats SA)"
+publication_code: "South Africa Recorded Live Births (P0305) 2024"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20251104141302id_/https://www.statssa.gov.za/publications/P0305/P03052024.pdf"
+  save_as: south_africa_rlb_2024.pdf
+  download_timeout: 300
+
+parser: south_africa_rlb_2024
+geography: Total country
+
+notes: >
+  Births by year of registration (current and late) and by year of birth and sex, 2005-2024.
+  Recent years of birth still rise with late registration. Male and female fall short of the
+  printed total by 18 in 2005, 1,000 in 2009 and 800 in 2022; flagged. Copy from the Internet
+  Archive, because statssa.gov.za answers automated requests with a bot check, which is not
+  bypassed.

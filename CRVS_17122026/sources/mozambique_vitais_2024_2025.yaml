@@ -1,0 +1,20 @@
+country: Mozambique
+iso3: MOZ
+indicator: CRVS
+survey: "mozambique vitais 2024 2025"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Instituto Nacional de Estatística (from the registers of the DNRN)"
+publication_code: mozambique_vitais_2024_2025
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://ine.gov.mz/documents/20119/44457/ESTATISTICAS%20VITAIS%202024-2025-%20Nacional.pdf/6a3945e9-05bd-b630-c234-40660f00df03?version=1.0&t=1780073086979&download=true"
+  save_as: mozambique_vitais_2024_2025.pdf
+  download_timeout: 300
+parser: mozambique_vitais_2024_2025
+geography: Total country
+notes: "2025 only, from the electronic register (e-SIRCEV) alone: a break in the series, flagged on every row."

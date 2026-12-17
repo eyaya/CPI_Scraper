@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/gabon_dhs_2000.yaml).
+country: Gabon
+iso3: GAB
+indicator: CRVS
+survey: "Gabon DHS 2000"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Direction Générale de la Statistique et des Études Économiques (DGSEE, now INSTAT Gabon), with FNUAP and ORC Macro (MEASURE DHS+) -- copy from The DHS Program (fallback)"
+publication_code: "Enquête Démographique et de Santé, Gabon 2000 (EDSG-I, rapport final, 2001)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://dhsprogram.com/pubs/pdf/FR122/FR122.pdf"
+  path: indicators/health/source_data/Gabon/gabon_dhs_2000_final_report.pdf
+
+parser: gabon_dhs_2000_birthreg
+geography: Total country
+
+notes: >
+  Table 8.13: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 89.4.

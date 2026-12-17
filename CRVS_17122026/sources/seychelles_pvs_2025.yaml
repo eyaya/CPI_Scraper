@@ -1,0 +1,24 @@
+country: Seychelles
+iso3: SYC
+indicator: CRVS
+survey: "Seychelles Population and Vital Statistics 2025"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "National Bureau of Statistics (NBS), Seychelles"
+publication_code: "Seychelles Population and Vital Statistics 2025"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://apai-crvs.uneca.org/sites/default/files/resourceuploads/seychelles-population-and-vital-statistics-2025.pdf"
+  save_as: seychelles_pvs_2025.pdf
+  download_timeout: 300
+
+parser: seychelles_pvs_2025
+geography: Total country
+
+notes: >
+  Registered births, deaths and infant deaths 1986-2024.

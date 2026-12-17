@@ -1,0 +1,23 @@
+country: Egypt
+iso3: EGY
+indicator: CRVS
+survey: "Egypt in Figures 2019"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Central Agency for Public Mobilization and Statistics (CAPMAS), Egypt"
+publication_code: "Egypt in Figures 2019"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.capmas.gov.eg:8080/Publication/Pdf/c55d8512-9739-44de-b7b8-88a6cbc41172.pdf"
+  path: indicators/poverty/source_data/Egypt/capmas_egypt_in_figures_2019.pdf
+
+parser: egypt_in_figures_2019_vital
+geography: Total country
+
+notes: >
+  Births and deaths: national series in thousands, latest year (provisional) by governorate. Crude rates are in the same tables and are not read.

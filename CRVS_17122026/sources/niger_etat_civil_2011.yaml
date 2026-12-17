@@ -1,0 +1,26 @@
+country: Niger
+iso3: NER
+indicator: CRVS
+survey: "Niger statistiques de l'état civil 2007-2011"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INS), Niger"
+publication_code: "Niger statistiques de l'état civil 2007-2011"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://stat-niger.org/wp-content/uploads/2020/06/Rapport_EC_2007_2011_version_juin2014.pdf"
+  save_as: niger_etat_civil_2011.pdf
+  download_timeout: 300
+
+parser: niger_etat_civil_2011
+geography: Total country
+
+notes: >
+  Births, deaths and marriages 2007-2011 by region, births by sex, and INS's own coverage
+  rates of births and deaths. The counts are the registration slips that reached the
+  statistics office, fewer than the events registered (2010 is visibly incomplete).

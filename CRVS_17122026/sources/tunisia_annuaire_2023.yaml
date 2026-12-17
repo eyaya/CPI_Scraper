@@ -1,0 +1,27 @@
+country: Tunisia
+iso3: TUN
+indicator: CRVS
+survey: "Tunisia Annuaire statistique 2019-2023"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique (INS), Tunisie"
+publication_code: "Tunisia Annuaire statistique 2019-2023"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://ins.tn/sites/default/files-ftp3/files/publication/pdf/annuaire-2023avec%20lien.pdf"
+  save_as: tunisia_annuaire_2023.pdf
+  download_timeout: 300
+
+parser: tunisia_annuaire_2023
+geography: Total country
+
+notes: >
+  Births, deaths and still births 2019-2023, and by governorate 2022-2023. DEATHS ARE
+  CORRECTED by INS for under-registration, i.e. not the raw register; every death row is
+  flagged.
+  Also marriages 2019-2023 and divorces by judicial year (Ministry of Justice).

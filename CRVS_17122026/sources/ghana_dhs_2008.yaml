@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/ghana_dhs_2008.yaml).
+country: Ghana
+iso3: GHA
+indicator: CRVS
+survey: "Ghana DHS 2008"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Ghana Statistical Service (GSS), Ghana Health Service (GHS), with ICF Macro (MEASURE DHS) -- copy from The DHS Program (fallback)"
+publication_code: "Ghana Demographic and Health Survey 2008 (final report, 2009)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.dhsprogram.com/pubs/pdf/FR221/FR221%5B13Aug2012%5D.pdf"
+  path: indicators/health/source_data/Ghana/ghana_dhs_2008_final_report.pdf
+
+parser: ghana_dhs_2008_birthreg
+geography: Total country
+
+notes: >
+  Table 2.12: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 71.2.

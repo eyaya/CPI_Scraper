@@ -1,0 +1,20 @@
+country: Cameroon
+iso3: CMR
+indicator: CRVS
+survey: "cameroon bunec 2018"
+survey_type: civil_registration
+data_owner: civil_registration_authority
+tier: 3
+source_type: pdf
+agency: "Bureau National de l'Etat Civil (BUNEC)"
+publication_code: cameroon_bunec_2018
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://ins-cameroun.cm/wp-content/uploads/2025/06/Report-Final-31-05-2021.pdf"
+  save_as: cameroon_bunec_2018.pdf
+  download_timeout: 300
+parser: cameroon_bunec_2018
+geography: Total country
+notes: "First statistical yearbook of civil registration, 2018, by region."

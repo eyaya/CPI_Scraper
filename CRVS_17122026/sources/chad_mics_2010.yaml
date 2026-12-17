@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/chad_mics_2010.yaml).
+country: Chad
+iso3: TCD
+indicator: CRVS
+survey: "Chad MICS 2010"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique, des Études Économiques et Démographiques (INSEED); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)"
+publication_code: "Enquête par grappes à indicateurs multiples (MICS4) Tchad 2010, Rapport final (mai 2011)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20220510033108id_/https://mics-surveys-prod.s3.amazonaws.com/MICS4/West%20and%20Central%20Africa/Chad/2010/Final/Chad%202010%20MICS_French.pdf"
+  path: indicators/health/source_data/Chad/chad_mics_2010_final_report.pdf
+
+parser: chad_mics_2010_birthreg
+geography: Total country
+
+notes: >
+  Table CP.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 15.7.

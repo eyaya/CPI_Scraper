@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/ghana_mics_2017.yaml).
+country: Ghana
+iso3: GHA
+indicator: CRVS
+survey: "Ghana MICS 2017"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Ghana Statistical Service (GSS), with MoH, GHS, MoE, GES, MoSWR and MoGCSP; UNICEF (Global MICS Programme)"
+publication_code: "Ghana Multiple Indicator Cluster Survey (MICS 2017/18), Survey Findings Report"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20240701173356id_/https://statsghana.gov.gh/gssmain/fileUpload/pressrelease/MICS%206.pdf"
+  path: indicators/health/source_data/Ghana/ghana_mics_2017_final_report.pdf
+
+parser: ghana_mics_2017_birthreg
+geography: Total country
+
+notes: >
+  Table PR.1.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 70.6.

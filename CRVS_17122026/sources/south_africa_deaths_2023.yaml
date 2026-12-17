@@ -1,0 +1,28 @@
+country: South_Africa
+iso3: ZAF
+indicator: CRVS
+survey: "South Africa Mortality and causes of death (P0309.3) 2023"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Statistics South Africa (Stats SA)"
+publication_code: "South Africa Mortality and causes of death (P0309.3) 2023"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20260325152439id_/https://www.statssa.gov.za/publications/P03093/P030932023.pdf"
+  save_as: south_africa_deaths_2023.pdf
+  download_timeout: 300
+
+parser: south_africa_deaths_2023
+geography: Total country
+
+notes: >
+  Year of death. Ages, provinces, main groups of underlying causes (ICD-10) and deaths by sex
+  are as first published in this edition; the national totals are read from the 2024 edition,
+  which adds late registrations, so they are slightly higher. Deaths by sex exclude those with
+  sex unknown. Copy from the Internet Archive, because statssa.gov.za answers automated
+  requests with a bot check, which is not bypassed.

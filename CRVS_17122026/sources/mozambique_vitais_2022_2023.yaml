@@ -1,0 +1,20 @@
+country: Mozambique
+iso3: MOZ
+indicator: CRVS
+survey: "mozambique vitais 2022 2023"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Instituto Nacional de Estatística (from the registers of the DNRN)"
+publication_code: mozambique_vitais_2022_2023
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://www.ine.gov.mz/documents/20119/44457/Publica%C3%A7ao%20de%20Estatisticas%20Vitais%20-%202023.pdf/7dd200fc-b930-b3c0-d91a-fcf44d10f24b?version=1.0&t=1730193937226&download=true"
+  save_as: mozambique_vitais_2022_2023.pdf
+  download_timeout: 300
+parser: mozambique_vitais_2022_2023
+geography: Total country
+notes: "Births and deaths 2022-2023. Deaths of 2022 are printed by sex for the country only."

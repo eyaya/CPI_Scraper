@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/guinea_bissau_mics_2018.yaml).
+country: Guinea-Bissau
+iso3: GNB
+indicator: CRVS
+survey: "Guinea-Bissau MICS 2018-19"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Instituto Nacional de Estatística (INE Guiné-Bissau); UNICEF (Global MICS Programme)"
+publication_code: "Inquérito aos Indicadores Múltiplos (MICS6) 2018-2019, Relatório Final dos Resultados do Inquérito"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.stat-guinebissau.com/Menu_principal/Pubica%C3%A7%C3%B5es/MICS/MICS6-2018.pdf"
+  path: indicators/health/source_data/Guinea_Bissau/guinea_bissau_mics_2018_final_report.pdf
+
+parser: guinea_bissau_mics_2018_birthreg
+geography: Total country
+
+notes: >
+  Table PR.1.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 46.0.

@@ -1,0 +1,26 @@
+country: Cabo_Verde
+iso3: CPV
+indicator: CRVS
+survey: "Cabo Verde Estatísticas Vitais 2006-2018"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Instituto Nacional de Estatística (INE), Cabo Verde, from the civil registry (RNI) and the Ministry of Health"
+publication_code: "Cabo Verde Estatísticas Vitais 2006-2018"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/2026id_/https://files.aho.afro.who.int/afahobckpcontainer/production/files/Estatisticas_Vitais_2006_2018.pdf"
+  save_as: cabo_verde_vitais_2006_2018.pdf
+  download_timeout: 300
+
+parser: cabo_verde_vitais_2006_2018
+geography: Total country
+
+notes: >
+  The same tables for 2006-2014 (deaths from 2007). The edition also prints 2015-2018, which
+  are taken from the 2021 edition because it revises them. Deaths are by municipality of
+  residence here and by municipality of death in the 2021 edition. Copy as above.

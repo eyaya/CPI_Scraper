@@ -1,0 +1,20 @@
+country: Sudan
+iso3: SDN
+indicator: CRVS
+survey: "Sudan CBS Birth and Death statistics"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Central Bureau of Statistics, from the civil register"
+publication_code: "Birth and Death statistics (2018)"
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20181113165356id_/http://cbs.gov.sd//resources/uploads/files/Birth%20and%20Death%20statistics.pdf"
+  save_as: sudan_births_deaths_2017.pdf
+  download_timeout: 300
+parser: sudan_births_deaths_2017
+geography: Total country
+notes: "Registered births and deaths 2015-2017, read from chart labels of the Internet Archive copy. The source does not say whether late registrations are included."

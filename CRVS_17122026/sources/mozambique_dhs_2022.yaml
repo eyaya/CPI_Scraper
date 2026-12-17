@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/mozambique.yaml).
+country: Mozambique
+iso3: MOZ
+indicator: CRVS
+survey: "Mozambique DHS 2022"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Instituto Nacional de Estatística (INE Moçambique), Ministério da Saúde (MISAU), with ICF (The DHS Program)"
+publication_code: "Inquérito Demográfico e de Saúde em Moçambique (IDS) 2022-23 (relatório final, 2024)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.ine.gov.mz/documents/20119/190711/IDS%202022-23%20Relatorio%20Final.pdf/d68ebfb7-9c80-550f-dd2a-9e12684e9ff4?version=1.0&t=1715155917218&download=true"
+  path: indicators/health/source_data/Mozambique/mozambique_ids_2022_23_relatorio_final.pdf
+
+parser: mozambique_dhs_2022_birthreg
+geography: Total country
+
+notes: >
+  Table 2.10: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 31.3.

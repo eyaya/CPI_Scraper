@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/chad.yaml).
+country: Chad
+iso3: TCD
+indicator: CRVS
+survey: "Chad DHS 2014"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique, des Études Économiques et Démographiques (INSEED), Ministère de la Santé Publique, with ICF International (The DHS Program) and UNICEF (MICS)"
+publication_code: "Enquête Démographique et de Santé et à Indicateurs Multiples au Tchad (EDS-MICS) 2014-2015 (rapport final, 2016)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20200608142834id_/https://www.inseed.td/index.php/component/jdownloads/send/3-documentation-tchad/49-enquete-demographique-et-de-sante-et-a-indicateurs-multiples-au-tchad-eds-mics"
+  path: indicators/health/source_data/Chad/chad_dhs_2014_final_report.pdf
+
+parser: chad_dhs_2014_birthreg
+geography: Total country
+
+notes: >
+  Table 20.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 12.0.

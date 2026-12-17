@@ -1,0 +1,28 @@
+country: Cabo_Verde
+iso3: CPV
+indicator: CRVS
+survey: "Cabo Verde Estatísticas Vitais 2021"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Instituto Nacional de Estatística (INE), Cabo Verde, from the civil registry (RNI) and the Ministry of Health"
+publication_code: "Cabo Verde Estatísticas Vitais 2021"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/2026id_/https://files.aho.afro.who.int/afahobckpcontainer/production/files/Relatorio-Estatisticas-Vitais-2021.pdf"
+  save_as: cabo_verde_vitais_2021.pdf
+  download_timeout: 300
+
+parser: cabo_verde_vitais_2021
+geography: Total country
+
+notes: >
+  Births, deaths and marriages by year of occurrence 2015-2021, by municipality; births and
+  deaths by sex, deaths by age, infant deaths, marriages by form, and INE's coverage of births
+  (registered against projected). Recent births are still rising with late registration. Copy
+  kept by the WHO African Health Observatory, fetched from the web archive. The 2022 edition
+  exists but no copy could be fetched; divorces are not in these reports.

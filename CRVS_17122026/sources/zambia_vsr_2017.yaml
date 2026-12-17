@@ -1,0 +1,26 @@
+country: Zambia
+iso3: ZMB
+indicator: CRVS
+survey: "Zambia Vital Statistics Report 2017"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Central Statistical Office (now ZamStats), with the Department of National Registration"
+publication_code: "Zambia Vital Statistics Report 2017"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://apai-crvs.uneca.org/sites/default/files/resourceuploads/zambia-vital-statistics-report-2017.pdf"
+  save_as: zambia_vsr_2017.pdf
+  download_timeout: 300
+
+parser: zambia_vsr_2017
+geography: Total country
+
+notes: >
+  Births registered (notified) and deaths in 2017 by province with completeness, and births
+  with a certificate issued 2013-2017.
+  Also certified deaths by age and sex, 2017.

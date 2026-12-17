@@ -1,0 +1,26 @@
+country: South_Africa
+iso3: ZAF
+indicator: CRVS
+survey: "South Africa Marriages and divorces (P0307) 2019"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Statistics South Africa (Stats SA)"
+publication_code: "South Africa Marriages and divorces (P0307) 2019"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20210416085537id_/http://www.statssa.gov.za/publications/P0307/P03072019.pdf"
+  save_as: south_africa_marriages_2019.pdf
+  download_timeout: 300
+
+parser: south_africa_marriages_2019
+geography: Total country
+
+notes: >
+  Read for 2010-2014: civil and customary marriages and divorces; civil unions by province
+  2015-2019. Copy from the Internet Archive, because statssa.gov.za answers automated requests
+  with a bot check, which is not bypassed.

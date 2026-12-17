@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/benin_mics_2014.yaml).
+country: Benin
+iso3: BEN
+indicator: CRVS
+survey: "Benin MICS 2014"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique et de l'Analyse Economique (INSAE, now INStaD); UNICEF (Global MICS Programme)"
+publication_code: "Enquête par grappes à indicateurs multiples 2014 (MICS5), Rapport final (INSAE, 2015)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20170929054904id_/http://insae-bj.org:80/autres_enquetes.html?file=files/enquetes-recensements/autres/RAPPORT+FINAL+DE+L'ENQUETE+MICS+2014+AU+BENIN.pdf"
+  path: indicators/health/source_data/Benin/benin_mics_2014_final_report.pdf
+
+parser: benin_mics_2014_birthreg
+geography: Total country
+
+notes: >
+  Table CP.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 84.8.

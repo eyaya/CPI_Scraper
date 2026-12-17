@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/kenya.yaml).
+country: Kenya
+iso3: KEN
+indicator: CRVS
+survey: "Kenya DHS 2022"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Kenya National Bureau of Statistics (KNBS), with ICF (The DHS Program)"
+publication_code: "Kenya Demographic and Health Survey 2022, Main Report Volume 1 (2023)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.knbs.or.ke/wp-content/uploads/2023/08/Kenya-Demographic-and-Health-Survey-2022-Main-Report-Volume-1.pdf"
+  path: indicators/health/source_data/Kenya/kenya_dhs_2022_main_report_vol1.pdf
+
+parser: kenya_dhs_2022_birthreg
+geography: Total country
+
+notes: >
+  Table 2.10: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 76.0.

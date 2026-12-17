@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/benin_dhs_2006.yaml).
+country: Benin
+iso3: BEN
+indicator: CRVS
+survey: "Benin DHS 2006"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique et de l'Analyse Économique (INSAE, now INStaD), with the Programme National de Lutte contre le Sida and Macro International (MEASURE DHS)"
+publication_code: "Enquête Démographique et de Santé (EDSB-III), Bénin 2006 (rapport final, 2007)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20111113161822id_/http://www.insae-bj.org/2012/jupiter/metho/Enqu%eates/EDS/EDSB3/RapportEDS3.pdf"
+  path: indicators/health/source_data/Benin/benin_dhs_2006_final_report.pdf
+
+parser: benin_dhs_2006_birthreg
+geography: Total country
+
+notes: >
+  Table 18.2: share of children with a birth certificate, by the cuts the
+  table prints. CROSS-CHECK: with a certificate 20.0.

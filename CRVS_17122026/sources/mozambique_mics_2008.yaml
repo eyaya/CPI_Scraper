@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/mozambique_mics_2008.yaml).
+country: Mozambique
+iso3: MOZ
+indicator: CRVS
+survey: "Mozambique MICS 2008"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Instituto Nacional de Estatística (INE Moçambique); UNICEF (Global MICS Programme) -- copy from UNICEF MICS (fallback)"
+publication_code: "Moçambique - Inquérito de Indicadores Múltiplos 2008 (MICS3), Relatório final"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20201210122344id_/https://mics-surveys-prod.s3.amazonaws.com/MICS3/Eastern%20and%20Southern%20Africa/Mozambique/2008/Final/Mozambique%202008%20MICS_Portuguese.pdf"
+  path: indicators/health/source_data/Mozambique/mozambique_mics_2008_final_report.pdf
+
+parser: mozambique_mics_2008_birthreg
+geography: Total country
+
+notes: >
+  Table 11.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 30.8.

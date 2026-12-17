@@ -1,0 +1,27 @@
+# Read in place from the yearbook another indicator retains (provenance:
+# indicators/population/sources/gabon_annuaire.yaml).
+country: Gabon
+iso3: GAB
+indicator: CRVS
+survey: "Gabon civil registration"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique du Gabon (INSTAT, ex-DGS/DGSEE)"
+publication_code: "Annuaire Statistique du Gabon 2016-2020, Tableau II.4.1"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://new.instatgabon.org/uploads/folder_1/autres_publications/ANNUAIRE-DU-GABON-2020.pdf"
+  path: "indicators/population/source_data/Gabon/INSTAT_Annuaire_Gabon_2016-2020.pdf"
+
+parser: gabon_etat_civil
+geography: "Total country"
+
+notes: >
+  Births and deaths by province 2016-2020. The printed national total equals the sum of eight
+  provinces: it leaves out Woleu-Ntem (about 3,000 births a year), in every year. Kept as
+  printed and flagged. A footnote also lists registry offices not covered.

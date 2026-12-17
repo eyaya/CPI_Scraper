@@ -1,0 +1,26 @@
+country: Morocco
+iso3: MAR
+indicator: CRVS
+survey: "Morocco Les indicateurs sociaux du Maroc 2026"
+survey_type: civil_registration
+data_owner: ministry
+tier: 3
+source_type: pdf
+agency: "Haut-Commissariat au Plan (HCP), Morocco, from the Ministry of Justice"
+publication_code: "Morocco Les indicateurs sociaux du Maroc 2026"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://www.hcp.ma/file/248623/"
+  save_as: morocco_indicateurs_sociaux_2026.pdf
+  download_timeout: 300
+
+parser: morocco_indicateurs_sociaux_2026
+geography: Total country
+
+notes: >
+  Marriage deeds (printed in thousands) and divorces, by deed and by court ruling, in 2008,
+  2018, 2019, 2023 and 2024. 2020 is in neither edition collected. Births and deaths in the
+  civil register are not published here.

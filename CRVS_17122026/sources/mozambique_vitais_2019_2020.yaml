@@ -1,0 +1,20 @@
+country: Mozambique
+iso3: MOZ
+indicator: CRVS
+survey: "mozambique vitais 2019 2020"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Instituto Nacional de Estatística (from the registers of the DNRN)"
+publication_code: mozambique_vitais_2019_2020
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://www.ine.gov.mz/documents/20119/44457/Estatisticas%20Vitais%202019%20-%202020.pdf/6272a673-a945-1d6e-8df1-36b0aeb4e7c3?version=1.0&t=1675763851715&download=true"
+  save_as: mozambique_vitais_2019_2020.pdf
+  download_timeout: 300
+parser: mozambique_vitais_2019_2020
+geography: Total country
+notes: "Births 2019 and deaths 2019-2020; births 2020 are read from the next edition."

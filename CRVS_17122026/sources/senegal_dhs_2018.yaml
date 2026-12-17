@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/senegal_dhs_2018.yaml).
+country: Senegal
+iso3: SEN
+indicator: CRVS
+survey: "Senegal DHS 2018"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Agence Nationale de la Statistique et de la Démographie (ANSD), Ministère de la Santé et de l'Action Sociale, with ICF (The DHS Program)"
+publication_code: "Enquête Démographique et de Santé Continue (EDS-Continue) 2018 (rapport, 2020)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://www.ansd.sn/sites/default/files/2022-11/RAPPORT%20MENAGE%20VFFR367_0.pdf"
+  path: indicators/health/source_data/Senegal/senegal_dhs_2018_final_report.pdf
+
+parser: senegal_dhs_2018_birthreg
+geography: Total country
+
+notes: >
+  Table 13.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 76.8.

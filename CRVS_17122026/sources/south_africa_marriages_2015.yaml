@@ -1,0 +1,26 @@
+country: South_Africa
+iso3: ZAF
+indicator: CRVS
+survey: "South Africa Marriages and divorces (P0307) 2015"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Statistics South Africa (Stats SA)"
+publication_code: "South Africa Marriages and divorces (P0307) 2015"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20170712162514id_/http://www.statssa.gov.za/publications/P0307/P03072015.pdf"
+  save_as: south_africa_marriages_2015.pdf
+  download_timeout: 300
+
+parser: south_africa_marriages_2015
+geography: Total country
+
+notes: >
+  Read for 2003-2009: civil and customary marriages and divorces; civil unions by province
+  2011-2014. Copy from the Internet Archive, because statssa.gov.za answers automated requests
+  with a bot check, which is not bypassed.

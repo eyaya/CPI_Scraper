@@ -1,0 +1,25 @@
+country: Benin
+iso3: BEN
+indicator: CRVS
+survey: "Benin annuaire des statistiques de l'état civil 2023"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique et de la Démographie (INStaD), Benin, with the Agence Nationale d'Identification des Personnes (ANIP)"
+publication_code: "Benin annuaire des statistiques de l'état civil 2023"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/2026id_/https://instad.bj/images/docs/insae-statistiques/Etat-civil/ANNUAIRE_DES_STAT_DE_L'ETAT_CIVIL_2023.pdf"
+  save_as: benin_etat_civil_2023.pdf
+  download_timeout: 300
+
+parser: benin_etat_civil_2023
+geography: Total country
+
+notes: >
+  Births, deaths and marriages registered in 2023, by sex and department. 600 deaths and 3
+  marriages carry no department. Archived copy, as for 2022.

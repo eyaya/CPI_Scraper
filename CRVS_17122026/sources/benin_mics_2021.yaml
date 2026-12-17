@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/benin_mics_2021.yaml).
+country: Benin
+iso3: BEN
+indicator: CRVS
+survey: "Benin MICS 2021"
+survey_type: mics
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique et de la Démographie (INStaD); UNICEF (Global MICS Programme)"
+publication_code: "Enquête par Grappes à Indicateurs Multiples, Bénin, 2021-2022, Rapport des résultats de l'enquête (MICS6, INStaD 2023)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20240729232626id_/https://instad.bj/images/docs/insae-statistiques/enquetes-recensements/MICS/Benin%20MICS%202021-2022%20SFR%2020231222_ECDI&Malaria%20Adjusted.pdf"
+  path: indicators/health/source_data/Benin/benin_mics_2021_final_report.pdf
+
+parser: benin_mics_2021_birthreg
+geography: Total country
+
+notes: >
+  Table PR.1.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 92.6.

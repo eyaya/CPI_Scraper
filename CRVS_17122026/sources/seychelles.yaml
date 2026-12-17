@@ -1,0 +1,27 @@
+# NBS's own workbook via the Wayback Machine (nbs.gov.sc serves a CAPTCHA, which
+# is not bypassed); already retained by the population indicator, read in place.
+country: Seychelles
+iso3: SYC
+indicator: CRVS
+survey: Seychelles Population and Vital Statistics
+survey_type: civil_registration
+data_owner: nso
+tier: 2
+source_type: excel
+agency: National Bureau of Statistics (NBS Seychelles), with the Civil Status Office
+publication_code: Mid-year population estimates, registered births and deaths, 1971-2016
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20220302052545id_/https://www.nbs.gov.sc/files/Population-Vital-Statistics.xlsx"
+  path: indicators/population/source_data/Seychelles/NBS_Seychelles_Population_Vital_Statistics.xlsx
+
+parser: seychelles_vital
+geography: Total country
+
+notes: >
+  Registered births, deaths, infant deaths and their rates, 1971-2016. 2017
+  onwards: look in the statistical abstracts (not yet read).
+  CROSS-CHECK: births 1971 1,837 / 2016 1,645; deaths 2016 747.

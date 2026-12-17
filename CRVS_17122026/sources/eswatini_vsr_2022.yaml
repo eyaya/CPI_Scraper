@@ -1,0 +1,27 @@
+country: Eswatini
+iso3: SWZ
+indicator: CRVS
+survey: "Eswatini Vital Statistics Report 2022"
+survey_type: civil_registration
+data_owner: civil_registration_authority
+tier: 3
+source_type: pdf
+agency: "Ministry of Home Affairs, with the Central Statistical Office"
+publication_code: "Eswatini Vital Statistics Report 2022"
+frequency: annual
+verify_ssl: false
+
+discover:
+  method: static_url
+  url: "https://apai-crvs.uneca.org/sites/default/files/resourceuploads/ewatini-vital-statistics-report-2022.pdf"
+  save_as: eswatini_vsr_2022.pdf
+  download_timeout: 300
+
+parser: eswatini_vsr_2022
+geography: Total country
+
+notes: >
+  All births registered in 2022 at any age (47,524, of which 28,180 under age 5) and deaths,
+  by region.
+  Also deaths of the year 2019-2022 by sex, 2022 by age, and the ten leading causes, read from
+  chart labels.

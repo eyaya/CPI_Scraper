@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/benin_dhs_2001.yaml).
+country: Benin
+iso3: BEN
+indicator: CRVS
+survey: "Benin DHS 2001"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Institut National de la Statistique et de l'Analyse Économique (INSAE, now INStaD), with ORC Macro (MEASURE DHS+)"
+publication_code: "Enquête Démographique et de Santé, Bénin 2001 (EDSB-II, rapport final, 2002)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20111113161709id_/http://www.insae-bj.org/2012/jupiter/metho/Enqu%eates/EDS/EDSB2/Rapport%20EDSB-2.pdf"
+  path: indicators/health/source_data/Benin/benin_dhs_2001_final_report.pdf
+
+parser: benin_dhs_2001_birthreg
+geography: Total country
+
+notes: >
+  Table 2.5: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 69.7.

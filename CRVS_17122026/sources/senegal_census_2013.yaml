@@ -1,0 +1,20 @@
+country: Senegal
+iso3: SEN
+indicator: CRVS
+survey: "senegal census 2013"
+survey_type: census
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Agence Nationale de la Statistique et de la Démographie (ANSD)"
+publication_code: senegal_census_2013
+frequency: ad_hoc
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://www.ansd.sn/sites/default/files/2023-03/RAPPORT%20ETAT%20CIVIL%20DEC%202015-BECPD_0.pdf"
+  save_as: senegal_census_2013.pdf
+  download_timeout: 300
+parser: senegal_census_2013
+geography: Total country
+notes: "RGPHAE 2013 census, declaration of births and deaths to civil registration."

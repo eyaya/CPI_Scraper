@@ -1,0 +1,20 @@
+country: Botswana
+iso3: BWA
+indicator: CRVS
+survey: "botswana vsr 2014"
+survey_type: civil_registration
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "Statistics Botswana"
+publication_code: botswana_vsr_2014
+frequency: annual
+verify_ssl: false
+discover:
+  method: static_url
+  url: "https://web.archive.org/web/20161113190902id_/http://www.statsbots.org.bw/sites/default/files/publications/Vital%20%20Statistics%20Report%202014.pdf"
+  save_as: botswana_vsr_2014.pdf
+  download_timeout: 300
+parser: botswana_vsr_2014
+geography: Total country
+notes: "Marriages 2005-2014, marriage rate 2002-2006. Later years are held from the 2024 report."

@@ -1,0 +1,26 @@
+# Read in place from the report the health indicator retains (provenance:
+# indicators/health/sources/malawi_dhs_2015.yaml).
+country: Malawi
+iso3: MWI
+indicator: CRVS
+survey: "Malawi DHS 2015"
+survey_type: dhs
+data_owner: nso
+tier: 3
+source_type: pdf
+agency: "National Statistical Office (NSO), with ICF International (The DHS Program)"
+publication_code: "Malawi Demographic and Health Survey 2015-16 (final report, 2017)"
+frequency: ad_hoc
+verify_ssl: false
+
+discover:
+  method: shared_copy
+  url: "https://web.archive.org/web/20200216111653id_/http://www.nsomalawi.mw/images/stories/data_on_line/demography/mdhs2015_16/MDHS%202015-16%20Final%20Report.pdf"
+  path: indicators/health/source_data/Malawi/malawi_dhs_2015_final_report.pdf
+
+parser: malawi_dhs_2015_birthreg
+geography: Total country
+
+notes: >
+  Table 2.10.1: share of children whose birth is registered, by the cuts the
+  table prints. CROSS-CHECK: registered 67.2.
